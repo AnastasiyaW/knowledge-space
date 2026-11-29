@@ -82,3 +82,44 @@ As of 2026-04-12, make no practice change from this line until the linked video 
 - **Subject:** `organization:unitree`, thread `unitree-development`, 0 dated events - → -.
 - **Practical note:** As of 2026-04-12, make no practice change from this line until the linked video is researched and its event facts are verified.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:146ec105b7e4bdd1decee9f8c0fed6176655b786b984d1a061d2bc3dba9d8ed2 -->
+# Unitree Guardian
+
+Unitree Guardian is presented as a whole-body robot teleoperation workflow for complex remote operations and data collection.
+
+## Subsequent developments
+
+- 2026-07-29: Unitree released xr\_teleoperate v1.6, adding H2 and R1 robot support and BrainCo dexterous-hand controller input. [Source](https://github.com/unitreerobotics/xr_teleoperate/blob/main/CHANGELOG.md)
+
+## 2026-11-29 — Unitree shows Guardian whole-body teleoperation
+
+Unitree’s Guardian material says real-time whole-body robot teleoperation can support complex remote operations and data collection. Public sources reviewed here do not independently verify the reported latency or synchronization figures.
+
+## 2026-11-29 — Unitree identifies Embodied Avatar V3.0 Guardian
+
+Unitree presents Guardian as a whole-body teleoperation workflow. Public reporting does not establish the demonstration robot model or the measurement method behind the reported performance figures.
+
+### Usage and practices
+
+- Confirm that the robot, arm configuration, end effector, and XR input device are in the repository’s support matrix. [Source](https://github.com/unitreerobotics/xr_teleoperate)
+- Prepare the documented Ubuntu environment, install the required SDK and repository dependencies, then run the supported simulation path before operating physical hardware. [Source](https://github.com/unitreerobotics/xr_teleoperate)
+- For physical teleoperation, align the operator’s arms with the robot’s initial pose, keep people clear of the robot, and use the documented soft emergency-stop control. [Source](https://github.com/unitreerobotics/xr_teleoperate)
+- Use simulation before a physical run. The official implementation documents separate simulation and real-robot launch paths. [Source](https://github.com/unitreerobotics/xr_teleoperate)
+- Match the exact robot and end-effector configuration to the supported matrix. Do not assume that a control path transfers across humanoid models. [Source](https://github.com/unitreerobotics/xr_teleoperate)
+- Treat teleoperation as a data workflow: define the task, collect and quality-check the data, manage the resulting assets, and export a training format. [Source](https://www.unitree.com/cn/mobile/industry/DataCollection/)
+
+### Additional evidence
+
+- 2026-11-29: A Chinese technical review found that public material did not identify the demonstration robot consistently. The sources it compared disagreed between G1 and H2-X. It also found no published definition for synchronization rate, latency boundary, network conditions, or test hardware, so the reported figures are not cross-system benchmarks. [Source](https://www.shenjibailian.com/jiedu/article/unitree-guardian-v3-two-mode-tradeoff/)
+- 2026-11-29: The page records Unitree’s Guardian message that real-time full-body robot teleoperation can support complex remote operations and data collection. [Source](https://embodiedaifrontier.com/cn/articles/cueacZ.html)
+- 2026-11-29: The page identifies the item as Unitree Embodied Avatar V3.0 Guardian and describes real-time full-body robot teleoperation supporting complex remote operations and data collection. [Source](https://embodiedaifrontier.com/cn/articles/cueacZ.html)
+
+### Limits and open questions
+
+- The linked first-party X page was access-restricted during review, and no standalone first-party Guardian technical documentation was located.
+- Public material does not establish which robot model was used in the Guardian demonstration. Secondary accounts conflict between G1 and H2-X.
+- No public source reviewed here defines the synchronization metric or test conditions behind the claimed latency figures.
+- The two reviewed same-day records appear to concern the same Guardian announcement and demonstration, not separate releases.
+
+<!-- Retained base: fddd1995a6e7bb275fab29c4c388e8629dd06838; article blob: c96574ae9a9289713c2d25ac10f7eb0245956db4 -->
