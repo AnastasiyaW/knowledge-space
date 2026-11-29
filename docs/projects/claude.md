@@ -200,3 +200,38 @@ The study ran Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5 at low, medium and high 
 
 
 <!-- Retained base: 3622a7af3e107e3ac36acf1afac8396af5242178; article blob: 1a7e6f66c104a97afe3417f638498a8f3a9f229f -->
+
+<!-- live-update:eae5fe6d8a816851790beb6d33474e8931e6b18bf480ee81a4762423153c0dae -->
+# Public record narrows the timing of Lean verification checks
+
+Public record narrows the timing of Lean verification checks: MIT’s verification record was last updated on 27 November and reports completed formal checks of the Lean archive. A 28 November repair affected a moving community branch, not the released archive.
+
+### Usage and practices
+
+- Choose an active model for the workload and check its lifecycle status before deploying an API integration. [Source](https://docs.anthropic.com/en/docs/about-claude/model-deprecations)
+- State the task, required output, constraints, and supplied context explicitly. Use examples or structured tags when the format matters. [Source](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-templates-and-variables)
+- For long-document work, ask for quoted supporting passages before requesting the analysis. [Source](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-templates-and-variables)
+- Make instructions concrete enough for a colleague with little context to execute. Specify the desired output instead of relying on implied intent. [Source](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-templates-and-variables)
+- Use independent verification for formal claims. Compilation alone is not the full check; compare the target statement and use distinct kernel implementations where available. [Source](https://math.mit.edu/~drew/grh/)
+
+### Additional evidence
+
+- 2026-11-28: The public status record corrects the timing and scope. A kernel-replay problem on the community repository’s moving main branch was fixed on 28 November. It did not affect the original released archive or its pinned shorter edition. MIT’s verification page was last updated on 27 November and records completed checks, not a new 28 November verification. [Source](https://riemannhypothesissolved.com/status/)
+
+### Subsequent developments
+
+- 2026-08-10: Anthropic reported that an unreleased research Claude improved a lower bound for the fraction of zeta zeros satisfying the Riemann hypothesis. It said a Lean formalization of that result passed Comparator. [Source](https://www.anthropic.com/research/riemann-zeta?trk=public_post_comment-text)
+- 2026-11-20: The Lean archive later examined by MIT was announced. MIT’s record identifies 175,187 source files and 17,374,215 lines. [Source](https://math.mit.edu/~drew/grh/)
+- 2026-11-27: MIT’s verification page reported completed compilation, kernel replay, independently written kernel, statement-comparison, and sandboxed rebuild checks for the original archive. [Source](https://math.mit.edu/~drew/grh/)
+
+### Superseded guidance (retained for history)
+
+- 2026-02-19: Claude Sonnet 3.7 is no longer an active API model. Integrations should migrate to a currently supported replacement. [Source](https://docs.anthropic.com/en/docs/about-claude/model-deprecations)
+
+### Limits and open questions
+
+- The public evidence supports formal verification of a published Lean archive. It does not establish that every informal mathematical explanation or a peer-reviewed conventional proof has been independently understood and accepted.
+- The reviewed event’s 28 November date does not match the MIT page’s 27 November last-update timestamp. The 28 November public status entry concerns an unrelated moving-branch repair.
+- No qualifying Simplified-Chinese primary or implementation source was found for this subject. Chinese-language coverage was secondary reporting.
+
+<!-- Retained base: 5c8dce9e5b9357cbdd86e6b92c535999bfeefb95; article blob: 8296a316f4f9119b7fa9d5b06868ba5073a45a53 -->
