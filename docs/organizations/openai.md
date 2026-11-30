@@ -220,3 +220,43 @@ OpenAI filed twelve counterclaims in the U.S. District Court for the Northern Di
 - The final outcome of the reciprocal trade-secret claims between Apple and OpenAI in the Northern District of California is still pending.
 
 <!-- Retained base: 3622a7af3e107e3ac36acf1afac8396af5242178; article blob: 7b2d9c8878f0fcd68ebd1a41764a381f4853cbaf -->
+
+<!-- live-update:c7193d25ea4437b6d40e6c7c5356dc91f59dc747bdde0838ed1b7bab8b9acd13 -->
+# OpenAI files Apple counterclaims over unreleased-device suppliers
+
+OpenAI’s counterclaims allege Apple interfered with suppliers and obtained confidential information about unreleased hardware. The claims are disputed and do not establish a product release.
+
+## 2026-11-28 — OpenAI files Apple counterclaims over unreleased-device suppliers
+
+OpenAI’s reported counterclaims allege that Apple interfered with suppliers for unreleased OpenAI hardware and obtained confidential device information. The allegations are disputed and do not establish a product release.
+
+## 2026-11-28 — OpenAI files Apple counterclaims over unreleased-device suppliers
+
+OpenAI’s reported counterclaims allege that Apple interfered with suppliers for unreleased OpenAI hardware and obtained confidential device information. The allegations are disputed and do not establish a product release.
+
+### Usage and practices
+
+- Create an OpenAI organization and select the account or organization used for API requests before deployment. [Source](https://platform.openai.com/docs/guides/production-best-practices)
+- Use a project service account for an application, then configure project access and usage limits. [Source](https://platform.openai.com/docs/guides/production-best-practices)
+- Keep API keys out of code and public repositories. Provide them through environment variables or a secret-management service. [Source](https://platform.openai.com/docs/guides/production-best-practices)
+- Use separate staging and production projects with scoped access, rate limits and spend limits. [Source](https://platform.openai.com/docs/guides/production-best-practices)
+- For physical-product workflows, keep human manufacturing review and iteration in the process. Model output is not production-ready by itself. [Source](https://openai.com/index/accelerating-engineering-for-the-physical-world/)
+
+### Additional evidence
+
+- 2026-11-28: A Chinese report says the answer and counterclaims were 81 pages, filed on November 27 in the Northern District of California’s San Jose division, and asserted 12 counterclaims. Its account of supplier pressure and higher-cost night-shift work reports OpenAI’s pleading allegations, not court findings. [Source](https://finance.eastmoney.com/a/202611293942438995.html)
+- 2026-11-28: A Chinese report says the answer and counterclaims were 81 pages, filed on November 27 in the Northern District of California’s San Jose division, and asserted 12 counterclaims. Its account of supplier pressure and higher-cost night-shift work reports OpenAI’s pleading allegations, not court findings. [Source](https://finance.eastmoney.com/a/202611293942438995.html)
+
+### Subsequent developments
+
+- 2026-10-13: In Apple Inc. v. OpenAI et al., the court granted part of Apple’s expedited-discovery request, including material related to OpenAI’s Consumer Hardware Products Group, while denying other requests for ordinary merits discovery. [Source](https://www.govinfo.gov/content/pkg/USCOURTS-cand-5_26-cv-07078/pdf/USCOURTS-cand-5_26-cv-07078-7.pdf)
+- 2026-11-03: OpenAI described internal use of Codex and ChatGPT for CAD, manufacturing drawings, simulations and design review across hardware and infrastructure work. It said a prototype still required manufacturing review and iteration. [Source](https://openai.com/index/accelerating-engineering-for-the-physical-world/)
+
+### Limits and open questions
+
+- The two reviewed references appear to describe the same Apple–OpenAI countersuit, not two distinct developments.
+- No public primary copy of the November 27 counterclaims was located in this research.
+- The litigation has not established whether either party’s trade-secret or supplier-interference allegations are true.
+- No public source located here establishes an OpenAI consumer-device specification, release date, price or availability.
+
+<!-- Retained base: e11f1bfc3c6ad02e6bac4d77dbe5681db99d02ae; article blob: a2e0121bdf9c750ecc7dbe0c85e7d6039f6082ac -->
