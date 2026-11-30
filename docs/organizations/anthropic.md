@@ -338,3 +338,35 @@ Anthropic has changed its internal engineering evaluation and interview loops. E
 
 
 <!-- Retained base: 0087738ff12f312118dba38382b3529e33c51018; article blob: 9421286517402ff1e76f5275ba9d408f265f0aec -->
+
+<!-- live-update:6b17999801fa42b2c697a81d58d0eabc32fd6c9e5d926656f286e91048be7779 -->
+# 2026-11-29 — Workshop agenda change and review group do not confirm an Anthropic RSA result
+
+Workshop agenda change and review group do not confirm an Anthropic RSA result for readers tracking cryptography and Anthropic research.
+
+Public records show that an MIT workshop panel title changed and an independent 21-member cryptography review group launched. They identify no specific cryptographic break or RSA impact.
+
+## Usage and practices
+
+- Task, required output and relevant context: state them clearly when prompting Claude. [Source](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- Instructions and output format: keep them direct; for research, define success criteria and verify across sources. [Source](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+
+## What practitioners say
+
+- A community discussion said the workshop agenda’s Anthropic-labelled panel was renamed and linked the public commit. It gave no evidence of an RSA break or technical result. (2026-11-30) [Source](https://www.reddit.com/r/ClaudeAI/comments/1y8svmz/the_understanding_the_anthropic_results_panel_at/)
+
+## Additional evidence
+
+- 2026-11-29: A public workshop-program commit changed “Understanding the Anthropic results” to “Discussion.” It discloses no result, model, authors, affected cryptosystem or practical impact. [Source](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)
+- 2026-11-29: The 21-member Cryptography Incident Review Group was reported as independent of Anthropic. Its forthcoming statement identified no specific cryptographic break. [Source](https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622)
+
+## Subsequent developments
+
+- 2026-07-28: Anthropic published cryptanalysis research using Claude Mythos Preview. It reported a HAWK-256 key-recovery cost reduction from 2^64 to 2^38 and an attack on reduced-round AES. It said the findings did not affect production systems. [Source](https://www.anthropic.com/research/discovering-cryptographic-weaknesses)
+
+## Limits and open questions
+
+- No public technical paper, Anthropic statement or workshop disclosure establishes the reported November result, its model, its cryptographic target or an effect on RSA.
+- The public schedule change cannot establish that a result was presented under NDA or that CIRG was formed because of it.
+
+<!-- Retained base: 5ac8f704b7b1915e7726e2532ce0314ecd8c627b; article blob: b1527e1bf1477eb2f2f1973c202ea17bd86bad2e -->
