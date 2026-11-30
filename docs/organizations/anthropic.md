@@ -370,3 +370,44 @@ Public records show that an MIT workshop panel title changed and an independent 
 - The public schedule change cannot establish that a result was presented under NDA or that CIRG was formed because of it.
 
 <!-- Retained base: 5ac8f704b7b1915e7726e2532ce0314ecd8c627b; article blob: b1527e1bf1477eb2f2f1973c202ea17bd86bad2e -->
+
+<!-- live-update:66bb0edda96c1e0f5376ac4c8712b9cf59201f0f308413de549f7e3c7dd68631 -->
+## 2026-11-28 — Claude-linked Riemann proof claim has a formal verification trail
+
+The report concerns a Claude-assisted Lean proof claim from 20 November, originally described as about 17 million lines. A shorter rewrite was reported separately on 25 November. Public sources do not name a public Claude model or support calling it a 150-page proof.
+
+## 2026-11-28 — Jack Clark’s singularity phrase came from a fictional story’s inspiration list
+
+A 28 November fact check found the phrase beneath a fictional Import AI story. It was not in an Anthropic announcement or a verified declaration that an AI singularity had begun.
+
+### Usage and practices
+
+- Open Claude, state the concrete deliverable and its intended format, then provide the relevant files or context. [Source](https://academy.claude.com/tutorials/getting-started-with-claude?from=kiberboloid)
+- Review the response or artifact, request targeted revisions, and export the resulting file when you need a portable document, slide deck, or spreadsheet. [Source](https://academy.claude.com/tutorials/getting-started-with-claude?from=kiberboloid)
+- Write clear, direct instructions with the desired output, constraints, and ordered steps when completeness matters. [Source](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-templates-and-variables)
+- Use relevant, diverse examples when the output format or behavior must stay consistent. For complex prompts, separate instructions, context, and examples with descriptive XML tags. [Source](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-templates-and-variables)
+
+### Evidence details
+
+- 2026-11-28: The reported proof traces to a 20 November formalization, not to a verified 150-page public-model result. The original release was about 17 million Lean lines. A 25 November rewrite was about 76,000 compact lines or 300,000 readable lines. A 22 November human-readable working guide was 265 pages, and its main inequality was still reduced to unproved inputs in that guide. [Source](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)
+- 2026-11-28: The phrase saying that a singularity had already begun appeared as one inspiration beneath a fictional Import AI story set in 2033. It was not an Anthropic announcement or a substantiated claim that AI had begun recursively improving itself. [Source](https://theindependentai.com/hype-or-fact/jack-clark-singularity-official-claim)
+
+### Earlier developments
+
+- 2026-08-10: Anthropic reported an unreleased research Claude improving the lower bound for zeta zeros on the critical line from 41.6% to 67.2%. The company said this was not a proof of the Riemann hypothesis. [Source](https://www.anthropic.com/research/riemann-zeta)
+- 2026-11-20: A Claude-assisted formal proof claim for the Riemann hypothesis and the generalized Riemann hypothesis for Dirichlet L-functions was announced in Lean. The original archive was described as about 17 million lines. [Source](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)
+- 2026-11-25: A shorter Lean proof of the same five theorem statements was released in compact and readable editions, reported as about 76,000 and 300,000 lines respectively. [Source](https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)
+
+### Corrected earlier claims
+
+- 2026-08-10: The August 2026 Claude result improved the lower bound for the fraction of zeta zeros satisfying the Riemann hypothesis from 41.6% to 67.2%; Anthropic explicitly said this was not a proof of the Riemann hypothesis. [Source](https://www.anthropic.com/research/riemann-zeta)
+- 2026-11-28: The singularity phrase appeared as an inspiration beneath a fictional Import AI story set in 2033, rather than as an Anthropic announcement or a substantiated claim that AI had begun recursively improving itself. [Source](https://theindependentai.com/hype-or-fact/jack-clark-singularity-official-claim)
+
+### Limits and open questions
+
+- The sources reviewed did not publicly identify the exact Claude model or version used for the November proof claim.
+- External reports of the formal Lean checks do not establish broad mathematical understanding, peer review, or prize recognition of the proof.
+- The two 2026-11-28 items concern separate topics: a mathematical proof claim and the context of a co-founder’s fictional writing.
+
+
+<!-- Retained base: e11f1bfc3c6ad02e6bac4d77dbe5681db99d02ae; article blob: d26a4e00c6d1f3c11e10194f8c0bb5e6c0417a2f -->
