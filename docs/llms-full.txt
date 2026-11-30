@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1516+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1517+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -913,6 +913,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [SHELLS](https://happyin.space/projects/google-shells/): SHELLS — исследовательский метод для команд 3D-захвата: по калиброванным кадрам с нескольких камер он строит голову с фиксированной топологией и плотным семантическим соответствием. — DINOv2 с LoRA...
 - [Google Veo — Veo model and access releases](https://happyin.space/projects/google-veo/): Google Veo is Google DeepMind's video generation model family, offered through the Gemini app, Gemini API, Google AI Studio, and Flow.
 - [Google Vids](https://happyin.space/projects/google-vids/): Google Vids is a Workspace video app alongside Docs, Sheets and Slides for storyboarding, recording, editing and exporting video.
+- [Gooseinfer: gooseinfer-release-line — Gooseinfer Release Line](https://happyin.space/projects/gooseinfer/): GooseInfer is a local LLM inference engine for practitioners running supported GGUF models on consumer hardware.
 - [GPT-4](https://happyin.space/projects/gpt-4/): GPT-4 is an older OpenAI model for preserving existing text-only API integrations.
 - [GPT-5.5-Cyber](https://happyin.space/projects/gpt-5-5-cyber/): GPT-5.5-Cyber is a legacy OpenAI model for approved defenders doing authorized red teaming, exploit validation, penetration testing, and controlled vulnerability research.
 - [GPT-5.5](https://happyin.space/projects/gpt-5-5/): GPT-5.5 — an OpenAI API model for teams building coding, tool-using, and professional-work agents.
