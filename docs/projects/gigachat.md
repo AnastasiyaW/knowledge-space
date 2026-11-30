@@ -112,3 +112,42 @@ Sber updated its image and video generation with Kandinsky 6.5. It adds KandiSho
 - Independent benchmarks and accuracy comparisons against other frontier models are still pending, until the model is used in practice.
 
 <!-- Retained base: 24e47c487718c6d5e8a3eb5e549a30b2eafa082d; article blob: f255efec0ef879346797ceb0d7028417945922c7 -->
+
+<!-- live-update:aef19cd30448ed40d1882adf0615d2a19fa73799f50f4549d07cdb039d443732 -->
+# 2026-11-28 — GigaChat 4 is a family of 37B and 708B models
+
+GigaChat 4 is a 37B and 708B model family for developers, with Instant and Reasoning modes and a stated context of up to 1 million tokens. The developer published the comparisons as its own evaluations.
+
+### Usage and practices
+
+- Install the official Python, TypeScript/JavaScript or Java SDK. Configure access with a key and the API URL. [Source](https://developers.sber.ru/docs/ru/gigachat/guides/using-sdks)
+- Use the SDK to list available models, then pass messages to the chat call for the model you chose. [Source](https://developers.sber.ru/docs/ru/gigachat/guides/using-sdks)
+- For documents, upload the file to the API's personal storage. Count tokens before the request when needed. [Source](https://developers.sber.ru/docs/ru/gigachat/guides/using-sdks)
+- Before local or commercial deployment, check the licence for the specific weight. 708B is listed under the MIT licence, while 37B is restricted to non-commercial use by individuals. [Source](https://markenote.jp/article/10884)
+- Treat the release comparisons as developer evaluations. Test them on your own tasks, time limits and infrastructure. [Source](https://giga.chat/blog/en/posts/gigachat-4-tech-report)
+- Do not treat the maximum context as a guaranteed useful length. Measure full-text search and multi-step extraction separately at the context size you need. [Source](https://www.reddit.com/r/LocalLLaMA/comments/1y64uaj/gigachat_4_37b_and_708b/)
+
+### What practitioners say
+
+- One practitioner says measured useful context matters more for consumer hardware than the stated limit of 1 million tokens. (2026-11-26) [Source](https://www.reddit.com/r/LocalLLaMA/comments/1y64uaj/gigachat_4_37b_and_708b/)
+- Users consider the restricted non-commercial 37B licence a serious obstacle, while 708B has an MIT licence. (2026-11-26) [Source](https://www.reddit.com/r/LocalLLaMA/comments/1y64uaj/gigachat_4_37b_and_708b/)
+
+### Additional evidence
+
+- 2026-11-28: The 28 November announcement was not the model's first release. A primary source from 26 November calls GigaChat 4 a family of 37B and 708B models. The developer published the comparisons with other models and the benchmarks as its own evaluations, so they do not establish an independent global ranking. [Source](https://giga.chat/blog/posts/gigachat-4)
+
+### Subsequent developments
+
+- 2026-11-26: GigaChat 4 was presented as two models, 37B and 708B. Both are stated to support context of up to 1 million tokens, tool use and switching between Instant and Reasoning. [Source](https://giga.chat/blog/posts/gigachat-4)
+
+### Superseded guidance (retained for history)
+
+- 2026-11-26: Separate GigaChat 3.5 checkpoints for fast answers and reasoning. [Source](https://giga.chat/blog/posts/gigachat-4)
+
+### Limits and open questions
+
+- No independent dated source was found to support the claim about GigaChat 4's place among the world's leading open models.
+- The actual availability of GigaChat 4 through each public client and API plan was not checked as of the research date.
+- The model cards and licences for 37B and 708B need a separate check before choosing a deployment method.
+
+<!-- Retained base: e11f1bfc3c6ad02e6bac4d77dbe5681db99d02ae; article blob: 1bd50933b752d72dfff1ae23ffaba5243e7871b6 -->
