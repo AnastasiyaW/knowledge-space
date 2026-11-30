@@ -109,3 +109,36 @@ Review and remediate secrets used in Hugging Face Spaces after the 2024-06-05 Sp
 - **Subject:** `organization:hugging-face`, thread `hugging-face-platform-evolution`, 4 dated events 2022-12-28 → 2025-02-03.
 - **Practical note:** After the 2024-06-05 Spaces disclosure, review and remediate any secrets used in Hugging Face Spaces; from 2025-02-03, evaluate Hugging Face Inference Providers as a provider-mediated inference access path when selecting deployment workflows.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:f62ca88eb3e2654fdb4652382fa74b3128a5b63cc592f232dae0fa33792aae59 -->
+# 2026-11-28 — Five malicious GGUF repositories were reported on Hugging Face
+
+2026-11-28 — Five malicious GGUF repositories were reported on Hugging Face, for people who download or run local models.
+
+Security researchers reported five malicious GGUF model repositories and 2,428 recorded downloads. That figure does not measure infections. A later public check found the named repositories disabled.
+
+## Usage and practices
+
+- Find a model repository, then use the Hub’s client library, an integrated library, an Inference Provider or an Inference Endpoint for the intended workflow. [Source](https://huggingface.co/docs/hub/en/models-the-hub)
+- Before downloading or running an artifact, inspect the repository and its file-level malware-scan status. [Source](https://huggingface.co/docs/hub/en/security-malware)
+- Use organization access controls and repository roles when a team manages shared models, datasets or Spaces. [Source](https://huggingface.co/docs/hub/index)
+- Treat malware-scan badges as checks to review. Scanning runs on commits for files smaller than 2 GB. A missing badge can mean scanning is pending or failed. [Source](https://huggingface.co/docs/hub/en/security-malware)
+- For serialized model weights, prefer publishers you trust, signed commits or safer supported loading paths. Pickle deserialization can execute code. [Source](https://huggingface.co/docs/hub/en/security-pickle)
+
+## What practitioners say
+
+- Some local-model users recommend limiting downloads to established publishers. They also acknowledge that publisher reputation reduces rather than eliminates risk. (2026-11-30) [Source](https://www.reddit.com/r/LocalLLaMA/comments/1y80yjf/gguf_llm_models_with_hidden_malware_on_hugging/)
+
+## Additional evidence
+
+- 2026-11-28: The original research reported five malicious GGUF model repositories from two accounts after scanning 3,273,389 public repositories. It recorded 2,428 downloads, which is not a count of infections or affected people. [Source](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
+- 2026-11-28: A contemporaneous verification found the five named repositories marked disabled in Hugging Face’s public API on 28 November. It could not establish when the disabling occurred or whether local copies had been removed. [Source](https://onthewire.ai/article/open-source-security-project-malspark-says-five-gguf-models-on-hugging-face-were)
+- 2026-11-28: A Chinese-language incident analysis distinguishes malicious model distribution from a compromise of Hugging Face infrastructure or a GGUF-parser escape. It notes that loading a file alone does not demonstrate payload execution. [Source](https://www.ohshit.app/zh/incidents/gguf-model-template-malware/)
+
+## Limits and open questions
+
+- The available public sources do not establish how many systems executed a payload, whether any users were compromised or the exact time each repository was disabled.
+- The scanner documentation does not establish whether its malware scanner detected these particular GGUF files before external reporting.
+- The event concerns untrusted artifacts hosted on the Hub. The evidence reviewed does not establish a Hugging Face infrastructure compromise.
+
+<!-- Retained base: 4a10185435270b9a829fe9d4222aceab596efc9c; article blob: 93c1ffd5b4a04243c8000b928929e73e0daf79cd -->
