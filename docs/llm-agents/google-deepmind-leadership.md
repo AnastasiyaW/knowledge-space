@@ -145,3 +145,37 @@ Google DeepMind and A24 announced a multi-project research partnership on filmma
 - The supplied 2026-07-03 event date differs from the first-party announcement date of 2026-06-22; the reviewed event date remains immutable in the feed.
 
 <!-- Retained base: e985509e0739467b0c11635990ce35f023891306; article blob: a1fcdb4c2ec161f553e7459bed445d4864c41b47 -->
+
+<!-- live-update:2deb7c3404185fb0636ed1716ecb51a9b0e10208680725a9a82b1f6fad7c5d99 -->
+# 2026-11-29 — DeepMind links faster Gemini releases to recursive self-improvement
+
+DeepMind links faster Gemini releases to recursive self-improvement. This page covers Gemini model use in Antigravity.
+
+Google DeepMind leader Koray Kavukcuoglu said progress in recursive self-improvement helped drive recent Gemini capability gains and a faster release cadence. Human oversight remains in place. Official model cards list Gemini 4 Argon, Carbon, Hydrogen and Neon.
+
+### Usage and practices
+
+- Open the Antigravity model selector. Choose a standalone model or Orchestrator, then confirm that it is available under the active plan. [Source](https://antigravity.google/docs/models)
+- For a model-specific decision, read the current model card before deployment. Check its intended use, distribution channels, limitations and safety information. [Source](https://deepmind.google/models/model-cards/gemini-4-neon/)
+- Match the model to the work. Use the documented planner–executor pairing when the task benefits from separating planning and implementation. Select a single model when every intermediate step needs that model’s reasoning depth. [Source](https://antigravity.google/docs/models)
+- Treat model-card limitations as deployment constraints. Gemini 4 Neon may hallucinate, and its knowledge cutoff is March 2026. Verify consequential outputs against current authoritative sources. [Source](https://deepmind.google/models/model-cards/gemini-4-neon/)
+
+### Additional evidence
+
+- 2026-11-29: The four named releases are documented as Gemini 4 models. Google DeepMind’s model-card index records Argon on 13 October, Carbon on 10 November, Hydrogen on 12 November, and Neon on 18 November. The Neon and Hydrogen cards say both are adapted from Carbon. [Source](https://deepmind.google/models/model-cards/)
+- 2026-11-29: The reported account attributes the faster release cadence and recent capability gains to progress in recursive self-improvement while retaining human oversight. It identifies Koray Kavukcuoglu as the DeepMind leader who made the statement. [Source](https://www.ithome.com/1/034/132.htm)
+
+### Subsequent developments
+
+- 2026-08-05: Koray Kavukcuoglu became SVP of Google DeepMind and took oversight of Gemini model development, frontier AI research, and Gemini app and developer teams. Demis Hassabis became Chair of Google DeepMind and Chief Scientist of Alphabet. [Source](https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum/)
+
+### Superseded guidance (retained for history)
+
+- 2026-08-05: Demis Hassabis’s day-to-day operational leadership of Google DeepMind is no longer current. He moved to Chair of Google DeepMind and Chief Scientist of Alphabet, while Koray Kavukcuoglu took operational leadership. [Source](https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum/)
+
+### Limits and open questions
+
+- The public record identifies Koray Kavukcuoglu’s organizational remit but does not disclose a complete individual decision-rights map for each Gemini release.
+- The official sources reviewed do not publicly document the exact internal mechanism, measurements or causal contribution of recursive self-improvement to each release.
+
+<!-- Retained base: 4a10185435270b9a829fe9d4222aceab596efc9c; article blob: cd81194c531a449b118f02a7299782273b9d87c3 -->
