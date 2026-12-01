@@ -128,3 +128,42 @@ Reporting confirms Apple is developing device-control AI agents. It is also tigh
 - Apple has not officially confirmed whether the agent will run entirely on-device or use Private Cloud Compute for complex multi-step reasoning.
 
 <!-- Retained base: 96c1049d6df8930aad7b6c8b8174e662759aaf3d; article blob: 57f4a2933b65d05f48a1b4747d6dd1747d54cc2d -->
+
+<!-- live-update:20179dfe8a1d4f9fce811c12812908962fb3e26ca428f45b363ee5587877f6e4 -->
+# Apple adds licensed publisher reporting to Siri AI
+
+Siri AI is a beta assistant for broad world-knowledge answers with cited links. Apple says it will incorporate licensed publisher reporting.
+
+## 2026-11-30 — Apple adds licensed publisher reporting to Siri AI
+
+Apple says Siri AI will use past and real-time reporting from an initial group of global and local publishers in broad-world-knowledge answers. The answers link to cited sources. The beta still has device, language, region and usage limits.
+
+### Usage and practices
+
+- Check whether the device, software version, Apple Account region, device language and Siri language support Siri AI. [Source](https://support.apple.com/en-us/127893)
+- In Settings, open Siri, turn it on if needed, choose “Try Siri AI \(Beta\),” and finish the voice and privacy setup. [Source](https://support.apple.com/en-us/127893)
+- For news or factual questions, open the linked publisher sources before acting on a Siri AI answer. [Source](https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/)
+- Check the hardware, software, language, region and feature limits instead of assuming Siri AI works the same across Apple products. [Source](https://support.apple.com/en-us/127893)
+- Use Siri AI’s publisher links to inspect the underlying reporting, especially for timely information. The answer points to sources; it does not replace them. [Source](https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/)
+- Review privacy settings during setup and allow for possible daily limits on server-side Apple Intelligence features. [Source](https://support.apple.com/en-us/127893)
+
+### What practitioners say
+
+- One practitioner speculated that the publisher program could be a real-time knowledge layer, not evidence that Apple trains its models on the licensed reporting. The deal terms remain unknown. (2026-11-30) [Source](https://www.reddit.com/r/apple/comments/1y99ny0/apple_partnerships_expand_access_to_news_content/)
+
+### Additional evidence
+
+- 2026-11-30: Apple says the program starts with more than 20 named global and local publishers. Their past and real-time reporting appears in Siri AI’s broad-world-knowledge responses, which link to cited publisher sources. Siri AI remains beta, requires a supported Apple Intelligence device, and has regional, language and daily-usage limits. [Source](https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/)
+
+### Earlier product developments
+
+- 2026-06-08: Apple previewed Siri AI as a new Apple Intelligence assistant with personal-context understanding, onscreen awareness, app actions and web-based broad world knowledge. [Source](https://www.apple.com/newsroom/2026/06/apple-unveils-next-generation-of-apple-intelligence-siri-ai-and-more/)
+- 2026-09-14: Apple began rolling out Siri AI in beta with its 2027 software releases. The rollout added a dedicated Siri app and systemwide access to personal context, onscreen awareness and app actions. [Source](https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)
+
+### Limits and open questions
+
+- The available material does not establish a direct research-release-to-product lineage. It establishes product announcements and a publisher-licensing program, not a specific research paper being productized.
+- Apple has not publicly disclosed the commercial terms, selection criteria, model-training rights or a complete future publisher rollout schedule for the partnerships.
+
+
+<!-- Retained base: 7dcb5129d4168bb805341f3cd0b986520ca09a1a; article blob: 861db67c0c4897daf8ea3c61cdfd073e928f5afb -->
