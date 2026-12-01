@@ -68,3 +68,35 @@ A single transformer now keeps adapting its weights while it compresses. It does
 - **Subject:** project:tufazip, thread tufazip-lossless-neural-compressor, 1 dated events 2026-11-20 → 2026-11-20.
 - **Practical note:** see the usage and practice sections above, with their limits.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:ac045b51bc6527a0a26e8d9c5c54ec41fa266f7baed4b9005d3de1bddf611b50 -->
+## 2026-11-30 — Tufazip reports a neural text-compression benchmark result
+
+Tufazip uses a 12-layer Transformer, a compact prior trained offline, and online learning during decoding. Its reported archive total includes decoder files.
+
+## 2026-11-30 — Tufazip v2 benchmark total includes decoder overhead
+
+The Large Text Compression Benchmark lists Tufazip v2 at 105,388,353 bytes. That total combines a 100,958,324-byte enwik9 payload with a 4,430,029-byte decompressor archive.
+
+### Usage and practices
+
+- Use the repository as the benchmark implementation. Obtain the documented v2 decoder package and required payload, then run it in the stated Linux, Python, CUDA, and two-B200 environment. [Source](https://github.com/Tufalabs/tufazip)
+- Compare the ranked total, not only the compressed payload. The benchmark adds the decompressor archive and associated files to the compressed enwik9 size. [Source](https://www.mattmahoney.net/dc/text.html)
+- Track offline training separately from compression and decompression time and memory. The benchmark ranking excludes these operating costs. [Source](https://www.mattmahoney.net/dc/text.html)
+
+### Additional evidence
+
+- 2026-11-30: The project’s research note describes the final system as a 12-layer, 163M-parameter Transformer. It starts from a 34M-parameter offline model quantized to 4.33 MB, while the decoder repeats online learning instead of receiving the full learned model. [Source](https://tufalabs.ai/research/tufazip/)
+- 2026-11-30: The benchmark records v2 as submitted on 2026-09-30. It lists a 100,958,324-byte enwik9 payload, a 4,430,029-byte decompressor archive, and a 105,388,353-byte total. It also records that offline training time is excluded from compression time. [Source](https://www.mattmahoney.net/dc/text.html)
+
+### Subsequent developments
+
+- 2026-09-30: Tufazip v2 was submitted to the Large Text Compression Benchmark with an offline-trained, quantized Cycle 2 Transformer prior. Its reported total was 105,388,353 bytes. [Source](https://www.mattmahoney.net/dc/text.html)
+
+### Limits and open questions
+
+- The public repository documents an enwik9-focused benchmark workflow. No evidence was found that it supports or validates general-purpose arbitrary-file compression.
+- No qualifying public practitioner discussion or issue report was found in the completed research lanes.
+- The benchmark page establishes the submission data and current listing. It does not independently reproduce the run in this research pass.
+
+<!-- Retained base: 7dcb5129d4168bb805341f3cd0b986520ca09a1a; article blob: eb1e5a4517074d214b4715092e2a2b8355bbd1aa -->
