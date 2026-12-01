@@ -191,3 +191,30 @@ Nvidia's market capitalization recovered sharply. Shares rose substantially afte
 
 
 <!-- Retained base: 6f83c700e23f64ccaea079756d0c8701f03eb3ec; article blob: 466c38ab3ea804ad919e519d730ab57bfaa8bb87 -->
+
+<!-- live-update:d10194742c7e10392756c63a89e0cbbfd964285a709092dc5911b32708925b0a -->
+# NVIDIA and partners plan Israel AI-factory expansion
+
+NVIDIA and partners plan Israel AI-factory expansion with more than 200,000 GPUs for AI infrastructure through 2030.
+
+### Usage and practices
+
+- Deployment model: choose bare metal, virtualized or public cloud, then check the AI Enterprise support matrix for the supported GPU, platform and operating-system configuration. [Source](https://docs.nvidia.com/ai-enterprise/support-matrix/latest/index.html)
+- On-premises systems: choose an NVIDIA-Certified Data Center or Edge System supported by the relevant AI Enterprise release, then follow its deployment documentation. [Source](https://docs.nvidia.com/certification-technology/certified-systems)
+- Complete configuration: check the server, GPU, network and software against the published support matrix before deployment. Supported combinations differ by deployment model. [Source](https://docs.nvidia.com/ai-enterprise/support-matrix/latest/index.html)
+- Certified systems: use them for on-premises AI Enterprise deployments, and check the operating-system, virtualization and cloud-partner documentation for compatible hardware and software. [Source](https://docs.nvidia.com/certification-technology/certified-systems)
+
+### Subsequent developments
+
+- 2025-10-20: Nebius opened an Israel AI cloud deployment with 4,000 NVIDIA HGX B200 systems, Quantum InfiniBand, NVIDIA AI Enterprise, NIM microservices and NeMo tools for training, fine-tuning and inference. [Source](https://assets.nebius.com/assets/2390271d-7d70-493a-b810-80eaef6140c7/20251020%20Nebius%20brings%20NVIDIA%20Blackwell%20to%20Israel%20with%20one%20of%20the%20country%E2%80%99s%20first%20AI%20Infrastructure%20deployments.pdf?cache-buster=2025-10-20T11%3A35%3A20.081Z#page=1)
+
+### Additional evidence
+
+- 2026-11-30: The Israel deployment announced by NVIDIA covers more than 200,000 Blackwell and Rubin GPUs across four partners. Capacity is planned to come online in phases through 2030. NVIDIA names DSX as the full-stack platform, along with Grace Blackwell and Vera Rubin systems, Spectrum-6 Ethernet, Quantum-X800 InfiniBand, BlueField-4 DPUs and ConnectX-9 SuperNICs. [Source](https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout)
+
+### Limits and open questions
+
+- “AI and Accelerated Computing Platform” is a broad platform label, not a uniquely bounded NVIDIA product. The cited announcement does not establish partner-specific availability, pricing, service commitments or delivered capacity.
+- The announced Israel capacity is forward-looking and depends on partner deployments. The cited announcement does not establish completed deployment totals.
+
+<!-- Retained base: 7dcb5129d4168bb805341f3cd0b986520ca09a1a; article blob: 7a7cc3022eae860a802bf21e2071c510a0552733 -->
