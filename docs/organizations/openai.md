@@ -260,3 +260,56 @@ OpenAI’s reported counterclaims allege that Apple interfered with suppliers fo
 - No public source located here establishes an OpenAI consumer-device specification, release date, price or availability.
 
 <!-- Retained base: e11f1bfc3c6ad02e6bac4d77dbe5681db99d02ae; article blob: a2e0121bdf9c750ecc7dbe0c85e7d6039f6082ac -->
+
+<!-- live-update:4dc4e836872146ace5dcf1ac2e2b82a6c93f7bc7ea19452df71ca86ddd68d558 -->
+## 2026-11-30 — OpenAI proposes shared standards for advanced AI safeguards
+
+OpenAI proposes limits based on capability relative to people, plus demonstrated safeguards before systems cross successive thresholds.
+
+## 2026-11-30 — ChatGPT and Codex move toward one shared usage allowance
+
+OpenAI says Plus, Pro and Business plans will share a token-based allowance for ChatGPT and Codex. Instant chat is excluded.
+
+## 2026-11-30 — OpenAI describes interview assessment practices
+
+OpenAI says interview formats vary by team. They may test work with tools and problem-solving without them.
+
+## 2026-11-30 — OpenAI outlines capability thresholds for superintelligence
+
+OpenAI proposes changing superintelligence limits over time. It says the first threshold should test whether systems remain monitorable.
+
+## 2026-11-30 — OpenAI calls for common superintelligence safeguards
+
+OpenAI argues that shared standards should reduce misuse opportunities while letting safety-conscious labs compete.
+
+### Usage and practices
+
+- Use a Plus, Pro or Business account for ChatGPT and Codex work. Budget both products against one shared allowance. [Source](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
+- Open Settings → Usage before a token-intensive task. Check the combined remaining allowance and its reset time. [Source](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
+- If the allowance runs out, wait for the reset, change plan, or buy credits if the account offers an eligible option. [Source](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
+- Treat complex or advanced-model work as shared budgeted usage. Model choice and task complexity affect token consumption. [Source](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
+- Check the dashboard before relying on a long Codex run. The published guidance shows combined remaining usage and reset time there. [Source](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
+
+### What practitioners say
+
+- Users who depend on both high-reasoning chat and Codex worry that one shared pool could make planning conversations and coding compete. They want published allowance and reset details before relying on the change. (2026-10-31) [Source](https://community.openai.com/t/please-keep-chatgpt-and-codex-usage-limits-separate-in-december-2026/1411466)
+
+### Additional evidence
+
+- 2026-11-30: The proposal names two mechanisms: changing superintelligence limits relative to people, and demonstrated safeguards before successive capability thresholds. [Source](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+- 2026-11-30: The official guide limits the change to Plus, Pro and Business plans. It says usage is measured in tokens, Instant chat does not use the allowance, and a small group may see changes before wider rollout. [Source](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
+- 2026-11-30: OpenAI’s public interview guide says assessments vary by team and may include pair coding, take-home projects and technical tests. Some interviews allow AI tools; others test independent problem-solving. [Source](https://openai.com/interview-guide/)
+- 2026-11-30: OpenAI identifies perplexity used with other evaluations as one possible basis for capability thresholds. It says the first threshold should focus on monitorability. [Source](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+- 2026-11-30: OpenAI says shared standards should support different technical approaches, reduce third-party misuse opportunities and avoid disadvantaging cautious labs. [Source](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12: Guidance that treated ChatGPT and Codex as separate allowances for Plus, Pro and Business users is superseded by the shared allowance model. [Source](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits)
+
+### Limits and open questions
+
+- “OpenAI Development” combines practitioner-facing product operations, organizational hiring reporting and future-safety policy. It is not one coherent product-development thread.
+- The official limits article gives no numerical allowance by plan, no model-by-model token cost and no specific December transition date.
+- The hiring event’s supplied secondary report is not an authoritative measure of OpenAI’s current headcount or open-role total.
+
+<!-- Retained base: 89bc49f21e8232b250b7a48f9ef092fb3e643a63; article blob: 1b953800923293b8ae2f50210ba2cd4334cd97c5 -->
