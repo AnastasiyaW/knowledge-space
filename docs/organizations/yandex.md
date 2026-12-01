@@ -129,3 +129,40 @@ Yandex suspended full-service turnkey data annotation on Yandex Tasks for extern
 
 
 <!-- Retained base: 761e66767ffd15a9dfe1ea242121d31ccdf7343c; article blob: c61ded0fa5205059ef44d1779be80cfd05f9a084 -->
+
+<!-- live-update:cfa939de7b5d072362b7298a80aa0ee16b3b5d90bb9570c171f4bc02971595fb -->
+# Yandex Weather
+
+Yandex Weather is an AI weather service for people checking precipitation and enterprises integrating forecasts. It provides precipitation nowcasting, point forecasts and an enterprise Rain API.
+
+## 2025-12-29 — Yandex Weather introduces Neurometeum
+
+Yandex Weather introduced Neurometeum, a global neural forecasting technology. Yandex said it delivered precipitation forecasts up to 16 hours ahead and replaced the earlier Meteum approach for that forecast line. [Source](https://ir.yandex/press-releases?id=2025-12-29-01&year=2025)
+
+## 2026-11-30 — Yandex Weather replaces its precipitation-nowcasting cascade with one model
+
+Yandex Weather says its two-hour precipitation map now uses one end-to-end neural model instead of a cascade of specialist models. Forecasts are issued in ten-minute steps.
+
+### Usage and practices
+
+- Obtain the Yandex Weather enterprise plan, which includes precipitation data. [Source](https://yandex.com/dev/weather/doc/en/concepts/nowcast)
+- Request `weatherByPoint` for the required latitude and longitude. Include the `nowcast` object. [Source](https://yandex.com/dev/weather/doc/en/concepts/nowcast)
+- Read the returned `steps`. Use the ten-minute steps for the next two hours, then the hourly steps for the following 24 hours. [Source](https://yandex.com/dev/weather/doc/en/concepts/nowcast)
+
+### Additional evidence
+
+- 2026-11-30: The rollout uses a twelve-step, ten-minute forecast sequence. In Yandex’s evaluation for 21–27 October 2026, the share of acceptable precipitation sessions rose by 50.3% for light precipitation, 24.4% for moderate precipitation and 11.7% for heavy precipitation versus the prior cascade. [Source](https://habr.com/ru/companies/yandex/articles/1113172/)
+
+### Superseded guidance (retained for history)
+
+- 2026-11-30: The former precipitation-map pipeline used satellite segmentation, Meteum 2.0, and separately trained forecasting models for radar and non-radar coverage. It is no longer the documented production architecture. [Source](https://habr.com/ru/companies/yandex/articles/1113172/)
+
+### Limits and open questions
+
+- The organization-level subject is broader than the available evidence, which substantively verifies Yandex Weather rather than all Yandex AI products.
+- The model in the 2026-11-30 nowcasting rollout has no public product name in the reviewed technical article.
+- The reported quality gains are Yandex’s own evaluation results. No independent benchmark for this rollout was found.
+- The two reviewed event references use the same URL and describe the same deployment. They therefore appear to be duplicate records rather than separate developments.
+
+
+<!-- Retained base: 54d810a9f209c1fe275fc5a34ceb678a01aa1174; article blob: 5f3ed1b51aabe31a9a623c5dbbb25295ce217cac -->
