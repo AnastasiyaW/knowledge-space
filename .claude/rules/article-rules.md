@@ -3,7 +3,7 @@
 ## Repository structure
 
 ```
-docs/                     # 1521+ articles across 28 domains - WORK HERE
+docs/                     # 1522+ articles across 28 domains - WORK HERE
   {domain}/               # Domain folders (algorithms, python, kafka, etc.)
   index.md                # Main page - DO NOT MODIFY
   contributing/           # Contribution guide - DO NOT MODIFY

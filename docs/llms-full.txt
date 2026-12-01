@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1521+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1522+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -951,6 +951,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Huihui-Qwen3.8-27B-abliterated — Public model availability](https://happyin.space/projects/huihui-qwen3-8-27b-abliterated/): Huihui-Qwen3.8-27B-abliterated is an abliterated variant of base Qwen3.8-27B for developers who need an open multimodal checkpoint compatible with Transformers, vLLM, or SGLang.
 - [Hunyuan3D-WorldClaw](https://happyin.space/projects/hunyuan3d-worldclaw/): Hunyuan3D-WorldClaw is a research framework for technical artists and world-building teams who need editable 3D terrain and object meshes rather than one rendered scene.
 - [HunyuanVideo-I2V — Public project availability](https://happyin.space/projects/hunyuanvideo-i2v/): HunyuanVideo-I2V is Tencent’s 2025 local image-to-video stack for teams that need first-frame-guided generation rather than a hosted API.
+- [HY-MT3 translation model: hy-mt-translation-models — Hy Mt Translation Models](https://happyin.space/projects/hy-mt3/): HY-MT3 is a multilingual translation model family for teams that need local inference or an API migration path.
 - [HY-WU — Tencent Hunyuan](https://happyin.space/projects/hy-wu/): HY-WU — a local research stack for teams with multi-GPU hardware that need image-to-image edits without training an edit-specific LoRA.
 - [Hy4 Flash: hy4-flash-release — Hy4 Flash Release](https://happyin.space/projects/hy4-flash/): Hy4 Flash is Tencent's open-weights multimodal mixture-of-experts model for document processing, visual analysis and agent workflows.
 - [Hyper-SD](https://happyin.space/projects/hyper-sd/): Hyper-SD — дистиллированные LoRA и один SDXL UNet для генерации за меньшее число шагов вместо обычного многосшагового сэмплинга. — N-step LoRA для SDXL, SD1.5, SD3 и FLUX.1-dev. — Unified LoRA на 1...
