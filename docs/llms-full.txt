@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1530+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1531+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -820,6 +820,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [CorridorKey 2.0: corridorkey-keying-tool — Corridorkey Keying Tool](https://happyin.space/projects/corridorkey-2-0/): CorridorKey 2.0 is a machine-learning keying and video-matting tool for green and blue screen footage. Its model was designed and trained by Zachary Harris in direct collaboration with Niko and Cor...
 - [Covo-Audio](https://happyin.space/projects/covo-audio/): Covo-Audio is Tencent's 7B-parameter end-to-end audio language model, which takes audio in and produces audio out; the released variant is Covo-Audio-Chat.
 - [Cream Typer](https://happyin.space/projects/cream-typer/): Cream Typer is an MIT-licensed macOS menu-bar app that dictates speech with local whisper.cpp transcription and pastes the text at the cursor.
+- [Cryptography Incident Review Group \(CIRG\): cirg-rsa-ai-concerns-response — Cirg Rsa Ai Concerns Response](https://happyin.space/projects/cryptography-incident-review-group/): Cryptography Incident Review Group \(CIRG\) reviews cryptographic advances and advises people handling disclosures and resilience.
 - [Cursor — Product development](https://happyin.space/projects/cursor/): Cursor is a coding editor and agent for developers who need to understand a repository, delegate edits, and merge changes.
 - [CutLER](https://happyin.space/projects/cutler/): CutLER is a pseudo-mask-to-detector pipeline for unsupervised object detection and instance segmentation.
 - [d-OPSD — Research paper and code release](https://happyin.space/projects/d-opsd/): d-OPSD is a research framework for post-training diffusion language models. It builds a self-teacher from the model's own answer as suffix conditioning, moves supervision from tokens to denoising s...
