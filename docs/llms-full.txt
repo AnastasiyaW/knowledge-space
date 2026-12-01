@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1529+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1530+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1180,6 +1180,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Realism_Engine_Ideogram_4 — Ideogram LoRA](https://happyin.space/projects/realism-engine-ideogram-4/): Realism_Engine_Ideogram_4 is a user-hosted set of LoRA weight files and ComfyUI workflow JSON for local Ideogram 4 inference.
 - [Realism Enhancer Krea2](https://happyin.space/projects/realism-enhancer-krea2/): Realism Enhancer Krea2 is a v1.0 LoRA rather than a checkpoint, built for Krea 2 users testing an alternate visual treatment.
 - [RealityScan — Mobile Photogrammetry Launch and Release](https://happyin.space/projects/realityscan/): RealityScan — инструмент для создателей 3D-ассетов: мобильное приложение снимает объект серией фото и обрабатывает модель в облаке, настольная версия работает с фото и лазерными сканами. Мобильная ...
+- [Reall3Dviewer: reall3dviewer-release-line — Reall3Dviewer Release Line](https://happyin.space/projects/reall3dviewer/): Reall3dViewer is a Three.js web renderer for teams publishing 3D Gaussian Splatting scenes, with support for common splat formats and browser delivery controls.
 - [RealRestorer](https://happyin.space/projects/realrestorer/): RealRestorer is a Step1X-Edit fine-tune for image restoration rather than general image generation.
 - [Reflection 70B](https://happyin.space/projects/reflection-70b/): Reflection 70B is a downloadable Llama 3.1 70B Instruct fine-tune, now hosted as Reflection Llama-3.1 70B.
 - [RelayVSR: relayvsr-release — RelayVSR Release](https://happyin.space/projects/relayvsr/): RelayVSR is an open-source framework for video super-resolution and enhancement. It is for researchers and video practitioners who want real-world restoration without the full latency of per-frame ...
