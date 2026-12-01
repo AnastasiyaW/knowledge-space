@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1526+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1527+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -996,6 +996,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Krea2 Filter Bypass](https://happyin.space/projects/krea2-filter-bypass/): Krea2 Filter Bypass — LoRA `fedor_bypass.safetensors` для Krea 2: заявлены изменение двух компонентов `txtfusion.projector`, сохранение остальных десяти нулевыми и работа вместе с другими LoRA; пре...
 - [Krea2-realism — Krea2 LoRAs](https://happyin.space/projects/krea2-realism/): Krea2-realism is a community LoRA line for the gated Krea 2 Turbo text-to-image model.
 - [Krea2 TextFusion Refusal-Reduction LoRA](https://happyin.space/projects/krea2-textfusion-refusal-reduction-lora/): Krea2 TextFusion Refusal-Reduction LoRA — rank-64 LoRA для Krea 2, предназначенная уменьшать подавление уже известных базовой модели концептов. — изменяет attention и MLP в четырёх TextFusion-блока...
+- [KVAE 3.0 tokenizer releases](https://happyin.space/projects/kvae/): KVAE is Kandinsky Lab’s MIT-licensed tokenizer family for model builders working with image, video and stereo-audio diffusion pipelines.
 - [Laminar](https://happyin.space/projects/laminar/): Laminar is an OpenTelemetry-native platform for agent builders, and an alternative to Langfuse or Helicone rather than an LLM gateway.
 - [Langswap — Speech Translation and Dubbing Stack](https://happyin.space/projects/langswap/): Langswap is a local video dubbing tool for teams that need direct control over media files and models.
 - [Latent-to-4D — Beyond Pixels](https://happyin.space/projects/latent-to-4d/): Latent-to-4D is a research method from Beyond Pixels for text/image-to-4D. L4AR takes the final latent from a compatible video DiT and outputs cameras with dynamic world-space point maps. Checkpoin...
