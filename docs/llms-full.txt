@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1532+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1533+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -690,6 +690,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Q.ANT: llm-inference-on-photonic-hardware — Llm Inference On Photonic Hardware](https://happyin.space/organizations/q-ant/): Q.ANT NPU Gen 2\+ is a PCIe photonic co-processor that runs Fourier transforms next to a GPU for hybrid LLM inference.
 - [Resemble AI](https://happyin.space/organizations/resemble-ai/): Resemble AI is an API platform for teams that generate speech, edit recordings, and investigate synthetic media.
 - [Roblox](https://happyin.space/organizations/roblox/): Roblox — игровая платформа и Roblox Studio для разработчиков; в этой линии Cube даёт: — локальный Cube 3D v0.5 для генерации OBJ по тексту; — GenerationService для статического Body1 или составного...
+- [Rocket: rocket-shutdown-2026 — Rocket Shutdown 2026](https://happyin.space/organizations/rocket/): Rocket: a prompt-based app-building service for people creating software with natural language.
 - [Runway](https://happyin.space/organizations/runway/): Runway is a cloud platform for filmmakers, creative teams and developers, competing with Adobe Firefly/Premiere on the creative side and Replicate on the API side.
 - [Sber: ai-native-people — Ai Native People](https://happyin.space/organizations/sber/): Sber ai-native-people is Sber's research track on human-AI symbiosis, agentic systems and sociomorphic AI for engineering teams.
 - [Semantica AI: semantica-ai-frii-investment — Semantica Ai Frii Investment](https://happyin.space/organizations/semantica-ai/): Semantica AI is a GEO platform that tracks brand mentions in ChatGPT, Perplexity, Claude and Gemini for marketing teams.
