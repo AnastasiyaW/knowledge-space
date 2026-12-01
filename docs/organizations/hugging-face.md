@@ -142,3 +142,32 @@ Security researchers reported five malicious GGUF model repositories and 2,428 r
 - The event concerns untrusted artifacts hosted on the Hub. The evidence reviewed does not establish a Hugging Face infrastructure compromise.
 
 <!-- Retained base: 4a10185435270b9a829fe9d4222aceab596efc9c; article blob: 93c1ffd5b4a04243c8000b928929e73e0daf79cd -->
+
+<!-- live-update:3b93ee86e1484e22ead39d95916dbdc2165e22d3c3fa07af2a9b4bf3ccdf2e19 -->
+## 2026-11-30 — Hugging Face publishes Fall 2026 open-source ecosystem report
+
+The report records growth in public Hub assets. It says agents, tools and MCP infrastructure accounted for a larger share of new Spaces.
+
+### Usage and practices
+
+- Create a Hub repository for a model, dataset or application. Use its version history, metadata and collaboration controls to share the asset. [Source](https://huggingface.co/docs/hub/index)
+- Create a Space with Gradio, Docker or static HTML. Push commits to its Git repository to trigger rebuilds and restarts. [Source](https://huggingface.co/docs/hub/en/spaces-overview)
+- Create a token with inference permission. Then call an available model through InferenceClient or the OpenAI-compatible router. [Source](https://huggingface.co/docs/hub/en/models-inference)
+- Publish model cards with limitations, biases, task metadata and evaluation results. This lets users assess fitness before deployment. [Source](https://huggingface.co/docs/hub/index)
+- For CI publishing, use scoped OIDC trusted publishers. Pin repository, branch or workflow claims, and enable inference access only when the workload needs it. [Source](https://huggingface.co/docs/hub/en/trusted-publishers)
+
+### What practitioners say
+
+- One contributor reported that a remaining InferenceClient method still targeted the retired api-inference host. Most inference routing had moved to router.huggingface.co. Practitioners should test the specific client method they depend on instead of assuming that all legacy calls migrated together. (2026-09-12) [Source](https://github.com/huggingface/huggingface_hub/issues/4887)
+
+### Additional evidence
+
+- 2026-11-30: The report counted more than three million public models, one million datasets and 1.5 million Spaces. It estimated that two million repositories were added in the first ten months of 2026. [Source](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+- 2026-11-30: The report said agents, tools and Model Context Protocol infrastructure made up about 20% of classifiable new Spaces during January–September 2026, compared with 3% in 2024. [Source](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+
+### Limits and open questions
+
+- The report describes public ecosystem activity. It is not a product-release changelog and does not by itself establish a change to a specific hosted service or API.
+- The current Hub documentation reports two million AI apps, while the November 30 report counted 1.5 million Spaces. The reviewed material does not explain whether the scopes or measurement times differ.
+
+<!-- Retained base: 48a4fb5dab76e107ee4e4746183e66b8e7b7e788; article blob: 6aefcef886512353930e1d7934a46cec421a84ef -->
