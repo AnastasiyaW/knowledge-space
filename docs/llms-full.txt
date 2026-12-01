@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1525+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1526+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -976,6 +976,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [jina-embeddings-v5-omni](https://happyin.space/projects/jina-embeddings-v5-omni/): jina-embeddings-v5-omni is a family of multimodal embedding models from Jina AI that map text, images, audio, and video into one shared vector space.
 - [JoyAI-Video-Edit](https://happyin.space/projects/joyai-video-edit/): JoyAI-Video-Edit: an Apache-2.0, 16B autoregressive-diffusion video editor for causal, live video-to-video edits.
 - [JoyCaption](https://happyin.space/projects/joycaption/): JoyCaption is an open image-captioning VLM for diffusion-model dataset builders, a local alternative to paid captioning APIs such as GPT-4o.
+- [Kandinsky](https://happyin.space/projects/kandinsky-imagesr-2-0-prune-2-7b/): The Kandinsky materials recorded here include a local image-enhancement derivative for pixel-space upscaling and practitioners who need ×2 or ×4 output.
 - [Kandinsky](https://happyin.space/projects/kandinsky-imagesr-2/): Kandinsky ImageSR 2.0 is an open-weight image super-resolution model for local GPU users who need x2 or x4 enlargement.
 - [Kandinsky](https://happyin.space/projects/kandinsky-sr/): Kandinsky SR is a ComfyUI package around Kandinsky ImageSR 2.0 and Kandinsky 6.0 Video SR 2.0 for local image and video enlargement.
 - [karpathy-output-style: visual explanations](https://happyin.space/projects/karpathy-output-style/): karpathy-output-style is an open-source tool and prompt skill for developers who use AI coding assistants such as Claude Code and Codex. It makes model reasoning faster to inspect by putting each a...
