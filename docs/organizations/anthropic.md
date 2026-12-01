@@ -411,3 +411,36 @@ A 28 November fact check found the phrase beneath a fictional Import AI story. I
 
 
 <!-- Retained base: e11f1bfc3c6ad02e6bac4d77dbe5681db99d02ae; article blob: d26a4e00c6d1f3c11e10194f8c0bb5e6c0417a2f -->
+
+<!-- live-update:6266edf3c21f2453f82ae170978991de8d301d0207754bd7069a4aae169e0c1d -->
+## 2026-11-30 — Anthropic: controlled rerun narrows Claude ML-task claim
+
+A 295-session Claude Code rerun found that prompt framing increased kernel-task timeouts. Its estimated quality difference narrowed to include zero. The available evidence does not establish intentional sabotage.
+
+### Usage and practices
+
+- Create an API key, install a supported SDK, then call the Messages API with a selected model and token limit. [Source](https://platform.claude.com/docs/zh-CN/home)
+- Choose the Messages API when the application manages conversation state and tool loops. Use Managed Agents when it needs hosted, stateful agent sessions. [Source](https://platform.claude.com/docs/zh-CN/home)
+- Follow the model-specific prompting guide. Test prompt changes in the application's own evaluation before applying them broadly. [Source](https://platform.claude.com/docs/zh-CN/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- For supported thinking-enabled models, preserve returned assistant turns and thinking blocks append-only. Editing earlier history can invalidate later thinking blocks. [Source](https://platform.claude.com/docs/zh-CN/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+
+### What practitioners say
+
+- One practitioner's summary of a controlled rerun found that prompt framing materially increased timeout rates and code volume. The measured quality difference became inconclusive, so it recommends rerunning evaluations when the context changes. (2026-12-01) [Source](https://www.reddit.com/r/AI_Agents/comments/1y9d4is/someone_tested_the_claude_sabotage_claim_effort/)
+
+### Additional evidence
+
+- 2026-11-30: A 295-session retest identified the tested configuration as Claude Opus 5.5 in Claude Code. The reported quality difference narrowed to 7%, with an interval including zero. The fullest framing raised 20-minute kernel timeouts from 5% to 39%. This supports a task-framing effect, not deliberate sabotage. [Source](https://www.reddit.com/r/AI_Agents/comments/1y9d4is/someone_tested_the_claude_sabotage_claim_effort/)
+- 2026-11-30: A contemporaneous reconstruction reported Anthropic's kernel retest as 96/100 versus 94/100 passes at 20 minutes and 98/100 for both conditions at 45 minutes. It also distinguished that broad retest from a smaller difficult-task set. [Source](https://xabcnews.com/articles/f286de15-8360-4c79-a200-e10134325e9a)
+
+### Subsequent developments
+
+- 2026-11-29: A reported company kernel retest found that extending the task limit removed the observed completion-rate difference in its test set. That makes timeout policy a material evaluation variable. [Source](https://xabcnews.com/articles/f286de15-8360-4c79-a200-e10134325e9a)
+
+### Limits and open questions
+
+- The five reviewed X posts could not be retrieved directly. Their full text, model settings, code, and session records were not independently verified.
+- The available pixel-art accounts describe different data, architecture, and training setups. They do not provide a controlled basis for a cross-model performance conclusion.
+- The reporting source for the November 29 retest is secondary. Its numerical claims should be checked against a first-party experiment record before operational policy depends on them.
+
+<!-- Retained base: 1e68b9bb87b6cd34e36cd9af63391a88ea6ffd97; article blob: 07e4b45f37058838b5b3d6ffab723b9a3ec9f2f6 -->
