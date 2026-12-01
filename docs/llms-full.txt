@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1523+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1524+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1148,6 +1148,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [QuerySplat](https://happyin.space/projects/querysplat/): QuerySplat is a feed-forward 3D Gaussian Splatting framework for people who need a renderable scene and novel views from multi-view images without pre-supplied camera poses.
 - [Qwen 3.6 Plus Preview — Public model availability](https://happyin.space/projects/qwen-3-6-plus-preview/): Qwen 3.6 Plus Preview is a Qwen-hosted preview model available as `qwen/qwen3.6-plus-preview:free` on OpenRouter.
 - [Qwen](https://happyin.space/projects/qwen-3-8-122b/): Qwen 3.8 122B can be fine-tuned locally in Strata on a 16 GB VRAM GPU with 64 GB RAM, without a multi-GPU cloud cluster.
+- [Qwen](https://happyin.space/projects/qwen-audio-3-1-live/): Qwen includes Qwen-Audio-3.1-Live, a QwenCloud speech-to-speech service for voice agents that converse while software handles tasks.
 - [Qwen](https://happyin.space/projects/qwen-image-21/): Qwen Image 2.1 is an image-generation base model for practitioners using Diffusers, VideoX-Fun, llama.cpp, or ComfyUI. Its ecosystem includes text-to-image and image editing, few-step LoRAs, struct...
 - [Qwen-Image-Edit-Rapid-AIO](https://happyin.space/projects/qwen-image-edit-rapid-aio/): Qwen-Image-Edit-Rapid-AIO merges speed accelerators, VAE, and CLIP for Qwen-Image-Edit into one checkpoint for ComfyUI users.
 - [MCNL v1 for Qwen-Image-Edit-2511](https://happyin.space/projects/qwen-image-edit/): MCNL v1 is a community LoRA for `Qwen-Image-Edit-2511` from the ScottzillaSystems repository. The card labels it as a duplicate of `aiunivers/qwen-image-edit-plus-nsfw-lora`. [Distributor model car...
