@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1522+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1523+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -767,6 +767,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [CARLA-Air](https://happyin.space/projects/carla-air/): CARLA-Air is an open air-ground simulation environment for embodied AI, navigation, perception, and RL researchers.
 - [Causal Forcing++](https://happyin.space/projects/causal-forcing/): Causal Forcing++ is a research pipeline and frame-wise model release for low-latency text-to-video and image-to-video generation.
 - [Cavc Convergence Adaptive Audio Visual Cache: cavc-audio-visual-diffusion-caching — Cavc Audio Visual Diffusion Caching](https://happyin.space/projects/cavc-convergence-adaptive-audio-visual-cache/): CAVC (Convergence-Adaptive Audio-Visual Cache) is a training-free caching framework for diffusion models that generate audio and video together. It speeds up joint sampling by caching the audio den...
+- [Cayleypy: cayleypy-math-collaboration — Cayleypy Math Collaboration](https://happyin.space/projects/cayleypy/): CayleyPy is an open-source Python library and research collaboration project for mathematicians and developers studying large Cayley and Schreier graphs.
 - [Cells2Pixels](https://happyin.space/projects/cells2pixels/): Cells2Pixels is the code and interactive demo of Neural Cellular Automata: From Cells to Pixels for generative graphics researchers.
 - [Chat On Steroids: chatgpt-codex-workaround — Chatgpt Codex Workaround](https://happyin.space/projects/chat-on-steroids/): Chat On Steroids is a desktop workspace for ChatGPT users who need local development tools.
 - [ChatGPT](https://happyin.space/projects/chatgpt/): ChatGPT is an AI assistant for drafting text, analyzing files and images, researching current topics, and interactive learning.
