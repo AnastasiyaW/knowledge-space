@@ -95,3 +95,62 @@ From 2026-07-16, treat the linked xAI GitHub repository as the starting public r
 - **Subject:** `project:grok-build`, thread `grok-build`, 1 dated events 2026-07-16 → 2026-07-16.
 - **Practical note:** From 2026-07-16, practitioners should treat the linked xAI GitHub repository as the starting public reference for Grok Build and verify its contents before relying on any implementation details.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:7c5b7cd6da769053cbeec480a1b5a091a71b677e387f6cf11ef23c45fd4c77fe -->
+## 2026-12-01 — Grok Build combines Cursor desktop and terminal coding tools
+
+Grok Build combines Cursor’s desktop coding app with a terminal UI built on Cursor’s agent harness. Existing IDE, agent-session and third-party-model workflows remain available.
+
+## 2026-12-01 — Grok Build opens rebuilt Agents Window beta
+
+Grok Build introduces a rebuilt Agents Window in open beta. The vendor says it uses less memory and is 3x more responsive. Broader rollout is planned for coming weeks.
+
+## 2026-12-01 — Grok Build keeps third-party models in its terminal UI
+
+Grok Build’s terminal UI supports Anthropic, Google and open models. It also adds workflows, memory, agent messaging and session migration commands. Public sources reviewed do not confirm the reported pricing details.
+
+## 2026-12-01 — Grok Build retains existing Cursor workflows
+
+Grok Build keeps the former Cursor IDE, agent sessions and third-party-model experience while adding a companion terminal UI. Public sources reviewed do not confirm the reported pricing details.
+
+### Usage and practices
+
+- Install or open Grok Build. Use the desktop app for the existing IDE and agent-session workflow, or launch the grok terminal UI for terminal work. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- For terminal migration, run /import-claude to import Claude Code settings. Use /resume-claude or /resume-codex to continue prior sessions. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- Open Settings → Usage to inspect the weekly shared allowance, product-level consumption and reset time. [Source](https://docs.grok.com/grok/faq)
+- For collaborative work, create a shared Project so team members and their agents use shared context. Use the open-beta Agents Window only after confirming that it suits the team workflow. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- Change Slack, GitHub, Linear, Jira and similar integration mentions from @Cursor to @Build by 2026-12-07. Existing command-line and API automation that calls agent remains unchanged. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- Check Settings → Usage before buying extra capacity. The allowance is shared across Grok products, and the documentation recommends a higher plan instead of repeated top-ups for recurring overage. [Source](https://docs.grok.com/grok/faq)
+- Review privacy settings after the rename update. One user reported that a legacy privacy setting changed to a training-enabled option, while another responder did not reproduce it. This is a user report, not confirmed vendor-wide behavior. [Source](https://www.reddit.com/r/cursor/comments/1yavrcg/cursor_update_to_grok_build_auto_changed_privacy/)
+
+### What practitioners say
+
+- One user reported that updating from Cursor to Grok Build changed a legacy privacy setting to a training-enabled option. A reply said the change did not occur for them, so the report is unconfirmed and warrants a settings check. (2026-12-02) [Source](https://www.reddit.com/r/cursor/comments/1yavrcg/cursor_update_to_grok_build_auto_changed_privacy/)
+
+### Additional evidence
+
+- 2026-12-01: The public announcement dates the formal consolidation to 2026-11-30. It says the desktop app’s core IDE, agent sessions and third-party models remain unchanged, and that the terminal product now uses Cursor’s agent harness. It also confirms that external @Cursor mentions change to @Build on 2026-12-07, while command-line and API automation using agent remains unchanged. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- 2026-12-01: The supported responsiveness figure is 3x, not 3.3x. The vendor describes the Agents Window as open beta, says it was rearchitected with worker threads and no longer rests on VS Code internals, and says broader rollout will take place in coming weeks. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- 2026-12-01: The formal announcement supports third-party Anthropic, Google and open-model access in the terminal. It does not state the reported free-tier limits, $8 entry price, $30 Premium threshold or separate-request fees. Those commercial details remain unverified from the public sources reviewed. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- 2026-12-01: The formal announcement supports third-party Anthropic, Google and open-model access in the terminal. It does not state the reported free-tier limits, $8 entry price, $30 Premium threshold or separate-request fees. Those commercial details remain unverified from the public sources reviewed. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- 2026-12-01: The announcement says the rewritten Agents Window is in open beta, uses less memory, is 3x more responsive and will roll out more broadly in coming weeks. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- 2026-12-01: The announcement states terminal support for Anthropic, Google and open models, plus workflows, dynamic memory, agent-to-agent messaging, and /import-claude, /resume-claude and /resume-codex. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- 2026-12-01: The announcement says the new Agents Window uses less memory and is 3x more responsive. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- 2026-12-01: The announcement lists workflows, dynamic memory, agent-to-agent messaging, and the /import-claude, /resume-claude and /resume-codex migration commands. [Source](https://grok.com/news/cursor-is-now-grok-build)
+
+### Subsequent developments
+
+- 2026-11-30: Grok Build formally brought Cursor’s desktop app and the existing Grok Build TUI under one coding-product brand. The desktop Agents Window entered open beta. [Source](https://grok.com/news/cursor-is-now-grok-build)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-07: Using @Cursor to invoke the coding agent in supported collaboration integrations is obsolete from 2026-12-07. @Build replaces it, while existing agent command-line and API automations remain valid. [Source](https://grok.com/news/cursor-is-now-grok-build)
+- 2026-06-01: Separate daily limits by Grok product were replaced by a shared weekly paid-usage pool during the June 2026 rollout. [Source](https://docs.grok.com/grok/faq)
+
+### Limits and open questions
+
+- The reviewed public sources do not confirm the reported $8 and $30 pricing, free-tier request limits or separate request fees.
+- The reviewed event date is 2026-12-01, while the formal public announcement is dated 2026-11-30. The public documentation does not establish a distinct 2026-12-01 product release.
+- The precise scope and cause of any privacy-setting migration remain unconfirmed. The available evidence is a single user report with a non-reproducing reply.
+
+<!-- Retained base: 97de04404b58553fdbbf0ef16637c39724ebff21; article blob: 15d81e2496c38d9ce337c65082ebd9748270705b -->
