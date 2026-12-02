@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1546+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1547+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -646,6 +646,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Autodesk: autodesk-maya-3ds-max-2027-3-ai-assistant — Autodesk Maya 3Ds Max 2027 3 Ai Assistant](https://happyin.space/organizations/autodesk/): Autodesk Assistant in Maya and 3ds Max 2027.3 is an in-app AI agent with MCP servers, for 3D artists and pipeline developers.
 - [ByteDance — ByteDance AI development and compute constraints](https://happyin.space/organizations/bytedance/): ByteDance — for teams choosing a specific product or model route. Capabilities: consumer and enterprise applications; Seed agents for tool use, coding, and multimodal work; research on video avatar...
 - [Canva — Magic Layers](https://happyin.space/organizations/canva/): Canva Magic Layers is a Canva AI feature that turns a static image into an editable design.
+- [Cerebras: grok-bot-muse-sol-release — Grok Bot Muse Sol Release](https://happyin.space/organizations/cerebras/): Cerebras is an AI-infrastructure provider for developers and data-center operators running generative-model inference.
 - [Civitai — Civitai platform, business, and access evolution](https://happyin.space/organizations/civitai/): Civitai — платформа Civit AI, Inc. для авторов и пользователей image-AI, где ищут, публикуют и генерируют с пользовательскими моделями и медиа; по роли это каталог моделей рядом с Hugging Face, но ...
 - [Cryptography Incident Review Group (CIRG): cirg-rsa-ai-concerns-response — Cirg Rsa Ai Concerns Response](https://happyin.space/organizations/cryptography-incident-review-group/): Cryptography Incident Review Group (CIRG) is an advisory group for researchers and security teams handling possible cryptanalytic advances.
 - [Cursor — Product development](https://happyin.space/organizations/cursor/): Cursor — среда разработки с агентом для разработчиков, которым нужен помощник внутри репозитория, а не отдельный чат. — Agent ищет по коду и вебу, читает и правит файлы, запускает команды и может у...
