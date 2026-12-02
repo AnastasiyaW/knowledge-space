@@ -96,3 +96,48 @@ Public material separates two states: an Antigravity access restriction for brea
 - **Subject:** project:antigravity, thread antigravity-pro-subscriber-access, 3 dated events 2025-11-20 → 2026-11-29.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:6ee7bd427a8e9dd3be894744c5b13d3eff911c7f308e551ea8eae418c6e3d1cf -->
+## 2026-12-01 — Antigravity terms distinguish supported delegation from credential reuse
+
+Current Google terms allow the unmodified Antigravity harness to run through supported interfaces, including as a tool or subagent. They prohibit external credential use, runtime bypasses, raw-proxy use, and pooled or resold entitlements.
+
+## 2026-12-01 — Google details Antigravity orchestration, swarms, and Remote Agents
+
+Google says Orchestrator switches between Gemini 4 Carbon and Hydrogen. `/swarm` coordinates isolated workers and verifier agents. Remote Agents run in cloud environments. Google reports 19% faster Terminal-Bench 4.0 completion with 24% less quota.
+
+### Usage and practices
+
+- For persistent remote work, sign in with an eligible personal Google AI Pro or Ultra account. Open antigravity.google.com, create a remote project, attach a repository or files, and start a conversation. [Source](https://antigravity.google/docs/remote-agents)
+- From the CLI, start a cloud session with `agy --remote-agent`. Attach repositories or files to the remote project because the agent cannot read the local directory automatically. [Source](https://antigravity.google/docs/remote-agents)
+- When work splits cleanly by files, packages, or questions, run `/swarm <task>`. Follow the workers and verifier on the board, then review the changes. [Source](https://antigravity.google/docs/swarm)
+- If another harness invokes Antigravity, leave the official harness unmodified. Use supported interfaces or headless mode instead of passing Antigravity credentials into third-party software. [Source](https://antigravity.google/terms?authuser=1)
+- Set remote-agent permissions before assigning work. The documentation says the default remote preset is `always-proceed (turbo)`. Stricter presets request review for sensitive actions or every command. [Source](https://antigravity.google/docs/remote-agents)
+- Use `/swarm` only for independently divisible work and budget quota for it. Each worker is a separate agent, and the feature remains preview. [Source](https://antigravity.google/docs/swarm)
+- Before delegating broad changes, make repositories easy to verify with fast deterministic tests, clean compiler and lint signals, isolated test environments, reusable skills, and living specifications. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/)
+- Keep entitlements and OAuth credentials inside the official runtime. Use a Gemini API or enterprise path when a third-party coding agent needs direct model access. [Source](https://antigravity.google/docs/faq?authuser=1)
+
+### What practitioners say
+
+- In a Chinese GitHub discussion, users reported account restrictions involving multiple accounts and unusually high request volume. These are unverified anecdotes, and some reported behavior conflicts with the current terms. (2026-10-22) [Source](https://github.com/lbjlaq/Antigravity-Manager/issues/3724)
+
+### Terms and product updates
+
+- 2026-12-01: The current terms distinguish permitted delegation from prohibited access. The unmodified harness may be wrapped through supported interfaces, called as a tool or subagent, or run headlessly. Direct use of Antigravity credentials in third-party software, runtime bypasses, raw-proxy use, and sharing, pooling, or reselling entitlements are prohibited. A violation may suspend Antigravity access, with an appeal path, without affecting the broader Google account. [Source](https://antigravity.google/terms?authuser=1)
+- 2026-12-01: Google names Gemini 4 Carbon as the planner and verification model and Gemini 4 Hydrogen as the execution model in Orchestrator. Google reports near-Carbon Terminal-Bench 4.0 success rates while finishing tasks 19% faster and using 24% less quota. `/swarm` uses isolated workspaces and verifier agents, and Remote Agents run independently in cloud virtual machines. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/)
+
+### Earlier product update
+
+- 2026-11-10: Antigravity CLI 1.5.5 introduced the preview `/swarm` workflow and `/swarm board`. Parallel workers coordinate through a shared message board. [Source](https://antigravity.google/docs/changelog?ide=eclipse&tab=extensions)
+
+### Earlier guidance
+
+- undated; observed 2026-12-02: The blanket guidance that every third-party UI or upstream harness invocation is forbidden is obsolete. Current terms permit use of the unmodified harness through supported interfaces. The terms page does not state an effective date. [Source](https://antigravity.google/terms?authuser=1)
+
+### Limits and open questions
+
+- The terms page does not state when the current delegation and account-sharing language took effect. The claimed timing and causal connection to account bans therefore cannot be independently established.
+- Subscriber eligibility, rate limits, model availability, and Remote Agents rollout vary by account type, plan, region, and gradual rollout state.
+
+
+<!-- Retained base: 335f4674ca4089c2c956d338df171f093d8192bb; article blob: 508d5fa6d07a1f7e7a27b96bc817204caef83d24 -->
