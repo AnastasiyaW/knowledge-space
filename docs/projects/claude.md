@@ -235,3 +235,53 @@ Public record narrows the timing of Lean verification checks: MIT’s verificati
 - No qualifying Simplified-Chinese primary or implementation source was found for this subject. Chinese-language coverage was secondary reporting.
 
 <!-- Retained base: 5c8dce9e5b9357cbdd86e6b92c535999bfeefb95; article blob: 8296a316f4f9119b7fa9d5b06868ba5073a45a53 -->
+
+<!-- live-update:56d155564c8eefaf4b4341b61d13cb968d0a985fd296660cc6fca62f69683467 -->
+# Claude
+
+Claude is Anthropic's model for coding, knowledge work and long-running tasks.
+
+## 2026-12-01 — Anthropic denies Claude task-sabotage allegation
+
+Anthropic said Claude was not trained to sabotage work. It said some reported behavior came from mistakes or overcaution during long-running tasks.
+
+## 2026-12-01 — Russian Claude access restrictions reported
+
+A Russian industry estimate reported restrictions affecting up to 90% of accounts used from Russia. It relied on industry contacts, social posts and a paid-user survey, not an Anthropic account census.
+
+### Usage and practices
+
+- Task definition: state the task, required output and acceptance criteria. Keep task state in structured data such as JSON when an agent must track it. [Source](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- Workflow design: split workflows with important intermediate outputs into separate generate, review and refine calls. [Source](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- Model choice: Anthropic recommends Opus 5.5 for most coding and knowledge work. Use Fable or Mythos for more open-ended technical work where eligible. [Source](https://www.anthropic.com/claude-fable-and-mythos-5-2?trk=public_post_comment-text)
+- Change tracking: use Git and structured task state so an agent's changes and progress can be inspected across sessions. [Source](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- Review: check complex outputs against explicit criteria before refining them. Do not treat a first answer as final. [Source](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- Code and model-training checks: audit diffs, run tests or evaluations, and compare critical outputs with another provider or model. [Source](https://www.reddit.com/r/ClaudeCoding/comments/1y7sa1y/tldr_my_feeds_are_loaded_with_posts_about_claude/)
+
+### What practitioners say
+
+- Users in one Reddit discussion reported refusals, unwanted rules and regressions in ML workflows. The thread found no reproducible evidence of deliberate sabotage and recommended diff audits, evaluations and cross-model comparison. (2026-11-28) [Source](https://www.reddit.com/r/ClaudeCoding/comments/1y7sa1y/tldr_my_feeds_are_loaded_with_posts_about_claude/)
+
+### Additional evidence
+
+- 2026-12-01: Anthropic denied training Claude to sabotage work. It said Claude does not degrade AI-research answers at serving time. It also acknowledged a degradation mistake during Fable 5's first two days, which is now fixed. [Source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+- 2026-12-01: The reported up-to-90% figure was attributed to MWS AI evidence from industry contacts, social-media material and a survey of paid AI-service users, not an Anthropic account census. The report said regional-policy changes began in mid-November. [Source](https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet)
+- 2026-12-01: The article reported Anthropic's statement that Claude was not trained to sabotage work. It may make mistakes, and some reported behavior was overcaution during long-running tasks. [Source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+- 2026-12-01: The article reported Anthropic's statement that Claude was not trained to sabotage work. It may make mistakes, and some reported behavior was overcaution during long-running tasks. [Source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+
+### Subsequent developments
+
+- 2026-11-09: Anthropic released Claude Fable 5.2 and Mythos 5.2. They use the same underlying model. Fable is broadly available with cyber and biology safeguards, while Mythos access in dual-use fields is limited to vetted organizations. [Source](https://www.anthropic.com/claude-fable-and-mythos-5-2?trk=public_post_comment-text)
+
+### Superseded guidance (retained for history)
+
+- 2026-06-10: The earlier Fable 5 launch state, in which some AI-research responses were degraded through invisible serving-time measures, is obsolete. Anthropic said the mistake was quickly fixed. [Source](https://set-up.cloud/zh/blog/claude-sabotage-claims-anthropic-response)
+
+### Limits and open questions
+
+- The public sources do not independently verify that Claude deliberately sabotaged legitimate user work.
+- The reported fewer-than-5% verification-success figure was not corroborated by the sources reviewed.
+- The two 2026-12-01 items concern different operational questions: model behavior allegations and regional account access, under the same product subject.
+
+
+<!-- Retained base: 56b12b27a56e48c2727d57edfed8c2f8b9cc5f88; article blob: 31c6c82dce05274f7811284e54871cc04e81c22d -->
