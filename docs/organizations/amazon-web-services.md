@@ -83,3 +83,48 @@ The service grew out of earlier internal suite prototypes into a standalone agen
 - **Subject:** organization:amazon-web-services, thread amazon-generative-ai-platform-and-models, 3 dated events 2023-04-13 → 2026-11-21.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:d4fde9fd1cccfb4c4f490dcab8bd0b9be045e5b5a85574f9cc0d77f9046957bf -->
+## 2026-11-30 — AWS Quick announces Docs, Sheets, and Slides previews
+
+AWS Quick introduced collaborative cloud editors. Agents can comment, make tracked suggestions, and work with a visible cursor. Quick Docs enters preview in December, followed by Sheets and Slides in January 2027.
+
+## 2026-11-30 — AWS Quick introduces preview productivity editors
+
+AWS Quick announced Docs, Sheets, and Slides for agent-assisted documents, spreadsheets, and presentations. They are preview products, and the announcement does not establish general availability.
+
+## 2026-11-30 — AWS Quick schedules editor previews
+
+AWS Quick scheduled a December customer preview for Quick Docs. Quick Sheets and Quick Slides are planned for January 2027 previews. Agents can propose source-linked updates from connected business systems.
+
+### Usage and practices
+
+- Open Quick chat and request a document or visual creation. [Source](https://docs.aws.amazon.com/zh_cn/quick/latest/userguide/document-and-visual-creation.html)
+- Optionally upload CSV, Excel, Word, PowerPoint, PDF, or JSON files. State the desired content, structure, format, and analysis requirements. [Source](https://docs.aws.amazon.com/zh_cn/quick/latest/userguide/document-and-visual-creation.html)
+- Review the result in the preview panel. Request follow-up edits if needed, then download it in a supported format. [Source](https://docs.aws.amazon.com/zh_cn/quick/latest/userguide/document-and-visual-creation.html)
+- State the required content, structure, formatting, and constraints instead of asking only for a generic report. [Source](https://docs.aws.amazon.com/zh_cn/quick/latest/userguide/document-and-visual-creation.html)
+- Use real CSV, Excel, or JSON data when accuracy matters. Otherwise, generated values can be illustrative defaults. [Source](https://docs.aws.amazon.com/zh_cn/quick/latest/userguide/document-and-visual-creation.html)
+- Start with a draft and make targeted follow-up edits. Upload a PowerPoint template when consistent presentation styling matters. [Source](https://docs.aws.amazon.com/zh_cn/quick/latest/userguide/document-and-visual-creation.html)
+
+### Additional evidence
+
+- 2026-11-30: AWS says agents can leave or answer comments, make tracked edits, and use their own visible cursor in shared files. Quick Docs starts customer preview in December, followed by Sheets and Slides in January 2027. [Source](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?ftag=YHF4eb9d17)
+- 2026-11-30: The release introduces preview products; it does not show general availability. AWS also says Quick Sheets supports more than 500 common spreadsheet functions and pivot tables. [Source](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?ftag=YHF4eb9d17)
+- 2026-11-30: The tools can connect documents, sheets, or slides to existing Quick-connected applications and AWS services, including Amazon S3 and Amazon Aurora. AWS says the resulting updates appear as source-linked suggestions. [Source](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?ftag=YHF4eb9d17)
+
+### Subsequent developments
+
+- 2026-04-28: Amazon Quick made chat-based document and visual creation available. Users could generate and refine Word, Excel, PowerPoint, PDF, and image outputs. Document creation was available in Quick-supported AWS Regions, while visual creation was in preview in Northern Virginia and Oregon. [Source](https://aws.amazon.com/cn/about-aws/whats-new/2026/04/amazon-quick/)
+- 2026-11-09: Amazon Quick was renamed AWS Quick. AWS said existing customers needed no action and could use the product as before. [Source](https://aws.amazon.com/cn/about-aws/whats-new/2026/11/amazon-quick-aws-quick/)
+
+### Superseded guidance (retained for history)
+
+- 2026-11-09: The name Amazon Quick is obsolete for the current product identity. AWS renamed it AWS Quick without changing existing customer usage. [Source](https://aws.amazon.com/cn/about-aws/whats-new/2026/11/amazon-quick-aws-quick/)
+
+### Limits and open questions
+
+- The subject label “aws-data-loss-physical-attack-2026” does not match the reviewed events, which concern AWS Quick productivity tools. No public evidence links these identities.
+- AWS gives preview timing for the new editors but does not state their pricing, preview regions, enrollment process, or general-availability date in the reviewed announcement.
+- The documented chat-based document-generation workflow predates the new Quick Docs, Sheets, and Slides editors. The reviewed public documentation does not establish that these editors are already accessible to every Quick user.
+
+<!-- Retained base: 6b07645ab3138ca006667bb301ec514e06dc28b7; article blob: d3874aa6694f62901dac805ce5e6861816b1dcf5 -->
