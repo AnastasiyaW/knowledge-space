@@ -86,3 +86,36 @@ After the 2026-02-22 report, practitioners should evaluate desktop automation co
 - **Subject:** `project:claude-code`, thread `claude-code`, 2 dated events 2026-02-22 → 2026-05-13.
 - **Practical note:** After the 2026-02-22 report, practitioners should evaluate desktop automation controls before relying on them in development workflows. The 2026-05-13 reports are not sufficient to prescribe a verified billing or API-key mitigation; research must establish the cause before operational guidance changes.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:6a771e30c88f0dd8e066689d7b641666c1ec212b8f1608f429289000f1f47033 -->
+# Claude Code guide describes a LiteLLM route to ChatGPT subscription models
+
+Claude Code is the client in a LiteLLM route for people using ChatGPT subscription models.
+
+A third-party configuration sends Claude Code requests through a local LiteLLM proxy. It maps Claude model aliases to ChatGPT-backed models. The setup needs proxy configuration and has model-compatibility limits.
+
+### Usage and practices
+
+- Install Claude Code with the native installer or package manager, then run `claude --version` to confirm it. [Source](https://code.claude.com/docs/en/overview)
+- Open a project directory and run `claude`. Sign in or use the approved account or provider setup for that surface. [Source](https://code.claude.com/docs/en/overview)
+- Describe the outcome, relevant path, symptom, and completion check. Claude Code can inspect files, edit them, and run the check. [Source](https://code.claude.com/docs/en/how-claude-code-works)
+- Put persistent repository instructions in `CLAUDE.md`. Add MCP servers, skills, or hooks only when the repository needs those capabilities or workflows. [Source](https://code.claude.com/docs/en/overview)
+- Make prompts specific. Name the relevant files, describe the observed symptom, and state what a correct result looks like. [Source](https://code.claude.com/docs/en/best-practices)
+- Keep `CLAUDE.md` short. Limit it to information Claude cannot reliably infer from the repository, such as exact validation commands and non-obvious constraints. [Source](https://code.claude.com/docs/en/best-practices)
+- Use deterministic hooks, deny rules, sandboxing, and CI for requirements that must always hold. Do not rely only on natural-language instructions. [Source](https://code.claude.com/docs/en/best-practices)
+- Keep the LiteLLM proxy bound to localhost. Protect its proxy key and OAuth material because proxy logs can contain session fragments. [Source](https://habr.com/ru/articles/1114168/)
+
+### Subsequent developments
+
+- 2026-08-19: A Claude Code feature request said that third-party LiteLLM endpoints still needed an externally configured `ANTHROPIC_BASE_URL` and authentication environment variables. They did not use the normal `/login` flow. [Source](https://github.com/anthropics/claude-code/issues/87867)
+
+### Additional evidence
+
+- 2026-11-30: The published configuration maps both `claude-sonnet-4-5` and `claude-opus-4-5` aliases to `gpt-6.1-terra`. It maps `claude-haiku-4-5` to `gpt-6-luna`. Available models depend on the ChatGPT plan and LiteLLM version. The setup also needs a local proxy and a system-message conversion patch because Claude Code sends typed system-content blocks. [Source](https://habr.com/ru/articles/1114168/)
+
+### Limits and open questions
+
+- The third-party ChatGPT-subscription route is documented by its author. It was not verified against an official Anthropic support statement or a public repository runtime test.
+- Official documentation confirms third-party-provider support on selected surfaces. It does not establish support for this specific ChatGPT-subscription configuration.
+
+<!-- Retained base: 6b07645ab3138ca006667bb301ec514e06dc28b7; article blob: 770f0e4f1a5f51cb30343c7a9945d7a22e193e91 -->
