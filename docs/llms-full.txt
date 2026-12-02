@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1551+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1552+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -815,6 +815,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [OrbitSheets](https://happyin.space/projects/comfyui-orbitsheets/): OrbitSheets is a ComfyUI node pack for character turnarounds and location sheets. It builds them from one MiniMax-H3 video take instead of separate image prompts.
 - [ComfyUI](https://happyin.space/projects/comfyui-outpainting-mask-editor/): ComfyUI-OutpaintMask is a custom ComfyUI node published on GitHub by zaum for creating outpaint masks interactively.
 - [ComfyUI-PuLID-Flux2 — PuLID-Flux2 ComfyUI integration](https://happyin.space/projects/comfyui-pulid-flux2/): ComfyUI-PuLID-Flux2 — адаптация PuLID для ComfyUI и FLUX.2: загружает InsightFace AntelopeV2, EVA-CLIP и PuLID-веса, затем применяет идентичность к модели перед семплингом. Возможности: Klein 4B/9B...
+- [ComfyUI](https://happyin.space/projects/comfyui-refpacks/): ComfyUI is a node-based image, video and audio workflow tool for people who need reusable model workflows and reference data.
 - [ComfyUI Setup Manager](https://happyin.space/projects/comfyui-setup-manager/): ComfyUI Setup Manager is a terminal TUI and CLI for managing isolated ComfyUI installations.
 - [ComfyUI Skill Public — Public repository](https://happyin.space/projects/comfyui-skill-public/): comfyui-skill-public: a portable ComfyUI skill for agents and operators working across unfamiliar local, remote, or cloud installs.
 - [ComfyUI Sol-Attn — Blackwell and Triton implementations](https://happyin.space/projects/comfyui-sol-attn/): ComfyUI Sol-Attn — общее имя для двух community-расширений ComfyUI, которые подменяют attention в MiniMax H3 разреженным вариантом Sol-Attn. — Kijai: экспериментальный Triton-вариант, заявленно про...
