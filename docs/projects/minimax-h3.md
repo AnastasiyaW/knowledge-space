@@ -173,3 +173,31 @@ Comfy-Org published the pruned INT8 convrot ref2va diffusion model for MiniMax-H
 
 
 <!-- Retained base: 220fcf56fb877799e9f79a6a0605e627689377dc; article blob: 788ff9bfb1a78451e5b5c9ba0f2b627eb87d5e88 -->
+
+<!-- live-update:3221052fd034d0fed1ce1e1620d2429d56bb36055e5fe2efbf4c1ddc97a5541d -->
+## 2026-11-30 — MiniMax H3 gains an ncnn/Vulkan local implementation
+
+The h3-ncnn-vulkan implementation provides local video and stereo-audio generation from text, keyframes, and multimodal references.
+
+### Usage and practices
+
+- Download the platform package or build it from source. Place the executable where the package root can invoke it. [Source](https://github.com/nihui/h3-ncnn-vulkan)
+- Download the converted h3 model directory. Pass it with -m models/h3 when the default model location is not used. [Source](https://huggingface.co/nihui-szyl/h3-ncnn)
+- Confirm that the GPU and driver support Vulkan. Reserve disk space for the weights and streamed-weight scratch space. Estimate RAM and VRAM for the intended output before generating. [Source](https://github.com/nihui/h3-ncnn-vulkan)
+- Run a text workflow with a prompt, dimensions, frame count, and output path. Add keyframes or reference media only for the matching workflow. [Source](https://github.com/nihui/h3-ncnn-vulkan)
+- Start with the smaller text-to-video model subset. Download the complete folder only if needed, and add FL2VA or Ref2VA files only for those workflows. [Source](https://github.com/nihui/h3-ncnn-vulkan)
+- Use --estimate-memory with explicit RAM and VRAM budgets before a large render. Set H3\_WEIGHT\_TMPDIR to a disk-backed location with tens of GiB free when paging weights. [Source](https://github.com/nihui/h3-ncnn-vulkan)
+- Keep the modulation bank aligned with the selected workflow and reference modalities. Use a current executable to load the converted weight package. [Source](https://huggingface.co/nihui-szyl/h3-ncnn)
+
+### What changed
+
+- 2026-11-30: The implementation is named h3-ncnn-vulkan. It supports text-to-video-and-audio, first/last-frame-to-video-and-audio, and multimodal-reference workflows. It implements MiniMax H3 rather than introducing a new MiniMax base model. [Source](https://github.com/nihui/h3-ncnn-vulkan)
+
+### Limits and open questions
+
+- The repository was still changing after the event. Its current README therefore cannot prove that every currently documented feature existed on 2026-11-30.
+- The 5 GB VRAM and 128 GB disk figures from the event summary were not corroborated by the current implementation documentation. The repository instead makes resource needs output-dependent and lists about 128 GB for one current text-to-video download set.
+- No dated public source was found that independently establishes the exact original release timestamp or an historical repository snapshot for the event.
+
+
+<!-- Retained base: 6b07645ab3138ca006667bb301ec514e06dc28b7; article blob: dbe78e9f8c8b9ec1a4dd811d8f3f0b2dc5f1126e -->
