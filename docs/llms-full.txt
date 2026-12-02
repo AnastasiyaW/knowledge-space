@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1545+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1546+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -757,6 +757,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Awesome Harness Engineering](https://happyin.space/projects/awesome-harness-engineering/): Awesome Harness Engineering — curated GitHub-список для инженеров агентных систем, а не runtime или модель. Возможности: навигация по loop, планированию, контексту, инструментам, MCP, правам, памят...
 - [AWS Quick: aws-quick-office-apps — Aws Quick Office Apps](https://happyin.space/projects/aws-quick/): AWS Quick is an AI workspace for teams that need research, data analysis, automation, and connected business tools.
 - [Base44 — Superagent](https://happyin.space/projects/base44/): Base44 is a managed backend and application builder with autonomous background agents.
+- [Baser I: baser-i-self-improving-vlm-development — Baser I Self Improving Vlm Development](https://happyin.space/projects/baser-i/): BaseRSI is a research implementation for visual-language-model practitioners.
 - [Baser: baser-self-improvement-line — Baser Self Improvement Line](https://happyin.space/projects/baser/): Baser: BaseRSI is research code for teams testing vision-language-model improvement without gradient training.
 - [Bernini — Model availability and ComfyUI integration](https://happyin.space/projects/bernini/): Bernini is a ByteDance video generation and editing framework for practitioners who need a local alternative to a renderer-only Wan workflow.
 - [FLUX.1-Kontext-dev-onnx — FLUX.1 Kontext ONNX and editing](https://happyin.space/projects/black-forest-labs/): FLUX.1-Kontext-dev-onnx is the ONNX export of FLUX.1 Kontext [dev] for local runtimes.
