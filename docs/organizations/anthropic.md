@@ -596,3 +596,78 @@ Pretraining перенесен минимум на шесть недель и м
 
 
 <!-- Retained base: 500b41b18a2bfb10135ea8fcd0f94dce0b549dbc; article blob: 4d4f49c8ce94635d1673d7dc964505a2439837a9 -->
+
+<!-- live-update:138e02be0fdcf0cd222a0d88cdd5be9e4cde1541d252f8ae7a07f70224b75c28 -->
+# Anthropic and Claude updates
+
+Anthropic and Claude updates cover access, apps, enterprise deployment, research, and related company news.
+
+## 2026-12-02 — Anthropic clarifies supported-region access policy
+
+Anthropic’s November policy limits Claude services to listed regions. It also extends restrictions to organizations incorporated, headquartered or controlled in unsupported regions.
+
+## 2026-12-02 — Coefficient Bio acquisition was reported earlier in 2026
+
+Public reporting dated April 3 said Anthropic acquired Coefficient Bio in a reported $400 million stock deal. Its small team was expected to join Anthropic’s life-sciences work.
+
+## 2026-12-02 — Claude Apple Watch app adds voice sessions
+
+Claude’s Apple Watch app supports new and recent voice conversations on watchOS 26 or later. Setup and periodic sign-in renewal require a paired iPhone.
+
+## 2026-12-02 — Claude Apple Watch app has enterprise eligibility limits
+
+The Apple Watch app is available across Claude plans. Enterprise access starts disabled, and several managed organization configurations are excluded.
+
+## 2026-12-02 — Claude becomes available through AWS AI Factories
+
+AWS and Anthropic introduced on-premises Claude through AWS AI Factories. Opus, Sonnet and Haiku are listed, with customer-site inference enabled by default.
+
+## 2026-12-02 — Claude Apple Watch app supports controlled tool approvals
+
+Claude for Apple Watch can show tool-approval requests and read permitted location, calendar and reminders data. It cannot edit calendar events or reminders.
+
+## 2026-12-02 — Claude-related invariant-subspace paper reports Lean formalization
+
+A public paper reports a Claude-produced counterexample proof formalized in Lean 4. It also says Anthropic researchers confirmed and edited the work.
+
+### Usage and practices
+
+- Check that your country or organization is eligible under the supported-regions policy before creating a Claude workflow. [Source](https://www.anthropic.com/legal/supported-regions)
+- For Apple Watch, update Claude for iOS, sign in, install the watch app if needed, then open it near the paired iPhone. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+- Start a new voice session or select a recent chat. Inspect tool-request details before allowing an action. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+- For regulated AWS workloads, contact an AWS or Anthropic account team to assess Claude through AWS AI Factories or Claude Managed Agents. [Source](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
+- Treat region and organization-control status as an access requirement, not only the user’s present physical location. [Source](https://www.anthropic.com/legal/supported-regions)
+- Use Ask or Never for watch location, calendar and reminders unless ongoing read access is necessary. Manage these settings through the iPhone app. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+- For sensitive enterprise workloads, distinguish AWS-operated Managed Agents from AI Factories, where inference runs on premises by default. [Source](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
+
+### What practitioners say
+
+- One Apple Watch user reported that voice chat was quick but called it an occasional convenience rather than a daily workflow. (2026-12-02) [Source](https://www.reddit.com/r/AppleWatch/comments/1yaec5l/anthropic_just_released_the_first_claude_app_for/)
+- Mathematics commenters welcomed the formal result but disagreed about its wider practical importance. That does not replace expert review of the paper. (2026-12-02) [Source](https://www.reddit.com/r/mathematics/comments/1yb6zk8/a_counterexample_to_the_invariant_subspace/)
+
+### Additional evidence
+
+- 2026-12-02: The policy is dated November 12, 2026. It applies to Claude apps, API/developer services, cloud-platform models and authorized resellers. It also bars users of entities incorporated, headquartered, majority-owned or controlled in an unsupported region, even when those users are physically in a supported region. It does not itself state a separate rule based solely on Russian residency. [Source](https://www.anthropic.com/legal/supported-regions)
+- 2026-12-02: Public reporting placed the reported $400 million acquisition on April 3, 2026, rather than announcing it on December 2. The roughly ten-person Coefficient Bio team was expected to join Anthropic’s health and life-sciences team. [Source](https://techcrunch.com/2026/04/03/anthropic-buys-biotech-startup-coefficient-bio-in-400m-deal-reports/)
+- 2026-12-02: Apple Watch support requires watchOS 26 or later and the latest Claude for iOS on a paired iPhone. The watch needs the iPhone nearby for setup and roughly every 14 days to renew sign-in. Conversations can still work away from the phone over Wi-Fi or cellular. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+- 2026-12-02: The app is available across Free, Pro, Max, Ultra, Team and Enterprise plans. It starts disabled for Enterprise and is unavailable to Claude for Intune, HIPAA, CMEK, FERPA, Chat-disabled and Claude-Mobile-blocked organizations. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+- 2026-12-02: AWS AI Factories supports Claude Opus, Sonnet and Haiku. Claude Fable availability varies by geography. Inference runs in the customer data center by default, and the same announcement placed Claude Managed Agents for Amazon Bedrock in public preview. [Source](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
+- 2026-12-02: On the watch, users can review and approve tool requests. Location, calendar and reminders are read-only, and calendar access requires every calendar to be selected in the iPhone app. Location is unavailable on Team and Enterprise plans. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+- 2026-12-02: The public paper says an internal Claude research model produced the proof on November 14. Anthropic researchers confirmed the argument and improved its presentation. The paper reports a Lean 4 formalization checked without sorry or added axioms. It does not substantiate sole-authorship attribution to Claude. [Source](https://hexagonmath.org/pdf/2612.00240v1#page=5)
+
+### Subsequent developments
+
+- 2026-04-03: Anthropic’s acquisition of Coefficient Bio was reported as a completed $400 million stock deal. The startup’s approximately ten-person team was expected to join Anthropic’s health and life-sciences group. [Source](https://techcrunch.com/2026/04/03/anthropic-buys-biotech-startup-coefficient-bio-in-400m-deal-reports/)
+
+### Superseded guidance (retained for history)
+
+- 2026-04-03: The December 2 framing of the Coefficient Bio acquisition as a new development is obsolete. Public reporting places the completed deal on April 3, 2026. [Source](https://techcrunch.com/2026/04/03/anthropic-buys-biotech-startup-coefficient-bio-in-400m-deal-reports/)
+
+### Limits and open questions
+
+- The reviewed access label asserts a restriction based solely on Russian residency. The public policy supports restrictions based on unsupported regions and linked entities, but does not explicitly establish that broader residency-only claim.
+- The invariant-subspace result is formally verified in Lean according to the paper, but independent mathematical peer review and the claimed sole-Claude authorship were not established by the sources reviewed.
+- The subject combines corporate policy, consumer software, enterprise deployment, a biotechnology acquisition and research. It is an organization-level grouping rather than a single practitioner workflow.
+
+
+<!-- Retained base: 88d7150ce4e268529c98cdfe066c9593df63bb39; article blob: 22fc0d9b43da88c198c0eb4ce2fd6b62666fe4ec -->
