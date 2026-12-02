@@ -109,3 +109,42 @@ Model Runner V2 became the default. The line expanded model and speculative-deco
 - **Subject:** project:vllm, thread v0-29-0rc5, 10 dated events 2026-09-08 → 2026-10-05.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** high. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:48447d0acadcc742535d67152450c490583cc13a48a381442e3368b97d75e68f -->
+# 2026-12-01 — vLLM v0.35.0rc0 adds LHBNC support to OffloadingConnector
+
+vLLM v0.35.0rc0 is a release candidate for practitioners using LHBNC with OffloadingConnector for KV-cache offload.
+
+It adds LHBNC KV-cache-layout support for KV offload through OffloadingConnector. The change is linked to closure of an earlier LHBNC native CPU-offload correctness report. Validate restored-prefix outputs before production deployment.
+
+### Usage and practices
+
+- Start vLLM with `vllm serve <model>`. Configure `OffloadingConnector` as the KV connector, set `kv_role` to `kv_both`, and set a CPU-memory allocation in `kv_connector_extra_config`. [Source](https://docs.vllm.ai/en/v0.30.0/features/kv_offloading_usage/)
+- For multi-tier offload, set `spec_name` to `TieringOffloadingSpec` and provide the ordered secondary-tier configuration. The CPU tier remains the only tier with direct GPU access. [Source](https://docs.vllm.ai/en/v0.30.0/features/kv_offloading_usage/)
+- Select LHBNC only in the release candidate being evaluated. Then test a cache-hit workload that moves a prefix from the CPU tier back to GPU before relying on the output. [Source](https://github.com/vllm-project/vllm/issues/60004)
+- Treat `cpu_bytes_to_use` as a total allocation across workers, not a per-worker allocation. Choose block or chunk sizing deliberately because the configuration options are mutually constrained. [Source](https://docs.vllm.ai/en/v0.30.0/features/kv_offloading_usage/)
+- Validate restored-prefix outputs after enabling LHBNC. A prior report found silent incorrect CPU-tier cache-hit outputs under this layout, so storage and hit metrics alone were insufficient evidence. [Source](https://github.com/vllm-project/vllm/issues/60004)
+
+### What practitioners say
+
+- One practitioner reported that LHBNC with native CPU offload could produce incorrect text after a CPU-tier prefix-cache hit, even though the system recorded stores and hits normally. (2026-10-05) [Source](https://github.com/vllm-project/vllm/issues/60004)
+
+### Additional evidence
+
+- 2026-12-01: The release tag points to commit `6b013f5`. The linked LHBNC offload defect was marked completed through pull request `#69883` on the same date. This connects the release-candidate feature to the earlier native CPU-offload failure report. [Source](https://github.com/vllm-project/vllm/issues/60004)
+
+### Subsequent developments
+
+- 2026-10-05: A practitioner reported that explicitly selecting `VLLM_KV_CACHE_LAYOUT=LHBNC` with native CPU offload could return incorrect output after restoring a prefix from the CPU tier. The report included a reproduction using DeepSeek-R1-Distill-Qwen-14B on an A100. [Source](https://github.com/vllm-project/vllm/issues/60004)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-01: Guidance telling OffloadingConnector users to avoid LHBNC because it could restore incorrect native CPU-offload data is obsolete for the v0.35.0rc0 change set. The release candidate adds LHBNC support and closes the linked defect. [Source](https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0)
+
+### Limits and open questions
+
+- No first-party benchmark or compatibility matrix was found for LHBNC with the v0.35.0rc0 OffloadingConnector implementation.
+- The supplied release page exposes the tag, commit, timestamp, and change title, but its rendered release body was unavailable during retrieval.
+- The research did not establish whether a subsequent stable release replaced this release candidate.
+
+<!-- Retained base: 335f4674ca4089c2c956d338df171f093d8192bb; article blob: e3638c1b4813b8bfed2e0b33b3314112ef805333 -->
