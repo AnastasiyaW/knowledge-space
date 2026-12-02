@@ -313,3 +313,72 @@ OpenAI argues that shared standards should reduce misuse opportunities while let
 - The hiring event’s supplied secondary report is not an authoritative measure of OpenAI’s current headcount or open-role total.
 
 <!-- Retained base: 89bc49f21e8232b250b7a48f9ef092fb3e643a63; article blob: 1b953800923293b8ae2f50210ba2cd4334cd97c5 -->
+
+<!-- live-update:c67676ae9dc7a540e73577204174caac0306448a9d461c83487e1102357d5197 -->
+# OpenAI: superintelligence limits, human control, AWS access and unconfirmed finance
+
+OpenAI updates for API users and practitioners cover safety limits, research, AWS access and unconfirmed finance reports.
+
+## 2026-12-01 — OpenAI proposes shared limits for superintelligence capabilities
+
+OpenAI proposed evolving limits on superintelligence’s relative capabilities and shared safety standards. The official publication is dated 30 November 2026.
+
+## 2026-12-01 — OpenAI sets out its position on human control of the future
+
+OpenAI said that progress beyond capability thresholds should require sufficient safeguards. It also reported a September pause in work on its most capable models.
+
+## 2026-12-01 — OpenAI posts a research file on tensor geometry
+
+The OpenAI Math file is dated 24 November 2026 and concerns mathematical research. It is not an announcement of a model available to users.
+
+## 2026-12-01 — The Decoder reports an alleged OpenAI funding round
+
+The Decoder retells a Financial Times report about alleged OpenAI funding. The amount, valuation and loss have not been confirmed by the company.
+
+## 2026-12-01 — OpenAI has not confirmed the reported funding
+
+No public statement from OpenAI confirming the reported round size, valuation and losses was found.
+
+## 2026-12-01 — A journalist’s report links OpenAI to revised financial plans
+
+The alleged round and IPO details come from a journalist’s report, not an OpenAI announcement.
+
+## 2026-12-01 — A separate entry repeats the OpenAI funding report
+
+This entry repeats the financial story without separate public confirmation from OpenAI.
+
+## 2026-12-01 — OpenAI and AWS expand access to models and cyber defence
+
+OpenAI announced Cyber models on Amazon Bedrock, access to Codex and Astra, a public preview of Amazon Bedrock Managed Agents for OpenAI, a joint engineering programme and credits for eligible customers.
+
+### Usage and practices
+
+- Choose the model and access method for the workload. In AWS, match the use case to the availability of OpenAI models, Codex or agents on Amazon Bedrock. [Source](https://openai.com/business/partners/aws/)
+- Measure project and model limits before launch, including RPM, TPM and other applicable metrics. [Source](https://developers.openai.com/api/docs/guides/rate-limits)
+- As load grows, treat 429 and 503 as different conditions. Do not automatically replay a stream that has already returned part of the answer. [Source](https://developers.openai.com/api/docs/guides/rate-limits)
+- Follow Retry-After. If it is missing, use bounded exponential backoff with jitter, limit the retry count and total retry window, and spread requests instead of sending bursts. [Source](https://community.openai.com/t/best-way-to-handle-rate-limits-in-openai-api-applications/1383817)
+- Do not treat a statement about shared future safety standards as a published guarantee for a specific API or model. [Source](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+- Treat access to Daybreak and credits as an application with a separate access decision, not as guaranteed access after registering interest. [Source](https://openai.com/business/partners/aws/)
+
+### What practitioners say
+
+- On 2026-09-23, a developer handling frequent API requests asked about a production strategy for rate limits. The answer recommended Retry-After and documented backoff mechanisms instead of large request bursts. [Source](https://community.openai.com/t/best-way-to-handle-rate-limits-in-openai-api-applications/1383817)
+
+### Additional evidence
+
+- 2026-12-01: The official publication is dated 30 November, not 1 December. It proposes evolving limits on superintelligence’s relative capabilities and requires sufficient safeguards to be demonstrated before capability thresholds are crossed. It is a proposal for compatible standards, not an API rule. [Source](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+- 2026-12-01: OpenAI names perplexity, together with other evaluations, as a possible basis for shared thresholds. It also reports a September pause in training and evaluating its most capable models for safety work. The page publishes no user threshold or changed model parameter. [Source](https://openai.com/index/people-must-remain-in-control-of-the-future/)
+- 2026-12-01: The related file in the OpenAI Math repository is dated 24 November 2026. It is a research paper, not an announcement of a model or feature available through the API. [Source](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf)
+- 2026-12-01: The Decoder directly identifies the Financial Times as the source of the report. The round amount, valuation and stated loss therefore remain journalistic information, not confirmed OpenAI terms. [Source](https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/)
+- 2026-12-01: No independent primary confirmation from OpenAI was found for the reported round size, valuation or losses. This does not change the published access terms for practical product use. [Source](https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/)
+- 2026-12-01: The alleged round and IPO should be treated as a journalistic report, not a corporate announcement. The available confirmation points to the Financial Times as the original source but contains no OpenAI statement. [Source](https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/)
+- 2026-12-01: This duplicate financial event relies on the same journalistic story. No separate OpenAI statement confirming the amount, valuation or IPO timing was found. [Source](https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/)
+- 2026-12-01: The expanded AWS partnership includes Cyber models on Amazon Bedrock, access to Codex and Astra, a public preview of Amazon Bedrock Managed Agents for OpenAI, a joint engineering programme and credits for eligible customers. GPT-6 Cyber is available through Daybreak Red, GPT-6 Sol and GPT-6 Luna through Daybreak Blue, and GPT-6.2 Cyber is listed as future. [Source](https://openai.com/index/openai-aws-reinvent-2026/)
+
+### Limits and open questions
+
+- The page combines safety policy, a research preprint, an AWS partnership and financial reports. They are not one product line.
+- No OpenAI statement confirming the funding figures, valuation or IPO timing was found.
+- The PDF contents were not available for page-by-page checking through a public viewer. Its status as a research paper was confirmed by its location and filename.
+
+<!-- Retained base: 56b12b27a56e48c2727d57edfed8c2f8b9cc5f88; article blob: ecde8a71754648f38b439f52e63ff78854cf0154 -->
