@@ -85,3 +85,39 @@ The reviewed release is v2.1.56, a maintenance release for turn recovery, model 
 - **Subject:** project:chat-on-steroids, thread chatgpt-codex-workaround, 2 dated events 2026-11-28 → 2026-11-29.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** high. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:6cb4aaf01086f03e89477fff8ec214e3a7d311333349a6396f3d9e58406273d3 -->
+# Chat On Steroids makes ChatGPT a local MCP coding workspace
+
+Chat On Steroids is a desktop and browser companion for ChatGPT users who need local files, terminal tools, persistent workers and long-task controls.
+
+### Usage and practices
+
+- Install the desktop app for the supported platform and open its setup flow. [Source](https://github.com/totec448-spec/chat-on-steroids)
+- Choose the project folder and access level before exposing local tools to a chat. [Source](https://github.com/totec448-spec/chat-on-steroids)
+- Create the tunnel and custom MCP app in ChatGPT, then connect the local Core service. [Source](https://github.com/totec448-spec/chat-on-steroids)
+- Start a ChatGPT conversation, select the available model and send the task. Use workers only for independent work. [Source](https://github.com/totec448-spec/chat-on-steroids)
+- After a tool-surface upgrade, refresh or recreate the MCP app when needed. Start a new conversation so it receives the current schema. [Source](https://github.com/totec448-spec/chat-on-steroids/blob/main/docs/tool-surface.md)
+- Grant access only to the folders and capabilities required for the task. The Core connector separates approved-file access from other tool boundaries. [Source](https://github.com/totec448-spec/chat-on-steroids/blob/main/docs/tool-surface.md)
+- Treat it as an independent beta. Check provider and workspace rules before connecting a real project. It provides no extra model access and does not bypass usage limits. [Source](https://github.com/totec448-spec/chat-on-steroids)
+- Keep Core and Plugins on different OpenAI Secure Tunnel IDs. If tools disappear after setup, reconnect, refresh the ChatGPT apps and test in a new chat. Older chats can retain an old tool list. [Source](https://github.com/totec448-spec/chat-on-steroids/issues/1401)
+
+### What practitioners say
+
+- A Chinese practitioner’s review finds the ChatGPT subscription route useful for local agent work but more brittle than direct API tools because it depends on maintaining a Chrome session. It recommends weighing the account-policy risk before using automation on an important account. (2026-09-24) [Source](https://blog.mushroom.cv/blog/chat-on-steroids-chatgpt-local-mcp-multi-agent/)
+
+### Additional evidence
+
+- 2026-11-30: The nearest stable build was v2.1.57, released on 2026-11-29. It fixed Linux window reachability, invalid or backslash-containing filenames, uploaded-file rename handling and reporting commands killed by a signal. It was not a new Codex integration or a quota bypass. [Source](https://github.com/totec448-spec/chat-on-steroids/releases)
+
+### Subsequent developments
+
+- 2026-12-01: A canary build based on commit 6488f3d was published after v2.1.57. The project calls it a test build, says it is not a release and does not offer it as an automatic update. [Source](https://github.com/totec448-spec/chat-on-steroids/releases)
+
+### Limits and open questions
+
+- The repository does not establish the project’s current provider-policy compliance. Custom MCP-app availability and account restrictions vary by ChatGPT plan and workspace.
+- No first-party source dated exactly 2026-11-30 described a versioned product release. The closest stable build is v2.1.57 from 2026-11-29.
+- Public sources do not independently verify the account-blocking risk described in the reviewed event label.
+
+<!-- Retained base: 6b07645ab3138ca006667bb301ec514e06dc28b7; article blob: ecf85a6d4117551eafd8d04dbc38d88abcc31192 -->
