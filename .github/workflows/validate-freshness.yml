@@ -26,6 +26,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   freshness:
@@ -53,9 +54,13 @@ jobs:
           git config user.name "knowledge-space"
           git config user.email "noreply@happyin.space"
           git commit -aqm "derived: recompute counts and llms.txt after merge"
-          # This push starts one more run of this workflow; that run finds no drift,
-          # commits nothing and stops. No loop.
           git push origin HEAD:master
+          # A push made with GITHUB_TOKEN starts no workflow, so the deploy never saw this
+          # commit: the site kept the merge's stale llms-full.txt until the next merge, and the
+          # news release waited on it (2026-12-01, google-antigravity). Dispatch is allowed.
+          gh workflow run deploy-cloudflare.yml --ref master
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: Check stats, wiki-links, llms.txt
         run: python hooks/freshness_check.py --ci

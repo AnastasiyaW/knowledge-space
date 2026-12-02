@@ -16,6 +16,12 @@ on:
 
   workflow_dispatch:
 
+# The merge and its derived commit (dispatched by validate-freshness) both deploy; queued in
+# start order, the derived build always lands last instead of being overwritten by the merge's.
+concurrency:
+  group: deploy-cloudflare-pages
+  cancel-in-progress: false
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
