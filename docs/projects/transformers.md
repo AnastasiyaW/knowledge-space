@@ -83,3 +83,33 @@ v5.13.0 added Kimi, MiMo, Nemotron ASR, Qwen3 ASR, ZAYA1-8B and VideoPrism integ
 - **Subject:** project:transformers, thread release-v5-20-0, 4 dated events 2026-07-03 → 2026-07-16.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** high. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:13cd2592f441ad483607f133c911c5c29a414f93a344e46f9274c90f7105bb72 -->
+# Transformers v5.25.0 — 2026-12-01
+
+Transformers v5.25.0 добавляет архитектуры моделей и меняет загрузку kernels для разработчиков, которые используют Pipeline или `from_pretrained`.
+
+Релиз поддерживает несколько новых архитектур. `kernels` теперь обязательная зависимость и включается по умолчанию при вызове `from_pretrained`. Обработка видео и pooling indices в Molmo2 получили несовместимые изменения.
+
+### Usage and practices
+
+- Установите стабильную версию Transformers с PyTorch. Затем создайте Pipeline или загрузите совместимую модель через `from_pretrained`. [Source](https://huggingface.co/docs/transformers/main/index)
+- До обновления проверьте модельную карточку и документацию установленной версии. Для v5 не используйте устаревшие вызовы. [Source](https://huggingface.co/docs/transformers/main/index)
+- Если kernels, включённые по умолчанию, меняют поведение или не подходят окружению, передайте `use_kernels=False` в `from_pretrained`. [Source](https://github.com/huggingface/transformers/releases/tag/v5.25.0)
+- Зафиксируйте используемую версию. До написания или обновления кода сверяйте документацию этой версии и модельную карточку. [Source](https://huggingface.co/docs/transformers/main/index)
+- Для явного выбора реализации attention зафиксируйте версию Hub kernel в идентификаторе. Совместимость проверьте по оборудованию, драйверам и требованиям kernel. [Source](https://huggingface.co/docs/transformers/v5.2.0/en/kernel_doc/loading_kernels)
+
+### Additional evidence
+
+- 2026-12-01: Ergo — MoE-модель с 1,1 трлн параметров, 55 млрд активных параметров и контекстом до 1 млн токенов. Для Molmo2VideoProcessor пример с видео длительностью 9,72 с при 25 fps теперь даёт 21 кадр вместо 19. Старые кэшированные результаты нужно пересоздать. [Source](https://github.com/huggingface/transformers/releases/tag/v5.25.0)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-01: Прежнее поведение без автоматического включения kernels при `from_pretrained` устарело. Чтобы его сохранить, теперь передавайте `use_kernels=False`. [Source](https://github.com/huggingface/transformers/releases/tag/v5.25.0)
+- 2026-12-01: Прежние Molmo2-кэши видеовходов и результаты, зависящие от старого выбора кадров, нельзя считать эквивалентными результатам v5.25.0. [Source](https://github.com/huggingface/transformers/releases/tag/v5.25.0)
+
+### Limits and open questions
+
+- Ключ subject содержит release-v5-20-0, но единственное проверенное событие и публичный релиз относятся к v5.25.0. Связь этого ключа с версией 5.20.0 не подтверждена.
+
+<!-- Retained base: 500b41b18a2bfb10135ea8fcd0f94dce0b549dbc; article blob: 0d8d685ca5a82d3f80403622b27a012c9ce3d4c7 -->
