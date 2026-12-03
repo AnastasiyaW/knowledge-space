@@ -128,3 +128,42 @@ AWS Quick scheduled a December customer preview for Quick Docs. Quick Sheets and
 - The documented chat-based document-generation workflow predates the new Quick Docs, Sheets, and Slides editors. The reviewed public documentation does not establish that these editors are already accessible to every Quick user.
 
 <!-- Retained base: 6b07645ab3138ca006667bb301ec514e06dc28b7; article blob: d3874aa6694f62901dac805ce5e6861816b1dcf5 -->
+
+<!-- live-update:f4dd8564abf6ea5c5f750a04904f5ff17c3104abca2d4392f2772e29bdc807a0 -->
+## 2026-12-02 — AWS Trainium3SR enters limited preview; Nvidia GPU plan predates re:Invent
+
+AWS says Trainium3SR combines Trainium3 prompt processing with an SRAM-based decode chip in limited preview. AWS and Nvidia announced the additional 2 million GPU plan for 2027–2028 in August.
+
+### Usage and practices
+
+- Use Amazon Ergo through Amazon Bedrock. Do not assume direct Trainium3SR access. Select the global or US cross-Region inference profile because in-Region inference is not supported. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+- Call the bedrock-runtime endpoint with model ID global.amazon.ergo-1.0 or us.amazon.ergo-1.0. Supported APIs are Responses, Chat Completions, Converse, and InvokeModel. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+- Treat Trainium3SR capacity as limited preview. Confirm access before making it a production dependency. [Source](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- Use cross-Region inference, or choose another model, when strict single-Region residency is required. Ergo does not support in-Region inference. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+- Check Bedrock service quotas and request increases before scaling an Ergo workload. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+- Treat 2,200 tokens per second as AWS's maximum for the Ergo configuration. It is not a general application throughput guarantee. [Source](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+
+### Additional evidence
+
+- 2026-12-02: AWS specifies that Trainium3SR uses two chips. Trainium3 performs prefill, while the SRAM-based chip performs decode. The up-to-2,200 output-tokens-per-second figure is AWS's Ergo result. Availability is limited preview, with more capacity planned over coming months. [Source](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- 2026-12-02: The 2 million-GPU plan was announced on August 26, not first at re:Invent. It covers additional Blackwell Ultra, Rubin, and Rubin Ultra GPUs planned for 2027–2028. [Source](https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai)
+- 2026-12-02: AWS and NVIDIA announced on August 26, 2026 that AWS planned to deploy 2 million additional NVIDIA GPUs across its global infrastructure in 2027–2028. [Source](https://www.aboutamazon.com/news/aws/aws-nvidia-2-million-gpus-ai)
+
+### Subsequent developments
+
+- 2026-08-26: AWS and NVIDIA announced plans to deploy an additional 2 million NVIDIA GPUs across AWS Global Infrastructure in 2027–2028. The plan spans Blackwell Ultra, Rubin, and Rubin Ultra. [Source](https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai)
+- 2026-12-01: AWS introduced Trainium3SR in limited preview. Trainium3 handles prompt prefill, and an SRAM-based chip handles token decode. [Source](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- 2026-12-01: Amazon states that it announced Trainium4 in December 2025, with a goal of at least 6x Trainium3 compute and 4x its memory bandwidth. [Source](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+
+### Superseded guidance (retained for history)
+
+- 2026-08-26: The 2 million additional NVIDIA GPU commitment was a new re:Invent 2026 announcement. [Source](https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai)
+- 2026-12-01: Trainium4's published target was at least 6x Trainium3 compute and 4x memory bandwidth. [Source](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+
+### Limits and open questions
+
+- The subject key names an AWS data-loss physical attack. The reviewed event and all corroborating sources concern AI inference hardware and GPU-capacity plans. No public source found connects them.
+- AWS does not provide public eligibility, pricing, or a self-service enrollment path for Trainium3SR limited preview.
+- No qualifying practitioner discussion was found in the searched community sources.
+
+<!-- Retained base: c513a3f3803cf2b7987f23dc82391f85a713b4c8; article blob: fa0c5321d3a4d7f50dc62b0019fafb993fb51f74 -->
