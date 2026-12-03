@@ -113,3 +113,39 @@ Transformers v5.25.0 добавляет архитектуры моделей и
 - Ключ subject содержит release-v5-20-0, но единственное проверенное событие и публичный релиз относятся к v5.25.0. Связь этого ключа с версией 5.20.0 не подтверждена.
 
 <!-- Retained base: 500b41b18a2bfb10135ea8fcd0f94dce0b549dbc; article blob: 0d8d685ca5a82d3f80403622b27a012c9ce3d4c7 -->
+
+<!-- live-update:03ea612114e15f780f755b7eb44ae5043be79f8c6d1cab6070889935ea77605b -->
+# Transformers v5.25.0
+
+Transformers v5.25.0 is a model framework for developers using supported architectures, kernels and Molmo2.
+
+Transformers v5.25.0 expands supported architectures. It makes the kernels package and kernel loading the normal installation path. It also changes Molmo2 video-frame and pooling-index behavior.
+
+### Usage and practices
+
+- Install the stable PyTorch extra with `uv pip install "transformers\[torch\]"`, or follow the installation guidance for another backend. [Source](https://huggingface.co/docs/transformers/main/index)
+- Start inference with a task pipeline and a Hub model. Replace them with the task-specific model and processor APIs when the workload needs more control. [Source](https://huggingface.co/docs/transformers/main/index)
+- Load a compatible architecture through `AutoModel`, `AutoConfig` or `AutoTokenizer` with `from_pretrained()`; the Auto classes infer the architecture from the supplied model. [Source](https://huggingface.co/docs/transformers/model_doc/auto)
+- If an upgrade must preserve earlier kernel behavior, pass `use_kernels=False` to `from_pretrained`. Otherwise, test the new default on the target hardware. [Source](https://github.com/huggingface/transformers/releases/tag/v5.25.0)
+- Before writing or upgrading v5 code, check the installed version. Read its matching versioned documentation and the v5 migration guide instead of relying on older APIs. [Source](https://huggingface.co/docs/transformers/main/index)
+- Read each selected model’s Hub model card. A model may require specific arguments or a minimum Transformers version. [Source](https://huggingface.co/docs/transformers/main/index)
+- Regenerate Molmo2 video caches after upgrading because frame sampling can differ from earlier releases. [Source](https://github.com/huggingface/transformers/releases/tag/v5.25.0)
+
+### What practitioners say
+
+- A practitioner reported that, in a pre-release build, batched audio spectrograms with dynamic-range clipping could vary with the length of another waveform in the batch. They supplied a deterministic reproduction and advised testing batched and single-item preprocessing. (2026-11-29) [Source](https://github.com/huggingface/transformers/issues/51469)
+
+### Additional evidence
+
+- 2026-12-01: The release specifies that Ergo has 1.1T total parameters, 55B active parameters and a 1M-token context window. It also says the bundled Kolibri 1.1 reference implementation supports only eager and SDPA attention. For upgrades, Molmo2 video processing can change from 19 to 21 sampled frames for a 9.72-second, 25-fps input. Code that relies on batch-global pooling-index offsets must change. [Source](https://github.com/huggingface/transformers/releases/tag/v5.25.0)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-01: Treating `kernels` as a separately installed optional dependency, with `use_kernels=False` as the default loading behavior, is obsolete for v5.25.0 installations. [Source](https://github.com/huggingface/transformers/releases/tag/v5.25.0)
+
+### Limits and open questions
+
+- The supplied display and thread name say release-v5-20-0. The reviewed event title, artifact and release URL identify v5.25.0, so the dated event is treated as v5.25.0.
+- No useful Simplified Chinese public source was verified for this release.
+
+<!-- Retained base: 4ef5c348f7389dc4f04ad7686f5ba8c81a26ef85; article blob: 030ffa2f15e17b6f06580d4aa78d6f4cffd2fc0f -->
