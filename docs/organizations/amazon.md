@@ -127,3 +127,44 @@ SemiAnalysis modeling reported 2.28x more throughput per dollar for a 112-chip T
 - The benchmark release does not say how well FP4 quantization holds accuracy on broader production evaluation suites. Only the tested 744B MoE checkpoint was covered.
 
 <!-- Retained base: 24e47c487718c6d5e8a3eb5e549a30b2eafa082d; article blob: fa4e0fedbdeb62150b3b249ceb0419c4e31768a8 -->
+
+<!-- live-update:fa585553ec8831d34ca7b342013950e4c3328cf6f764c9a36929cbb06e8d4ca0 -->
+# Amazon Ergo
+
+Amazon Ergo is an open-weight text model for coding and agent workflows, offered through Bedrock or self-hosting.
+
+## Development
+
+- 2026-12-01: Amazon made Ergo available on Amazon Bedrock for software engineering and agentic workflows, with US and Global cross-Region inference. The announcement also says SageMaker AI can fine-tune the model with customer data. [Source](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/)
+- 2026-12-02: Amazon released Ergo-1.0 for Bedrock and self-hosting. It is available through Bedrock cross-Region inference and as downloadable weights for self-hosting.
+- 2026-12-02: Amazon documented local and managed deployment paths. The Ergo model card covers Bedrock APIs, vLLM, and SGLang. The published MXFP4 weights are a 626 GB download.
+- 2026-12-02: Amazon's Ergo license requires a separate agreement before a qualifying Model-as-a-Service provider above the stated revenue threshold offers the model. Internal use and non-MaaS product features are excluded from that condition.
+
+### Usage and practices
+
+- Choose the managed route when you need Bedrock controls. Use `us.amazon.ergo-1.0` for US Geo inference or `global.amazon.ergo-1.0` for Global inference; in-Region inference is not supported. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+- Call Ergo through the `bedrock-runtime` endpoint with Responses, Chat Completions, Converse, or InvokeModel. Then add its client-side tool-use and structured-output features to the agent loop. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+- For self-hosting, choose the checkpoint precision that fits the deployment budget. Serve the model with vLLM or SGLang, and use the published chat template instead of constructing a prompt format ad hoc. [Source](https://huggingface.co/Amazon-FMR/Ergo?inference_api=true&inference_provider=featherless-ai)
+- Treat the weights as open-weight, not unrestricted. Review the acceptable-use terms, the Model-as-a-Service revenue threshold, and the ban on reconstructing training data before redistribution or a hosted offering. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html)
+- Use the documented 1M-token context and 128K-token output ceilings to bound agent tasks. Begin local experiments with temperature 1.0 and top\_p 0.99, as listed in the model card. [Source](https://huggingface.co/Amazon-FMR/Ergo?inference_api=true&inference_provider=featherless-ai)
+- Check data residency before deployment. US Geo confines routing to listed US regions, while Global can route among enabled regions; neither choice is an in-Region endpoint. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+
+### What practitioners say
+
+- Some practitioners question whether a 626 GB download makes self-hosting realistic for most teams. They expect Bedrock to be the more workable route. (2026-12-02) [Source](https://news.ycombinator.com/item?id=50718402)
+- Users say the license's safety and redistribution restrictions differ materially from an unrestricted open-source release. (2026-12-02) [Source](https://news.ycombinator.com/item?id=50718402)
+
+### Additional evidence
+
+- 2026-12-02: The commercial-revenue condition applies specifically to a Model-as-a-Service business. After the licensee and affiliates exceed US$20 million gross revenue in any consecutive 12-month period, a separate Amazon agreement is required before offering Ergo or a customized version as that service. Internal use and use as a component of a non-MaaS product are expressly excluded. The license also prohibits attempts to reconstruct training data. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html)
+- 2026-12-02: The managed release is Amazon Ergo-1.0. Bedrock supports Responses, Chat Completions, Converse, and InvokeModel through `bedrock-runtime`; it accepts and produces text, and is available only through US Geo or Global cross-Region inference, not in-Region inference. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html)
+- 2026-12-02: The downloadable MXFP4 checkpoint is 626 GB. MXFP8 and BF16 variants are 1.17 TB and 2.22 TB. The model card provides vLLM and SGLang serving examples and recommends temperature 1.0, top\_p 0.99, and up to 131,072 output tokens. [Source](https://huggingface.co/Amazon-FMR/Ergo?inference_api=true&inference_provider=featherless-ai)
+
+### Limits and open questions
+
+- Amazon's benchmark, speed, and cost figures are vendor-reported unless explicitly marked as an independently run public leaderboard result.
+- The public materials establish checkpoint download sizes but do not provide a complete hardware-sizing guide for self-hosting each precision.
+- The reviewed event date is 2026-12-02, while the primary release and Bedrock announcements are dated 2026-12-01. The event findings therefore add release details without changing the reviewed event date.
+
+
+<!-- Retained base: b7eeda683d01542b8866cd15eca150ec831e299c; article blob: 8e66b577ade6927e822f5d7ae2e3567060343221 -->
