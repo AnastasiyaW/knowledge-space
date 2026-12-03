@@ -79,3 +79,37 @@ Google Antigravity /swarm is now documented as the multi-agent command for work 
 - **Subject:** project:google-antigravity, thread feature-swarm, 2 dated events 2026-11-10 → 2026-11-30.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:736b7320b538029380ff0dd00f67697b98e9118aa6128ae4f98f4ec66f22d3e2 -->
+# Google Antigravity
+
+Google Antigravity supports coordinated agent workflows for developers and scientific-literature review for human reviewers.
+
+## 2026-12-01 — Google Antigravity expands coordinated agent workflows
+
+Google Antigravity added Orchestrator routing between Gemini 4 Carbon and Hydrogen, `/swarm` workspaces with verifier agents, remote cloud-VM agents and integrations. The reported performance gains come from vendor benchmark measurements.
+
+## 2026-12-01 — Google Antigravity adds scientific-literature skills
+
+Google Antigravity added Dataset Curator and Citation Checker through its Scientific Literature plugin. They support source-linked data extraction and citation review for human reviewers.
+
+### Usage and practices
+
+- Give the agent a bounded task. Let it inspect context, plan, use tools, read the evidence and iterate. Review the resulting diff before accepting it. [Source](https://antigravity.google/docs/learn/how-agents-work)
+- Use Orchestrator for multi-file work that benefits from a planner and faster executor. Use `/swarm` only when work separates across files or packages and needs an independent verifier. [Source](https://antigravity.google/docs/learn/how-agents-work)
+- Install the Scientific Literature plugin and define the target data schema with the agent. Then inspect provenance links in the Curated Dataset Viewer or review citation findings in the Citation Check Viewer. [Source](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
+- Set clear task boundaries. Review plans and diffs before accepting edits or sensitive commands. Use automated tests and visual checks for verification. [Source](https://antigravity.google/docs/learn/how-agents-work)
+- Keep repositories verifiable with fast deterministic tests, clear compiler or lint signals, isolated test environments and reusable project context. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/)
+- For literature workflows, inspect source-linked extracted values. Manually assess inconclusive or nuanced citation-entailment findings. [Source](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
+
+### Additional evidence
+
+- 2026-12-01: The update names the routed models. Orchestrator dynamically switches between Gemini 4 Carbon for planning or escalation and Gemini 4 Hydrogen for execution. It describes `/swarm` as parallel agents in isolated workspaces with verifier agents, and Remote Agents as cloud-VM workers that can be checked asynchronously. The 19% speed and 24% quota figures are vendor Terminal-Bench 4.0 measurements. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/)
+- 2026-12-01: The release includes Dataset Curator and Citation Checker in the Scientific Literature plugin. Paper Finder supports retrieving open-access PDFs, XML, figures and supplements. Dataset Curator links extracted fields to source locations. Citation Checker checks whether references exist and whether retrieved source text supports cited claims. [Source](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
+
+### Limits and open questions
+
+- The developer-agent and scientific-literature capabilities are documented as separate product surfaces. The public materials do not establish whether every feature has identical plan, region or account availability.
+- No public practitioner page with an explicit, reliably recoverable publication date was retained.
+
+<!-- Retained base: 4ef5c348f7389dc4f04ad7686f5ba8c81a26ef85; article blob: f189994dd321765723afb3c69d1d67466a4c555b -->
