@@ -166,3 +166,36 @@ Yandex Weather says its two-hour precipitation map now uses one end-to-end neura
 
 
 <!-- Retained base: 54d810a9f209c1fe275fc5a34ceb678a01aa1174; article blob: 5f3ed1b51aabe31a9a623c5dbbb25295ce217cac -->
+
+<!-- live-update:e15ca1c358cde73b0272f8db9c256aa1868696574377f2de7293ed45a50e91e2 -->
+## 2026-12-02 — Yandex’s YaC 2026 report says Alice AI’s Act agent opened to Alice Plus users
+
+Yandex’s YaC 2026 report says Alice AI’s Act agent is open to Alice Plus users and covers recovery and reliability work by Disk, Taxi and Pay.
+
+### Usage and practices
+
+- Open the Alice AI chat at alice.yandex.ru or in the Alice AI mobile app. [Source](https://alice.yandex.ru/support/ru/assistant/chat/agent-act)
+- Switch to Act from the left menu on the site or the top menu in the mobile app. [Source](https://alice.yandex.ru/support/ru/assistant/chat/agent-act)
+- Describe the result you want in plain language, then add details when the agent asks. [Source](https://alice.yandex.ru/support/ru/assistant/chat/agent-act)
+- Review the plan and confirm important actions, including purchases, orders, bookings, or plugin permissions. [Source](https://alice.yandex.ru/support/ru/assistant/chat/agent-act)
+- State the full outcome at the start and use a separate chat for each task. The documentation says repeated refinements start new work cycles and use more quanta. [Source](https://alice.yandex.ru/support/ru/assistant/chat/agent-act)
+- Set plugins to “always ask” when they need approval. Give persistent permission only to services you trust, because the agent acts on the user’s behalf. [Source](https://alice.yandex.ru/support/ru/assistant/chat/agent-act)
+
+### Earlier development
+
+- 2026-11-12: Yandex introduced Act as an early-access Alice AI agent for several thousand active Alice Plus users. It offered calls, browser work, service integrations, and user confirmation for important actions. [Source](https://www.yandex.ru/company/news/12-11-2026-01)
+
+### What changed on 2 December
+
+- 2026-12-02: Alice AI’s Act agent became available to all users with the Alice Plus option. It can use websites and services, make calls, schedule work, and write code. Users choose plugins and confirm purchases, orders, and bookings. [Source](https://ir.yandex.ru/press-releases?id=02-12-2026-01&year=2026)
+- 2026-12-02: The Yandex Disk discussion said access had returned to 99.99% of stored files. The Disk team had started introducing erasure coding, and no confirmed irreversible losses had been found at that point. [Source](https://www.ixbt.com/news/2026/12/02/dannye-ne-propadut-kak-iandeks-disk-zashhishhaet-xranilishhe-s-pomoshhiu-erasure-coding.html)
+- 2026-12-02: The YaC 2026 report says Act was open to all users with the Alice Plus option from 2 December. It also says the Disk, Taxi, and Pay teams described recovery after attacks and reliability technologies. [Source](https://yandex.ru/company/news/02-12-2026-02)
+
+### Limits and open questions
+
+- Alice AI, Yandex Disk recovery, mobility services, payments, and autonomous delivery are separate products with different availability, terms, and operational status.
+- The 99.99% Disk figure and erasure-coding detail were verified through a dated secondary report, not an accessible first-party technical post.
+- This page does not include a practitioner opinion from a public community venue.
+
+
+<!-- Retained base: 5f66ff8b8a012d7a110492db5aa83e996bdde421; article blob: 3edfb7bd57cc5e7a2f69b03daaea13713e06aa7b -->
