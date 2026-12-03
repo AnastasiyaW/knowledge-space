@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1568+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1569+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -900,6 +900,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [FLUX Video Upscale — Black Forest Labs](https://happyin.space/projects/flux-video-upscale/): FLUX Video Upscale is a FLUX 3 video super-resolution endpoint for API users.
 - [FLUX.2](https://happyin.space/projects/flux/): FLUX.2 is Black Forest Labs' model family for API teams, local developers, and ComfyUI pipelines running generation and editing through one pipeline.
 - [Flux2-Klein-9B-Consistency](https://happyin.space/projects/flux2-klein-9b-consistency/): Flux2-Klein-9B-Consistency is an image-to-image LoRA for base model black-forest-labs/FLUX.2-klein-9B.
+- [Focusgui: focusgui-adapter-release — Focusgui Adapter Release](https://happyin.space/projects/focusgui/): FocusGUI is a lightweight adapter for omni-modal GUI agents, described in a 2026 preprint by researchers at Nanyang Technological University and Alibaba Group. It scores seven evidence channels \(t...
 - [Fooocus](https://happyin.space/projects/fooocus/): Fooocus is a local, offline SDXL image generator for creators who want a simpler prompt-first workflow than ComfyUI.
 - [Foundation 1: foundation-1 — Foundation 1](https://happyin.space/projects/foundation-1/): Foundation-1 is a music generation model family for producers who need structured samples, loops and instruments.
 - [Foveal ViT: foveal-vit-compute-reduction — Foveal Vit Compute Reduction](https://happyin.space/projects/foveal-vit/): Foveal ViT is a foveated Vision Transformer for fine-grained image classification and selective high-resolution refinement.
