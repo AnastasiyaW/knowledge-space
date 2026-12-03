@@ -285,3 +285,40 @@ A Russian industry estimate reported restrictions affecting up to 90% of account
 
 
 <!-- Retained base: 56b12b27a56e48c2727d57edfed8c2f8b9cc5f88; article blob: 31c6c82dce05274f7811284e54871cc04e81c22d -->
+
+<!-- live-update:174b68a61c893e9eaf597e4f61fdebc8db353e356b1e5c2c985609d1ea7f11d8 -->
+# Claude launches an Apple Watch voice app
+
+Claude is an Apple Watch voice app for conversations on all plans, subject to watchOS, paired-iPhone and organization-policy requirements.
+
+## Usage and practices
+
+- Update Claude for iOS, sign in, and install Claude from the Watch app if it does not appear on the paired Apple Watch. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+- Keep the iPhone nearby for the first sign-in. Then start a voice session or open a recent chat. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+- Check an action card before allowing a connected tool. Choose one-time approval when persistent access is unnecessary. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+- Check tool requests before approving them, especially for location, calendar and reminders. “Always allow” applies across Claude clients for that connected tool. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+- Keep the paired iPhone available for periodic sign-in refreshes. The support documentation says this is needed about every 14 days. [Source](https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
+
+## What practitioners say
+
+- One practitioner says they use the watch app and connectors as a voice front end for brainstorming, then send refined prompts to Claude Code. They prefer it to ChatGPT voice for that workflow. (2026-12-02) [Source](https://www.reddit.com/r/Anthropic/comments/1yatvd4/the_claude_apple_watch_app_claude_code_is_the/)
+
+## Additional evidence
+
+- 2026-12-01: Anthropic says Apple Watch voice conversations are available on Free, Pro, Max, Ultra, Team and Enterprise plans. Enterprise access is off by default and unavailable for Intune and some regulated or policy-restricted organizations. Setup requires watchOS 26 or later and a paired iPhone with the latest Claude for iOS. After sign-in, the watch can use Wi-Fi or cellular without the iPhone nearby. [Source](https://support.claude.com/en/articles/12138966-release-notes)
+
+## Subsequent developments
+
+- 2026-11-20: A new Claude Mobile interface began rolling out from iOS. Chats, projects and the plan remain unchanged, and the design requires iOS 26 or later. [Source](https://support.claude.com/en/articles/12138966-release-notes)
+- 2026-11-30: A new Projects experience entered beta for Team and Enterprise plans. Organization owners control activation. [Source](https://support.claude.com/en/articles/12138966-release-notes)
+
+## Superseded guidance (retained for history)
+
+- 2026-12-01: The earlier state without an official Claude Apple Watch client is obsolete. [Source](https://support.claude.com/en/articles/12138966-release-notes)
+
+## Limits and open questions
+
+- Anthropic’s public Apple Watch documentation does not name a watch-specific model or guarantee a particular model selection for every account.
+- The official documentation does not give a global rollout schedule beyond the listed plan and organization restrictions.
+
+<!-- Retained base: 38028c8df88bdf24db8f3e65fe50e44225b557ff; article blob: 8db8802f8ab8f19a1049297325a99f7e3a973e57 -->
