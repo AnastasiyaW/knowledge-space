@@ -68,3 +68,36 @@ OpenAI moved its reasoning models from informal proof sketches to end-to-end Lea
 - **Subject:** project:gpt-6-2-astra, thread gpt-6-2-astra-release, 1 dated events 2026-11-23 → 2026-11-23.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:b809cfb20aa5f17d0da45d53ed4978320e386ff7c9e92ea22bf27428a0d9e612 -->
+## 2026-12-02 — GPT-6.2 Astra: UK AISI pre-release evaluation
+
+UK AISI reported that GPT-6.2 Astra solved its Zero Energy cyber range in 5 hours 18 minutes at best. Safeguards were disabled during testing.
+
+### Usage and practices
+
+- Set `model` to `gpt-6.2-astra` in a Responses or Chat Completions integration. [Source](https://developers.openai.com/api/docs/guides/latest-model?site_locale=en)
+- Start a new integration with `reasoning.effort` set to `medium`. Use `low` instead of unsupported `none`. [Source](https://developers.openai.com/api/docs/guides/latest-model?site_locale=en)
+- Use the Responses API when the workflow needs tool calling. [Source](https://developers.openai.com/api/docs/guides/latest-model?site_locale=en)
+- For multi-turn work, keep the prompt prefix unchanged. Append new instructions so reasoning context and cache eligibility are preserved. [Source](https://developers.openai.com/api/docs/guides/latest-model?site_locale=en)
+- Put reusable instructions in the first `developer` message in `input`. Use top-level `instructions` for request-specific guidance. [Source](https://developers.openai.com/api/docs/guides/latest-model?site_locale=en)
+- State repository conventions when requesting code changes. The model documentation recommends making those constraints explicit. [Source](https://developers.openai.com/api/docs/guides/latest-model?site_locale=en)
+- Treat higher-risk cybersecurity assistance as restricted. Use authorized defensive-access programs where applicable, because the standard launch has tighter controls. [Source](https://openai.com/index/introducing-gpt-6-2-astra-sol/?source=announcement)
+
+### Additional evidence
+
+- 2026-12-02: GPT-6.2 Astra: OpenAI's system card says UK AISI received early access for a pre-deployment vulnerability-identification evaluation using synthetic challenges. It explicitly says the evaluation did not test exploitation, agentic operation, or end-to-end attack capability. [Source](https://deploymentsafety.openai.com/gpt-6-2-astra-sol/safeguards)
+- 2026-12-02: The Guardian reports that GPT-6.2 Astra cracked the AISI test in 5 hours and 18 minutes. [Source](https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours)
+- 2026-12-02: AISI says GPT-6.2 Astra autonomously compromised a simulated hardened network with safeguards disabled. Its fastest solve took 5 hours 18 minutes. [Source](https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date)
+
+### Subsequent developments
+
+- 2026-11-17: GPT-6.2 Astra: OpenAI released the model for API access. It also became available in ChatGPT Work and Codex for eligible users and enabled workspaces. [Source](https://help-lb.openai.com/zh-hans-cn/articles/9624314-model-release-notes)
+
+### Limits and open questions
+
+- The independently public UK AISI material located during this research does not provide enough detail to reproduce the reported five-hour result.
+- OpenAI's system card says the relevant AISI vulnerability-identification evaluation used synthetic challenges. It did not test exploitation, agentic operation, or an end-to-end attack. Claims beyond that scope should not be generalized from this event.
+- No dated practitioner report with a verifiable, reproducible workflow was retained.
+
+<!-- Retained base: 27bc2e1fed3b5e6eaaf820ed3874cd2239d53542; article blob: 205e3ccb8efa1445d2f4fec4c70c98d4df7b453c -->
