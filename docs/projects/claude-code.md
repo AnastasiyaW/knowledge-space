@@ -119,3 +119,26 @@ A third-party configuration sends Claude Code requests through a local LiteLLM p
 - Official documentation confirms third-party-provider support on selected surfaces. It does not establish support for this specific ChatGPT-subscription configuration.
 
 <!-- Retained base: 6b07645ab3138ca006667bb301ec514e06dc28b7; article blob: 770f0e4f1a5f51cb30343c7a9945d7a22e193e91 -->
+
+<!-- live-update:a24e494b143df53223abcac21c43e781bea2cb76ae3740443b8a64f078ad9187 -->
+# 2026-12-02 — Claude Code was named in an LLVM forum topic as top weekly contributor
+
+Claude Code is a coding tool for project work, named in an LLVM forum topic as top weekly contributor; the index gives no count or attribution method.
+
+### Usage and practices
+
+- Choose a supported surface, install or open Claude Code, authenticate with an eligible Claude subscription or Anthropic Console account, and work in the target project. [Source](https://docs.anthropic.com/en/docs/claude-code/overview)
+- Give it the task context and a runnable check. Review the changes and verification output before calling the work complete. [Source](https://docs.anthropic.com/en/docs/claude-code/best-practices)
+- Keep project information concise in CLAUDE.md. Give Claude a concrete check, and use hooks, deny rules, or sandboxing for rules without exceptions. [Source](https://docs.anthropic.com/en/docs/claude-code/best-practices)
+- Plan complex work before implementation. Use isolated Git worktrees for parallel sessions, and make verification part of the workflow. [Source](https://support.claude.com/zh-CN/articles/14554000-claude-code-%E9%AB%98%E7%BA%A7%E7%94%A8%E6%88%B7%E6%8A%80%E5%B7%A7)
+
+### Additional evidence
+
+- 2026-12-02: LLVM’s public forum index confirms a topic titled “Claude Code is LLVM top weekly contributor.” By the following day, the thread showed 31 replies and 933 views. The accessible public index gives no contribution count or method for attributing commits. [Source](https://discourse.llvm.org/latest)
+
+### Limits and open questions
+
+- The accessible LLVM forum index confirms the topic title, but not the weekly contribution count, ranking methodology, or degree of human review behind individual contributions.
+- The dynamic GitHub contributor graph did not yield a dated historical weekly snapshot for this event.
+
+<!-- Retained base: fda589b47ce686e8315e23f314acb0f94335b2f6; article blob: fb1f1a4d49df44adbc9851fd20c0dc739a2c6097 -->
