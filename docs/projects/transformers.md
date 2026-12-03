@@ -149,3 +149,28 @@ Transformers v5.25.0 expands supported architectures. It makes the kernels packa
 - No useful Simplified Chinese public source was verified for this release.
 
 <!-- Retained base: 4ef5c348f7389dc4f04ad7686f5ba8c81a26ef85; article blob: 030ffa2f15e17b6f06580d4aa78d6f4cffd2fc0f -->
+
+<!-- live-update:4b3242fea7ea563ac036463e3d6e6bce7e1b04f2f78ecf3050caed5278c1cc03 -->
+# Transformers v5.25.1 patches chat templates, Gemma 4, and kernel compatibility
+
+Transformers v5.25.1 fixes chat templates, Gemma 4 inputs, and compatibility for developers using the library.
+
+### Usage and practices
+
+- Isolate the Python environment. Install the PyTorch extra with uv pip install "transformers\[torch\]", then run the documented pipeline smoke test. [Source](https://huggingface.co/docs/transformers/installation)
+- Load the chat model’s tokenizer. Represent the conversation as role/content dictionaries, then call apply\_chat\_template before generation so the model receives its expected control tokens. [Source](https://huggingface.co/docs/transformers/chat_templating)
+- Use a virtual environment and run the documented pipeline check after installation. The guide says the current package has been tested with Python 3.11\+ and PyTorch 2.6\+. [Source](https://huggingface.co/docs/transformers/installation)
+- Use each model’s supplied chat template instead of inserting control tokens manually. Models fine-tuned from the same base can need different chat formats. [Source](https://huggingface.co/docs/transformers/chat_templating)
+- For v5 or later, check the installed version’s documentation and the V5 migration guide before using older APIs. Read the model card for model-specific minimum-version and template requirements. [Source](https://pypi.org/project/transformers/)
+
+### Additional evidence
+
+- 2026-12-02: PyPI records two universal Python 3 distribution artifacts for transformers 5.25.1. Both were uploaded on December 2 with Trusted Publishing provenance tied to the huggingface/transformers repository commit 377606c. [Source](https://pypi.org/project/transformers/5.25.1/)
+- 2026-12-02: The release notes list five fixes: tokenizer-configured control-token sanitization in chat templates, Gemma 4 per-layer inputs under tensor parallelism, activate\_past\_recording’s default value, mamba-ssm v6 and flash-attn4 v2 use, and kernel compatibility adjustments. [Source](https://github.com/huggingface/transformers/releases/tag/v5.25.1)
+
+### Limits and open questions
+
+- The subject display name refers to release-v5-20-0. The sole reviewed event and its public release page identify v5.25.1. The supplied evidence does not show whether this is an intentional umbrella subject or a naming mismatch.
+- No qualified Simplified-Chinese source was found in the executed Chinese searches. English sources were not substituted for that lane.
+
+<!-- Retained base: fda589b47ce686e8315e23f314acb0f94335b2f6; article blob: d9c7857b38efee24618915486e50befacf9d9cf3 -->
