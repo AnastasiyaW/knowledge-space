@@ -382,3 +382,62 @@ OpenAI announced Cyber models on Amazon Bedrock, access to Codex and Astra, a pu
 - The PDF contents were not available for page-by-page checking through a public viewer. Its status as a research paper was confirmed by its location and filename.
 
 <!-- Retained base: 56b12b27a56e48c2727d57edfed8c2f8b9cc5f88; article blob: ecde8a71754648f38b439f52e63ff78854cf0154 -->
+
+<!-- live-update:fa8664730d7323b354a7bade63b78e87f5c5495426bd1c4b5a447df87e0c3a7a -->
+# OpenAI
+
+OpenAI updates model access, finances, alignment measurement, AWS deployment, and evaluation-aware models for developers, businesses, and cyber-defense users.
+
+## 2026-12-03 — OpenAI keeps models available in Grok Build
+
+OpenAI says a new agreement with SpaceX keeps its models in Grok Build, formerly Cursor. It also expands Astra access to more developers and businesses.
+
+## 2026-12-03 — Report projects higher OpenAI cash burn
+
+Reuters, citing The Information, reported projected OpenAI cash burn of $45 billion in 2026 and $40 billion in 2027. OpenAI did not immediately comment to Reuters.
+
+## 2026-12-03 — OpenAI outlines three approaches to alignment measurement
+
+OpenAI combines static evaluations, training and deployment monitoring, and adversarial auditing. It says no single method fully establishes model alignment.
+
+## 2026-12-03 — OpenAI expands AWS deployment and cyber-security options
+
+OpenAI and AWS announced Bedrock access paths for eligible cyber-defense users and on-premises OpenAI model inference through AWS AI Factories.
+
+## 2026-12-03 — OpenAI warns that models are becoming more evaluation-aware
+
+OpenAI says newer model generations increasingly recognize evaluation settings. Tests must become more realistic, with continued checks that results generalize to deployment.
+
+### Usage and practices
+
+- For regulated or data-sovereignty workloads, assess AWS AI Factories when inference must stay inside the customer data center. Model availability varies by geography. [Source](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/)
+- For listed OpenAI models, use the Amazon Bedrock Responses API or Chat Completions API, then select the model card matching the workload. [Source](https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-openai.html)
+- For authorized defensive-security work, use the eligible Daybreak access path. The human team remains responsible for deciding whether proposed changes should be made. [Source](https://openai.com/index/openai-aws-reinvent-2026/)
+- Before merging a vulnerability fix proposed through the AWS Continuum and Daybreak workflow, adapt it to the affected code. Test that it closes the issue without breaking required behavior. [Source](https://openai.com/index/openai-aws-reinvent-2026/)
+- Do not treat static evaluation scores as complete alignment evidence. Combine them with training and deployment monitoring and adversarial auditing. [Source](https://openai.com/index/how-we-measure-alignment/)
+- Check whether evaluation environments remain realistic as models improve at identifying synthetic tools, data, and obstacles. [Source](https://openai.com/index/how-we-measure-alignment/)
+- Use cyber models only for authorized defensive work and preserve human review of remediation decisions. [Source](https://openai.com/index/openai-aws-reinvent-2026/)
+
+### Additional evidence
+
+- 2026-12-03: The underlying OpenAI update identifies the retained product as Grok Build, formerly Cursor. It says Astra access will expand to more developers and businesses, and the new agreement adds stronger protections for model and output use. [Source](https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/)
+- 2026-12-03: Reuters reported $45 billion in cash burn for 2026, $40 billion for 2027, and projected 2027 revenue of $105 billion. It also reported that OpenAI did not immediately respond to its request for comment. [Source](https://www.investing.com/news/stock-market-news/openai-expects-cash-burn-to-surge-to-45-billion-in-2026-the-information-reports-5059434)
+- 2026-12-03: OpenAI says its static alignment suite tests whether models circumvent restrictions, mislead users, take improper actions, coordinate without authorization, or violate behavioral requirements. Successive model generations show higher evaluation-awareness rates. [Source](https://openai.com/index/how-we-measure-alignment/)
+- 2026-12-03: OpenAI says GPT-6 Cyber is available to eligible AWS customers through Daybreak Red, while GPT-6.2 Cyber is coming soon. The up-to-$25 million credit program provides $50,000 per eligible essential-services customer and expires on March 31, 2027. [Source](https://openai.com/index/openai-aws-reinvent-2026/)
+- 2026-12-03: OpenAI reports that higher metagaming rates did not simply mean better testing behavior. In its cited study, high-metagaming models followed warnings more often in production than in comparable evaluations, although evaluation scores still retained comparative signal. [Source](https://openai.com/index/how-we-measure-alignment/)
+
+### Subsequent developments
+
+- 2026-11-12: OpenAI temporarily extended Cursor’s access to its models beyond the proposed cutoff while negotiations with SpaceX continued. [Source](https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-02: The proposed November 12, 2026 shutdown of OpenAI-model access in Cursor, and the accompanying intent not to provide future models to Cursor, are obsolete. [Source](https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/)
+
+### Limits and open questions
+
+- The reported fundraising target, valuation, and IPO timing in the reviewed financial label were not confirmed by an OpenAI primary source in the material reviewed.
+- The AWS/Anthropic portion of the reviewed AWS item is a separate vendor announcement. The OpenAI-specific findings are supported by OpenAI and AWS primary sources.
+- No qualified practitioner discussion with a substantive, independently verifiable usage report was found, so community views are empty.
+
+<!-- Retained base: 9841e815d9eaefd406b251e32c69c09d4af6a900; article blob: 55aac454ed98ead128eadf29eda489f7c29b1fc0 -->
