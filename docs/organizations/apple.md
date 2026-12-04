@@ -167,3 +167,32 @@ Apple says Siri AI will use past and real-time reporting from an initial group o
 
 
 <!-- Retained base: 7dcb5129d4168bb805341f3cd0b986520ca09a1a; article blob: 861db67c0c4897daf8ea3c61cdfd073e928f5afb -->
+
+<!-- live-update:0d600d9b704d68454046158aee8cd0b138e7624123948a0b389474291c152af3 -->
+# Apple AI research-to-product work
+
+Apple AI research-to-product work connects Apple Intelligence models to apps through developer APIs. The reviewed iPhone Duo repair report concerns separate hardware-service operations.
+
+A report says replacement screens and other iPhone Duo repair parts are constrained. The reported store sequence is repair first, then a dedicated replacement device, then a retail unit if in stock, otherwise an ordered replacement and a wait.
+
+### Usage and practices
+
+- Confirm that the target device supports Apple Intelligence before designing a Foundation Models feature. [Source](https://developer.apple.com/documentation/FoundationModels/)
+- Use the Foundation Models framework’s Swift API to prompt an on-device Apple model. Use a server model when the workload needs more reasoning capability or context. [Source](https://developer.apple.com/documentation/FoundationModels/)
+- Define the required response structure with guided generation and @Generable when the application needs typed output. [Source](https://developer.apple.com/documentation/FoundationModels/)
+- Add custom Tool implementations only for actions or retrieval the model needs to complete the app task. [Source](https://developer.apple.com/documentation/FoundationModels/)
+- Match the model location to the task. Use the on-device model for supported local language tasks. Select Private Cloud Compute or a server model when context or reasoning requirements exceed it. [Source](https://developer.apple.com/documentation/FoundationModels/)
+- Use guided generation for application-facing structured output instead of parsing unconstrained generated text. [Source](https://developer.apple.com/documentation/FoundationModels/)
+- Treat the iPhone Duo repair report as hardware-service evidence, not evidence of Apple AI model, research, or API capability. [Source](https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/?extended-comments=1)
+
+### Additional evidence
+
+- 2026-12-03: The reported repair procedure replaces the inner-display assembly, including the hinge, inner display, and cover layer, plus both batteries. When parts are unavailable, the reported store sequence is repair first, then a dedicated replacement device, then a retail unit if in stock, otherwise an ordered replacement and a wait. [Source](https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/?extended-comments=1)
+
+### Limits and open questions
+
+- The reviewed event concerns iPhone Duo repair supply, not Apple AI research or a developer capability. It may have been routed to the wrong subject.
+- The repair report attributes its operational details to reporting and an internal memo. No first-party Apple repair bulletin establishing the same claims was found.
+- No public source found establishes the cause, geographic scope, or restoration date for the reported repair-parts shortage.
+
+<!-- Retained base: 9841e815d9eaefd406b251e32c69c09d4af6a900; article blob: f11f159d7904dd1a255f2e92f7a74a2853ff1bd1 -->
