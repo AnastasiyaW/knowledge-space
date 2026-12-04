@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1577+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1578+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1091,6 +1091,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Model Carving: model-carving-training-transformers — Model Carving Training Transformers](https://happyin.space/projects/model-carving/): Model Carving is research code and a pretraining method for researchers evaluating training-time architecture search in Transformers.
 - [Modly](https://happyin.space/projects/modly/): Modly is a local alternative to cloud image-to-3D tools such as Meshy for creators who run models on their own hardware.
 - [Moebius — Public availability](https://happyin.space/projects/moebius/): Moebius is an open image-inpainting framework for developers who supply an image and matching mask.
+- [Molmo 3: molmo-vision-language-models — Molmo Vision Language Models](https://happyin.space/projects/molmo-3/): Molmo 3 is an open vision-language model family from Ai2 for visual grounding and 3D spatial perception, in 4B and 8B variants.
 - [MolmoMotion](https://happyin.space/projects/molmomotion/): MolmoMotion is a Molmo 2-based 4B model for researchers building robot planning or trajectory-guided video generation.
 - [Molmoweb2: molmoweb2-release — Molmoweb2 Release](https://happyin.space/projects/molmoweb2/): MolmoWeb2 is a family of open visual web agents for developers and researchers. It reads webpage screenshots, remembers recent actions, and emits browser actions such as click, type, scroll, and na...
 - [MosaicMem](https://happyin.space/projects/mosaicmem/): MosaicMem: исследовательская архитектура для video world models, которая хранит видеопатчи в 3D и возвращает их в нужной точке обзора; заявлены навигация, редактирование памяти, динамические событи...
