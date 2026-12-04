@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1572+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1573+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -840,6 +840,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Cram: cram-classical-energies-reasoning — Cram Classical Energies Reasoning](https://happyin.space/projects/cram/): Cram: cram-classical-energies-reasoning is a research baseline for discrete constraint-puzzle solvers.
 - [Cream Typer](https://happyin.space/projects/cream-typer/): Cream Typer is an MIT-licensed macOS menu-bar app that dictates speech with local whisper.cpp transcription and pastes the text at the cursor.
 - [Cryptography Incident Review Group \(CIRG\): cirg-rsa-ai-concerns-response — Cirg Rsa Ai Concerns Response](https://happyin.space/projects/cryptography-incident-review-group/): Cryptography Incident Review Group \(CIRG\) reviews cryptographic advances and advises people handling disclosures and resilience.
+- [Cua Driver: cua-driver-antigravity-mcp-integration — Cua Driver Antigravity Mcp Integration](https://happyin.space/projects/cua-driver/): Cua Driver is a local computer-use tool for Antigravity users who need agents to operate macOS, Windows, or Linux applications.
 - [Cursor — Product development](https://happyin.space/projects/cursor/): Cursor is a coding editor and agent for developers who need to understand a repository, delegate edits, and merge changes.
 - [CutLER](https://happyin.space/projects/cutler/): CutLER is a pseudo-mask-to-detector pipeline for unsupervised object detection and instance segmentation.
 - [d-OPSD — Research paper and code release](https://happyin.space/projects/d-opsd/): d-OPSD is a research framework for post-training diffusion language models. It builds a self-teacher from the model's own answer as suffix conditioning, moves supervision from tokens to denoising s...
