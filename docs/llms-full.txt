@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1573+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1574+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -767,6 +767,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Base44 — Superagent](https://happyin.space/projects/base44/): Base44 is a managed backend and application builder with autonomous background agents.
 - [Baser I: baser-i-self-improving-vlm-development — Baser I Self Improving Vlm Development](https://happyin.space/projects/baser-i/): BaseRSI is a research implementation for visual-language-model practitioners.
 - [Baser: baser-self-improvement-line — Baser Self Improvement Line](https://happyin.space/projects/baser/): Baser: BaseRSI is research code for teams testing vision-language-model improvement without gradient training.
+- [Basinkv: basinkv-release-and-integrations — Basinkv Release And Integrations](https://happyin.space/projects/basinkv/): BasinKV is an open-source KV-cache layer for operators running long-context local LLMs.
 - [Bernini — Model availability and ComfyUI integration](https://happyin.space/projects/bernini/): Bernini is a ByteDance video generation and editing framework for practitioners who need a local alternative to a renderer-only Wan workflow.
 - [FLUX.1-Kontext-dev-onnx — FLUX.1 Kontext ONNX and editing](https://happyin.space/projects/black-forest-labs/): FLUX.1-Kontext-dev-onnx is the ONNX export of FLUX.1 Kontext [dev] for local runtimes.
 - [Bonsai Image 4B — Bonsai Image development](https://happyin.space/projects/bonsai-image/): Bonsai Image 4B: семейство text-to-image diffusion-моделей для локального запуска; Binary 1-bit — для минимального размера, Ternary — для лучшего качества; WebGPU-вариант остаётся экспериментальным...
