@@ -218,3 +218,59 @@ NVIDIA and partners plan Israel AI-factory expansion with more than 200,000 GPUs
 - The announced Israel capacity is forward-looking and depends on partner deployments. The cited announcement does not establish completed deployment totals.
 
 <!-- Retained base: 7dcb5129d4168bb805341f3cd0b986520ca09a1a; article blob: 7a7cc3022eae860a802bf21e2071c510a0552733 -->
+
+<!-- live-update:33cba49d9c497d69f0f5afd6c31a70be1325f6b9b3b59bd75100e224ae022bab -->
+# NVIDIA
+
+NVIDIA details AI infrastructure, quantum computing, export controls and GPU-cluster validation for teams building AI systems.
+
+## 2026-12-03 — NVIDIA details Kyber Galaxy and AI infrastructure additions
+
+NVIDIA described Kyber Galaxy as a Vera Rubin NVL72 system redesigned with SpaceX for orbital computing. It also announced infrastructure, inference and agent-tooling work.
+
+## 2026-12-03 — NVIDIA CEO testifies on chip-export controls and diversion risk
+
+Jensen Huang told senators that NVIDIA did not sell restricted chips to customers it believed would divert them to China.
+
+## 2026-12-03 — NVIDIA outlines quantum error correction and calibration work
+
+NVIDIA said Groq 3 LPX supports quantum error correction. Atom Computing deployed an agent to automate calibration. The NVIDIA Accelerated Quantum Research Center will host an Infleqtion neutral-atom quantum computer.
+
+## 2026-12-03 — NVIDIA documents pre-hardware AI-factory validation
+
+NVIDIA published a workflow that uses Mokka and DSX Air to test Kubernetes GPU software, topology and fault handling before physical infrastructure arrives.
+
+## 2026-12-03 — NVIDIA CEO acknowledges downstream chip-smuggling risk
+
+Jensen Huang said systems containing NVIDIA chips are being smuggled into China through points farther down the supply chain.
+
+### Usage and practices
+
+- Install Mokka on a CPU-backed local Kubernetes cluster. This exposes a simulated GPU profile to unmodified GPU software. [NVIDIA’s validation guide](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/)
+- Run the device plugin, DRA driver, monitoring and remediation components against the simulated nodes. Inject a GPU fault and verify the expected controller, alert and drain behavior. [NVIDIA’s validation guide](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/)
+- For rack and fabric scenarios, sign in to DSX Air and launch a Mokka plus KWOK marketplace lab. Wait for the topology to become Active before using its node console. [NVIDIA’s validation guide](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/)
+- Store topology and profiles as files. Checkpoint a known-good simulation, then run topology edits and injected-fault checks through CI before hardware delivery. [NVIDIA’s validation guide](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/)
+- Use repeatable file-defined topology and GPU profiles with checkpoints. Every validation run should begin from a known state. [NVIDIA’s validation guide](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/)
+- Test Day 2 changes and fault remediation in simulation. Retain a real-hardware validation phase because simulation is not a replacement for it. [NVIDIA’s validation guide](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/)
+- Treat reported quantum decoder gains as architecture- and decoder-specific evaluation results. Evaluate the LPX approach against the target code and latency budget. [NVIDIA’s quantum-workload guide](https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/)
+
+### Additional evidence
+
+- 2026-12-03: NVIDIA’s earlier GTC release identifies Kyber Galaxy as a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, with a 2027 launch target. It also names the Vera RTX PRO Server, Groq 3 LPX, Cerebras inference collaboration, DSX POD containers and cuPlasma as associated announcements. [NVIDIA’s GTC release](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- 2026-12-03: The hearing record says Huang stated that NVIDIA had not sold restricted chips to customers it believed would divert them to China. This limits the claim to the company’s customer-screening position and does not prove downstream tracking. [The hearing record](https://www.youtube.com/watch?v=tWgAXlvHMDQ)
+- 2026-12-03: A technical description specifies that a Groq 3 LPX rack contains 256 LPUs. NVIDIA positions it for deterministic, low-latency quantum-error-correction decoding and reports comparative decoder results as vendor measurements. [NVIDIA’s quantum-workload guide](https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/)
+- 2026-12-03: No separate public source was found that added verified details beyond the published Mokka and DSX Air validation guide. [NVIDIA’s validation guide](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/)
+- 2026-12-03: Huang acknowledged that systems containing NVIDIA chips are being smuggled into China. He attributed diversion to points farther down a complex supply chain rather than NVIDIA’s direct sales. [The hearing record](https://www.youtube.com/watch?v=6ILt0UDr2UY)
+- 2026-12-03: NVIDIA states that Groq 3 LPX supports quantum error correction alongside accelerated computing. Atom Computing deployed an agent to automate quantum-processor calibration. The NVIDIA Accelerated Quantum Research Center will host an Infleqtion neutral-atom quantum computer. [NVIDIA’s quantum announcement](https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/)
+- 2026-12-03: NVIDIA describes Groq 3 LPX quantum-error-correction work and an Atom Computing agent that automates quantum-processor calibration. [NVIDIA’s quantum announcement](https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/)
+
+### Subsequent developments
+
+- 2026-12-01: NVIDIA published its Groq 3 LPX quantum-error-correction result. It claimed up to 5x higher decoding accuracy, nearly 14x faster performance and more than 20% lower physical-qubit requirements for the evaluated approach. [NVIDIA’s quantum announcement](https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/)
+
+### Limits and open questions
+
+- AI and Accelerated Computing Platform combines company-wide infrastructure releases, a deployment-validation toolchain, quantum research and export-control testimony. No public source defines it as one discrete product.
+- The cited quantum accuracy, speed and physical-qubit figures are NVIDIA claims for evaluated decoders and workloads, not general platform guarantees.
+
+<!-- Retained base: 23cd64c3c28f6e6e79991871a50f5ecfb801c169; article blob: 42fb7310c9b00cccbe197b83d6d479ffce9d301a -->
