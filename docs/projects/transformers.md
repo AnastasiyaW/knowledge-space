@@ -210,3 +210,31 @@ The release adds Qwen4 and Qwen4 MoE, Molmo3, WeatherNext 2 and Liquid Codec. It
 - PyPI package availability and kernel compatibility in specific deployments were not tested.
 
 <!-- Retained base: 30bd9889eb11c7e589130eab7b3174368d9677ad; article blob: f5aa445b789a57a8cf34e2795f7ca96e8aafa088 -->
+
+<!-- live-update:e641a7eb8c8ea390faafd23af09da1014ce841a7d4766552dfcb9968e7f47cd2 -->
+## 2026-12-04 — Transformers v5.26.0 adds Qwen4, Molmo3, WeatherNext 2 and Liquid Codec support
+
+Transformers v5.26.0 adds the Qwen4 and Qwen4 MoE model classes, Molmo3 grounding support, WeatherNext 2 checkpoints and Liquid Codec audio processing. It also changes the RotaryEmbedding parent names and refactors Indexers.
+
+### Usage and practices
+
+- Install a pinned Transformers version with the framework extras it needs, then check the install with a pipeline call. [Source](https://huggingface.co/docs/transformers/installation)
+- Load the checkpoint with an Auto model and its matching preprocessor through from\_pretrained\(\). Prepare inputs, then run generation or task inference. [Source](https://huggingface.co/docs/transformers/en/quicktour)
+- Use AutoConfig, AutoModel and AutoTokenizer where they apply, so the checkpoint configuration picks the matching implementation. [Source](https://huggingface.co/docs/transformers/en/model_doc/auto)
+- For reproducibility, load a model by commit hash, not a moving branch or tag. Cached commit files are then reused without rechecking the Hub. [Source](https://huggingface.co/docs/transformers/installation)
+- Read the release notes before upgrading. v5.26.0 contains breaking changes to RotaryEmbedding parent names and Indexers. [Source](https://github.com/huggingface/transformers/releases/tag/v5.26.0)
+
+### Additional evidence
+
+- 2026-12-04: Qwen4 support exposes Qwen4ForCausalLM for text generation and Qwen4ForConditionalGeneration for image and video inputs. The example uses Qwen/Qwen4-27B. The same release adds Molmo3 for image and video grounding and WeatherNext 2 support for the 0.25-degree and 1-degree Mini checkpoints. Liquid Codec processes 24 kHz audio through 12 codebooks at 12.5 Hz. [Source](https://github.com/huggingface/transformers/releases/tag/v5.26.0)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-04: Guidance and integrations that depend on the earlier RotaryEmbedding canonical parent names or the pre-refactor Indexer interfaces are obsolete. [Source](https://github.com/huggingface/transformers/releases/tag/v5.26.0)
+
+### Limits and open questions
+
+- The supplied display name reads release-v5-20-0, but the reviewed event URL and label say v5.26.0. The event evidence follows the reviewed release URL.
+- No useful Simplified Chinese-language source was qualified.
+
+<!-- Retained base: ee066b8f18764621b487e9175453e56423a07a3f; article blob: a562ec9022c779a6bfb98a346572607d752c77fd -->
