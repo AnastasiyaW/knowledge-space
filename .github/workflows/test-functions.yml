@@ -8,6 +8,7 @@ on:
       - 'migrations/**'
       - 'tests/feedback_endpoint_harness.mjs'
       - 'tests/consent_functions_harness.mjs'
+      - 'tests/indexnow_key_harness.mjs'
       - '.github/workflows/test-functions.yml'
   pull_request:
     paths:
@@ -15,6 +16,7 @@ on:
       - 'migrations/**'
       - 'tests/feedback_endpoint_harness.mjs'
       - 'tests/consent_functions_harness.mjs'
+      - 'tests/indexnow_key_harness.mjs'
       - '.github/workflows/test-functions.yml'
 
 jobs:
@@ -29,3 +31,4 @@ jobs:
           node-version: '24'   # node:sqlite without a flag
       - run: node tests/feedback_endpoint_harness.mjs
       - run: node tests/consent_functions_harness.mjs
+      - run: node tests/indexnow_key_harness.mjs
