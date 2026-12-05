@@ -148,3 +148,32 @@ It adds LHBNC KV-cache-layout support for KV offload through OffloadingConnector
 - The research did not establish whether a subsequent stable release replaced this release candidate.
 
 <!-- Retained base: 335f4674ca4089c2c956d338df171f093d8192bb; article blob: e3638c1b4813b8bfed2e0b33b3314112ef805333 -->
+
+<!-- live-update:b7c2827e14f09e0f53269b63b578be9e7dd9b785ed0342f9d8a73a5cc3039e14 -->
+## 2026-12-04 — vLLM v0.35.0rc1 updates FlashInfer for SM90 support
+
+vLLM v0.35.0rc1 updates flashinfer-python to 0.7.6.post1. The update restores SM90 attention-output support.
+
+### Usage and practices
+
+- Create an environment for the target accelerator and install vLLM with the matching backend. On NVIDIA GPUs, download the precompiled kernels. [Source](https://docs.vllm.ai/en/stable/getting_started/quickstart/)
+- Start a server with `vllm serve` and the chosen model. [Source](https://docs.vllm.ai/en/stable/getting_started/quickstart/)
+- Send OpenAI-compatible completion or chat-completion requests to the server endpoint. [Source](https://docs.vllm.ai/en/stable/getting_started/quickstart/)
+- Run `vllm download-kernels` after installing or upgrading, so the precompiled kernels are there before startup. [Source](https://docs.vllm.ai/en/stable/getting_started/quickstart/)
+- Set `--generation-config vllm` to get vLLM defaults instead of the generation parameters from a model repository. [Source](https://docs.vllm.ai/en/stable/getting_started/quickstart/)
+- Leave attention-backend selection on automatic unless a deployment has a tested reason to pick a backend. [Source](https://docs.vllm.ai/en/stable/getting_started/quickstart/)
+
+### Additional evidence
+
+- 2026-12-04: A technical analysis from the same time narrows the affected path to FlashInfer kernel selection on H100 SXM systems. It describes a fused-MoE regression and names 0.7.6 as the preceding dependency version. [Source](https://alcybr.com/blog/vllm-release-candidate-addresses-h100-fused-moe-regression)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-04: On the affected vLLM release-candidate dependency path, flashinfer-python 0.7.6 is replaced by 0.7.6.post1. [Source](https://alcybr.com/blog/vllm-release-candidate-addresses-h100-fused-moe-regression)
+
+### Limits and open questions
+
+- The name given for this release was v0-29-0rc5, but the release itself is v0.35.0rc1. Public evidence does not say whether these are aliases or separate version lines.
+- The first-party release page gives the dependency bump and the SM90 AO restoration. It does not state the H100 SXM scope that the secondary analysis reports.
+
+<!-- Retained base: 6ebb39380b0e58d05edafb9de6b6e5d3e9566a8e; article blob: c2c0214df4faa909945c24c8a8e204332d17e2d2 -->
