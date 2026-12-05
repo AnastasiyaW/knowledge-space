@@ -165,3 +165,28 @@ Windows Baseline Protection is in preview in Windows 11. It gives developers a p
 
 
 <!-- Retained base: 1ff9770000fb565deaf10f760149bceea1a08343; article blob: 3d85f4535df1312e325c8e0a0e12491ef171f58d -->
+
+<!-- live-update:3f88d2780ffc089cf2e8cb0979faf898fea81842b4c59fcc122b2a4bd86b74dc -->
+## 2026-12-04 — Bill Gates proposes a 100-day AI agenda for Congress
+
+Bill Gates proposed seven AI policy actions for Congress. They cover workforce preparation, evaluated public-service pilots, frontier-model safety disclosures, and cyber and biosecurity measures. The letter is not a Microsoft product-release announcement.
+
+### Usage and practices
+
+- Use the proposal as a checklist for adopting AI: define a public or organizational use case, run an evaluated pilot, keep a human support path, and expand only after results are reliable. [Source](https://www.gatesnotes.com/an-open-letter-to-congress)
+- Workforce: track where AI augments or replaces work. Prepare retraining and support before disruption becomes acute. [Source](https://www.gatesnotes.com/an-open-letter-to-congress)
+- Security-sensitive AI systems: require capability and safety evaluation before release, keep safeguards for the most capable systems, and define serious-incident reporting. [Source](https://www.gatesnotes.com/an-open-letter-to-congress)
+- Service pilots: keep human assistance available during AI-enabled pilots, and require reliable results before scaling them. [Source](https://www.gatesnotes.com/an-open-letter-to-congress)
+- Health and education: treat privacy and security of personal information as prerequisites for broad adoption. [Source](https://www.gatesnotes.com/an-open-letter-to-congress)
+
+### Additional evidence
+
+- 2026-12-04: The letter lists seven proposed actions for Congress's first 100 days. They include evaluated public-service pilots that keep human help, workforce retraining, frontier-model safety disclosures, child protections, and cyber and biosecurity measures. Its software-security recommendation covers software written by humans in general. It names no Microsoft products and announces no Microsoft implementation. [Source](https://www.gatesnotes.com/an-open-letter-to-congress)
+
+### Limits and open questions
+
+- The event is filed under a Microsoft-related organization topic. The letter itself is a Bill Gates policy letter and documents no Microsoft product release, rollout, or corporate implementation.
+- The letter names no model for the proposed secure-code modernization. It does not say Microsoft products will be rewritten.
+
+
+<!-- Retained base: ee066b8f18764621b487e9175453e56423a07a3f; article blob: d802aeecb5c06791e7e0764a8a669f1f794d65fa -->
