@@ -115,3 +115,46 @@ Lakonik published pi-H3, an open project that distills MiniMax H3 into a fast 76
 - The repository documentation does not give the training compute budget or the dataset used for the MiniMax H3 distillation.
 
 <!-- Retained base: bd528c6aadec69219a947c341001d834feead933; article blob: aca1af4815abb806d55aff017b88753218e40b30 -->
+
+<!-- live-update:e862e4089c978bf3c9a33a465e4a21ea77b7eddbc66da424864e5f9db9345c78 -->
+## 2026-12-04 — Pi H3 1.5 update for MiniMax H3
+
+Pi H3 1.5 ships 2-step and 4-step adapters with DWD or VAE-decoded video output. It updates the shared sampling schedule and works best with detailed prompts in the MiniMax H3 format.
+
+### Usage and practices
+
+- Install the current ComfyUI-piFlow release and load a current pi-H3 1.5 workflow, not a legacy 1.0 one. [Source](https://github.com/Lakonik/ComfyUI-piFlow/blob/main/docs/piH3.md)
+- Use a MiniMax H3 FL2VA base. Pick the 2-step or 4-step pi-H3 1.5 adapter in the pi-H3 Adapter node. [Source](https://github.com/Lakonik/ComfyUI-piFlow/blob/main/docs/piH3.md)
+- For DWD output, set the shared 1.5 scheduler values max\_raw\_t 1.0 and final\_step\_size\_scale 0.5. Write detailed prompts in the official MiniMax H3 format. [Source](https://huggingface.co/Lakonik/pi-H3/blob/main/README.md)
+- Prefer the DWD adapters. Use VAE-decoded output only when a shot needs a comparison. The project recommends DWD, and its workflows skip the video VAE decoder. [Source](https://github.com/Lakonik/ComfyUI-piFlow/blob/main/docs/piH3.md)
+- Keep prompts detailed and structured. Short or loosely formatted prompts can give worse 1.5 results than 1.0. [Source](https://huggingface.co/Lakonik/pi-H3/blob/main/README.md)
+- Use the Spark-Attn workflow that matches the GPU architecture, when one exists. The official workflow documentation names it as the closest of its sparse-attention options to dense attention. [Source](https://github.com/Lakonik/ComfyUI-piFlow/blob/main/docs/piH3.md)
+
+### What practitioners say
+
+- One practitioner ran an unsupported reference-image experiment and found the 2-step configuration much faster. They also saw coarse fast motion and repeated breakdowns in backs and small objects. They suggest comparing against a slower baseline in your own scenes. (2026-11-27) [Source](https://zenn.dev/maruhana/articles/minimax-h3-pi-h3-ref2va-two-step?locale=en)
+- One practitioner found 2-step pi-H3 plus Spark-H3 fast for drafts. In a small blind comparison they still preferred PDMD for final shots, especially with fast movement. (2026-11-24) [Source](https://stuubzzz.studio/blog/pi-h3-spark-h3-minimax-h3-speed-test/)
+
+### Additional evidence
+
+- 2026-12-04: The 1.5 line has four adapters: 2-step and 4-step DWD, and 2-step and 4-step VAE-decoded. All four take text, first-frame and last-frame conditioning. The INT8 ConvRot builds run in ComfyUI only. The project recommends the DWD variants. [Source](https://huggingface.co/Lakonik/pi-H3/blob/main/README.md)
+- 2026-12-04: The Kijai file in question is a 582 MB FP16 rank-64 1.5 4-step FL2VA LoRA. Its published SHA-256 is 006f59cc049730722ef74126f109724d33680a48eea20963d5e5f686873c2ae7. [Source](https://huggingface.co/Kijai/MiniMax-H3_comfy/blob/main/loras/pi-H3/minimax_pi_h3_1_5_4step_fl2va_pruned_rank_64_fp16.safetensors)
+- 2026-12-04: According to the linked news page, version 1.0 shipped plain 2-step and 4-step adapters plus 2-step and 4-step DWD adapters. [Source](https://cm.q258.de5.net/en/news/2026-11-21-pi-h3)
+
+### Subsequent developments
+
+- 2026-11-21: Pi-H3 1.0 adapters were released. The repository history labels the change as the release of pi-H3 1.0 adapters. [Source](https://huggingface.co/Lakonik/pi-H3/commits/main/README.md)
+- 2026-11-21: The linked news page says the weights, inference code and ComfyUI nodes went out on November 21, 2026. [Source](https://cm.q258.de5.net/en/news/2026-11-21-pi-h3)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-03: Use the pi-H3 1.0 workflows with pi-H3 1.5 adapters. [Source](https://github.com/Lakonik/ComfyUI-piFlow/blob/main/docs/piH3.md)
+- 2026-12-03: Use the earlier 2-step and 4-step scheduler settings, max\_raw\_t 0.93 or 0.96 and final\_step\_size\_scale 0.6, for pi-H3 1.5. [Source](https://huggingface.co/Lakonik/pi-H3/blob/main/README.md)
+
+### Limits and open questions
+
+- The Kijai file is confirmed as a 1.5 4-step FL2VA file. Its conversion procedure is not publicly documented, and nothing shows it is an official pi-H3 distribution.
+- No useful Simplified Chinese source about pi-H3 turned up in the Chinese-language queries.
+
+
+<!-- Retained base: ee066b8f18764621b487e9175453e56423a07a3f; article blob: f1884e2a3eadd93278f24d059404b9a431b8efc3 -->
