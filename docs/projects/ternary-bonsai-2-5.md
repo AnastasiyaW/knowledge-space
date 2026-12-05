@@ -81,3 +81,44 @@ The architecture moved from standard low-bit integer quantization to ternary wei
 - **Subject:** project:ternary-bonsai-2-5, thread ternary-bonsai-model-line, 2 dated events 2026-11-26 → 2026-11-26.
 - **Practical note:** see the usage and practice sections above, with their limits.
 - **Confidence:** medium. The dated supersedes above decide what is obsolete.
+
+<!-- live-update:2ed6f73527ca7433a0a3926223ed55b1b3f63582daa5c09e8e128525c8f40eae -->
+## 2026-12-04 — Ternary Bonsai 2.5 is a 5.93 GB ternary Qwen3.8-27B release
+
+The model came out on November 24 as a local 27B agent model with 262K native context. The 5.93 GB covers the PTQ1\_0 weights only, not full serving memory.
+
+## 2026-12-04 — Ternary Bonsai 2.5 MTP improves RTX 5090 decode in vendor measurements
+
+The official RTX 5090 table shows optional MTP drafting lifting decode from 174 to 305 tokens per second. It also cuts 2K prompt prefill from 3,854 to 2,998 tokens per second.
+
+### Usage and practices
+
+- Pick the build by platform: PTQ1\_0 on NVIDIA with PrismML’s llama.cpp fork, PQ2\_0 for the documented Apple Metal route, Q2\_0 for stock llama.cpp. [Source](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF?local-app=vllm)
+- Clone the maintained Bonsai demo repository, run its platform setup script, then start the supplied llama-server launcher. [Source](https://github.com/PrismML-Eng/Bonsai-demo)
+- Sample in thinking mode with temperature 1.0, top-p 0.95, top-k 20 and explicit min-p 0. Use medium reasoning effort when you want shorter responses and lower latency. [Source](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF?local-app=vllm)
+- Budget memory for the KV cache and runtime buffers, not only the roughly 6 GB of base weights. Choose a context length that fits the machine. [Source](https://github.com/PrismML-Eng/Bonsai-demo)
+- Use the MTP variant when decode throughput matters. Measure prompt-heavy workloads separately, because MTP can lower prefill throughput. [Source](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF?local-app=vllm)
+- Run Q2\_0 on a current stock llama.cpp build. PTQ1\_0 and PQ2\_0 need PrismML’s supported fork, so do not assume an older loader implements the required transforms. [Source](https://github.com/PrismML-Eng/Bonsai-demo)
+
+### What practitioners say
+
+- One practitioner’s RTX 5090 agent benchmark put the ternary build close to an NVFP4 Qwen3.8-27B setup at roughly one quarter of the file size. The author warned that the different engine, GPU and reasoning settings rule out a clean quantization comparison. (2026-11-30) [Source](https://www.reddit.com/r/LocalLLM/comments/1y8iqvo/bonsai_25_27b_lands_level_with_nvfp4_qwen3827b_on/)
+- One GTX 1080 user reported 30–38 tokens/s at a 20K context, with quantized KV caches and limited MTP drafting. Windows memory spillover caused a major speed drop in that setup. (2026-12-02) [Source](https://www.reddit.com/r/LowEndLocalAI/comments/1ya2qeq/running_ternarybonsai2527b_at_3038_ts_in_hermes/)
+
+### Additional evidence
+
+- 2026-12-04: Ternary Bonsai 2.5 27B, released on 2026-11-24, is an Apache-2.0 Qwen3.8-27B derivative. Its PTQ1\_0 weights run at 1.76 bits per weight, are rated at 5.93 GB, and come with a 262,144-token context. [Source](https://mini.joho-todai.com/en/ternary-bonsai-2-5-27b-lightweight-improvements/)
+- 2026-12-04: The speed figures apply only to the optional MTP draft head. PrismML’s RTX 5090 table gives 174 tokens/s without it and 305 tokens/s with it. With it on, 2K-token prefill falls from 3,854 to 2,998 tokens/s. [Source](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF?local-app=vllm)
+
+### Subsequent developments
+
+- 2026-11-24: Ternary Bonsai 2.5 27B was released as a ternary Qwen3.8-27B derivative aimed at multi-step agent work. Its PTQ1\_0 weights keep the 5.93 GB rating of Bonsai 2. [Source](https://mini.joho-todai.com/en/ternary-bonsai-2-5-27b-lightweight-improvements/)
+
+### Limits and open questions
+
+- The Habr article could not be opened, so its date and wording are unchecked.
+- The 256K-context FP16 KV-cache estimate depends on configuration. It was not reproduced from a primary runtime calculation.
+- The upstream status of PTQ1\_0 can change. Check the current llama.cpp compatibility note before deployment.
+
+
+<!-- Retained base: 0f068b4d080627539730d17d7971f11418229a01; article blob: dc54a3b750dadf71c2f82ced44100f94b99dd938 -->
