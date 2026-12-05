@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1586+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1587+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1249,6 +1249,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Sampling Is Not Curiosity Llm Agents: sampling-is-not-curiosity-llm-agents-curiosity-requirements — Sampling Is Not Curiosity Llm Agents Curiosity Requirements](https://happyin.space/projects/sampling-is-not-curiosity-llm-agents/): Sampling Is Not Curiosity is a framework of five requirements for curiosity in LLM agents, set against temperature scaling and best-of-N.
 - [SANA-Streaming — SANA Streaming](https://happyin.space/projects/sana-streaming/): SANA-Streaming is a 2B video-to-video editor for creators who need text-guided edits while retaining source motion and unedited regions.
 - [Sana Video: sana-video-audio-update — Sana Video Audio Update](https://happyin.space/projects/sana-video/): SANA-Video 2.5 is a 16B NVIDIA Research audio-video model for practitioners testing synchronized speech, music and effects in generated clips.
+- [SANS AI: sans-ai-anti-ai-scraping-font-extension — Sans Ai Anti Ai Scraping Font Extension](https://happyin.space/projects/sans-ai/): SANS AI is a Chrome extension that scrambles copied text, for writers and publishers who want to deter bulk AI scraping.
 - [Scan Site Aware Collaborative Vlm Adaptation: scan-site-aware-collaborative-vlm-adaptation-research — Scan Site Aware Collaborative Vlm Adaptation Research](https://happyin.space/projects/scan-site-aware-collaborative-vlm-adaptation/): SCAN adapts 3D medical vision-language models across hospitals without sharing brain MRI scans or retraining them.
 - [SCoPE](https://happyin.space/projects/scope/): SCoPE — an image-to-video research release for teams that need camera-path control on Wan2.2-I2V-A14B.
 - [SDXL](https://happyin.space/projects/sdxl/): SDXL: a Stable Diffusion model for practitioners who need prompt-driven image generation.
