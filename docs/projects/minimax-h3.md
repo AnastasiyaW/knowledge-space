@@ -201,3 +201,34 @@ The h3-ncnn-vulkan implementation provides local video and stereo-audio generati
 
 
 <!-- Retained base: 6b07645ab3138ca006667bb301ec514e06dc28b7; article blob: dbe78e9f8c8b9ec1a4dd811d8f3f0b2dc5f1126e -->
+
+<!-- live-update:765bac3541a72310615790352b8a0a1542ba9f194a0aeb8664e8014cff97cfb0 -->
+## 2026-12-04 — MiniMax-H3 tests repository adds pi-H3 adapter files
+
+The pi-H3 adapters for MiniMax H3 come in two-step and four-step workflows. Both take text, first-frame and last-frame conditioning.
+
+### Usage and practices
+
+- Install LakonLab and load the compatible pruned MiniMax H3 pipeline. Then load the pi-H3 adapter subfolder that matches the two- or four-step workflow. [Source](https://huggingface.co/Lakonik/pi-H3)
+- Write a detailed multimodal prompt. Add an image or last\_image input when you need first- or last-frame conditioning. [Source](https://huggingface.co/Lakonik/pi-H3)
+- In ComfyUI, use the maintained ComfyUI-piFlow workflows. Choose the INT8 ConvRot adapter only there. [Source](https://huggingface.co/Lakonik/pi-H3)
+- Prefer the DWD adapters. The publisher recommends them, and the INT8 ConvRot files work only in ComfyUI. [Source](https://huggingface.co/Lakonik/pi-H3)
+- For pi-H3 1.5, use detailed prompts in the MiniMax H3 format. Short or loosely structured prompts can perform worse than they did on pi-H3 1.0. [Source](https://huggingface.co/Lakonik/pi-H3)
+- If ComfyUI nodes fail to load, update ComfyUI-piFlow from its maintained repository first. Try local workarounds only after that. [Source](https://huggingface.co/Lakonik/pi-H3/discussions/2)
+
+### What practitioners say
+
+- Users reported that ComfyUI custom nodes failed to load. They then reported that updating the maintained ComfyUI-piFlow repository fixed it. (2026-12-01) [Source](https://huggingface.co/Lakonik/pi-H3/discussions/2)
+- One user reported that Ref2VA worked with the DWD workflow. Stacking LoRAs did not work in that setup. (2026-12-04) [Source](https://huggingface.co/Lakonik/pi-H3/discussions/5)
+
+### Additional evidence
+
+- 2026-12-04: The added pi-H3 family is a set of adapters for MiniMax H3 with two- and four-step variants. DWD variants output video pixels without the final VAE decode. Non-DWD variants use the native H3 VAE. The documented adapters support text, first-frame and last-frame conditioning. [Source](https://huggingface.co/Lakonik/pi-H3)
+
+### Limits and open questions
+
+- The public experiments repository directory would not render, so its exact file list and commit metadata could not be independently confirmed.
+- The repository addition is dated. No separately dated first-party release note ties the upload to the upstream pi-H3 release version.
+- The current model card documents pi-H3 1.5 but gives no precise publication date for the 1.5 update.
+
+<!-- Retained base: 6ebb39380b0e58d05edafb9de6b6e5d3e9566a8e; article blob: 1977b38ca09fe7aca0e8ed56a385197776dfb46c -->
