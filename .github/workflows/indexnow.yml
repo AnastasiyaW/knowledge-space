@@ -56,18 +56,22 @@ jobs:
         run: |
           if [ -z "$INDEXNOW_KEY" ]; then
             echo "::warning::INDEXNOW_KEY secret not set. Skipping IndexNow submission."
-            echo "To enable: generate a key at https://www.bing.com/indexnow"
-            echo "Then add it as a repository secret named INDEXNOW_KEY"
+            echo "To enable: set INDEXNOW_KEY as a repository secret and as a Pages variable"
+            echo "(functions/indexnow-key.txt.js serves it at /indexnow-key.txt)"
             exit 0
           fi
 
-          curl -s -X POST "https://api.indexnow.org/IndexNow" \
-            -H "Content-Type: application/json" \
+          # The key is never committed: the public-repo push scan blocks a 32-char token.
+          # IndexNow accepts any keyLocation on the host; the Pages Function serves it.
+          code=$(curl -s -o indexnow-response.txt -w '%{http_code}' -X POST "https://api.indexnow.org/IndexNow" \
+            -H "Content-Type: application/json; charset=utf-8" \
             -d "{
               \"host\": \"happyin.space\",
               \"key\": \"${INDEXNOW_KEY}\",
-              \"keyLocation\": \"https://happyin.space/${INDEXNOW_KEY}.txt\",
+              \"keyLocation\": \"https://happyin.space/indexnow-key.txt\",
               \"urlList\": ${{ steps.urls.outputs.url_list }}
-            }"
-
-          echo "Submitted URLs to IndexNow"
+            }")
+          echo "IndexNow HTTP ${code}"
+          cat indexnow-response.txt || true
+          # 200 = accepted, 202 = accepted, key check pending. Anything else is a failure, not a silent skip.
+          case "$code" in 200|202) ;; *) exit 1 ;; esac
