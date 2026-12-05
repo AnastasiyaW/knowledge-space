@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1584+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1585+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1086,6 +1086,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [MiniMax-H3 x Z-Image](https://happyin.space/projects/minimax-h3-x-z-image/): MiniMax-H3 x Z-Image is a community graft of Z-Image attention statistics onto the open MiniMax-H3 video model, shipped as ComfyUI weights.
 - [MiniMax H3](https://happyin.space/projects/minimax-h3/): MiniMax H3 is a 33B open-weight audiovisual video base model for creators and developers choosing local 768p generation or an API-backed 2K workflow.
 - [MiniMax M3](https://happyin.space/projects/minimax-m3/): MiniMax M3 is an open-weight native-multimodal MoE model for developers building coding agents, document/repository analysis, and image or video-input workflows.
+- [MiniMax](https://happyin.space/projects/minimax-m4/): MiniMax M4 is a hosted native multimodal model for developers on the MiniMax API, M Plan or MiniMax Code.
 - [MiniMax Music](https://happyin.space/projects/minimax-music/): MiniMax Music produces complete songs from lyrics and a style brief for creators and developer teams.
 - [MiniMax Music 3 Latent Refiner](https://happyin.space/projects/minimax-music3-latent-refiner/): MiniMax Music 3 Latent Refiner is a community checkpoint for restoring existing audio, not a text-to-music generator.
 - [Mistral Multimodal Embed: mistral-multimodal-embed-release — Mistral Multimodal Embed Release](https://happyin.space/projects/mistral-multimodal-embed/): Mistral Multimodal Embed is a dual encoder for teams building one vector index for text, images and video.
