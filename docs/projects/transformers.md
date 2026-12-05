@@ -174,3 +174,39 @@ Transformers v5.25.1 fixes chat templates, Gemma 4 inputs, and compatibility for
 - No qualified Simplified-Chinese source was found in the executed Chinese searches. English sources were not substituted for that lane.
 
 <!-- Retained base: fda589b47ce686e8315e23f314acb0f94335b2f6; article blob: d9c7857b38efee24618915486e50befacf9d9cf3 -->
+
+<!-- live-update:3ec1106e1e45d0412e760792763f136308c6a39ce3602048d1aba11eba96f70b -->
+## 2026-12-04 — Transformers v5.26.0 adds Qwen4, Molmo3, WeatherNext 2 and Liquid Codec support
+
+The release adds Qwen4 and Qwen4 MoE, Molmo3, WeatherNext 2 and Liquid Codec. It updates the Hub kernels to mamba-ssm v6 and flash-attn4 v2. It also brings breaking changes to RotaryEmbedding and Indexer.
+
+### Usage and practices
+
+- Install the stable package with PyTorch, then run the documented pipeline smoke test. [Source](https://huggingface.co/docs/transformers/installation)
+- Use pipeline for a task-level interface. Load a tokenizer and a task-specific AutoModel class when the application needs direct control. [Source](https://huggingface.co/docs/hub/en/transformers)
+- In a v5 project, check the installed version first. Read the matching documentation and model card, then follow the v5 migration guidance before writing integration code. [Source](https://huggingface.co/docs/transformers/main/index)
+- Pin a Hub revision by commit hash when you need reproducibility. A commit-addressed load uses the cached files and skips repeated Hub checks. [Source](https://huggingface.co/docs/transformers/installation)
+- Read the documentation for the installed version. Do not carry older-version APIs into a v5 integration. [Source](https://huggingface.co/docs/transformers/main/index)
+- Treat a source install as experimental, not as a replacement for the stable release, because the source version may be unstable. [Source](https://huggingface.co/docs/transformers/installation)
+
+### What practitioners say
+
+- A maintainer reports that Qwen4-Exp and Qwen4 MoE fail with CPU or disk offload in v5.26.0. Anyone relying on device\_map="auto" should test that path before adopting the release. (2026-12-04) [Source](https://github.com/huggingface/transformers/issues/51714)
+
+### Additional evidence
+
+- 2026-12-04: The release names Qwen4ForCausalLM for text generation and Qwen4ForConditionalGeneration for image and video inputs. Its documented example checkpoint is Qwen/Qwen4-27B. [Source](https://github.com/huggingface/transformers/releases/tag/v5.26.0)
+- 2026-12-04: WeatherNext 2 support covers a 0.25° full-resolution checkpoint and a 1° Mini checkpoint, both with six-hour ensemble forecasts. Liquid Codec turns 24 kHz audio into 12 codebooks of 2,016 codes at 12.5 Hz. [Source](https://github.com/huggingface/transformers/releases/tag/v5.26.0)
+- 2026-12-04: The release time is reported as 02:09 UTC. The same report mentions a multi-token prediction addition and restored Flash Attention support for eligible Gemma 4 E2B and E4B checkpoints. [Source](https://www.jls42.org/zh/news/ia-actualites-04-dec-2026)
+- 2026-12-04: A reported v5.26.0 limitation hits Qwen4-Exp and Qwen4 MoE. CPU or disk offload can fail on the first forward pass. Loading fully on GPU is reported as unaffected. [Source](https://github.com/huggingface/transformers/issues/51714)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-04: Earlier RotaryEmbedding canonical-parent names and pre-refactor Indexer integrations do not work with this release. [Source](https://github.com/huggingface/transformers/releases/tag/v5.26.0)
+
+### Limits and open questions
+
+- The public issue was still in review when read. It is not known whether a v5.26.x patch has fixed the offload defect.
+- PyPI package availability and kernel compatibility in specific deployments were not tested.
+
+<!-- Retained base: 30bd9889eb11c7e589130eab7b3174368d9677ad; article blob: f5aa445b789a57a8cf34e2795f7ca96e8aafa088 -->
