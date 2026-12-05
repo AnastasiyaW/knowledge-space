@@ -141,3 +141,54 @@ Google says Orchestrator switches between Gemini 4 Carbon and Hydrogen. `/swarm`
 
 
 <!-- Retained base: 335f4674ca4089c2c956d338df171f093d8192bb; article blob: 508d5fa6d07a1f7e7a27b96bc817204caef83d24 -->
+
+<!-- live-update:b0a54093d338f61616d39c42ef74124f8470f62054d07d396aeb88297bae3618 -->
+## 2026-12-04 — Antigravity users report lower weekly allowance
+
+Users reported a lower effective weekly allowance after a reset. The figure is their own estimate, not a documented Google quota policy.
+
+## 2026-12-04 — Antigravity users report possible weekly quota changes
+
+Forum participants reported that the weekly allowance ran down faster after a reset. No public Google confirmation of a plan-wide reduction was found.
+
+## 2026-12-04 — Third-party tool documents Google QR verification workaround
+
+A third-party repository describes a QR-to-SMS verification workaround and mentions Antigravity authorization routes. It does not show a broad Antigravity verification rollout.
+
+## 2026-12-04 — Antigravity adds an optional context and quota indicator
+
+Antigravity App v2.38.0 adds a context and quota indicator to the message box on personal plans. Users turn it on in Appearance and Advanced Settings.
+
+### Usage and practices
+
+- App: open Settings, then Appearance and Advanced Settings, and enable the context and quota indicator if the account has it. [Source](https://antigravity.google/docs/changelog/)
+- CLI: run `/context` to open the context-usage panel for the active conversation and see its token breakdown. [Source](https://antigravity.google/docs/cli/commands/context/)
+- Long thread: run `/compact` after exploration, so older turns are checkpointed before implementation continues. [Source](https://antigravity.google/docs/learn/context-and-tokens/)
+- Long sessions: compact after exploration, use targeted tests, and remove unused MCP servers, so logs and tool schemas do not eat context for nothing. [Source](https://antigravity.google/docs/learn/context-and-tokens/)
+- Abnormal allowance use: record the client surface, version, model, credit-overage setting, UTC timestamps and error IDs, then submit feedback. One local estimate does not show a plan-policy change. [Source](https://discuss.ai.google.dev/t/bug-report-quota-drain-google-ai-pro-5-tb-5h-limit-hit-0-and-29-50-of-weekly-quota-drained-in-just-2-3-prompts-after-dec-1-reset-claude-ui-bug/207965)
+
+### What practitioners say
+
+- One Google AI Pro subscriber reported that a new conversation with a planning model and an implementation model used about 6% of the weekly allowance and 13% of the five-hour allowance. They found the limits less competitive than alternatives. (2026-12-03) [Source](https://discuss.ai.google.dev/t/did-antigravity-pro-weekly-quota-shrink-40-after-the-dec-1-reset/209085)
+
+### Additional evidence
+
+- 2026-12-04: A second participant reported that a fresh chat, with Orchestrator Neon High for planning and Hydrogen for implementation, used about 6% of the weekly quota and 13% of the five-hour quota. This is a user report, not a confirmed quota rule. [Source](https://discuss.ai.google.dev/t/did-antigravity-pro-weekly-quota-shrink-40-after-the-dec-1-reset/209085)
+- 2026-12-04: The same discussion has reports from higher-tier subscribers. It asks outright whether the burn is a policy change or a calculation problem, and it gives no Google confirmation of a 40% reduction. [Source](https://discuss.ai.google.dev/t/did-antigravity-pro-weekly-quota-shrink-40-after-the-dec-1-reset/209085)
+- 2026-12-04: The repository describes a third-party Chrome extension that aims to alter Google's QR-to-SMS verification flow. It warns that direct third-party-client authorization routes can loop back to QR verification. It does not show that Antigravity users broadly received a new Google verification requirement. [Source](https://github.com/havenicec/google-qr-sms-helper)
+- 2026-12-04: Google's changelog names the release Antigravity App v2.38.0, released December 3. The toggle is under Settings > Appearance > Advanced Settings, works on personal plans, and stays off until enabled. [Source](https://antigravity.google/docs/changelog/)
+
+### Subsequent developments
+
+- 2026-12-01: Users began reporting fast use of the five-hour and weekly allowances after a reset. Forum guidance says Google AI Pro refreshes every five hours until the weekly limit is reached, and that use scales with total agent work, not prompt count. This is forum guidance, not a published quota schedule. [Source](https://discuss.ai.google.dev/t/bug-report-quota-drain-google-ai-pro-5-tb-5h-limit-hit-0-and-29-50-of-weekly-quota-drained-in-just-2-3-prompts-after-dec-1-reset-claude-ui-bug/207965)
+- 2026-12-03: Antigravity App v2.38.0 introduced the optional context-and-quota indicator on personal plans. The same release continues automations and adds a screen-sharing privacy toggle, browser tab muting and per-site cookie controls. [Source](https://antigravity.google/docs/changelog/)
+
+### Limits and open questions
+
+- Two separate concerns sit side by side here: reports about subscription quota and access, and a client UI feature. Nothing shows a common cause.
+- No first-party source found confirms a 40% Google AI Pro weekly-quota reduction, its scope or its duration.
+- No first-party source found gives the scope or rollout date of an Antigravity-specific identity-verification requirement.
+- The third-party verification repository is not evidence of a Google account-policy change. Do not treat it as endorsed guidance.
+
+
+<!-- Retained base: f3786b194f0b61371635e3871e3c8d007df806d1; article blob: f87e39ebc050ab02d29a299c2de377892345ab05 -->
