@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1591+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1592+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -663,6 +663,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Framestore](https://happyin.space/organizations/framestore/): Framestore is a production-services studio for teams commissioning screen and immersive work.
 - [Freedom Holding Corp.: freedom-holding-sec-fraud-complaint — Freedom Holding Sec Fraud Complaint](https://happyin.space/organizations/freedom-holding-corp/): Freedom Holding Corp. is a Nasdaq-listed broker and financial group facing an SEC civil fraud complaint over its overseas brokerage business.
 - [Gigabyte: gigabyte-control-center-rgb-driver-stutter-fix — Gigabyte Control Center Rgb Driver Stutter Fix](https://happyin.space/organizations/gigabyte/): Gigabyte: gigabyte-control-center-rgb-driver-stutter-fix — Gigabyte Control Center Rgb Driver Stutter Fix is a Windows utility for Gigabyte PCs and components.
+- [Google Cloud open-model distillation tuning](https://happyin.space/organizations/google-cloud/): Google Cloud open-model distillation tuning trains a smaller Qwen 3 or Gemma 3 model from a managed GLM 5.2 teacher.
 - [Google — Google AI Development](https://happyin.space/organizations/google/): Google — экосистема AI-продуктов для пользователей, команд и разработчиков: Gemini Apps конкурирует с ChatGPT и Claude, Gemini API — с API OpenAI и Anthropic, а Gemini Enterprise Agent Platform, ра...
 - [Hedra — Hedra product development](https://happyin.space/organizations/hedra/): Hedra — a single workflow for people who would otherwise combine a talking-avatar service, video generator, voice tool, and model API. — Agent and Studio for image, video, speech, editing, referenc...
 - [HeyGen](https://happyin.space/organizations/heygen/): HeyGen is a video platform for teams and developers making avatar, translated, and prompt-driven video.
