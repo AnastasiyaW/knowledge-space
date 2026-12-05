@@ -167,3 +167,47 @@ AWS says Trainium3SR combines Trainium3 prompt processing with an SRAM-based dec
 - No qualifying practitioner discussion was found in the searched community sources.
 
 <!-- Retained base: c513a3f3803cf2b7987f23dc82391f85a713b4c8; article blob: fa0c5321d3a4d7f50dc62b0019fafb993fb51f74 -->
+
+<!-- live-update:2d2d6d1b1a46a71da900baa54590d0321fd268f7e57b5b2df9d267389803559c -->
+## 2026-12-04 — AWS re:Invent 2026 AI announcements include Ergo, Trainium3SR, Greenlight and DuckDB-powered Athena
+
+AWS's briefing lists Amazon Ergo, Trainium3SR, AWS Greenlight in preview, Bedrock Gateway and smart routing in gated preview, and DuckDB-powered Athena in preview. AWS Context is generally available. The briefing reports no new update to the Middle East data-loss incident.
+
+### Usage and practices
+
+- Find the workloads, configuration and encryption keys whose only recoverable copy sits in one Region. Then define the recovery requirement for losing several data centers or a whole Region. [Source](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-is-different-in-the-cloud.html)
+- Create an AWS Backup plan with a copy rule to a destination Region and vault for supported resources. Confirm first that the resource type supports cross-Region copy. [Source](https://docs.aws.amazon.com/aws-backup/latest/devguide/cross-region-backup.html)
+- For S3, configure cross-Region replication. Where failover is required, use bidirectional replication with Multi-Region Access Point failover controls. [Source](https://docs.aws.amazon.com/AmazonS3/latest/userguide/data-protection.html)
+- Restore a representative recovery point in the destination Region. Validate application configuration, identities and keys there before relying on the plan. [Source](https://docs.aws.amazon.com/aws-backup/latest/devguide/restoring-s3.html)
+- Multi-AZ deployment protects against zonal failure. It does not prove recovery from losing an entire Region, so when that risk matters, keep data and infrastructure definitions in another Region. [Source](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-is-different-in-the-cloud.html)
+- Cross-Region backup copies can be scheduled or on demand. Account for resource support, cold-tier restrictions and the initial full copy. [Source](https://docs.aws.amazon.com/aws-backup/latest/devguide/cross-region-backup.html)
+- Use S3 Versioning and Object Lock against accidental deletion or overwrite. Use replication or AWS Backup for a separate recoverable copy. [Source](https://docs.aws.amazon.com/AmazonS3/latest/userguide/data-protection.html)
+- Check whether data-residency, contractual and key-management rules allow a usable recovery copy outside the affected jurisdiction. Record any exception as residual risk. [Source](https://www.infoq.cn/article/YWXyACETW4aRchQbSJE0)
+
+### What practitioners say
+
+- Practitioners debated whether the incident was a provider failure or a trade-off between architecture and cost. One view kept coming back: cross-Region recovery must cover application dependencies and be exercised repeatedly, not assumed from durability claims. (2026-09-23) [Source](https://news.ycombinator.com/item?id=49719249)
+
+### Additional evidence
+
+- 2026-12-04: The linked briefing is dated December 3 and covers re:Invent AI launches: Amazon Ergo, Trainium3SR, AWS Greenlight in preview, Bedrock Gateway and smart routing in gated preview, DuckDB-powered Athena in preview, and generally available AWS Context. It reports no update to the Middle East data-loss incident. [Source](https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates)
+
+### Subsequent developments
+
+- 2026-03-01: AWS reported that objects struck the mec1-az2 data center in the Middle East (UAE) Region and caused sparks and fire. The other Availability Zones were then working normally. [Source](https://news.ycombinator.com/item?id=47209781)
+- 2026-04-30: AWS reported the Bahrain Region unavailable after conflict-related damage. It told customers to recover resources in other Regions from remote backups. [Source](https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE)
+- 2026-09-15: AWS determined it could not restore resources and data hosted exclusively in Bahrain, because the damage spanned multiple Availability Zones. It separately determined that resources and data hosted exclusively in UAE Availability Zone mec1-az2 could not be restored. [Source](https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE)
+
+### Superseded guidance (retained for history)
+
+- 2026-09-15: A multi-AZ deployment alone is sufficient to preserve access to data through a Region-wide physical disaster. [Source](https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE)
+- 2026-09-15: AWS can restore resources and data that were hosted exclusively in Bahrain or UAE Availability Zone mec1-az2 after this incident. [Source](https://health.aws.amazon.com/health/status?eventID=arn%3Aaws%3Ahealth%3Aus-east-1%3A%3Aevent%2FMULTIPLE_SERVICES%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE%2FAWS_MULTIPLE_SERVICES_OPERATIONAL_ISSUE_7EB95_9ACD11D39CE)
+
+### Limits and open questions
+
+- The December 4 item is a re:Invent AI-announcement briefing, while the subject label names a Middle East physical-damage and data-loss incident. No public source found establishes a factual connection between them.
+- AWS Health states the operational consequences and recovery guidance. It does not attribute the physical damage to a named actor, so claims of a specific attacker are not treated as established here.
+- The public Health page keeps the dated historical updates. It gives no exhaustive service-by-service inventory of unrecoverable customer data.
+
+
+<!-- Retained base: 65410d90f7c5bf5d266a5c889d2769066772244d; article blob: 0010433dd9ec9841bedd7caf338b2101013041ff -->
