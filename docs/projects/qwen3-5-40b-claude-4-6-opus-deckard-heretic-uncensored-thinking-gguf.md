@@ -59,7 +59,6 @@ As of 2026-03-25, practitioners can use the linked Hugging Face page as a lead f
 
 ## Still unknown
 
-- The requested event_findings and new_events fields are absent from the response schema; facts belonging to 2026-03-25 appear in what_changed.
 - The exact release date of the upstream DavidAU model and independent quality metrics remain unconfirmed by the cited sources.
 - The model card calls it a vision model and provides mmproj, but runtime compatibility with images depends on runtime version and configuration.
 

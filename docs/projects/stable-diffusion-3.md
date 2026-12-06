@@ -13,47 +13,47 @@ aliases: ["Stable Diffusion 3", "Stable Diffusion 3 Medium"]
 
 ## What it is
 
-Stable Diffusion 3 — семейство MMDiT text-to-image моделей Stability AI для ComfyUI, Diffusers и API. Возможности: генерация по тексту, сложные композиции, типографика, image-to-image через поддерживающие пайплайны. SD3 Medium — 2B-параметровая, gated-модель; для организаций с коммерческим применением и годовой выручкой выше $1M нужна Enterprise-лицензия. Вердикт: SD3 Medium доступна, но сама Stability AI признала, что первый открытый релиз серии не оправдал ожиданий, и выпустила SD 3.5 как заменяющую линию.
+Stable Diffusion 3 is a family of MMDiT text-to-image models from Stability AI for ComfyUI, Diffusers and API. Capabilities: text-to-image generation, complex compositions, typography, image-to-image through supporting pipelines. SD3 Medium is a 2B-parameter, gated model; organisations with commercial use and annual revenue above $1M need an Enterprise licence. Verdict: SD3 Medium is available, but Stability AI itself acknowledged that the first open release of the series did not meet expectations and released SD 3.5 as a replacement line.
 
 ## Development line
 
-- **2024-02-22 — Stability AI announced Stable Diffusion 3.** Заявлена линейка 0.8B–8B с diffusion transformer и flow matching.
+- **2024-02-22 — Stability AI announced Stable Diffusion 3.** A line of 0.8B–8B models with a diffusion transformer and flow matching was announced.
 
 ## What changed
 
-2024-02-22 — Stability AI открыла early-preview waitlist для Stable Diffusion 3: заявлена линейка 0.8B–8B с diffusion transformer и flow matching. 2024-06-03 — Сохранённая ссылка ведёт на недоступную short-ссылку Reddit; проверяемого изменения модели по ней установить нельзя. 2024-06-12 — вышли открытые веса Stable Diffusion 3 Medium, 2B-параметровой модели. 2024-10-22 — вышли Stable Diffusion 3.5 Large и 3.5 Large Turbo; компания прямо указала, что июньский SD3 Medium не соответствовал её ожиданиям. 2024-10-29 — в линейку добавилась Stable Diffusion 3.5 Medium.
+2024-02-22 — Stability AI opened an early-preview waitlist for Stable Diffusion 3: a line of 0.8B–8B models with a diffusion transformer and flow matching was announced. 2024-06-03 — the saved link leads to an unavailable Reddit short link; a verifiable model change cannot be established from it. 2024-06-12 — the open weights of Stable Diffusion 3 Medium, a 2B-parameter model, were released. 2024-10-22 — Stable Diffusion 3.5 Large and 3.5 Large Turbo were released; the company explicitly stated that the June SD3 Medium did not meet its expectations. 2024-10-29 — Stable Diffusion 3.5 Medium was added to the line.
 
 ## How to use this
 
 From 2024-02-22, practitioners should treat Stable Diffusion 3 as an officially announced project and follow its official news and project pages for verified updates.
 
-1. Создайте аккаунт Hugging Face, примите условия доступа к gated-репозиторию и скачайте веса SD3 Medium либо совместимую Diffusers-версию.
+1. Create a Hugging Face account, accept the access terms for the gated repository, and download the SD3 Medium weights or a compatible Diffusers version.
   — <https://huggingface.co/stabilityai/stable-diffusion-3-medium>
-2. Для локального запуска в ComfyUI используйте приложенные официальные workflow; если выбрана раздельная поставка весов, положите все три текстовых энкодера вместе с моделью.
+2. For local runs in ComfyUI, use the attached official workflows; if the weights are delivered separately, put all three text encoders alongside the model.
   — <https://huggingface.co/stabilityai/stable-diffusion-3-medium>
-3. Для Python обновите Diffusers, загрузите StableDiffusion3Pipeline с репозитория stable-diffusion-3-medium-diffusers и перенесите пайплайн на CUDA.
+3. For Python, update Diffusers, load StableDiffusion3Pipeline from the stable-diffusion-3-medium-diffusers repository and move the pipeline to CUDA.
   — <https://huggingface.co/stabilityai/stable-diffusion-3-medium>
-4. Перед коммерческим внедрением проверьте выручку организации: при коммерческом применении выше $1M в год требуется Enterprise License.
+4. Before commercial deployment, check the organisation's revenue: commercial use above $1M per year requires an Enterprise License.
   — <https://stability.ai/license>
 
 ## Best practices
 
-- Для повторяемых результатов передавайте torch.Generator с фиксированным seed; Diffusers использует его для детерминированной выборки латентов.
+- For repeatable results, pass a torch.Generator with a fixed seed; Diffusers uses it for deterministic latent sampling.
   — <https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/stable_diffusion_3>
-- Не смешивайте пакеты весов: вариант без T5XXL требует отдельных энкодеров, а FP8-вариант T5XXL — компромисс между качеством и потреблением ресурсов.
+- Do not mix weight packages: the variant without T5XXL requires separate encoders, and the FP8 variant of T5XXL is a trade-off between quality and resource use.
   — <https://huggingface.co/stabilityai/stable-diffusion-3-medium>
-- Для нового проекта сравните SD3 Medium с SD 3.5: SD 3.5 выпущена после признания недостатков первого открытого релиза SD3.
+- For a new project, compare SD3 Medium with SD 3.5: SD 3.5 was released after the shortcomings of the first open SD3 release were acknowledged.
   — <https://stability.ai/news-updates/introducing-stable-diffusion-3-5>
 
 ## Superseded by this
 
-- 2024-10-22: рекомендация начинать новый проект с SD3 Medium устарела для большинства задач; Stability AI представила SD 3.5 после того, как признала, что июньский открытый релиз не соответствовал ожиданиям.
-- 2024-06-12: статус SD3 как preview/waitlist устарел после открытого выпуска весов SD3 Medium.
+- 2024-10-22: the recommendation to start a new project with SD3 Medium is outdated for most tasks; Stability AI presented SD 3.5 after acknowledging that the June open release did not meet expectations.
+- 2024-06-12: SD3's status as preview/waitlist is outdated after the open release of SD3 Medium weights.
 
 ## Still unknown
 
-- Short-ссылка Reddit из события 2024-06-03 вернула Internal Error, поэтому её исходный пост, автор и конкретное утверждение не верифицированы.
-- В истории объединены Stable Diffusion 3 и Stable Diffusion 3 Medium; это одна продуктовая линия, но Medium является конкретным 2B-релизом, а не полным набором вариантов, анонсированных в феврале 2024 года.
+- The Reddit short link from the 2024-06-03 event returned Internal Error, so its original post, author and specific claim are not verified.
+- The history combines Stable Diffusion 3 and Stable Diffusion 3 Medium; this is one product line, but Medium is a specific 2B release, not the full set of variants announced in February 2024.
 
 ## Sources
 

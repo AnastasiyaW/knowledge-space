@@ -13,7 +13,7 @@ aliases: ["WonderWorld"]
 
 ## What it is
 
-WonderWorld — код исследовательского метода для разработчиков 3D-генерации: из одной стартовой картинки он строит и интерактивно достраивает связанные 3D-сцены по движению камеры и текстовым описаниям. Возможности: FLAGS-представление, послойная генерация, guided depth diffusion; ориентир производительности — 9,5 секунды на сцену на A6000. Вердикт: воспроизводимый исследовательский стек, требующий CUDA GPU с 48 GB памяти, а не готовый облачный продукт.
+WonderWorld is the code of a research method for 3D-generation developers: from one starting picture it builds and interactively completes linked 3D scenes, driven by camera motion and text descriptions. Capabilities: FLAGS representation, layered generation, guided depth diffusion; performance benchmark — 9.5 seconds per scene on A6000. Verdict: a reproducible research stack that requires a CUDA GPU with 48 GB of memory, not a ready cloud product.
 
 ## Development line
 
@@ -22,37 +22,37 @@ WonderWorld — код исследовательского метода для 
 
 ## What changed
 
-2024-07-11 — страница проекта представляла интерактивную генерацию связанных 3D-сцен из одной картинки; препринт от 2024-06-13 уточняет FLAGS и guided depth diffusion, а также заявляет время менее 10 секунд на A6000. 2024-12-30 — появился публичный код, превративший метод в воспроизводимый локальный пайплайн с конфигурациями, интерактивным просмотром и сохранением сгенерированной сцены. 2025-06-11 — работа вышла на CVPR 2025 как Highlight; это публикационный статус, а не новая версия публичного кода.
+2024-07-11 — the project page presented interactive generation of linked 3D scenes from one picture; the preprint of 2024-06-13 specifies FLAGS and guided depth diffusion and claims a time of under 10 seconds on A6000. 2024-12-30 — public code appeared, turning the method into a reproducible local pipeline with configurations, interactive viewing and saving of the generated scene. 2025-06-11 — the work was published at CVPR 2025 as a Highlight; this is a publication status, not a new version of the public code.
 
 ## How to use this
 
 From 2024-12-30, practitioners evaluating WonderWorld should consult the linked project page and GitHub repository together; the dated links alone do not establish installation, reproduction, or release-readiness guidance.
 
-1. Клонировать репозиторий, создать окружение Python 3.10 и установить зависимости по README на CUDA-совместимой машине с 48 GB GPU-памяти.
+1. Clone the repository, create a Python 3.10 environment and install the dependencies per the README on a CUDA-compatible machine with 48 GB of GPU memory.
   — <https://github.com/KovenYu/WonderWorld>
-2. Скачать checkpoint RepViT-SAM в корень репозитория и при необходимости задать ключ OpenAI только для автоматического создания описаний сцен.
+2. Download the RepViT-SAM checkpoint into the repository root and, if needed, set an OpenAI key only for automatic generation of scene descriptions.
   — <https://github.com/KovenYu/WonderWorld>
-3. Настроить пример YAML, запустить run.py на сервере, открыть локальный viewer через SSH-туннель и выбрать новый ракурс клавишей R; X сохраняет результат.
+3. Configure the example YAML, run run.py on the server, open the local viewer through an SSH tunnel, and choose a new viewpoint with key R; X saves the result.
   — <https://github.com/KovenYu/WonderWorld>
 
 ## Best practices
 
-- Начинать с готового example.yaml и менять параметры по одному; README включает depth_conditioning и параметры камеры, а текущая страница проекта предупреждает, что сложные объекты могут давать holes и floaters при смене ракурса.
+- Start from the ready example.yaml and change parameters one at a time; the README covers depth_conditioning and camera parameters, and the current project page warns that complex objects may produce holes and floaters when the viewpoint changes.
   — <https://github.com/KovenYu/WonderWorld>
-- Использовать ручное текстовое описание сцены, если не нужен внешний LLM; use_gpt=False оставляет описание под контролем оператора.
+- Use a manually written scene description if an external LLM is not needed; use_gpt=False keeps the description under the operator's control.
   — <https://github.com/KovenYu/WonderWorld>
-- Сохранять удачные миры и загружать их через load_gen вместо повторной генерации.
+- Save successful worlds and load them via load_gen instead of regenerating them.
   — <https://github.com/KovenYu/WonderWorld>
 
 ## Superseded by this
 
-- 2024-06-13 — утверждение препринта «код будет выпущен» устарело: публичный репозиторий теперь содержит инструкции по установке и запуску.
-- 2024-06-13 — статус только препринта устарел: страница проекта указывает CVPR 2025 (Highlight).
+- 2024-06-13 — the preprint's claim that "code will be released" is outdated: the public repository now contains installation and launch instructions.
+- 2024-06-13 — the preprint-only status is outdated: the project page lists CVPR 2025 (Highlight).
 
 ## Still unknown
 
-- Первоначальная дата и точный объём первого публичного коммита репозитория не подтверждены независимым датированным GitHub API-ответом; событие 2024-12-30 подтверждает наличие ссылки на репозиторий, но не дату конкретного коммита.
-- Публичный README не фиксирует поддерживаемый статус после пяти показанных коммитов, поэтому нельзя утверждать, что проект активно сопровождается.
+- The original date and exact volume of the repository's first public commit are not confirmed by an independent dated GitHub API response; the 2024-12-30 event confirms the presence of a repository link, but not the date of a specific commit.
+- The public README does not state a supported status after the five commits shown, so it cannot be claimed that the project is actively maintained.
 
 ## Sources
 

@@ -13,15 +13,15 @@ aliases: ["Zeta-Chroma"]
 
 ## What it is
 
-Zeta-Chroma — пиксельный diffusion-transformer для text-to-image, производный от Tongyi-MAI/Z-Image.
+Zeta-Chroma is a pixel diffusion transformer for text-to-image, derived from Tongyi-MAI/Z-Image.
 
-- Генерирует изображение напрямую в RGB и не использует VAE.
-- Распространяется по Apache-2.0.
-- Работает в ComfyUI; SD.Next добавил поддержку 28.04.2026.
+- Generates the image directly in RGB and does not use a VAE.
+- Distributed under Apache-2.0.
+- Works in ComfyUI; SD.Next added support on 28.04.2026.
 
-Мера: опубликованный BF16-чекпойнт имеет размер около 13 GB.
+Measure: the published BF16 checkpoint is about 13 GB in size.
 
-Вердикт: модель пригодна для экспериментальной генерации, но остаётся WIP с регулярно заменяемыми весами и нестабильным качеством.
+Verdict: the model is suitable for experimental generation, but remains WIP with regularly replaced weights and unstable quality.
 
 ## Development line
 
@@ -29,46 +29,46 @@ Zeta-Chroma — пиксельный diffusion-transformer для text-to-image,
 
 ## What changed
 
-18.03.2026 — стал доступен ранний чекпойнт `zeta-chroma-base-x0-pixel-dino-distance.safetensors`; позднее описание репозитория уточняет, что Zeta-Chroma — WIP text-to-image модель на базе Tongyi-MAI/Z-Image.
+18.03.2026 — the early checkpoint `zeta-chroma-base-x0-pixel-dino-distance.safetensors` became available; a later repository description clarifies that Zeta-Chroma is a WIP text-to-image model based on Tongyi-MAI/Z-Image.
 
-01.03.2026 — владелец репозитория предписывал перед загрузкой в ComfyUI конвертировать ранний чекпойнт в Comfy-формат.
+01.03.2026 — the repository owner instructed converting the early checkpoint to Comfy format before loading it into ComfyUI.
 
-23.04.2026 — это требование устарело: пользователь ComfyUI сообщил, что актуальная сборка загружает модель без отдельной конвертации.
+23.04.2026 — this requirement became outdated: a ComfyUI user reported that the current build loads the model without a separate conversion.
 
-28.04.2026 — SD.Next выпустил поддержку Zeta-Chroma и зафиксировал, что модели требуется большое число шагов для приемлемого результата.
+28.04.2026 — SD.Next released support for Zeta-Chroma and noted that the model needs a large number of steps for an acceptable result.
 
-09–10.06.2026 — репозиторий получил обновлённые BF16-веса `full_1024_20M_dataset_run`; один файл был переименован из варианта с `dino-distance-1024` в `no-dino-1024`.
+09–10.06.2026 — the repository received updated BF16 weights `full_1024_20M_dataset_run`; one file was renamed from the `dino-distance-1024` variant to `no-dino-1024`.
 
 ## How to use this
 
 As of 2026-03-18, practitioners evaluating Zeta-Chroma should track the linked base Safetensors artifact as a dated candidate and verify its repository metadata and discussion before relying on it.
 
-1. Скачайте актуальный checkpoint из репозитория Zeta-Chroma и поместите его в каталог `diffusion_models` выбранной установки.
+1. Download the current checkpoint from the Zeta-Chroma repository and put it in the `diffusion_models` folder of your chosen installation.
   — <https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Obscure%20Model%20Support.md>
-2. В актуальном ComfyUI загрузите модель напрямую; для старых сборок проверяйте совместимость, поскольку ранняя инструкция требовала конвертации весов.
+2. In the current ComfyUI, load the model directly; for older builds check compatibility, since the early instruction required conversion of the weights.
   — <https://huggingface.co/lodestones/Zeta-Chroma/discussions/9>
-3. Начните с 1024 px по стороне, Euler, стандартного scheduler, CFG 4–7 и около 20 шагов; при слабом результате увеличивайте число шагов.
+3. Start with 1024 px on the side, Euler, a standard scheduler, CFG 4–7 and about 20 steps; if the result is weak, increase the number of steps.
   — <https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Obscure%20Model%20Support.md>
 
 ## Best practices
 
-- Закладывайте модель как экспериментальную: фиксируйте хеш чекпойнта и workflow, потому что веса в репозитории обновляются во время обучения.
+- Treat the model as experimental: record the checkpoint hash and workflow, because the weights in the repository are updated during training.
   — <https://huggingface.co/lodestones/Zeta-Chroma/tree/main>
-- Не подключайте VAE и не переносите LoRA от Z-Image: для Zeta-Chroma это несовместимая схема.
+- Do not attach a VAE and do not transfer LoRAs from Z-Image: for Zeta-Chroma that is an incompatible scheme.
   — <https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/Obscure%20Model%20Support.md>
-- Для текущих весов предпочитайте больше шагов обычному короткому прогону: раннее обучение может давать слабые или галлюцинирующие результаты.
+- For the current weights, prefer more steps over a usual short run: early training can give weak or hallucinated results.
   — <https://github.com/vladmandic/sdnext/discussions/4808>
 
 ## Superseded by this
 
-- 01.03.2026 — отдельная конвертация `zeta-chroma-base-x0-pixel-dino-distance.safetensors` в Comfy-формат больше не является актуальной общей рекомендацией: 23.04.2026 сообщено о прямой загрузке в актуальном ComfyUI.
-- 09–10.06.2026 — имя `zeta-chroma-base-x0-pixel-dino-distance-1024.safetensors` заменено на `zeta-chroma-base-x0-pixel-no-dino-1024.safetensors`; не выбирайте файл только по старому имени.
+- 01.03.2026 — a separate conversion of `zeta-chroma-base-x0-pixel-dino-distance.safetensors` to Comfy format is no longer the current general recommendation: on 23.04.2026 direct loading in the current ComfyUI was reported.
+- 09–10.06.2026 — the name `zeta-chroma-base-x0-pixel-dino-distance-1024.safetensors` was replaced by `zeta-chroma-base-x0-pixel-no-dino-1024.safetensors`; do not select the file by the old name alone.
 
 ## Still unknown
 
-- Пост от 18.03.2026 недоступен для чтения через X, поэтому его точная формулировка не подтверждена; дата подтверждается идентификатором поста, а техническое описание — отдельными источниками.
-- У репозитория нет стабильной версии или неизменяемого релизного тега; текущая ветка содержит продолжающиеся обновления весов.
-- Сообщение о прямой загрузке без конвертации — практическое свидетельство пользователя, а не документированная гарантия ComfyUI для всех версий.
+- The post of 18.03.2026 cannot be read through X, so its exact wording is not confirmed; the date is confirmed by the post identifier, and the technical description by separate sources.
+- The repository has no stable version or immutable release tag; the current branch contains ongoing weight updates.
+- The report of direct loading without conversion is a user's practical evidence, not a documented guarantee from ComfyUI for all versions.
 
 ## Sources
 

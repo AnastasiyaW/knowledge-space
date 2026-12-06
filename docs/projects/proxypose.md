@@ -13,7 +13,7 @@ aliases: ["ProxyPose"]
 
 ## What it is
 
-ProxyPose — метод и открытая реализация для исследователей компьютерного зрения, которым нужна 6-DoF-траектория локальной поверхности или объекта из монокулярного видео. Возможности: RGB-видео и одна точка в первом кадре; генерация proxy-видео с цветным многогранником; восстановление позы геометрическим PnP; применение к объектам, камере и лицам. Ограничение: быстрые движения, отражающие и текстурно-бедные поверхности могут вызвать drift или размыть proxy-кадры. Вердикт: практичен для воспроизводимой исследовательской оценки на GPU, если допускается генеративный этап и проверка результатов.
+ProxyPose is a method and an open implementation for computer vision researchers who need a 6-DoF trajectory of a local surface or object from monocular video. Features: RGB video and one point in the first frame; generation of a proxy video with a colored polyhedron; pose recovery by geometric PnP; application to objects, the camera and faces. Limitation: fast motion, reflective and texture-poor surfaces can cause drift or blur the proxy frames. Verdict: practical for reproducible research evaluation on a GPU, if a generative stage and a check of the results are acceptable.
 
 ## Development line
 
@@ -21,28 +21,28 @@ ProxyPose — метод и открытая реализация для исс�
 
 ## What changed
 
-2026-07-11 — опубликованы проектная страница, исходный код и веса ProxyPose для 6-DoF pose tracking через video-to-video translation.
+2026-07-11 — the project page, source code and weights of ProxyPose for 6-DoF pose tracking via video-to-video translation were published.
 
 ## How to use this
 
 As of 2026-07-11, practitioners should use the linked project page, repository, and Hugging Face resource as the starting points for evaluating ProxyPose, while treating this link-only event as unverified for technical capabilities and release details.
 
-1. Клонировать репозиторий, создать окружение Python 3.10, установить PyTorch CUDA 12.1, PyTorch3D и пакет ProxyPose.
+1. Clone the repository, create a Python 3.10 environment, install PyTorch CUDA 12.1, PyTorch3D and the ProxyPose package.
   — <https://github.com/ruihangzhang97/proxypose>
-2. Открыть локальный annotator командой `proxypose-annotate --input-video ...`, выбрать точку в первом кадре и сохранить JSON с координатами.
+2. Open the local annotator with `proxypose-annotate --input-video ...`, select a point in the first frame, and save a JSON file with the coordinates.
   — <https://github.com/ruihangzhang97/proxypose>
-3. При необходимости оценить фокусное расстояние через Depth Anything 3; иначе используется фиксированный горизонтальный FOV 45°.
+3. If needed, estimate the focal length through Depth Anything 3; otherwise a fixed horizontal FOV of 45° is used.
   — <https://github.com/ruihangzhang97/proxypose>
-4. Запустить `proxypose-infer` с видео, JSON-точки и выходным путём; для меньшей модели передать конфигурацию Wan2.1-T2V-1.3B.
+4. Run `proxypose-infer` with the video, the JSON points and the output path; for a smaller model, pass the Wan2.1-T2V-1.3B configuration.
   — <https://github.com/ruihangzhang97/proxypose>
 
 ## Best practices
 
-- Начинать с 14B для качества, а 1.3B выбирать для быстрых экспериментов или ограниченной VRAM; LoRA и базовая модель должны соответствовать выбранному размеру.
+- Start with 14B for quality, and choose 1.3B for fast experiments or limited VRAM; the LoRA and the base model must match the chosen size.
   — <https://github.com/ruihangzhang97/proxypose>
-- Использовать оценённую Depth Anything 3 фокусную длину, когда точность геометрии важнее быстрого запуска.
+- Use the focal length estimated by Depth Anything 3 when geometric accuracy matters more than a quick start.
   — <https://github.com/ruihangzhang97/proxypose>
-- Проверять траектории вручную на быстрых, отражающих и текстурно-бедных сценах: эти случаи заявлены как источники drift и деградации contour detection.
+- Check trajectories manually on fast, reflective and texture-poor scenes: these cases are stated as sources of drift and degraded contour detection.
   — <https://ruihangzhang97.github.io/proxypose/>
 
 ## Superseded by this
@@ -51,7 +51,7 @@ As of 2026-07-11, practitioners should use the linked project page, repository, 
 
 ## Still unknown
 
-- Дата добавления в репозиторий текущей поддержки Wan2.1-T2V-1.3B не подтверждена доступной историей коммитов, поэтому она не внесена как отдельное датированное событие.
+- The date the current Wan2.1-T2V-1.3B support was added to the repository is not confirmed by the available commit history, so it is not recorded as a separate dated event.
 
 ## Sources
 

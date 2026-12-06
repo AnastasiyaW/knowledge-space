@@ -57,7 +57,6 @@ As of 2025-08-19, we look for ToonComposer through its public project page, sour
 
 ## Still unknown
 
-- The requested event_findings and new_events fields were not in the schema; their evidence is preserved in what_changed.
 - No dated first-party changelog or release history was found that documents model changes after the August 2025 release; the March 2026 demo restart is an availability change, not evidence of a new model version.
 
 ## Sources

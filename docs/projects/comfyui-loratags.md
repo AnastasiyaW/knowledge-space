@@ -13,7 +13,7 @@ aliases: ["ComfyUI-LoraTags"]
 
 ## What it is
 
-ComfyUI-LoraTags — пара узлов для пользователей ComfyUI, которым нужно собирать несколько LoRA и не терять их trigger words. — LoRA Loader (LoraTags): загружает стек LoRA и отдаёт MODEL, CLIP и TAGS. — CLIP Text Encode (Auto-Tags): добавляет строку TAGS к текстовому prompt перед кодированием. — Tag Manager: по SHA-256 файла запрашивает у Civitai имя модели, исходные триггеры, до четырёх превью и ссылку на модель; пользовательские теги хранятся рядом. Мера и ограничение: репозиторий показывает 16 коммитов, не публикует релизы, а установка через ComfyUI Manager всё ещё обозначена как будущая. Вердикт: это ранний, пригодный для локальной установки узел, а не замена проверенному LoRA-лоадеру с долгой историей совместимости.
+ComfyUI-LoraTags is a pair of nodes for ComfyUI users who need to combine several LoRAs without losing their trigger words. — LoRA Loader (LoraTags): loads a stack of LoRAs and outputs MODEL, CLIP and TAGS. — CLIP Text Encode (Auto-Tags): adds the TAGS string to the text prompt before encoding. — Tag Manager: by the file's SHA-256 requests from Civitai the model name, the original triggers, up to four previews and a link to the model; user tags are stored alongside. Measure and limit: the repository shows 16 commits, publishes no releases, and installation via ComfyUI Manager is still marked as future. Verdict: this is an early node suitable for local installation, not a replacement for a proven LoRA loader with a long compatibility history.
 
 ## Development line
 
@@ -21,28 +21,28 @@ ComfyUI-LoraTags — пара узлов для пользователей Comfy
 
 ## What changed
 
-2026-07-15 — ранний доступ к ComfyUI-LoraTags был анонсирован автором; это отдельное, более раннее событие. 2026-07-23 — ComfyUI-LoraTags появился как пакет из двух узлов: Loader собирает активные LoRA и их теги в TAGS, а Auto-Tags подаёт их в conditioning. Первичный README уточняет недостающие детали: lookup идёт по SHA-256 `.safetensors`, возвращает до четырёх превью, а база сохраняется в `lora_master_tags.json`. Поздней датированной версии или релиза первичные материалы не показывают.
+2026-07-15 — early access to ComfyUI-LoraTags was announced by the author; this is a separate, earlier event. 2026-07-23 — ComfyUI-LoraTags appeared as a pack of two nodes: the Loader collects active LoRAs and their tags into TAGS, and Auto-Tags feeds them into the conditioning. The primary README clarifies the missing details: lookup runs by the SHA-256 of the `.safetensors` file, returns up to four previews, and the database is stored in `lora_master_tags.json`. Primary materials show no later dated version or release.
 
 ## How to use this
 
 As of 2026-07-23, treat the linked GitHub repository as a lead for follow-up research only; do not infer a supported installation, release, or feature change from this record.
 
-1. Клонируйте репозиторий в `ComfyUI/custom_nodes/`, затем перезапустите ComfyUI и выполните жёсткое обновление страницы (`Ctrl+Shift+R`).
+1. Clone the repository into `ComfyUI/custom_nodes/`, then restart ComfyUI and do a hard page refresh (`Ctrl+Shift+R`).
   — <https://github.com/iiTzMYUNG/ComfyUI-LoraTags>
-2. Добавьте `LoRA Loader (LoraTags)` и `CLIP Text Encode (Auto-Tags)`; соедините выход TAGS лоадера со входом `tags` энкодера.
+2. Add `LoRA Loader (LoraTags)` and `CLIP Text Encode (Auto-Tags)`; connect the loader's TAGS output to the encoder's `tags` input.
   — <https://github.com/iiTzMYUNG/ComfyUI-LoraTags>
-3. Добавьте строки LoRA, выберите файлы `.safetensors`, задайте силу и включите нужные строки; в Tag Manager получите теги с Civitai или добавьте свои.
+3. Add LoRA rows, choose `.safetensors` files, set the strength and enable the needed rows; in Tag Manager get tags from Civitai or add your own.
   — <https://github.com/iiTzMYUNG/ComfyUI-LoraTags>
 
 ## Best practices
 
-- Не редактируйте `lora_stack_data` вручную: его сериализует UI узла.
+- Do not edit `lora_stack_data` by hand: the node's UI serialises it.
   — <https://comfy.icu/node/LoraLoaderMasterDB>
-- После обновления узла делайте hard refresh: его интерфейс загружается из JavaScript, и устаревший кэш может сломать отображение.
+- After updating the node, do a hard refresh: its interface loads from JavaScript, and a stale cache can break the display.
   — <https://comfy.icu/node/LoraLoaderMasterDB>
-- Проверяйте активные LoRA, их strength и пути к файлам: выключенная строка, strength 0 или перемещённый файл не будут применены.
+- Check the active LoRAs, their strength and file paths: a disabled row, strength 0 or a moved file will not be applied.
   — <https://comfy.icu/node/LoraLoaderMasterDB>
-- Следите за длиной prompt при большом стеке: Auto-Tags добавляет триггеры в тот же CLIP-контекст.
+- Watch the prompt length with a large stack: Auto-Tags adds the triggers into the same CLIP context.
   — <https://comfy.icu/node/CLIPTextEncodeWithTags>
 
 ## Superseded by this
@@ -53,7 +53,6 @@ As of 2026-07-23, treat the linked GitHub repository as a lead for follow-up res
 
 - GitHub history confirms 16 commits but the accessible primary page did not expose their individual dates or messages; no later dated change is asserted.
 - No GitHub release is listed on the repository page, so a versioned release timeline cannot be confirmed.
-- The source request asks for `event_findings` and `new_events`, but the required response schema has no fields for them; the dated findings are retained in `what_changed`.
 
 ## Sources
 

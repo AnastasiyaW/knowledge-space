@@ -13,56 +13,56 @@ aliases: ["FLUX.2 [Klein] KV - 9B"]
 
 ## What it is
 
-FLUX.2 [klein] 9B-KV — 9B flow-модель для локального или API-редактирования, когда обычный FLUX.2 [klein] 9B тратит время на повторную обработку тех же референсов. — text-to-image; — редактирование одного изображения; — multi-reference editing с KV-кешем; — BF16 и официальный FP8-вариант, а также сторонние GGUF-квантизации. Мера: 9B flow model, 8B Qwen3 text embedder, 4 шага; официальный BF16-вариант требует около 29 GB VRAM и рассчитан на RTX 5090 или выше. Вывод: выбирайте его для итеративного multi-reference editing, а не ради ускорения чистого text-to-image.
+FLUX.2 [klein] 9B-KV is a 9B flow model for local or API editing, for cases where the regular FLUX.2 [klein] 9B spends time reprocessing the same references. - text-to-image; - editing of a single image; - multi-reference editing with a KV cache; - BF16 and the official FP8 variant, plus third-party GGUF quantizations. Measure: a 9B flow model, an 8B Qwen3 text embedder, 4 steps; the official BF16 variant needs about 29 GB VRAM and is aimed at RTX 5090 or higher. Verdict: choose it for iterative multi-reference editing, not for speeding up plain text-to-image.
 
 ## Development line
 
-- **2026-03-13 — FLUX.2 Klein 9B KV model availability and local-use resources.** Нулевой шаг вычисляет K/V референсов, шаги 1–3 повторно используют кеш. Официальная карточка заявляет до 2.5× для multi-reference editing; более подробная таблица показывает зависимость от числа референсов и разрешения — от 1.21× до 2.66×.
+- **2026-03-13 — FLUX.2 Klein 9B KV model availability and local-use resources.** Step zero computes the K/V of the references, steps 1–3 reuse the cache. The official model card claims up to 2.5× for multi-reference editing; a more detailed table shows dependence on the number of references and resolution — from 1.21× to 2.66×.
 
 ## What changed
 
-2026-01-15 — Black Forest Labs выпустила семейство FLUX.2 [klein]: 9B уже объединял text-to-image, single-reference и multi-reference editing в 4-шаговой distilled-модели. 2026-03-12 — официальный inference-репозиторий получил коммит «FLUX.2 [klein] KV»: отдельный путь кеширования референсов, выбор `flux.2-klein-9b-kv` в CLI и таблицу ускорений. 2026-03-13 — FLUX.2 [klein] 9B-KV вышел как точный 9B-вариант с кешированием K/V: нулевой шаг вычисляет K/V референсов, шаги 1–3 повторно используют кеш. Официальная карточка заявляет до 2.5× для multi-reference editing; более подробная таблица показывает зависимость от числа референсов и разрешения — от 1.21× до 2.66×.
+2026-01-15 — Black Forest Labs released the FLUX.2 [klein] family: 9B already combined text-to-image, single-reference and multi-reference editing in a 4-step distilled model. 2026-03-12 — the official inference repository got the commit "FLUX.2 [klein] KV": a separate reference-caching path, a `flux.2-klein-9b-kv` choice in the CLI, and a speed-up table. 2026-03-13 — FLUX.2 [klein] 9B-KV was released as an exact 9B variant with K/V caching: step zero computes the K/V of the references, steps 1–3 reuse the cache. The official model card claims up to 2.5× for multi-reference editing; a more detailed table shows dependence on the number of references and resolution — from 1.21× to 2.66×.
 
 ## How to use this
 
 From 2026-03-13, practitioners should evaluate this line through the linked Hugging Face checkpoint or demo, and use the linked GGUF and ComfyUI workflow resources when selecting a local inference path.
 
-1. Примите условия gated-модели и FLUX Non-Commercial License, затем скачайте официальный BF16-чекпойнт либо FP8-вариант.
+1. Accept the terms of the gated model and the FLUX Non-Commercial License, then download the official BF16 checkpoint or the FP8 variant.
   — <https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-kv>
-2. Для локального Python-пути обновите Diffusers из GitHub, загрузите `Flux2KleinKVPipeline`, перенесите его на CUDA в bfloat16 и начните с 1024×1024 и 4 inference steps.
+2. For the local Python path, update Diffusers from GitHub, load `Flux2KleinKVPipeline`, move it to CUDA in bfloat16, and start with 1024×1024 and 4 inference steps.
   — <https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-kv>
-3. Для официального CLI задайте `KLEIN_9B_KV_MODEL_PATH`, запустите `scripts/cli.py --model_name flux.2-klein-9b-kv`, укажите один или несколько `input_images`, затем текстовую инструкцию.
+3. For the official CLI, set `KLEIN_9B_KV_MODEL_PATH`, run `scripts/cli.py --model_name flux.2-klein-9b-kv`, specify one or more `input_images`, then the text instruction.
   — <https://github.com/black-forest-labs/flux2/blob/main/docs/flux2_klein_kv_cache.md>
-4. Для ComfyUI с меньшим дисковым и VRAM-бюджетом можно взять сторонний GGUF, положить его в `ComfyUI/models/unet`, установить ComfyUI-GGUF и импортировать совместимый workflow; это community-путь, не официальный runtime BFL.
+4. For ComfyUI with a smaller disk and VRAM budget, you can take a third-party GGUF, put it in `ComfyUI/models/unet`, install ComfyUI-GGUF and import a compatible workflow; this is a community path, not the official BFL runtime.
   — <https://huggingface.co/QuantStack/FLUX.2-Klein-9B-KV-GGUF>
-5. Для облачного запуска используйте текущий `flux-2-klein-9b-preview` для последних KV-улучшений либо фиксированный `flux-2-klein-9b`, когда важна воспроизводимость; опрашивайте возвращённый `polling_url`.
+5. For cloud runs, use the current `flux-2-klein-9b-preview` for the latest KV improvements, or the fixed `flux-2-klein-9b` when reproducibility matters; poll the returned `polling_url`.
   — <https://docs.bfl.ai/quick_start/generating_images>
 
 ## Best practices
 
-- Рассчитывайте на ускорение только в image-conditioned задачах: кеш сохраняет K/V именно референсных изображений.
+- Count on the speed-up only in image-conditioned tasks: the cache stores the K/V of the reference images specifically.
   — <https://github.com/black-forest-labs/flux2/blob/main/docs/flux2_klein_kv_cache.md>
-- Проверяйте выигрыш на своём числе референсов и разрешении: официальная таблица даёт для четырёх референсов 2.66× при 512×512, но 1.85× при 1440×1440.
+- Check the gain at your own number of references and resolution: the official table gives 2.66× for four references at 512×512, but 1.85× at 1440×1440.
   — <https://github.com/black-forest-labs/flux2/blob/main/docs/flux2_klein_kv_cache.md>
-- Пишите подробную описательную инструкцию: у FLUX.2 [klein] нет prompt upsampling, поэтому важные объекты, изменения и сохраняемые свойства надо назвать явно.
+- Write a detailed descriptive instruction: FLUX.2 [klein] has no prompt upsampling, so important objects, changes and properties to keep must be named explicitly.
   — <https://docs.bfl.ai/flux_2/flux2_overview>
-- Не переносите требование 13 GB VRAM от Klein 4B на 9B-KV: для официального 9B-KV указан ориентир около 29 GB VRAM.
+- Do not carry over the 13 GB VRAM requirement of Klein 4B to 9B-KV: for the official 9B-KV the guideline is about 29 GB VRAM.
   — <https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-kv>
-- Для стабильных production-результатов выбирайте непредпросмотровый API endpoint; preview предназначен для последних изменений весов.
+- For stable production results, choose the non-preview API endpoint; preview is meant for the latest weight changes.
   — <https://docs.bfl.ai/flux_2/flux2_overview>
 
 ## Superseded by this
 
-- 2026-03-12 — ручная активация KV-кеша в официальном CLI не нужна: выбор `flux.2-klein-9b-kv` включает KV-путь автоматически.
-- 2026-03-13 — для multi-reference editing обычный FLUX.2 [klein] 9B перестал быть предпочтительным low-latency выбором; 9B-KV сохраняет его возможности и устраняет повторную обработку референсов.
-- 2026-09-05 — считать preview API-вариант воспроизводимым нельзя: текущая документация разделяет изменяемый `flux-2-klein-9b-preview` и фиксированный `flux-2-klein-9b`.
+- 2026-03-12 — manual activation of the KV cache in the official CLI is not needed: choosing `flux.2-klein-9b-kv` enables the KV path automatically.
+- 2026-03-13 — for multi-reference editing, the regular FLUX.2 [klein] 9B stopped being the preferred low-latency choice; 9B-KV keeps its capabilities and removes the reprocessing of references.
+- 2026-09-05 — the preview API variant cannot be considered reproducible: the current documentation separates the changing `flux-2-klein-9b-preview` from the fixed `flux-2-klein-9b`.
 
 ## Still unknown
 
-- Независимый запуск не выполнялся: заявленные ускорения — официальные измерения, но карта не раскрывает полный benchmark-стенд и не заменяет замер на целевых референсах и разрешении.
-- BF16, FP8 и GGUF — не взаимозаменяемые runtime-пути: GGUF-конверсия, ComfyUI-GGUF и YarvixPA workflow являются сторонней интеграцией и не имеют здесь независимого E2E-подтверждения.
-- Китайский поиск дал вторичный ComfyUI-гайд, но не первичный источник; его рекомендации не повышены до официальной совместимости.
-- Нет признака, что ссылки относятся к разным моделям: BF16 и FP8 — официальные варианты одного 9B-KV, а GGUF — прямое стороннее квантование этой же базы.
+- No independent run was performed: the stated speed-ups are official measurements, but the card does not disclose the full benchmark setup and does not replace a measurement on your own references and resolution.
+- BF16, FP8 and GGUF are not interchangeable runtime paths: the GGUF conversion, ComfyUI-GGUF and the YarvixPA workflow are a third-party integration and have no independent end-to-end confirmation here.
+- The Chinese-language search turned up a secondary ComfyUI guide but not a primary source; its recommendations have not been upgraded to official compatibility.
+- There is no sign that the links refer to different models: BF16 and FP8 are official variants of one 9B-KV, and GGUF is a direct third-party quantization of the same base.
 
 ## Sources
 

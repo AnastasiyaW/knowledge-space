@@ -175,33 +175,33 @@ The report records growth in public Hub assets. It says agents, tools and MCP in
 <!-- live-update:6aa001e370f641cbb728960daecc4bcd21338fabebfa70fdff00cace46c6b210 -->
 # Hugging Face
 
-Hugging Face — экосистема открытого ИИ для тех, кто выбирает, тестирует и публикует модели.
+Hugging Face is the open AI ecosystem for those who choose, test and publish models.
 
-## 2026-12-01 — Hugging Face: открытые модели приблизились к закрытой границе
+## 2026-12-01 — Hugging Face: open models have come close to the closed frontier
 
-Осенний обзор Hugging Face оценивает отставание ведущих открытых моделей в 2–5 месяцев при примерно десятой доле стоимости. Это агрегированная оценка, а не универсальный результат для каждой задачи.
+Hugging Face's autumn review estimates the lag of leading open models at 2–5 months, at roughly a tenth of the cost. This is an aggregated estimate, not a universal result for every task.
 
-## 2026-12-01 — Hugging Face опубликовал осенний обзор открытого ИИ
+## 2026-12-01 — Hugging Face published its autumn review of open AI
 
-Обзор отмечает рекордно быстрый интерес к Qwen3.8-27B на Hub. Qwen, Kimi и DeepSeek вошли в число лабораторий, выпустивших большинство самых популярных открытых моделей. При этом разрыв открытых моделей сохраняется в научных агентных задачах.
+The review notes record-fast interest in Qwen3.8-27B on the Hub. Qwen, Kimi and DeepSeek were among the labs that released most of the most popular open models. At the same time, the gap for open models persists in scientific agentic tasks.
 
 ### Usage and practices
 
-- Создайте или выберите репозиторий Hub и войдите через веб-интерфейс или CLI. Для крупных файлов документация требует Git-Xet. [Source](https://huggingface.co/docs/hub/repositories-getting-started)
-- Отберите модель через фильтр Inference Providers или откройте её страницу. Затем протестируйте запрос в Playground или через InferenceClient. [Source](https://huggingface.co/docs/hub/en/models-inference)
-- Перед внедрением прочитайте model card: назначение, ограничения, данные обучения и результаты оценки. [Source](https://huggingface.co/docs/hub/main/model-cards)
-- При публикации модели заполните model card с назначением, ограничениями, данными обучения и результатами оценок. Так артефакт будет проверяемым и сопоставимым. [Source](https://huggingface.co/docs/hub/main/model-cards)
-- Для релиза добавьте лицензию, связанные исследования, оценочные данные и сведения о рисках по checklist Hub. [Source](https://huggingface.co/docs/hub/en/model-release-checklist)
-- Для платного инференса выдавайте fine-grained token только с нужным разрешением. Когда цена и маршрутизация важны, явно выберите провайдера или политику выбора. [Source](https://huggingface.co/docs/inference-providers/main/index)
+- Create or select a Hub repository and log in via the web interface or CLI. For large files, the documentation requires Git-Xet. [Source](https://huggingface.co/docs/hub/repositories-getting-started)
+- Select a model through the Inference Providers filter or open its page. Then test the request in the Playground or via InferenceClient. [Source](https://huggingface.co/docs/hub/en/models-inference)
+- Before deployment, read the model card: purpose, limitations, training data and evaluation results. [Source](https://huggingface.co/docs/hub/main/model-cards)
+- When publishing a model, fill in the model card with purpose, limitations, training data and evaluation results. This makes the artifact verifiable and comparable. [Source](https://huggingface.co/docs/hub/main/model-cards)
+- For a release, add the licence, related research, evaluation data and risk information per the Hub checklist. [Source](https://huggingface.co/docs/hub/en/model-release-checklist)
+- For paid inference, issue a fine-grained token only with the needed permission. When price and routing matter, explicitly choose a provider or selection policy. [Source](https://huggingface.co/docs/inference-providers/main/index)
 
 ### What practitioners say
 
-- Пользователь форума отмечает, что у части моделей Hub нет подключённого Inference Provider. Для них он предлагает самостоятельный сервер, выбранный по требованиям к цене и задержке, например TGI. (2026-02-05) [Source](https://discuss.huggingface.co/t/how-are-you-deploying-hf-models-that-dont-have-inference-providers/172964)
+- A forum user notes that some Hub models have no connected Inference Provider. For them, they suggest a self-hosted server chosen by price and latency requirements, for example TGI. (2026-02-05) [Source](https://discuss.huggingface.co/t/how-are-you-deploying-hf-models-that-dont-have-inference-providers/172964)
 
 ### Additional evidence
 
-- 2026-12-01: Первичный отчёт датирован 30 ноября 2026 года. Он оценивает отставание ведущих открытых моделей от закрытой границы в 2–5 месяцев при примерно десятой доле стоимости. Для GLM-5.3 приведено $3,99 за задачу против $13,41 у Fable 5 при разнице в один процентный пункт по DeepSWE. [Source](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
-- 2026-12-01: Отчёт называет Qwen3.8-27B рекордным по раннему интересу на Hub: более 13 тыс. likes за первый месяц и более 18 тыс. за три месяца. Авторы отдельно фиксируют сохраняющееся отставание открытых весов в научных задачах. [Source](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+- 2026-12-01: The primary report is dated 30 November 2026. It estimates the lag of leading open models behind the closed frontier at 2–5 months, at roughly a tenth of the cost. For GLM-5.3 it gives $3.99 per task versus $13.41 for Fable 5, with a one-percentage-point difference on DeepSWE. [Source](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+- 2026-12-01: The report calls Qwen3.8-27B a record for early interest on the Hub: more than 13 thousand likes in the first month and more than 18 thousand in three months. The authors separately note the persisting lag of open weights on scientific tasks. [Source](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
 - 2026-12-01: The report says Qwen3.8-27B set the fastest uptake record, while most of the most-liked open models come from China-based labs including Qwen, Kimi, and DeepSeek. [Source](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
 - 2026-12-01: The report describes record-speed Hub engagement, identifies Qwen, Kimi, and DeepSeek among the most-liked open-model labs, and reports a continuing gap on scientific-research agent workflows. [Source](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
 - 2026-12-01: The report names Kimi among the China-based labs behind a majority of the most-liked open models and says Kimi K3 saw vertical first-month growth. [Source](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
@@ -209,8 +209,8 @@ Hugging Face — экосистема открытого ИИ для тех, к�
 
 ### Limits and open questions
 
-- Осенний материал — обзор экосистемы открытого ИИ, а не анонс одной новой функции Hugging Face.
-- Сравнения производительности и стоимости зависят от отдельных бенчмарков и их harness. Их нельзя переносить на все рабочие нагрузки.
-- Две записи за 1 декабря описывают один и тот же осенний отчёт, а не два независимых изменения платформы.
+- The autumn material is a review of the open AI ecosystem, not an announcement of a single new Hugging Face feature.
+- Performance and cost comparisons depend on individual benchmarks and their harness. They cannot be carried over to all workloads.
+- The two entries for 1 December describe the same autumn report, not two independent platform changes.
 
 <!-- Retained base: 4239d1e565dc9ed69a0d761884bc701b7d8b2b76; article blob: ff3940ab1d292f7cdaf0b25b2b3dfe44641fbd59 -->

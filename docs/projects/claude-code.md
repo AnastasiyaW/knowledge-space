@@ -12,7 +12,7 @@ aliases: ["Claude Code"]
 
 ## What it is
 
-Claude Code — агент для разработчика, который читает и изменяет кодовую базу, выполняет команды и помогает довести изменение до проверяемого результата. — исследует код, исправляет ошибки, пишет тесты и запускает проверки; — работает с Git: commits, ветки и pull requests; — подключает внешние данные и инструменты через MCP; — доступен в CLI, Desktop, VS Code, JetBrains и Web. Ограничение: нужен Pro, Max, Team, Enterprise, Console или поддерживаемый облачный провайдер; бесплатный Claude.ai доступа не даёт. Вердикт: используйте его как агента в репозитории с явными проверками, а не как замену ревью и CI.
+Claude Code is a developer agent that reads and changes a codebase, runs commands and helps take a change to a verifiable result. — it explores code, fixes bugs, writes tests and runs checks; — it works with Git: commits, branches and pull requests; — it connects external data and tools through MCP; — it is available in the CLI, Desktop, VS Code, JetBrains and Web. Limitation: it requires Pro, Max, Team, Enterprise, Console or a supported cloud provider; the free Claude.ai plan does not include access. Verdict: use it as an agent in a repository with explicit checks, not as a replacement for review and CI.
 
 ## Development line
 
@@ -21,49 +21,49 @@ Claude Code — агент для разработчика, который чи�
 
 ## What changed
 
-Claude Code — линия развития расширила терминальный агент до нескольких рабочих поверхностей и сделала выбор способа аутентификации частью контроля расходов. — 2026-02-22: desktop-линия была заявлена с preview локального приложения, комментариями к diff, наблюдением за GitHub PR, исправлением CI и автоматическим merge после зелёных тестов. — 2026-05-13: важно разделять два механизма расходов: закрытый дефект v2.1.119 на macOS, где строка `HERMES.md` в недавнем commit message уводила Max-использование в extra usage, и документированный приоритет `ANTHROPIC_API_KEY` над OAuth-подпиской. — Найдено сегодня, первичный источник: 2026-08-17–21 в v2.1.234–v2.1.239 появились research-preview `/design`, карточки устройств для Remote Control и `ANTHROPIC_DEFAULT_MODEL`; текущая документация подтверждает CLI, Desktop, Web и IDE-поверхности. Ограничение: для `HERMES.md` не опубликован точный номер исправляющего релиза, а февральская desktop-хронология не подтверждена первичной заметкой. Вердикт: для текущего процесса опирайтесь на документацию по поверхностям, аутентификации и обновлениям, а исторические инциденты используйте как проверку рисков.
+The Claude Code development line expanded the terminal agent to several work surfaces and made the choice of authentication method part of cost control. — 2026-02-22: the desktop line was announced with a preview of a local app, comments on diffs, monitoring of GitHub PRs, CI fixes and automatic merge after green tests. — 2026-05-13: it is important to separate two cost mechanisms: a closed defect in v2.1.119 on macOS, where a `HERMES.md` line in a recent commit message routed Max usage into extra usage, and the documented priority of `ANTHROPIC_API_KEY` over the OAuth subscription. — Found today, primary source: on 2026-08-17–21, v2.1.234–v2.1.239 added the research-preview `/design`, device cards for Remote Control and `ANTHROPIC_DEFAULT_MODEL`; the current documentation confirms the CLI, Desktop, Web and IDE surfaces. Limitation: no exact number of the fixing release for `HERMES.md` is published, and the February desktop chronology is not confirmed by a primary note. Verdict: for the current process, rely on the documentation for surfaces, authentication and updates, and use the historical incidents as a check on risks.
 
 ## How to use this
 
 After the 2026-02-22 report, practitioners should evaluate desktop automation controls before relying on them in development workflows. The 2026-05-13 reports are not sufficient to prescribe a verified billing or API-key mitigation; research must establish the cause before operational guidance changes.
 
-1. Установите Claude Code штатным способом для своей платформы и проверьте установку через `claude --version` или `claude doctor`.
+1. Install Claude Code by the standard method for your platform and check the installation with `claude --version` or `claude doctor`.
   — <https://code.claude.com/docs/en/getting-started>
-2. Откройте каталог репозитория, запустите `claude`, пройдите вход и дайте ограниченную задачу с ожидаемым результатом.
+2. Open the repository directory, run `claude`, sign in and give it a limited task with an expected result.
   — <https://code.claude.com/docs/en/overview>
-3. В незнакомом проекте начните с обзора, затем запросите связи компонентов и трассировку нужного потока выполнения.
+3. In an unfamiliar project, start with an overview, then ask for the relationships between components and a trace of the execution flow you need.
   — <https://code.claude.com/docs/en/common-workflows>
-4. Для многозадачного или неясного изменения сначала используйте plan mode, проверьте план, затем поручите реализацию и запуск проверок.
+4. For a multi-step or unclear change, first use plan mode, review the plan, then assign the implementation and the running of checks.
   — <https://code.claude.com/docs/en/best-practices>
-5. Перед unattended- или `-p`-запуском проверьте `/status`; если должна использоваться подписка, убедитесь, что в окружении нет `ANTHROPIC_API_KEY`.
+5. Before an unattended or `-p` run, check `/status`; if the subscription should be used, make sure there is no `ANTHROPIC_API_KEY` in the environment.
   — <https://code.claude.com/docs/en/authentication>
 
 ## Best practices
 
-- Дайте агенту выполняемую проверку: тест, build, lint или screenshot; требуйте фактический результат, а не заявление об успехе.
+- Give the agent a check it can run: a test, build, lint or screenshot; require an actual result, not a claim of success.
   — <https://code.claude.com/docs/en/best-practices>
-- Для крупных изменений разделяйте explore, plan, implement и commit; для однострочного очевидного изменения план не нужен.
+- For large changes, separate explore, plan, implement and commit; for a one-line obvious change, no plan is needed.
   — <https://code.claude.com/docs/en/best-practices>
-- Держите `CLAUDE.md` коротким: команды, нестандартные правила, тесты и архитектурные решения; ситуативные инструкции переносите в skills.
+- Keep `CLAUDE.md` short: commands, non-standard rules, tests and architectural decisions; move situational instructions into skills.
   — <https://code.claude.com/docs/en/best-practices>
-- Ограничивайте разрешения allowlist-правилами и sandbox, а чувствительные действия оставляйте в Manual mode.
+- Limit permissions with allowlist rules and a sandbox, and keep sensitive actions in Manual mode.
   — <https://code.claude.com/docs/en/best-practices>
-- Сверяйте активный способ входа: `ANTHROPIC_API_KEY` выше OAuth-подписки, а в неинтерактивном `-p` он применяется всегда, если задан.
+- Check the active sign-in method: `ANTHROPIC_API_KEY` takes precedence over the OAuth subscription, and in non-interactive `-p` it is always applied if set.
   — <https://code.claude.com/docs/en/authentication>
-- Для API-расходов используйте `/usage` как оценку, а Console Usage — как источник итогового биллинга.
+- For API spending, use `/usage` as an estimate, and Console Usage as the source of final billing.
   — <https://code.claude.com/docs/en/costs>
 
 ## Superseded by this
 
-- До 2026-02-22: модель «Claude Code только в терминале» устарела; сегодня официально поддерживаются Desktop, IDE и Web наряду с CLI.
-- 2026-04-25: описание `HERMES.md` как текущего обязательного workaround устарело — issue закрыт и затронутым пользователям была обещана компенсация; точную версию исправления всё равно нельзя утверждать.
-- Найдено сегодня, 2026-09-04: предположение, что подписка всегда побеждает при наличии OAuth-входа, устарело — `ANTHROPIC_API_KEY` имеет более высокий приоритет, а `-p` использует его автоматически.
+- Before 2026-02-22: the model "Claude Code is terminal-only" is outdated; today Desktop, IDE and Web are officially supported alongside the CLI.
+- 2026-04-25: the description of `HERMES.md` as the current mandatory workaround is outdated — the issue was closed and affected users were promised compensation; the exact fixed version still cannot be stated.
+- Found today, 2026-09-04: the assumption that a subscription always wins when OAuth sign-in is present is outdated — `ANTHROPIC_API_KEY` has higher priority, and `-p` uses it automatically.
 
 ## Still unknown
 
-- Материалы от 2026-05-13 описывают два разных механизма: `HERMES.md` в commit message и приоритет `ANTHROPIC_API_KEY`; источники не доказывают, что это один дефект.
-- Точный релиз, в котором исправлен `HERMES.md`-дефект, не указан на странице закрытого issue.
-- Не найдена первичная февральская release note, подтверждающая весь набор заявленных desktop-функций и их точную дату запуска.
+- The materials of 2026-05-13 describe two different mechanisms: `HERMES.md` in a commit message and the priority of `ANTHROPIC_API_KEY`; the sources do not prove that this is one defect.
+- The exact release that fixed the `HERMES.md` defect is not stated on the closed issue page.
+- No primary February release note was found confirming the full set of announced desktop features and their exact launch date.
 
 ## Sources
 

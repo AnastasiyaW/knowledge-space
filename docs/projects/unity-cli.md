@@ -13,7 +13,7 @@ aliases: ["Unity CLI"]
 
 ## What it is
 
-Unity CLI — автономный бинарник `unity` для Unity 6.0 LTS+ и CI. — устанавливает Editor и модули; — открывает и обслуживает проекты, лицензии и авторизацию; — с `com.unity.pipeline` управляет локальным запущенным Editor или dev Player, запускает команды и C# eval. Ограничение: CLI и Pipeline остаются экспериментальными; Pipeline — отдельный пакет и по умолчанию работает локально. Вердикт: для новых скриптов и CI это замена Hub CLI, но версию beta нужно фиксировать и проверять по release notes.
+Unity CLI is a standalone `unity` binary for Unity 6.0 LTS+ and CI. — it installs the Editor and modules; — it opens and maintains projects, licenses and authorization; — with `com.unity.pipeline` it controls a locally running Editor or dev Player and runs commands and C# eval. Limitation: the CLI and Pipeline remain experimental; Pipeline is a separate package and by default works locally. Verdict: for new scripts and CI it replaces the Hub CLI, but the beta version must be pinned and checked against the release notes.
 
 ## Development line
 
@@ -21,51 +21,51 @@ Unity CLI — автономный бинарник `unity` для Unity 6.0 LTS
 
 ## What changed
 
-2026-04-04 — первая публичная beta дала единый бинарник для Windows, macOS и Linux, управления Editor, проектами, auth и machine-readable output. 2026-04-23 — появились создание проектов, просмотр changelog и обновление до выбранной версии. 2026-05-06 — Unity Hub 3.18 начал поставлять отдельный CLI, независимый от desktop Hub. 2026-05-07 — beta.4 добавила диагностику, completion и основные команды управления Editor и проектами. 2026-05-21 — service-account auth и `unity pipeline install` сделали unattended CI и подключение Pipeline штатными сценариями. 2026-06-04 — `unity eval` и `unity status` добавили C# eval и наблюдение за подключённым Editor. 2026-06-16 — добавлены лицензирование и клонирование проектов из GitHub, GitLab и Unity Version Control. 2026-06-25 — появился `unity mcp` для агентских интеграций. 2026-06-30 — ветка перешла на 1.0 beta; исправлены утечки OAuth/session ID в логах и JSON/NDJSON output. 2026-07-16 — появился тёплый интерактивный `unity shell`. 2026-07-23 — 1.0.0-beta.3 добавила history, completion, session context и framed NDJSON в shell. 2026-08-12 — beta.4 добавила winget/Homebrew и подняла Linux minimum до glibc 2.34. 2026-08-13 — beta.5 прекратила передачу имени и email из `unity bug`. 2026-08-21 — beta.6 изменила CI-значимые exit codes `unity bug` и `unity test`. 2026-09-02 — beta.8 заменила отозванную beta.7, добавила Unity-aware VCS workflow и исправила несовместимость с неопубликованной версией Pipeline.
+2026-04-04 — the first public beta provided a single binary for Windows, macOS and Linux, with Editor control, projects, auth and machine-readable output. 2026-04-23 — project creation, changelog viewing and updating to a chosen version appeared. 2026-05-06 — Unity Hub 3.18 began shipping a separate CLI, independent of the desktop Hub. 2026-05-07 — beta.4 added diagnostics, completion and the core Editor and project management commands. 2026-05-21 — service-account auth and `unity pipeline install` made unattended CI and connecting Pipeline standard workflows. 2026-06-04 — `unity eval` and `unity status` added C# eval and monitoring of a connected Editor. 2026-06-16 — licensing and cloning of projects from GitHub, GitLab and Unity Version Control were added. 2026-06-25 — `unity mcp` appeared for agent integrations. 2026-06-30 — the branch moved to 1.0 beta; OAuth and session ID leaks in logs and in JSON/NDJSON output were fixed. 2026-07-16 — a warm interactive `unity shell` appeared. 2026-07-23 — 1.0.0-beta.3 added history, completion, session context and framed NDJSON in the shell. 2026-08-12 — beta.4 added winget/Homebrew and raised the Linux minimum to glibc 2.34. 2026-08-13 — beta.5 stopped sending the name and email from `unity bug`. 2026-08-21 — beta.6 changed the CI-relevant exit codes of `unity bug` and `unity test`. 2026-09-02 — beta.8 replaced the withdrawn beta.7, added a Unity-aware VCS workflow and fixed an incompatibility with the unpublished Pipeline version.
 
 ## How to use this
 
 As of 2026-07-23, practitioners should track Unity CLI as an official Unity development line and evaluate it for command-line automation only after confirming its documented capabilities.
 
-1. Установите CLI по актуальной инструкции Unity и проверьте доступность командой `unity --version`.
+1. Install the CLI from the current Unity instructions and check that it is available with `unity --version`.
   — <https://docs.unity.com/en-us/unity-cli/use-unity-cli>
-2. Посмотрите команды через `unity --help`, установите конкретную версию Editor с нужными модулями и проверьте доступные module IDs.
+2. Look at the commands with `unity --help`, install a specific Editor version with the needed modules, and check the available module IDs.
   — <https://unity.com/ru/blog/meet-the-unity-cli>
-3. Выполните `unity auth login`, затем `unity auth status`; для unattended CI используйте поддерживаемую service-account authentication.
+3. Run `unity auth login`, then `unity auth status`; for unattended CI, use the supported service-account authentication.
   — <https://docs.unity.com/ko-kr/unity-cli/unity-cli-reference>
-4. Откройте проект через `unity open <path>`; для terminal-first CI укажите конкретную версию Editor, а не интерактивный выбор.
+4. Open a project with `unity open <path>`; for terminal-first CI, specify a concrete Editor version rather than an interactive selection.
   — <https://docs.unity.com/en-us/unity-cli/use-unity-cli>
-5. Если нужно управлять работающим Editor, установите `com.unity.pipeline` командой `unity pipeline install`, затем вызовите `unity command`, чтобы получить доступный набор команд проекта.
+5. To control a running Editor, install `com.unity.pipeline` with `unity pipeline install`, then call `unity command` to get the project's available command set.
   — <https://learn.unity.com/tutorial/6a7e194752fbca26e9ebccbe>
-6. Для CI запрашивайте JSON или NDJSON, обрабатывайте stdout отдельно от stderr и проверяйте exit code.
+6. For CI, request JSON or NDJSON, process stdout separately from stderr, and check the exit code.
   — <https://unity.com/ru/blog/meet-the-unity-cli>
 
 ## Best practices
 
-- Считайте `unity --help` у установленной версии источником истины по флагам: документация может не содержать недавно добавленную команду.
+- Treat `unity --help` of the installed version as the source of truth for flags: the documentation may not contain a recently added command.
   — <https://docs.unity.com/ko-kr/unity-cli/unity-cli-reference>
-- В CI явно задавайте версию Editor: без неё неинтерактивный `unity install` завершается ошибкой.
+- In CI, always set the Editor version explicitly: without it, a non-interactive `unity install` fails.
   — <https://docs.unity.com/ko-kr/unity-cli/unity-cli-reference>
-- Не обновляйте Linux runner до beta.4+ без glibc 2.34; для Ubuntu 20.04 и старее, Debian 11, RHEL/CentOS 8 и Amazon Linux 2 оставьте beta.3.
+- Do not update the Linux runner to beta.4+ without glibc 2.34; for Ubuntu 20.04 and older, Debian 11, RHEL/CentOS 8 and Amazon Linux 2, stay on beta.3.
   — <https://docs.unity.com/ja-jp/unity-cli/release-notes>
-- Оставляйте Pipeline на localhost, пока не спроектированы аутентификация и сеть для удалённого доступа.
+- Keep Pipeline on localhost until authentication and network access for remote use have been designed.
   — <https://learn.unity.com/tutorial/6a7e194752fbca26e9ebccbe>
-- Обновите кратковременно установленную beta.7 до beta.8: beta.7 была отозвана из-за несовместимости с ещё не опубликованным Pipeline package.
+- Update a briefly installed beta.7 to beta.8: beta.7 was withdrawn because of incompatibility with the Pipeline package that was not yet published.
   — <https://discussions.unity.com/t/unity-cli-1-0-0-beta-8-is-rolling-out/1735542>
-- Перед `unity close` сохраните изменения: ни обычный вызов, ни `--force` не сохраняют работу.
+- Save your changes before `unity close`: neither the regular call nor `--force` saves the work.
   — <https://discussions.unity.com/t/unity-cli-1-0-0-beta-8-is-rolling-out/1735542>
 
 ## Superseded by this
 
-- 2026-05-06 — для новых скриптов не следует выбирать Hub CLI с `-- --headless` как основной путь: отдельный Unity CLI предназначен для новых automation и CI сценариев; Hub CLI deprecated и поддерживается минимально. https://docs.unity.com/hub/cli-overview
-- 2026-09-02 — 1.0.0-beta.7 не является допустимой версией для обновления: релиз был отозван и заменён beta.8 из-за несовместимости с требуемым Pipeline package. https://discussions.unity.com/t/unity-cli-1-0-0-beta-8-is-rolling-out/1735542
+- 2026-05-06 — for new scripts, do not choose Hub CLI with `-- --headless` as the main path: the separate Unity CLI is meant for new automation and CI scenarios; Hub CLI is deprecated and minimally supported. https://docs.unity.com/hub/cli-overview
+- 2026-09-02 — 1.0.0-beta.7 is not a valid version to update to: the release was withdrawn and replaced by beta.8 because of incompatibility with the required Pipeline package. https://discussions.unity.com/t/unity-cli-1-0-0-beta-8-is-rolling-out/1735542
 
 ## Still unknown
 
-- Официальная документация всё ещё помечает Unity CLI как experimental; дата GA и долгосрочная поддержка не объявлены.
-- CLI и `com.unity.pipeline` — разные компоненты: без Pipeline CLI не получает поверхность управления работающим Editor или Player.
-- Официальный материал по ссылке события датирован 2026-07-20, хотя событие датировано 2026-07-23; beta.3 в release notes действительно вышла 2026-07-23.
-- Проверена официальная китайская документация, но независимый китайский отчёт об эксплуатации для рекомендаций не найден и не использован.
+- The official documentation still marks Unity CLI as experimental; the GA date and long-term support have not been announced.
+- The CLI and `com.unity.pipeline` are different components: without Pipeline, the CLI does not get the control surface for a running Editor or Player.
+- The official material linked to the event is dated 2026-07-20, although the event is dated 2026-07-23; beta.3 in the release notes was indeed released on 2026-07-23.
+- The official Chinese documentation was checked, but no independent Chinese operational report was found or used for the recommendations.
 
 ## Sources
 

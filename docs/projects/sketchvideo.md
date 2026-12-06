@@ -13,59 +13,59 @@ aliases: ["SketchVideo"]
 
 ## What it is
 
-SketchVideo — не единый инструмент для работы сегодня, а коллизия имён. — Sketch Video Synthesis (2023): оптимизирует Bézier-кривые поверх входного видео и экспортирует векторные SVG для стилизации, дорисовки и композитинга. — Sketch-based Video Generation and Editing (2025): генерирует или редактирует ролик по тексту и одному либо двум эскизам ключевых кадров. Ограничение актуального 2025 кода: до 49 кадров при 720×480; для A100 авторы указывают около 21 GB/95 s для SketchGen и 23 GB/230 s для SketchEdit. Вывод: выбирать нужно по авторскому репозиторию, а не по названию.
+SketchVideo is not a single tool for work today, but a name collision. — Sketch Video Synthesis (2023): optimizes Bézier curves over an input video and exports vector SVG for stylization, redrawing and compositing. — Sketch-based Video Generation and Editing (2025): generates or edits a clip from text and one or two keyframe sketches. Limit of the current 2025 code: up to 49 frames at 720×480; for A100 the authors state about 21 GB / 95 s for SketchGen and 23 GB / 230 s for SketchEdit. Conclusion: choose by the author's repository, not by the name.
 
 ## Development line
 
-- **2023-11-28 — SketchVideo project resources were made available.** Опубликованный код оптимизирует покадровые Bézier-кривые с CLIP-семантикой и межкадровой согласованностью, превращая исходное видео в SVG-эскиз.
-- **2025-04-07 — A later SketchVideo resource set was linked.** Другой проект предоставил код и веса для генерации и локального редактирования видео по одному или двум эскизам ключевых кадров на базе CogVideo-2b.
+- **2023-11-28 — SketchVideo project resources were made available.** The published code optimizes per-frame Bézier curves with CLIP semantics and inter-frame consistency, turning the source video into an SVG sketch.
+- **2025-04-07 — A later SketchVideo resource set was linked.** A different project provided code and weights for generating and locally editing video from one or two keyframe sketches, based on CogVideo-2b.
 
 ## What changed
 
-2023-11-28 — Sketch Video Synthesis: опубликованный код оптимизирует покадровые Bézier-кривые с CLIP-семантикой и межкадровой согласованностью, превращая исходное видео в SVG-эскиз. 2025-04-07 — SketchVideo: другой проект предоставил код и веса для генерации и локального редактирования видео по одному или двум эскизам ключевых кадров на базе CogVideo-2b.
+2023-11-28 — Sketch Video Synthesis: the published code optimizes per-frame Bézier curves with CLIP semantics and inter-frame consistency, turning the source video into an SVG sketch. 2025-04-07 — SketchVideo: a different project provided code and weights for generating and locally editing video from one or two keyframe sketches, based on CogVideo-2b.
 
-Ни один из этих шагов не является обновлением другого: это два разных проекта с одинаковым именем.
+Neither of these steps is an update to the other: these are two different projects with the same name.
 
 ## How to use this
 
 As of 2025-04-07, practitioners should compare the later geometrylearning.com and IGLICT-linked resources with the 2023 project resources before selecting a SketchVideo implementation.
 
-1. Для генеративного проекта создайте окружение Python 3.10 и установите зависимости; репозиторий требует diffusers==0.30.1.
+1. For the generative project, create a Python 3.10 environment and install dependencies; the repository requires diffusers==0.30.1.
   — <https://github.com/IGLICT/SketchVideo>
-2. Скачайте веса SketchGen или SketchEdit и базовую модель CogVideo-2b, затем пропишите пути к ним в скриптах или config.py.
+2. Download the SketchGen or SketchEdit weights and the base CogVideo-2b model, then set their paths in the scripts or config.py.
   — <https://github.com/IGLICT/SketchVideo>
-3. Для генерации подготовьте эскиз 720×480 на одном или двух кадрах и запустите test_sketch_gen_single.sh либо test_sketch_gen_two.sh.
+3. For generation, prepare a 720×480 sketch on one or two frames and run test_sketch_gen_single.sh or test_sketch_gen_two.sh.
   — <https://github.com/IGLICT/SketchVideo>
-4. Для редактирования подготовьте 49-кадровое видео 720×480, эскиз ключевого кадра и маски редактируемых областей, затем запустите test_sketch_edit.sh.
+4. For editing, prepare a 49-frame 720×480 video, a keyframe sketch and masks of the editable areas, then run test_sketch_edit.sh.
   — <https://github.com/IGLICT/SketchVideo>
-5. Для векторизации видео используйте отдельный репозиторий 2023 года: установите зависимости, подготовьте клип короче 70 кадров с масками, постройте atlas и выполните operate_clipavideo.sh.
+5. For video vectorization, use the separate 2023 repository: install dependencies, prepare a clip shorter than 70 frames with masks, build the atlas and run operate_clipavideo.sh.
   — <https://github.com/yudianzheng/SketchVideo>
 
 ## Best practices
 
-- Не смешивайте веса, инструкции и результаты двух репозиториев: их авторы, задачи и пайплайны различны.
+- Do not mix the weights, instructions and results of the two repositories: their authors, tasks and pipelines are different.
   — <https://github.com/yudianzheng/SketchVideo>
-- Для SketchVideo 2025 начинайте с одного или двух ключевых эскизов строго в 720×480; для редактирования входной клип должен содержать 49 кадров.
+- For SketchVideo 2025, start with one or two keyframe sketches at exactly 720×480; for editing, the input clip must contain 49 frames.
   — <https://github.com/IGLICT/SketchVideo>
-- При нестабильном результате генеративного проекта пробуйте другие seed; авторы прямо не гарантируют успех на каждом запуске. Меньшее число DDIM-шагов сокращает время инференса.
+- If the result of the generative project is unstable, try other seeds; the authors do not explicitly guarantee success on every run. Fewer DDIM steps reduce inference time.
   — <https://github.com/IGLICT/SketchVideo>
-- Для проекта 2023 ограничивайте входной клип менее чем 70 кадрами и готовьте маски foreground-объекта до построения atlas.
+- For the 2023 project, limit the input clip to fewer than 70 frames and prepare foreground object masks before building the atlas.
   — <https://github.com/yudianzheng/SketchVideo>
 
 ## Superseded by this
 
-- 2025-04-07: предположение, что IGLICT/SketchVideo является новой версией yudianzheng/SketchVideo, неверно; это независимый CVPR 2025 проект.
-- 2025-04-01: для задачи генерации или редактирования по эскизу применим IGLICT/SketchVideo с весами; это не замена векторизации SVG из проекта 2023 года.
+- 2025-04-07: the assumption that IGLICT/SketchVideo is a new version of yudianzheng/SketchVideo is wrong; it is an independent CVPR 2025 project.
+- 2025-04-01: for the task of sketch-based generation or editing, IGLICT/SketchVideo with weights applies; it is not a replacement for the SVG vectorization from the 2023 project.
 
 ## Still unknown
 
-- Страница http://geometrylearning.com/SketchVideo/ была недоступна при проверке, поэтому её содержимое не использовано.
-- Не найдено доказательств общей кодовой базы, команды или преемственности между репозиториями 2023 и 2025; их следует вести как два отдельных subject_key.
-- event_findings: 2023-11-28 — arXiv-первичник от 2023-11-26 уточняет авторов (Yudian Zheng, Xiaodong Cun, Menghan Xia, Chi-Man Pun) и то, что метод оптимизирует Bézier-кривые с CLIP-семантической потерей и atlas-based consistency loss; источник https://arxiv.org/abs/2311.15306.
-- event_findings: 2025-04-07 — репозиторий уточняет названия весов SketchGen и SketchEdit, базу CogVideo-2b и лимит 49 кадров 720×480; README датирует релиз кода и весов 2025-04-01; источник https://github.com/IGLICT/SketchVideo.
-- new_events: 2023-11-26 — опубликован arXiv-препринт Sketch Video Synthesis; источник https://arxiv.org/abs/2311.15306.
-- new_events: 2025-03-30 — для независимого SketchVideo запущена project page и обновлён arXiv-препринт; источник https://github.com/IGLICT/SketchVideo.
-- new_events: 2025-04-01 — для независимого SketchVideo опубликованы код и веса; источник https://github.com/IGLICT/SketchVideo.
+- The page http://geometrylearning.com/SketchVideo/ was unavailable at the time of checking, so its content was not used.
+- No evidence of a shared codebase, team or continuity between the 2023 and 2025 repositories was found; they should be tracked as two separate subject_keys.
+- 2023-11-28 — the arXiv primary source from 2023-11-26 specifies the authors (Yudian Zheng, Xiaodong Cun, Menghan Xia, Chi-Man Pun) and that the method optimizes Bézier curves with a CLIP semantic loss and an atlas-based consistency loss; source https://arxiv.org/abs/2311.15306.
+- 2025-04-07 — the repository specifies the names of the SketchGen and SketchEdit weights, the CogVideo-2b base and the 49-frame 720×480 limit; the README dates the code and weights release to 2025-04-01; source https://github.com/IGLICT/SketchVideo.
+- 2023-11-26 — the arXiv preprint Sketch Video Synthesis was published; source https://arxiv.org/abs/2311.15306.
+- 2025-03-30 — a project page was launched for the independent SketchVideo and the arXiv preprint was updated; source https://github.com/IGLICT/SketchVideo.
+- 2025-04-01 — code and weights were published for the independent SketchVideo; source https://github.com/IGLICT/SketchVideo.
 
 ## Sources
 

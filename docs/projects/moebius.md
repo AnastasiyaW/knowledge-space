@@ -64,7 +64,6 @@ As of 2026-06-20, practitioners should consult Moebius's project, code, and Hugg
 ## Still unknown
 
 - The Hugging Face page labels the model license MIT, while the repository README says Apache-2.0 for code and pretrained weights. Confirm the intended license with the maintainers before a commercial deployment.
-- The supplied schema has no event_findings or new_events fields; their required content is retained in what_changed.
 - No independent hardware reproduction was found for the reported 26.01 ms-per-step or over-15x speed claim.
 - The generic Hugging Face Diffusers example appears prompt-only, while the repository documents image-and-mask inpainting; the Hub pipeline’s exact masking interface was not independently verified.
 

@@ -13,54 +13,54 @@ aliases: ["XVerse"]
 
 ## What it is
 
-XVerse — открытая реализация на базе FLUX.1-dev для художников и разработчиков, которым нужен управляемый text-to-image с одним или несколькими референсами. Возможности: раздельная идентичность субъектов; управление позой, стилем и освещением; локальный Gradio и CLI; XVerseBench. Предел: базовый режим требует 24 ГБ VRAM для двух условий, а режим с CPU offload — 16 ГБ для трёх, с заметной потерей скорости. Вердикт: применим локально для multi-subject personalization, но опубликованное веб-демо сейчас показывает runtime error.
+XVerse is an open implementation based on FLUX.1-dev for artists and developers who need controllable text-to-image generation with one or more references. Capabilities: separate identity control for subjects; control of pose, style and lighting; local Gradio and CLI; XVerseBench. Limit: the base mode requires 24 GB VRAM for two conditions, and the CPU-offload mode requires 16 GB for three, with a noticeable loss of speed. Verdict: applicable locally for multi-subject personalisation, but the published web demo currently shows a runtime error.
 
 ## Development line
 
-- **2025-06-30 — XVerse public resources were linked.** Статья была опубликована 2025-06-26, а код — выпущен 2025-06-26; модель применяет token-specific text-stream modulation в DiT. Дополнение к событию: статья называет точный preprint arXiv:2506.21416 и авторов ByteDance; XVerseBench включает 20 человеческих идентичностей, 74 объекта, 45 животных и 300 тестовых промптов (страница проекта, без собственной даты публикации).
-- **2025-11-12 — XVerse Hugging Face Space was highlighted.** Репозиторий датирует выпуск демо 2025-07-10. При проверке 2026-09-05 Space отдаёт runtime error, поэтому его нельзя считать доступным рабочим путём.
+- **2025-06-30 — XVerse public resources were linked.** The article was published on 2025-06-26, and the code was released on 2025-06-26; the model applies token-specific text-stream modulation in DiT. Addition to the event: the article names the exact preprint arXiv:2506.21416 and the ByteDance authors; XVerseBench includes 20 human identities, 74 objects, 45 animals and 300 test prompts (project page, without its own publication date).
+- **2025-11-12 — XVerse Hugging Face Space was highlighted.** The repository dates the demo release to 2025-07-10. When checked on 2026-09-05, the Space returns a runtime error, so it cannot be considered an available working path.
 
 ## What changed
 
-2025-06-30 — публичный старт XVerse: статья была опубликована 2025-06-26, а код — выпущен 2025-06-26; модель применяет token-specific text-stream modulation в DiT. Дополнение к событию: статья называет точный preprint arXiv:2506.21416 и авторов ByteDance; XVerseBench включает 20 человеческих идентичностей, 74 объекта, 45 животных и 300 тестовых промптов (страница проекта, без собственной даты публикации). 2025-11-12 — ссылка вела на официальный Hugging Face Space, но это не обозначает новый релиз модели: репозиторий датирует выпуск демо 2025-07-10. При проверке 2026-09-05 Space отдаёт runtime error, поэтому его нельзя считать доступным рабочим путём.
+2025-06-30 — the public start of XVerse: the article was published on 2025-06-26, and the code was released on 2025-06-26; the model applies token-specific text-stream modulation in DiT. Addition to the event: the article names the exact preprint arXiv:2506.21416 and the ByteDance authors; XVerseBench includes 20 human identities, 74 objects, 45 animals and 300 test prompts (project page, without its own publication date). 2025-11-12 — the link led to the official Hugging Face Space, but this does not mark a new model release: the repository dates the demo release to 2025-07-10. When checked on 2026-09-05, the Space returns a runtime error, so it cannot be considered an available working path.
 
-Новые самостоятельные события: 2025-07-08 — добавлен low-VRAM inference, заявлен запуск с 24 ГБ VRAM; 2025-07-10 — выпущен Hugging Face Space; 2025-07-18 — добавлены квантизованные diffusion-модели и group offload с заявленным запуском от 16 ГБ VRAM; 2025-09-19 — работа принята на NeurIPS 2025. Все четыре даты опубликованы в журнале изменений официального репозитория.
+New standalone events: 2025-07-08 — low-VRAM inference added, with a declared launch on 24 GB VRAM; 2025-07-10 — Hugging Face Space released; 2025-07-18 — quantised diffusion models and group offload added, with a declared launch from 16 GB VRAM; 2025-09-19 — the work was accepted at NeurIPS 2025. All four dates are published in the changelog of the official repository.
 
 ## How to use this
 
-From 2025-06-30, practitioners could locate XVerse's official project, code, and model resources together; by 2025-11-12, they should also check the official Hugging Face Space as its public interactive entry point, while treating the Space's launch or change date as unverified.
+From 2025-06-30, practitioners could locate XVerse's official project, code and model resources together; by 2025-11-12, they should also check the official Hugging Face Space as its public interactive entry point, while treating the Space's launch or change date as unverified.
 
-1. Клонировать репозиторий, создать окружение Python 3.10.16, установить зафиксированные PyTorch 2.6.0/CUDA 12.4, requirements, FlashAttention и httpx, затем скачать checkpoints и отдельно добавить model_ir_se50.pth.
+1. Clone the repository, create a Python 3.10.16 environment, install the pinned PyTorch 2.6.0/CUDA 12.4, requirements, FlashAttention and httpx, then download the checkpoints and separately add model_ir_se50.pth.
   — <https://github.com/bytedance/XVerse>
-2. Задать пути к Florence-2, SAM2, InsightFace, CLIP, FLUX.1-dev, DPG-VQA и DINO; запустить локальный интерфейс командой python run_gradio.py.
+2. Set the paths to Florence-2, SAM2, InsightFace, CLIP, FLUX.1-dev, DPG-VQA and DINO; start the local interface with the command python run_gradio.py.
   — <https://github.com/bytedance/XVerse>
-3. Для воспроизводимого запуска передать prompt, изображения, подписи и флаги idips в inference_single_sample.py; для нескольких референсов количества images, captions и idips должны совпадать.
+3. For a reproducible run, pass the prompt, images, captions and idips flags to inference_single_sample.py; for several references, the counts of images, captions and idips must match.
   — <https://github.com/bytedance/XVerse>
-4. При дефиците памяти включить use_low_vram либо use_lower_vram; для квантизованных FLUX использовать документированный bnb-nf4 или GGUF-путь и повторно подобрать веса.
+4. When memory is short, enable use_low_vram or use_lower_vram; for quantised FLUX, use the documented bnb-nf4 or GGUF path and select the weights again.
   — <https://github.com/bytedance/XVerse>
 
 ## Best practices
 
-- Включайте в основной prompt точное описание каждого активного референса либо используйте ENT1/ENT2: без него генерация завершается ошибкой.
+- Include an exact description of each active reference in the main prompt, or use ENT1/ENT2: without it, generation fails with an error.
   — <https://github.com/bytedance/XVerse>
-- Не включайте CPU offload без необходимости: документация прямо предупреждает о существенном снижении скорости.
+- Do not enable CPU offload without need: the documentation explicitly warns about a substantial drop in speed.
   — <https://github.com/bytedance/XVerse>
-- После перехода на квантизованный FLUX заново подберите weight_id, weight_ip и LoRA scales: квантизация может ухудшить результат.
+- After switching to quantised FLUX, select weight_id, weight_ip and LoRA scales again: quantisation may worsen the result.
   — <https://github.com/bytedance/XVerse>
-- Для оценки изменений запускайте supplied XVerseBench script; он сохраняет результаты в results.
+- To evaluate changes, run the supplied XVerseBench script; it saves the results in results.
   — <https://github.com/bytedance/XVerse>
 
 ## Superseded by this
 
-- 2025-07-08: прежнее требование полноценного режима с большей памятью частично заменено режимом low-VRAM на 24 ГБ для до двух условий.
-- 2025-07-18: low-VRAM guidance от 2025-07-08 расширена квантизацией и group offload; заявленный минимум стал 16 ГБ VRAM для до трёх условий.
-- 2026-09-05: рекомендация использовать официальный Space как рабочий путь устарела до восстановления сервиса: страница показывает runtime error; локальный запуск остаётся документированным путём.
+- 2025-07-08: the earlier requirement of the full mode with more memory was partly replaced by the low-VRAM mode on 24 GB for up to two conditions.
+- 2025-07-18: the low-VRAM guidance of 2025-07-08 was extended with quantisation and group offload; the declared minimum became 16 GB VRAM for up to three conditions.
+- 2026-09-05: the recommendation to use the official Space as the working path is obsolete until the service is restored: the page shows a runtime error; local launch remains the documented path.
 
 ## Still unknown
 
-- Официальный README отмечает ComfyUI implementation и Benchmark Leaderboard как невыпущенные; отдельного поддерживаемого ComfyUI-пути подтверждать нельзя.
-- Hugging Face Space в предоставленном событии 2025-11-12 не содержит собственного датированного changelog, поэтому нельзя надёжно установить, что именно изменилось в этот день, помимо наличия ссылки на демо.
-- Название XVerse также используется несвязанной организацией xverse для языковых моделей; в этой истории речь идёт только о ByteDance XVerse для генерации изображений.
+- The official README marks the ComfyUI implementation and the Benchmark Leaderboard as not yet released; a separate supported ComfyUI path cannot be confirmed.
+- The Hugging Face Space in the supplied 2025-11-12 event has no dated changelog of its own, so it cannot be reliably established what changed on that day beyond the presence of a link to the demo.
+- The name XVerse is also used by the unrelated organisation xverse for language models; this history concerns only ByteDance's XVerse for image generation.
 
 ## Sources
 

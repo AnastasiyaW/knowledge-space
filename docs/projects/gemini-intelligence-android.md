@@ -62,7 +62,6 @@ We track Gemini Intelligence for Android as an official Android development line
 
 ## Still unknown
 
-- The entry event is dated 2026-05-15, but Google published its primary URL on 2026-05-12. We keep 2026-05-15 for the event line and note the difference in event_findings.
 - Google does not name the exact Gemini model that powers Gemini Intelligence features in these materials.
 - The current Gemini Intelligence documentation lists Pixel 11 and foldable Samsung devices, while screen automation documentation lists Pixel 10, Galaxy S26, and select Galaxy Z Fold8/Flip8 models. This shows separate feature availability matrices rather than universal compatibility.
 

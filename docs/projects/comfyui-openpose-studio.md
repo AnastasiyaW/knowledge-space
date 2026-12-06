@@ -13,49 +13,49 @@ aliases: ["OpenPose Studio for ComfyUI"]
 
 ## What it is
 
-OpenPose Studio for ComfyUI — редактор поз внутри ComfyUI для художника, который хочет поправить скелет, руки или JSON, а не принимать результат pose-estimator как есть. Возможности: COCO-18 тело, по-точечная правка рук, галерея и объединение JSON-поз, вход DWPose и выходы IMAGE/JSON/KPS. Ограничение: точки лица сохраняются и рендерятся, но по отдельности не редактируются. Вердикт: это практичная альтернатива отдельному OpenPose-редактору, если контроль позы уже нужен в графе ComfyUI.
+OpenPose Studio for ComfyUI is a pose editor inside ComfyUI for an artist who wants to fix the skeleton, hands or JSON rather than accept the pose-estimator result as is. Capabilities: COCO-18 body, point-by-point hand editing, gallery and merging of JSON poses, DWPose input, and IMAGE/JSON/KPS outputs. Limitation: face points are kept and rendered but cannot be edited individually. Verdict: this is a practical alternative to a separate OpenPose editor when pose control is already needed in a ComfyUI graph.
 
 ## Development line
 
-- **2026-07-28 — ComfyUI-OpenPose-Studio repository referenced.** Редактор рук получил больше рабочей области, а фоновые референсы и направляющие были исправлены для увеличенного режима.
+- **2026-07-28 — ComfyUI-OpenPose-Studio repository referenced.** The hand editor got a larger working area, and background references and guides were fixed for the enlarged mode.
 
 ## What changed
 
-2026-07-28 — актуальным ближайшим состоянием был OpenPose Studio 2.0.2: редактор рук получил больше рабочей области, а фоновые референсы и направляющие были исправлены для увеличенного режима. 2026-07-29 — версия 2.1.0 добавила предпросмотр выбранной позы в Gallery, 14 жестов рук и инструменты восстановления/удаления точек руки. 2026-07-30 — версия 2.1.1 добавила локализацию на хинди. 2026-08-08 — версия 2.2.0 добавила вставку отсутствующей руки перетаскиванием, выбор ориентации ладони и уведомление об обновлении. 2026-08-14 — версия 2.3.0 добавила адаптивный сенсорный интерфейс и компактную мобильную Gallery.
+2026-07-28 — the closest current state was OpenPose Studio 2.0.2: the hand editor got a larger working area, and background references and guides were fixed for the enlarged mode. 2026-07-29 — version 2.1.0 added a preview of the selected pose in Gallery, 14 hand gestures, and tools to restore and delete hand points. 2026-07-30 — version 2.1.1 added Hindi localization. 2026-08-08 — version 2.2.0 added inserting a missing hand by dragging, choice of palm orientation, and an update notification. 2026-08-14 — version 2.3.0 added an adaptive touch interface and a compact mobile Gallery.
 
 ## How to use this
 
 As of 2026-07-28, practitioners should treat ComfyUI-OpenPose-Studio as a project to evaluate from its linked GitHub repository; the available record does not yet support a more specific installation or workflow recommendation.
 
-1. В ComfyUI Extension Manager откройте Nodes Manager, найдите `openpose-studio`, установите расширение и перезапустите ComfyUI.
+1. In the ComfyUI Extension Manager, open Nodes Manager, find `openpose-studio`, install the extension and restart ComfyUI.
   — <https://raw.githubusercontent.com/andreszs/ComfyUI-OpenPose-Studio/main/docs/README.md>
-2. Добавьте узел `image > OpenPose Studio`, откройте редактор через предпросмотр, выберите позу из пресета или Gallery и перетащите ключевые точки.
+2. Add the `image > OpenPose Studio` node, open the editor via the preview, choose a pose from a preset or the Gallery, and drag the keypoints.
   — <https://raw.githubusercontent.com/andreszs/ComfyUI-OpenPose-Studio/main/docs/README.md>
-3. Нажмите Apply; подключите `image` к следующим image-узлам, а `kps` — к ControlNet/OpenPose-совместимому узлу.
+3. Click Apply; connect `image` to the next image nodes, and connect `kps` to a ControlNet / OpenPose-compatible node.
   — <https://raw.githubusercontent.com/andreszs/ComfyUI-OpenPose-Studio/main/docs/README.md>
-4. Для исправления результата детектора подключите выход DWPose Estimator к необязательному входу `pose_keypoint`, затем уточните точки в редакторе.
+4. To fix the detector's result, connect the DWPose Estimator output to the optional `pose_keypoint` input, then refine the points in the editor.
   — <https://raw.githubusercontent.com/andreszs/ComfyUI-OpenPose-Studio/main/docs/README.md>
 
 ## Best practices
 
-- Перед импортом проверяйте JSON: нужны числовые координаты и структура с `pose_keypoints_2d`; для тела ожидаются 18 ключевых точек.
+- Check JSON before importing: numeric coordinates and a structure with `pose_keypoints_2d` are required; the body is expected to have 18 keypoints.
   — <https://raw.githubusercontent.com/andreszs/ComfyUI-OpenPose-Studio/main/docs/README.md>
-- Для несоответствующих размеров поз сначала масштабируйте их до целевого разрешения: Pose Merger не выравнивает разрешение коллекции автоматически.
+- For poses of mismatched sizes, first scale them to the target resolution: Pose Merger does not align the collection's resolution automatically.
   — <https://raw.githubusercontent.com/andreszs/ComfyUI-OpenPose-Studio/main/docs/README.md>
-- Если редактор или предпросмотр не появился, полностью перезапустите ComfyUI, сделайте жёсткое обновление страницы и проверьте browser console и startup log.
+- If the editor or preview does not appear, fully restart ComfyUI, do a hard page refresh, and check the browser console and startup log.
   — <https://raw.githubusercontent.com/andreszs/ComfyUI-OpenPose-Studio/main/docs/README.md>
-- Фоновые изображения используйте как временный референс: они сохраняются в рамках сессии ComfyUI, но не записываются в workflow.
+- Use background images as a temporary reference: they are kept within the ComfyUI session but are not written to the workflow.
   — <https://raw.githubusercontent.com/andreszs/ComfyUI-OpenPose-Studio/main/docs/README.md>
 
 ## Superseded by this
 
-- 2026-07-29: прежняя Gallery без предпросмотра выбранной позы и 14 встроенных жестов рук заменена поведением 2.1.0.
-- 2026-08-08: прежний ручной путь добавления отсутствующих рук заменён поддерживаемой вставкой drag-to-canvas в 2.2.0.
-- 2026-08-14: прежняя desktop-first компоновка заменена адаптивными сенсорными представлениями 2.3.0.
+- 2026-07-29: the earlier Gallery without a preview of the selected pose and without the 14 built-in hand gestures was replaced by the 2.1.0 behavior.
+- 2026-08-08: the earlier manual way of adding missing hands was replaced by the supported drag-to-canvas insertion in 2.2.0.
+- 2026-08-14: the earlier desktop-first layout was replaced by the adaptive touch views of 2.3.0.
 
 ## Still unknown
 
-- Для события 2026-07-28 не найден отдельный первичный релиз или commit с этой точной датой. Подтверждённый ближайший релиз 2.0.2 датирован авторским changelog 2026-07-27; поэтому его детали приведены как уточнение к событию, а не как новый шаг на 2026-07-28.
+- For the 2026-07-28 event, no separate primary release or commit with this exact date was found. The confirmed nearest release, 2.0.2, is dated by the author's changelog 2026-07-27; therefore its details are given as a clarification of the event, not as a new step on 2026-07-28.
 
 ## Sources
 

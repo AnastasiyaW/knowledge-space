@@ -13,13 +13,13 @@ aliases: ["Comfy-MSS"]
 
 ## What it is
 
-Comfy-MSS — набор custom nodes ComfyUI поверх pymss для разделения AUDIO на вокал и инструментальные стемы.
+Comfy-MSS is a set of ComfyUI custom nodes on top of pymss for separating AUDIO into vocals and instrumental stems.
 
-Возможности: MSS и VR/UVR-разделение, пользовательские MSST-модели, пакетная загрузка, ensemble, инверсия фазы, нормализация и сохранение WAV/FLAC/MP3.
+Features: MSS and VR/UVR separation, custom MSST models, batch loading, ensemble, phase inversion, normalization and saving WAV/FLAC/MP3.
 
-Ограничение: пользовательский маршрут поддерживает только MSST, а графы v1.0.x несовместимы с v1.1.0+ из-за переименования типов узлов.
+Limitation: the custom route supports only MSST, and v1.0.x graphs are incompatible with v1.1.0+ because of the renaming of node types.
 
-Вердикт: это более полный маршрут для stem separation в ComfyUI, но обновление до 1.1 требует пересобрать старые графы.
+Verdict: this is the fuller route for stem separation in ComfyUI, but updating to 1.1 requires rebuilding old graphs.
 
 ## Development line
 
@@ -27,43 +27,43 @@ Comfy-MSS — набор custom nodes ComfyUI поверх pymss для разд
 
 ## What changed
 
-2026-07-06 — Comfy-MSS был задокументирован как пакет для разделения ComfyUI AUDIO на вокальные и инструментальные стемы через модели MSS и VR/UVR, с ensemble, нормализацией и phase-invert.
+2026-07-06 — Comfy-MSS was documented as a package for separating ComfyUI AUDIO into vocal and instrumental stems via MSS and VR/UVR models, with ensemble, normalization and phase-invert.
 
-2026-05-31 — опубликован тег 1.0.0. 2026-06-03 — тег 1.0.1 закрепил версию пакета. 2026-06-13 — 1.0.2 обновил зависимость pymss до 2.0.6. 2026-06-28 — 1.0.3 переработал узлы и нормализовал обработку ширины интерфейса. 2026-08-03 — 1.0.4 привёл пользовательские модели в соответствие с pymss: нужен отдельный каталог с weight-файлом и YAML; VR/UVR исключены из Custom MSS Separate. 2026-08-11 — 1.1.0 переименовал типы узлов и сделал графы 1.0.x несовместимыми.
+2026-05-31 — tag 1.0.0 was published. 2026-06-03 — tag 1.0.1 pinned the package version. 2026-06-13 — 1.0.2 updated the pymss dependency to 2.0.6. 2026-06-28 — 1.0.3 reworked the nodes and normalized the handling of interface width. 2026-08-03 — 1.0.4 aligned custom models with pymss: a separate directory with a weight file and YAML is needed; VR/UVR were excluded from Custom MSS Separate. 2026-08-11 — 1.1.0 renamed node types and made 1.0.x graphs incompatible.
 
 ## How to use this
 
 As of 2026-07-06, make no practitioner workflow change from these links alone; wait for sourced release or post-content evidence before adopting or documenting Comfy-MSS usage.
 
-1. Установить репозиторий в `ComfyUI/custom_nodes` и установить `pymss` в то же Python-окружение, что использует ComfyUI; затем перезапустить ComfyUI.
+1. Install the repository into `ComfyUI/custom_nodes` and install `pymss` in the same Python environment that ComfyUI uses; then restart ComfyUI.
   — <https://github.com/pymss-project/comfy-mss>
-2. Подать AUDIO в `MSS Separate` либо `VR Separate`, выбрать каталоговую модель, устройство и источник загрузки; отсутствующая модель по умолчанию загружается автоматически.
+2. Feed AUDIO into `MSS Separate` or `VR Separate`, choose the directory model, device and download source; a missing model is downloaded automatically by default.
   — <https://github.com/pymss-project/comfy-mss>
-3. Для серии файлов использовать `Load Audio Batch` и list-вариант separator; последующие узлы выполняются по каждому элементу списка.
+3. For a series of files, use `Load Audio Batch` and the list variant of the separator; subsequent nodes run on each list item.
   — <https://github.com/pymss-project/comfy-mss>
-4. Для своей MSST-модели положить weight-файл и `.yaml` в отдельную дочернюю папку `<pymss_model_dir>/custom`, затем нажать `Refresh Models`.
+4. For your own MSST model, put the weight file and `.yaml` into a separate subfolder `<pymss_model_dir>/custom`, then click `Refresh Models`.
   — <https://github.com/pymss-project/comfy-mss>
-5. Сохранить полученные стемы через `Save Audio`; доступны WAV, FLAC и MP3 с частотой 32/44,1/48 кГц.
+5. Save the resulting stems through `Save Audio`; WAV, FLAC and MP3 are available at 32/44.1/48 kHz.
   — <https://github.com/pymss-project/comfy-mss>
 
 ## Best practices
 
-- Перед обновлением до 1.1.0 сохранить и пересобрать графы v1.0.x: переименование типов узлов делает их несовместимыми.
+- Before updating to 1.1.0, save and rebuild the v1.0.x graphs: the renaming of node types makes them incompatible.
   — <https://github.com/pymss-project/comfy-mss/blob/main/README.md>
-- Оставлять `chunk_size` и `overlap_size` в значении Default, пока не нужна проверенная настройка: тогда применяются значения YAML выбранной модели.
+- Leave `chunk_size` and `overlap_size` at Default until a verified setting is needed: then the YAML values of the selected model apply.
   — <https://github.com/pymss-project/comfy-mss>
-- Для переносимых workflow не вшивать машинные пути: использовать стандартный каталог `ComfyUI/models/pymss`, переменные `COMFY_MSS_MODEL_DIR`/`PYMSS_MODEL_DIR` или extra model paths.
+- For portable workflows, do not hard-code machine paths: use the standard `ComfyUI/models/pymss` directory, the `COMFY_MSS_MODEL_DIR`/`PYMSS_MODEL_DIR` variables, or extra model paths.
   — <https://github.com/pymss-project/comfy-mss>
 
 ## Superseded by this
 
-- 2026-08-03 — прежняя практика произвольного custom-layout заменена требованием отдельной папки с поддерживаемым weight-файлом и YAML; VR/UVR больше не относятся к Custom MSS Separate.
-- 2026-08-11 — workflow v1.0.x устарели для 1.1.0+ и требуют пересборки из-за переименования node types.
+- 2026-08-03 — the earlier practice of arbitrary custom layout is replaced by the requirement of a separate folder with a supported weight file and YAML; VR/UVR no longer belong to Custom MSS Separate.
+- 2026-08-11 — v1.0.x workflows are obsolete for 1.1.0+ and must be rebuilt because of the renaming of node types.
 
 ## Still unknown
 
-- Пакет не публикует GitHub Releases; даты и scope его версий подтверждены тегами, а не отдельными release notes.
-- Точка 2026-07-06 является датой независимого документирования Comfy-MSS, а не подтверждённым релизом самого пакета.
+- The package does not publish GitHub Releases; the dates and scope of its versions are confirmed by tags, not by separate release notes.
+- The 2026-07-06 point is the date of independent documentation of Comfy-MSS, not a confirmed release of the package itself.
 
 ## Sources
 

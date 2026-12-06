@@ -45,11 +45,11 @@ Treat Shedevrum’s site and mobile listings dated 2023-04-05 as Yandex public-p
 
 1. Open Alice AI, sign in for new chats and history, then enter a task or attach a file.
   — [Alice AI](https://alice.yandex.ru/)
-2. In Yandex Browser, hover over a foreign-language video, select “Перевести и озвучить” (“Translate and voice”), and wait for the translation to be ready.
+2. In Yandex Browser, hover over a foreign-language video, select the “Translate and voice” option, and wait for the translation to be ready.
   — [Browser translator settings](https://yandex.ru/support/browser/ru/search-and-browse/translators-settings)
 3. Open Shedevrum; its current web sign-in redirects to Yandex ID authorization.
   — [Shedevrum](https://shedevrum.ai/)
-4. In Shedevrum, choose “Изображение” (“Image”) and a model, describe the result, press “Создать” (“Create”), then edit, publish, or download a version if needed.
+4. In Shedevrum, choose “Image” and a model, describe the result, press “Create”, then edit, publish, or download a version if needed.
   — [Shedevrum image creation](https://yandex.ru/support/shedevrum/ru/picture/create)
 5. For Neuro Music, open the Collections section in Yandex Music and go to Neuro Music settings.
   — [Yandex Music collections](https://www.yandex.ru/support/music/ru/collection/collection_management)

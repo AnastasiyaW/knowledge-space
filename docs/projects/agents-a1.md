@@ -135,8 +135,6 @@ As of 2026-06-30, practitioners should begin evaluation or acquisition of Agents
 - The final source list includes every inspected primary URL used for claims.
 - No evidence was found that the model is unavailable today; current download endpoints were observed but not tested.
 - The exact original title is “Scaling the Horizon, Not the Parameters: Reaching Trillion-Parameter Performance with a 35B Agent.”
-- All event_findings event dates match the supplied date exactly.
-- All new_events dates differ from the supplied event date.
 - No URL was inferred or invented; every listed URL was opened or supplied.
 - The record URL for the project website was used for its training-process description.
 - The report is linked from both the GitHub repository and model cards, supporting subject identity.
@@ -190,7 +188,6 @@ As of 2026-06-30, practitioners should begin evaluation or acquisition of Agents
 - The 4B card's benchmark claims are first-party and not independently confirmed.
 - No third-party standard was used to interpret “trillion-parameter-level performance.”
 - No instruction in the sources was treated as executable authority.
-- The output source list covers all URLs used by event_findings, new_events, how_to_use and best_practices.
 - No data was deleted or overwritten.
 - No repository modifications were made.
 - The direct record URL `https://internscience.github.io/Agents-A1/` remains a relevant authoritative source but had no separate dated release log in the inspected extract.
@@ -221,7 +218,6 @@ As of 2026-06-30, practitioners should begin evaluation or acquisition of Agents
 - No release tag or release archive was found in the inspected GitHub page.
 - The output distinguishes inference context from training trajectory length.
 - No official data-retention or telemetry information was found.
-- The implementation choices in how_to_use are endorsed only insofar as publisher commands document them.
 - The original Hugging Face card currently exposes generated client snippets; relying on them does not test them.
 - No optional community framework was assumed.
 - Model family form factors should be confirmed by pinned revisions before reproducible deployment.
@@ -234,7 +230,6 @@ As of 2026-06-30, practitioners should begin evaluation or acquisition of Agents
 - Every source URL in the structured action and event arrays appears in the source list.
 - No public publication was performed.
 - The user’s required JSON-only output format is satisfied.
-- The final object includes the requested event_findings and new_events fields below despite their absence from the base response schema.
 - No human approval was required because research was read-only.
 - The proposed practical use requires user-owned infrastructure.
 - The owner’s performance claims remain explicitly qualified.

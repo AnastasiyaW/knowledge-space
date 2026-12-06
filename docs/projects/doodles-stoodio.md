@@ -58,7 +58,6 @@ As of 2026-03-18, treat https://stoodio.doodles.app/ as the known public Doodles
 
 ## Still unknown
 
-- The response schema lacks event_findings and new_events fields. Event matching and extra dates appear in what_changed and unknowns instead.
 - Neither the official URL nor primary sources provide an event date. Neither links a functional change to 2026-03-18.
 - The Doodles beta exit post was accessible through the index, but direct access returned a cache miss. Verify its date and phrasing before citing it as primary evidence.
 

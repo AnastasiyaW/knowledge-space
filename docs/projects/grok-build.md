@@ -69,7 +69,6 @@ From 2026-07-16, treat the linked xAI GitHub repository as the starting public r
 
 ## Still unknown
 
-- The requested event_findings and new_events fields are not available in the supplied response schema. The dated event’s additions are represented in what_changed: the July 15 open-source announcement and the July 16 v0.2.102 changelog entry.
 - Grok Build names two connected but operationally different surfaces: the GitHub repository covers the terminal coding agent, while the August announcement describes a web/mobile app builder that can export projects to GitHub and continue in the terminal. xAI does not document their exact shared implementation lineage.
 - The August announcement describes the web/mobile Early Beta as limited to SuperGrok Heavy, whereas the May terminal-CLI launch described early-beta access for SuperGrok and X Premium Plus. We should not treat the access policies as one historical entitlement.
 

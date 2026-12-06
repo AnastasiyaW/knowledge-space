@@ -50,7 +50,6 @@ From 2026-06-29, use the UnityShots project page and source repository to evalua
 ## Still unknown
 
 - The public sources do not provide a dated checkpoint, training-code, or agent-system release after the June 2026 announcement.
-- Verified event findings appear under what changed because the response schema omitted dedicated event fields.
 
 ## Sources
 

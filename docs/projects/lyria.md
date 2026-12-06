@@ -61,7 +61,6 @@ As of 2026-07-30, do not treat the Flow Music URL alone as a documented Lyria de
 
 ## Still unknown
 
-- The required response schema has no event_findings or new_events fields, so dated additions and correction are preserved in what_changed rather than emitted as separate fields.
 - The Flow Music homepage yielded no readable product text in the retrieved page; it is included only as the supplied product URL and current access surface.
 - Google’s public materials do not provide independent benchmark scores or a complete public training-data inventory for Lyria 3.5.
 

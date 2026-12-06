@@ -13,7 +13,7 @@ aliases: ["LocateAnything"]
 
 ## What it is
 
-LocateAnything — исследовательская 3B-модель NVIDIA из семейства Eagle для visual grounding: object detection, referring-expression grounding, GUI grounding, OCR/text localization, layout grounding и pointing. Она предсказывает целый bounding box параллельно, а не координаты по одному токену; заявлено 12.7 boxes/s на одном H100 в Hybrid Mode. Вердикт: подходит для R&D и локальной интеграции задач локализации, но опубликованные веса имеют некоммерческую лицензию.
+LocateAnything is an NVIDIA research 3B model from the Eagle family for visual grounding: object detection, referring-expression grounding, GUI grounding, OCR/text localization, layout grounding and pointing. It predicts a whole bounding box in parallel rather than coordinates one token at a time; 12.7 boxes/s on a single H100 in Hybrid Mode is claimed. Verdict: suitable for R&D and local integration of localization tasks, but the published weights have a non-commercial license.
 
 ## Development line
 
@@ -21,30 +21,30 @@ LocateAnything — исследовательская 3B-модель NVIDIA и�
 
 ## What changed
 
-2026-05-29 — LocateAnything стала доступна как LocateAnything-3B; первичные материалы уточняют, что публикация кода, весов, демо, веб-страницы и отчёта датирована 2026-05-26, а не 29 мая. Модель объединяет MoonViT-SO-400M, Qwen2.5-3B-Instruct и MLP-проектор; Parallel Box Decoding предсказывает x1,y1,x2,y2 одним блоком. Данные обучения: 12M изображений, 138M+ запросов и 785M боксов. 2026-06 — в Eagle добавлены batch inference на FlashAttention для A100/RTX 4090 и LoRA-скрипт для visual-prompt fine-tuning; при этом базовый публичный checkpoint по-прежнему не поддерживает visual-prompt inference без дообучения.
+2026-05-29 — LocateAnything became available as LocateAnything-3B; the primary materials specify that the publication of code, weights, demo, web page and report is dated 2026-05-26, not 29 May. The model combines MoonViT-SO-400M, Qwen2.5-3B-Instruct and an MLP projector; Parallel Box Decoding predicts x1,y1,x2,y2 as one block. Training data: 12M images, 138M+ queries and 785M boxes. 2026-06 — Eagle added batch inference on FlashAttention for A100/RTX 4090 and a LoRA script for visual-prompt fine-tuning; however, the base public checkpoint still does not support visual-prompt inference without fine-tuning.
 
 ## How to use this
 
 From 2026-05-29, practitioners can assess LocateAnything through NVIDIA's public research resource and the linked LocateAnything-3B model page before choosing it for object-location workflows.
 
-1. Клонируйте NVlabs/Eagle, перейдите в Embodied и установите пакет командой pip install -e .
+1. Clone NVlabs/Eagle, go to Embodied and install the package with the command pip install -e .
   — <https://github.com/NVlabs/EAGLE/blob/main/Embodied/README.md>
-2. Загрузите nvidia/LocateAnything-3B через LocateAnythingWorker, передайте RGB-изображение и вызовите detect, ground_multi, detect_text, ground_gui либо point.
+2. Load nvidia/LocateAnything-3B through LocateAnythingWorker, pass an RGB image, and call detect, ground_multi, detect_text, ground_gui or point.
   — <https://github.com/NVlabs/EAGLE/blob/main/Embodied/README.md>
-3. Разберите ответ: box-координаты лежат в диапазоне 0–1000, поэтому масштабируйте их на ширину и высоту исходного изображения.
+3. Parse the response: box coordinates lie in the range 0–1000, so scale them to the width and height of the source image.
   — <https://github.com/NVlabs/EAGLE/blob/main/Embodied/README.md>
-4. Для пакетной обработки скачайте модельный репозиторий и запустите batch_infer.py с --attn la_flash и подходящим batch size.
+4. For batch processing, download the model repository and run batch_infer.py with --attn la_flash and a suitable batch size.
   — <https://github.com/NVlabs/EAGLE/blob/main/Embodied/README.md>
 
 ## Best practices
 
-- Для обычного запуска используйте Hybrid Mode: Fast Mode применяется по умолчанию, а проблемные блоки переобрабатываются Slow Mode.
+- For a normal run, use Hybrid Mode: Fast Mode applies by default, and problematic blocks are reprocessed in Slow Mode.
   — <https://research.nvidia.com/labs/lpr/locate-anything/>
-- Для полного ответа задавайте max_new_tokens=8192; модельная карточка рекомендует Hybrid Mode как компромисс между скоростью и точностью.
+- For a complete answer, set max_new_tokens=8192; the model card recommends Hybrid Mode as a trade-off between speed and accuracy.
   — <https://huggingface.co/nvidia/LocateAnything-3B>
-- На A100 и других не-Hopper/Blackwell GPU используйте la_flash batch runtime вместо dense SDPA; опубликованный пример на A100 уменьшает peak reserved memory с 35.12 GB до 11.71 GB.
+- On A100 and other non-Hopper/Blackwell GPUs, use the la_flash batch runtime instead of dense SDPA; the published A100 example reduces peak reserved memory from 35.12 GB to 11.71 GB.
   — <https://github.com/NVlabs/EAGLE/blob/main/Embodied/README.md>
-- Не рассчитывайте на visual-prompt inference у исходного nvidia/LocateAnything-3B: для этой задачи нужен собственный fine-tuning по опубликованному коду.
+- Do not count on visual-prompt inference from the original nvidia/LocateAnything-3B: this task requires your own fine-tuning with the published code.
   — <https://github.com/NVlabs/EAGLE/blob/main/Embodied/README.md>
 
 ## Superseded by this
@@ -53,9 +53,9 @@ From 2026-05-29, practitioners can assess LocateAnything through NVIDIA's public
 
 ## Still unknown
 
-- Первичные источники датируют первоначальную публикацию 2026-05-26, тогда как событие зафиксировано 2026-05-29; доступные материалы не объясняют трёхдневный разрыв.
-- Для июньских обновлений Eagle публикует только месяц, а не точные дни, поэтому их нельзя надёжно привязать к отдельным дневным событиям.
-- Не найдено первичного подтверждения, что публичные веса получили коммерческое разрешение; модельная карточка по-прежнему ограничивает их академическими и некоммерческими исследованиями.
+- Primary sources date the initial publication to 2026-05-26, whereas the event is recorded as 2026-05-29; the available materials do not explain the three-day gap.
+- For the June Eagle updates, only the month is published, not exact days, so they cannot be reliably tied to individual daily events.
+- No primary confirmation was found that the public weights received commercial permission; the model card still restricts them to academic and non-commercial research.
 
 ## Sources
 

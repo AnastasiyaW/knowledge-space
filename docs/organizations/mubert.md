@@ -12,7 +12,7 @@ aliases: ["Mubert"]
 
 ## What it is
 
-Mubert — сервис генерации и лицензирования музыки для авторов видео и команд, которым нужен веб-инструмент Render или API вместо самостоятельной музыкальной системы. Возможности: - Render: текст или изображение → трек, выбор типа и длительности; - API v3: генерация треков и потоков, параметры и webhook-статусы; - Track Editor: секции, слои, BPM, тональность и длительность уже сгенерированного трека. Лимит: Text-to-Music в API принимает английскую подсказку до 200 символов; Text-to-Music и Image-to-Music должны быть включены договором. Вердикт: для ручной работы подходит Render, для интеграции в продукт — API v3.
+Mubert is a service for generating and licensing music for video authors and teams who need a Render web tool or an API instead of building their own music system. Capabilities: - Render: text or image → track, choice of type and duration; - API v3: generation of tracks and streams, parameters and webhook statuses; - Track Editor: sections, layers, BPM, key and duration of an already generated track. Limit: Text-to-Music in the API accepts an English prompt of up to 200 characters; Text-to-Music and Image-to-Music must be enabled by contract. Verdict: Render suits manual work, API v3 suits integration into a product.
 
 ## Development line
 
@@ -20,49 +20,49 @@ Mubert — сервис генерации и лицензирования му�
 
 ## What changed
 
-Mubert — путь от демонстрации prompt-to-music к отдельным интерфейсам для авторов и интеграций. - 2022-10-20: GitHub-репозиторий и Colab-ноутбук показали генерацию по текстовой подсказке и длительности через Mubert API, включая режимы loop и track. - 2022-10-28: доступна только ссылка на прежний The source-пост; отдельное изменение продукта из неё не подтверждено. - Найдено сегодня, 2026-09-04: Mubert Render принимает текст или изображение для создания трека, а API v3 документирует генерацию треков, потоков, пользовательские учётные данные и webhook-уведомления. - Найдено сегодня, 2026-09-04: Track Editor в Render меняет секции и слои созданного в Mubert трека; Remix создаёт новую версию и сохраняет исходную. Ограничение: первичные текущие страницы не называют даты запуска API v3 или Track Editor. Вердикт: исторический Colab остаётся примером ранней интеграции, но не текущим рабочим интерфейсом.
+Mubert's path runs from a prompt-to-music demo to separate interfaces for authors and integrations. - 2022-10-20: the GitHub repository and Colab notebook showed generation from a text prompt and duration through the Mubert API, including loop and track modes. - 2022-10-28: only a link to the earlier The source post is available; a separate product change cannot be confirmed from it. - Found today, 2026-09-04: Mubert Render accepts text or an image to create a track, and API v3 documents track and stream generation, user credentials and webhook notifications. - Found today, 2026-09-04: Track Editor in Render changes sections and layers of a track created in Mubert; Remix creates a new version and keeps the original. Limit: the current primary pages do not give launch dates for API v3 or Track Editor. Verdict: the historical Colab remains an example of early integration, but not the current working interface.
 
 ## How to use this
 
 From 2022-10-20, practitioners could use Mubert's linked GitHub repository and Colab notebook as a starting point for evaluating a text-to-music workflow; the dated links alone do not justify assumptions about current availability or capabilities.
 
-1. Mubert Render — откройте Generate, введите текст на английском или загрузите изображение, выберите Track и длительность, затем запустите генерацию.
+1. Mubert Render — open Generate, enter text in English or upload an image, choose Track and a duration, then start generation.
   — <https://mubert.com/render>
-2. Mubert Render — откройте созданный трек в Track Editor, измените секции, слои, BPM, тональность или длительность, затем нажмите Remix и сохраните новую версию.
+2. Mubert Render — open the created track in Track Editor, change sections, layers, BPM, key or duration, then click Remix and save the new version.
   — <https://mubert.com/render/track-editor>
-3. Mubert Render — до публикации выберите подходящий тип лицензии для конкретного сценария и скачайте трек в рамках выбранного плана.
+3. Mubert Render — before publishing, choose the licence type that fits your specific use and download the track within the plan you chose.
   — <https://mubert.com/documents/mubert_render_license.pdf>
-4. Mubert API — запросите API-ключи и перед интеграцией проверьте разрешённые возможности и лимиты лицензии.
+4. Mubert API — request API keys and, before integrating, check the permitted capabilities and licence limits.
   — <https://mubert.com/api/docs>
-5. Mubert API — создайте запись customer для каждого конечного пользователя и используйте выданные customer-id и access-token в публичных запросах.
+5. Mubert API — create a customer record for each end user and use the issued customer-id and access-token in public requests.
   — <https://mubert.com/api/docs>
-6. Mubert API — отправьте запрос в public/tracks с prompt либо playlist_index, длительностью и параметрами; затем получите статус трека или настройте webhook на лицензии.
+6. Mubert API — send a request to public/tracks with a prompt or playlist_index, a duration and parameters; then get the track status or set up a webhook for the licence.
   — <https://mubert.com/api/docs>
 
 ## Best practices
 
-- Mubert API — пишите явную английскую подсказку не длиннее 200 символов, всегда задавайте длительность и выбирайте track для композиции с началом и концом либо loop для зацикливания.
+- Mubert API — write an explicit English prompt of no more than 200 characters, always set the duration, and choose track for a composition with a start and an end, or loop for looping.
   — <https://mubert.com/api/docs>
-- Mubert API — до запуска Text-to-Music или Image-to-Music проверяйте, что возможность включена договором, а лимит лицензии достаточен для нагрузки.
+- Mubert API — before running Text-to-Music or Image-to-Music, check that the feature is enabled by contract and that the licence limit is enough for the load.
   — <https://mubert.com/api/docs>
-- Mubert API — для асинхронной генерации обрабатывайте webhook-статусы либо опрашивайте модель трека, а не считайте файл готовым сразу после отправки запроса.
+- Mubert API — for asynchronous generation, handle webhook statuses or poll the track model, and do not treat the file as ready right after sending the request.
   — <https://mubert.com/api/docs>
-- Mubert Render — сохраняйте исходный трек и работайте итерациями: Remix не перезаписывает оригинал; редактор не принимает загруженное внешнее аудио и не экспортирует слои отдельно.
+- Mubert Render — keep the original track and work in iterations: Remix does not overwrite the original; the editor does not accept uploaded external audio and does not export layers separately.
   — <https://mubert.com/render/track-editor>
-- Mubert Render — согласуйте лицензию до релиза: не распространяйте трек отдельно или через стоковую площадку, если это не разрешено конкретным договором.
+- Mubert Render — agree the licence before release: do not distribute the track separately or through a stock marketplace unless a specific contract allows it.
   — <https://mubert.com/documents/mubert_render_license.pdf>
 
 ## Superseded by this
 
-- 2022-10-20: начинать новую работу с Colab-ноутбука Mubert-Text-to-Music — устаревшая практика по умолчанию; для новых задач использовать Render или API v3. Это смена рабочего маршрута по текущим первичным endpoints, а не официальное уведомление о закрытии репозитория.
-- 2022-10-20: воспринимать указанную в ноутбуке бесплатную attribution-лицензию как актуальное правило публикации — устаревшее руководство; права определяются текущей лицензией Render либо отдельным договором API.
+- 2022-10-20: starting new work from the Mubert-Text-to-Music Colab notebook is an outdated default practice; for new tasks use Render or API v3. This is a change of working route based on the current primary endpoints, not an official notice that the repository is closed.
+- 2022-10-20: treating the free attribution licence stated in the notebook as the current publication rule is outdated guidance; rights are defined by the current Render licence or a separate API contract.
 
 ## Still unknown
 
-- Содержимое источника для события 2022-10-28 недоступно: URL The source вернул ошибку, поэтому нельзя установить, был ли это репост, комментарий или отдельный релиз.
-- Поиск в упрощённо-китайском направлении не нашёл актуальной первичной страницы Mubert на китайском; найдены только английская, корейская и японская локализации.
-- На странице Track Editor планы Pro и Business заявляют «App & Services», но лицензия Mubert Render запрещает использование трека в мобильном приложении или ПО; перед таким использованием нужно получить письменное разъяснение или работать по отдельному API-договору.
-- Не найдено подтверждение, что два события относятся к разным объектам: оба указывают на Mubert, но второе событие недостаточно содержательно для построения самостоятельной линии развития.
+- The content of the source for the 2022-10-28 event is unavailable: the URL The source returned an error, so it cannot be established whether this was a repost, a comment or a separate release.
+- Search in Simplified Chinese did not find a current primary Mubert page in Chinese; only English, Korean and Japanese localizations were found.
+- On the Track Editor page the Pro and Business plans state “App & Services”, but the Mubert Render licence prohibits using a track in a mobile app or software; before such use, get written clarification or work under a separate API contract.
+- No confirmation was found that the two events relate to different objects: both point to Mubert, but the second event is not substantive enough to build a separate development line.
 
 ## Sources
 

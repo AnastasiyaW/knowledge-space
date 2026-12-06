@@ -71,7 +71,6 @@ The converter suits delivering large 3DGS scenes through 3D Tiles, but EXT_splat
 - We could not independently read https://3dgs-ply-3dtiles-converter.vercel.app/, so its current features and alignment with the package and browser API remain unconfirmed.
 - The Chinese search route yielded no primary Chinese-language source or reproducible operating report.
 - Viewer compatibility lacks a confirmed matrix; only the companion renderer plugin has proven EXT_splat_opacity support.
-- event_findings omitted from base schema?
 
 ## Sources
 

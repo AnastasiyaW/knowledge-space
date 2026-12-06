@@ -60,7 +60,6 @@ From 2026-07-21, practitioners tracking Cosmos 3 Edge should treat NVIDIA's Hugg
 ## Still unknown
 
 - The current Cosmos Framework inference guide calls Edge a 2B model, while the NVIDIA model card and release announcement identify it as 4B. The 4B figure is used here because it is stated in the model card’s architecture section and release material; NVIDIA should reconcile the documentation.
-- The response schema does not expose separate event_findings or new_events fields. The 2026-07-21 finding and the separate 2026-08-25 update are retained in what_changed.
 
 ## Sources
 

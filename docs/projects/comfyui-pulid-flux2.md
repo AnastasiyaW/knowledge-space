@@ -13,7 +13,7 @@ aliases: ["ComfyUI-PuLID-Flux2"]
 
 ## What it is
 
-ComfyUI-PuLID-Flux2 — адаптация PuLID для ComfyUI и FLUX.2: загружает InsightFace AntelopeV2, EVA-CLIP и PuLID-веса, затем применяет идентичность к модели перед семплингом. Возможности: Klein 4B/9B и Dev, выбор лица по индексу, отладочный просмотр, готовый Klein workflow. Ограничение: EVA-CLIP автоматически загружает около 800 MB, а training scripts удалены как нестабильные. Вердикт: применим для identity-preserving portrait workflows, но используйте нативные Flux.2-веса и проверяйте совместимость конкретной модели.
+ComfyUI-PuLID-Flux2 is an adaptation of PuLID for ComfyUI and FLUX.2: it loads InsightFace AntelopeV2, EVA-CLIP and PuLID weights, then applies identity to the model before sampling. Capabilities: Klein 4B/9B and Dev, face selection by index, debug preview, a ready-made Klein workflow. Limitation: EVA-CLIP downloads about 800 MB automatically, and the training scripts were removed as unstable. Verdict: applicable to identity-preserving portrait workflows, but use the native Flux.2 weights and check compatibility for the specific model.
 
 ## Development line
 
@@ -21,28 +21,28 @@ ComfyUI-PuLID-Flux2 — адаптация PuLID для ComfyUI и FLUX.2: за�
 
 ## What changed
 
-2026-03-16 — v0.2.1 исправил dimension mismatch при переключении между Flux.2 Klein и Dev; в тот же день были исправлены связь и имена в example workflow. 2026-03-17 — исправлен конфликт dtype FP16/BF16. 2026-03-20 — v0.3.0 исправил single blocks, half/bfloat16, sigma range и EVA-CLIP 3D; добавлен training pipeline для Vast.ai. 2026-03-21 — v0.4.0 добавил safetensors, веса на Hugging Face и обновлённые настройки. 2026-03-25—2026-03-28 — v0.5.0 добавил новые веса; v0.6.0 добавил нативные v1/v2; v0.6.2 вернул поддержку Dev32. 2026-03-30 и 2026-04-24 — внесены обход детекции через model_function_wrapper и защита от накопительного monkey-patching block.forward.
+2026-03-16 — v0.2.1 fixed a dimension mismatch when switching between Flux.2 Klein and Dev; on the same day the connections and names in the example workflow were fixed. 2026-03-17 — the FP16/BF16 dtype conflict was fixed. 2026-03-20 — v0.3.0 fixed single blocks, half/bfloat16, sigma range and EVA-CLIP 3D; a training pipeline for Vast.ai was added. 2026-03-21 — v0.4.0 added safetensors, weights on Hugging Face and updated settings. 2026-03-25—2026-03-28 — v0.5.0 added new weights; v0.6.0 added native v1/v2; v0.6.2 restored Dev32 support. 2026-03-30 and 2026-04-24 — a detection bypass via model_function_wrapper and protection against cumulative monkey-patching of block.forward were introduced.
 
 ## How to use this
 
 From 2026-03-16, practitioners should use the linked project workflows together with the referenced PuLID and antelopev2 model sources when preparing a ComfyUI-PuLID-Flux2 setup, while verifying exact version and installation requirements separately.
 
-1. Клонируйте custom node в ComfyUI/custom_nodes и установите указанные зависимости; не запускайте полный requirements.txt в уже работающей установке ComfyUI.
+1. Clone the custom node into ComfyUI/custom_nodes and install the listed dependencies; do not run the full requirements.txt in an already working ComfyUI installation.
   — <https://github.com/iFayens/ComfyUI-PuLID-Flux2>
-2. Скачайте нативный PuLID-Flux2 checkpoint и поместите его в ComfyUI/models/pulid/.
+2. Download the native PuLID-Flux2 checkpoint and place it in ComfyUI/models/pulid/.
   — <https://huggingface.co/Fayens/Pulid-Flux2>
-3. Поместите файлы AntelopeV2 в ComfyUI/models/insightface/models/antelopev2/.
+3. Place the AntelopeV2 files in ComfyUI/models/insightface/models/antelopev2/.
   — <https://huggingface.co/MonsterMMORPG/InstantID_Models/tree/main/models/antelopev2>
-4. Импортируйте Klein workflow, подключите референсное фото, Flux.2 model, PuLID model, EVA-CLIP и InsightFace к Apply PuLID Flux.2.
+4. Import the Klein workflow, and connect the reference photo, the Flux.2 model, the PuLID model, EVA-CLIP and InsightFace to Apply PuLID Flux.2.
   — <https://github.com/iFayens/ComfyUI-PuLID-Flux2/tree/main/workflows>
 
 ## Best practices
 
-- Начинайте со strength 1.0; документация автора указывает 1.4 как рекомендуемую настройку, но повышайте значение только после визуальной проверки идентичности и артефактов.
+- Start with strength 1.0; the author's documentation gives 1.4 as the recommended setting, but raise the value only after visually checking identity and artifacts.
   — <https://github.com/iFayens/ComfyUI-PuLID-Flux2>
-- Для Flux.2 используйте нативные checkpoint-веса v1/v2, а не исходные PuLID-FLUX v0.9.x: последние относятся к более ранней линии FLUX.
+- For Flux.2, use the native v1/v2 checkpoint weights, not the original PuLID-FLUX v0.9.x: the latter belong to the earlier FLUX line.
   — <https://huggingface.co/Fayens/Pulid-Flux2>
-- Не устанавливайте eva_clip напрямую из GitHub; загрузчик проекта получает EVA-CLIP автоматически.
+- Do not install eva_clip directly from GitHub; the project's loader obtains EVA-CLIP automatically.
   — <https://github.com/iFayens/ComfyUI-PuLID-Flux2>
 
 ## Superseded by this
@@ -53,9 +53,8 @@ From 2026-03-16, practitioners should use the linked project workflows together 
 
 ## Still unknown
 
-- Требуемые поля event_findings и new_events отсутствуют в предоставленной выходной схеме; их проверяемая хронология включена в what_changed. Для события 2026-03-16 GitHub history даёт собственную дату и точную коррекцию: v0.2.1 устранил dimension mismatch Klein↔Dev, а workflow получил исправление соединения.
-- Репозиторий сообщает о поддержке Klein и Dev, но не предоставляет независимый benchmark идентичности, VRAM-профиль или гарантию стабильности для всех вариантов FLUX.2.
-- Исходный guozinan/PuLID публикует PuLID-FLUX-v0.9.0/v0.9.1 для ранней линии FLUX; это не тот же checkpoint, что нативные PuLID-Flux2 v1/v2.
+- The repository reports support for Klein and Dev but provides no independent identity benchmark, VRAM profile or stability guarantee for all FLUX.2 variants.
+- The original guozinan/PuLID publishes PuLID-FLUX-v0.9.0/v0.9.1 for the early FLUX line; this is not the same checkpoint as the native PuLID-Flux2 v1/v2.
 
 ## Sources
 

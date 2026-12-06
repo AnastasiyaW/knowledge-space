@@ -12,7 +12,7 @@ aliases: ["Amazon"]
 
 ## What it is
 
-Amazon — в этой линии AWS два разных рабочих пути: Amazon Bedrock — управляемая платформа для GenAI-приложений и агентов; Amazon Nova — собственное семейство моделей в Bedrock; Amazon Q Developer — помощник для кода, в который вошёл CodeWhisperer. Возможности: - открыть модели AWS и сторонних поставщиков через Model Catalog и API Bedrock; - прототипировать Nova 2 Lite и Sonic в playground или вызывать Nova 2 через Converse и InvokeModel; - использовать Q Developer в IDE для предложений кода и чата, пока поддержка плагинов действует. Ограничение: запрос Nova может выполняться до 60 минут, а поддержка IDE-плагинов Q Developer заканчивается 2027-04-30. Вывод: для нового GenAI-сервиса выбирайте Bedrock и нужную модель Nova или стороннего поставщика; CodeWhisperer/Q Developer не следует считать долгосрочным основанием новой IDE-интеграции.
+Amazon — in this line, AWS has two separate work paths: Amazon Bedrock — a managed platform for GenAI applications and agents; Amazon Nova — Amazon's own model family in Bedrock; Amazon Q Developer — a coding assistant that includes CodeWhisperer. Capabilities: - open AWS and third-party provider models through the Model Catalog and Bedrock API; - prototype Nova 2 Lite and Sonic in the playground, or call Nova 2 through Converse and InvokeModel; - use Q Developer in the IDE for code suggestions and chat while plugin support lasts. Limitation: a Nova request can run for up to 60 minutes, and support for Q Developer IDE plugins ends on 2027-04-30. Conclusion: for a new GenAI service, choose Bedrock and the needed Nova or third-party model; do not treat CodeWhisperer/Q Developer as a long-term basis for a new IDE integration.
 
 ## Development line
 
@@ -21,50 +21,50 @@ Amazon — в этой линии AWS два разных рабочих пут�
 
 ## What changed
 
-2023-04-13 — Amazon Bedrock вышел в ограниченном preview как API к базовым моделям AWS и сторонних поставщиков. В тот же день CodeWhisperer стал общедоступным помощником для кода в IDE с individual и professional уровнями. Это с начала были разные продукты: платформа инференса и кодовый помощник. 2023-09-28 (найдено сегодня) — Bedrock стал общедоступным: AWS добавила управляемый выбор моделей, provisioned throughput и интеграции с CloudWatch и CloudTrail; состояние preview закончилось. 2024-04-30 (найдено сегодня) — Amazon CodeWhisperer вошёл в Amazon Q Developer; самостоятельное наименование CodeWhisperer перестало быть текущим для IDE-продукта. 2024-12-04 — Amazon представила Nova в Bedrock: исходные Micro (только текст), Lite и Pro (мультимодальные), а также Canvas для изображений и Reel для видео; Premier был заявлен как следующая модель. 2026-08-17 (найдено сегодня) — AWS задокументировала, что поддержка IDE-плагинов Amazon Q Developer закончится 2027-04-30, и указывает Kiro как путь к сходным возможностям. 2026-09-03 (найдено сегодня) — текущие каталог Bedrock и документация Nova показывают более новую линию Nova 2, включая Lite и Sonic; для большинства сценариев AWS рекомендует Converse API. Не считайте набор моделей из анонса 2024 года полным текущим списком.
+2023-04-13 — Amazon Bedrock came out in limited preview as an API to base models from AWS and third-party providers. The same day, CodeWhisperer became a generally available coding assistant in the IDE, with individual and professional tiers. From the start these were different products: an inference platform and a coding assistant. 2023-09-28 (found today) — Bedrock became generally available: AWS added managed model selection, provisioned throughput and CloudWatch and CloudTrail integrations; the preview state ended. 2024-04-30 (found today) — Amazon CodeWhisperer was folded into Amazon Q Developer; the standalone CodeWhisperer name stopped being current for the IDE product. 2024-12-04 — Amazon introduced Nova in Bedrock: the initial Micro (text only), Lite and Pro (multimodal), plus Canvas for images and Reel for video; Premier was announced as the next model. 2026-08-17 (found today) — AWS documented that support for Amazon Q Developer IDE plugins ends on 2027-04-30, and points to Kiro as the path to similar capabilities. 2026-09-03 (found today) — the current Bedrock catalog and Nova documentation show a newer Nova 2 line, including Lite and Sonic; for most scenarios AWS recommends the Converse API. Do not treat the model set from the 2024 announcement as the full current list.
 
 ## How to use this
 
 Since 2023-04-13, practitioners evaluating Amazon's AI stack should treat Bedrock as a core platform option; since 2024-12-04, they should also assess Amazon Nova alongside third-party Bedrock models for relevant workloads.
 
-1. Для нового GenAI-приложения откройте Model Catalog Amazon Bedrock, выберите модель и проверьте разрешения AWS Marketplace: при корректных разрешениях модели доступны по умолчанию; затем запускайте playground или вызывайте InvokeModel либо Converse.
+1. For a new GenAI application, open the Amazon Bedrock Model Catalog, select a model and check the AWS Marketplace permissions: with correct permissions, models are available by default; then run the playground or call InvokeModel or Converse.
   — <https://docs.aws.amazon.com/bedrock/latest/userguide/model-access.html>
-2. Для быстрого прототипа Amazon Nova 2 используйте Chat или Text playground с Nova 2 Lite либо Sonic; для приложения перейдите к Bedrock InvokeModel или Converse API.
+2. For a quick Amazon Nova 2 prototype, use the Chat or Text playground with Nova 2 Lite or Sonic; for an application, move to the Bedrock InvokeModel or Converse API.
   — <https://docs.aws.amazon.com/nova/latest/nova2-userguide/getting-started-nova-2.html>
-3. В коде создайте клиент bedrock-runtime и вызывайте Converse с modelId и массивом сообщений; добавьте system-инструкцию, параметры инференса и потоковый ответ только когда это нужно интерфейсу.
+3. In code, create a bedrock-runtime client and call Converse with modelId and an array of messages; add a system instruction, inference parameters and a streaming response only when the interface needs them.
   — <https://docs.aws.amazon.com/nova/latest/nova2-userguide/using-converse-api.html>
-4. Для регулируемого сценария привяжите конкретный guardrail и его числовую версию к IAM-политике через условие bedrock:GuardrailIdentifier, чтобы запрос без нужной защиты был отклонён.
+4. For a regulated scenario, bind a specific guardrail and its numeric version to an IAM policy through the bedrock:GuardrailIdentifier condition, so that a request without the required protection is rejected.
   — <https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-permissions-id.html>
-5. Если команда временно продолжает Amazon Q Developer, установите расширение для IDE и войдите через AWS Builder ID или IAM Identity Center; одновременно заведите отдельный план миграции до 2027-04-30.
+5. If the team temporarily continues to use Amazon Q Developer, install the IDE extension and sign in with AWS Builder ID or IAM Identity Center; at the same time, set up a separate migration plan before 2027-04-30.
   — <https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-in-IDE-setup.html>
 
 ## Best practices
 
-- По умолчанию выбирайте Converse: он даёт единый интерфейс для разных моделей; Invoke API оставляйте для случаев, когда требуется нативная схема конкретной модели.
+- By default, choose Converse: it gives one interface for different models; keep the Invoke API for cases where a model's native schema is required.
   — <https://docs.aws.amazon.com/nova/latest/nova2-userguide/core-inference.html>
-- Настройте read timeout клиента под долгие запросы Nova: AWS предупреждает, что отдельный инференс может занимать до 60 минут, и показывает конфигурацию на 3600 секунд.
+- Set the client read timeout for long Nova requests: AWS warns that a single inference can take up to 60 minutes and shows a configuration of 3600 seconds.
   — <https://docs.aws.amazon.com/nova/latest/nova2-userguide/core-inference.html>
-- Пишите простую однозначную инструкцию после контекста, отделяйте входные данные разделителями, явно задавайте формат результата и параметры инференса; изменения промпта проверяйте на отложенном наборе, а не только на примерах разработки.
+- Write a simple, unambiguous instruction after the context, separate input data with delimiters, and explicitly set the output format and inference parameters; check prompt changes on a held-out set, not only on development examples.
   — <https://docs.aws.amazon.com/bedrock/latest/userguide/design-a-prompt.html>
-- Не полагайтесь на добровольное подключение защиты вызывающим кодом: IAM должен требовать конкретные идентификатор и версию guardrail для каждого inference-запроса.
+- Do not rely on the calling code to attach protection voluntarily: IAM must require the specific guardrail identifier and version for every inference request.
   — <https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-permissions-id.html>
-- Перед принятием подсказки CodeWhisperer/Q Developer проверяйте код, URL исходного репозитория и лицензию, если система отметила сходство с публичным кодом; это не заменяется автоматическим принятием рекомендации.
+- Before accepting a CodeWhisperer/Q Developer suggestion, check the code, the source repository URL and the license if the system flagged similarity to public code; automatic acceptance of the recommendation does not replace this check.
   — <https://aws.amazon.com/ru/codewhisperer/>
 
 ## Superseded by this
 
-- 2023-04-13 — статус Amazon Bedrock как limited preview устарел: сервис стал общедоступным 2023-09-28.
-- 2023-04-13 — самостоятельное наименование Amazon CodeWhisperer как текущего IDE-продукта устарело: с 2024-04-30 он входит в Amazon Q Developer.
-- 2024-12-04 — считать исходные Nova Micro, Lite, Pro, Canvas и Reel полным актуальным выбором моделей устарело: текущий каталог включает линию Nova 2, в том числе Lite и Sonic.
-- До 2026-08-17 — совет строить новую долгоживущую IDE-интеграцию на Amazon Q Developer без миграционного срока устарел: объявлен конец поддержки именно IDE-плагинов 2027-04-30.
+- 2023-04-13 — the status of Amazon Bedrock as a limited preview is outdated: the service became generally available on 2023-09-28.
+- 2023-04-13 — the standalone name Amazon CodeWhisperer as the current IDE product is outdated: since 2024-04-30 it is part of Amazon Q Developer.
+- 2024-12-04 — treating the original Nova Micro, Lite, Pro, Canvas and Reel as the complete current model choice is outdated: the current catalog includes the Nova 2 line, including Lite and Sonic.
+- Before 2026-08-17 — the advice to build a new long-lived IDE integration on Amazon Q Developer without a migration deadline is outdated: the end of support for IDE plugins was announced for 2027-04-30.
 
 ## Still unknown
 
-- Amazon Nova/Bedrock и CodeWhisperer/Amazon Q Developer — две разные продуктовые линии AWS, а не один продукт и не последовательные версии; эта запись объединяет их только на уровне компании.
-- Уведомление о 2027-04-30 относится именно к IDE-плагинам Amazon Q Developer; из проверенных источников нельзя вывести статус Q Developer CLI, консоли и остальных компонентов после этой даты.
-- Доступность Nova, цены, квоты, Marketplace-условия и нужные разрешения зависят от региона и аккаунта AWS; в этой проверке не было доступа к конкретному аккаунту или региону.
-- Анонс 2024 года планировал Nova Premier на первый квартал 2025 года; его текущая региональная доступность и цена отдельно не проверялись.
-- Для Bedrock 2023-04-13 здесь использован датированный вторичный источник; отдельный первичный AWS-анонс limited preview не был получен.
+- Amazon Nova/Bedrock and CodeWhisperer/Amazon Q Developer are two different AWS product lines, not one product and not sequential versions; this entry combines them only at the company level.
+- The 2027-04-30 notice refers specifically to Amazon Q Developer IDE plugins; the verified sources do not allow deducing the status of the Q Developer CLI, console and other components after that date.
+- Nova availability, prices, quotas, Marketplace terms and required permissions depend on the region and AWS account; this check had no access to a specific account or region.
+- The 2024 announcement planned Nova Premier for Q1 2025; its current regional availability and price were not checked separately.
+- For Bedrock on 2023-04-13, a dated secondary source was used here; a separate primary AWS announcement of the limited preview was not obtained.
 
 ## Sources
 
