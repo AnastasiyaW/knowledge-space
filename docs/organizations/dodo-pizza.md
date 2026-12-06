@@ -1,12 +1,12 @@
 ---
-title: "Dodo Pizza: revenue-dashboard — Revenue Dashboard"
+title: "Dodo Pizza"
 category: "organizations"
 date: 2026-09-26
 tags: ["dodo-pizza", "dodo_pizza_chatgpt", "organization", "revenue-dashboard"]
-aliases: ["Dodo Pizza", "Dodo Pizza: revenue-dashboard"]
+aliases: ["Dodo Pizza"]
 ---
 
-# Dodo Pizza: revenue-dashboard — Revenue Dashboard
+# Dodo Pizza
 
 **Development line:** organization:dodo-pizza · thread revenue-dashboard  
 **Last event:** 2026-09-26 · 2 dated since 2026-04-22 · **Researched:** 2026-09-26 · confidence: medium

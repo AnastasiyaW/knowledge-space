@@ -1,12 +1,12 @@
 ---
-title: "VEED Fabric H3: veed-fabric-h3-avatar-model — Veed Fabric H3 Avatar Model"
+title: "VEED Fabric H3"
 category: "projects"
 date: 2026-12-02
 tags: ["fabric", "project", "veed-fabric-h3", "veed-fabric-h3-avatar-model"]
-aliases: ["FABRIC", "VEED Fabric H3: veed-fabric-h3-avatar-model"]
+aliases: ["FABRIC", "VEED Fabric H3"]
 ---
 
-# VEED Fabric H3: veed-fabric-h3-avatar-model — Veed Fabric H3 Avatar Model
+# VEED Fabric H3
 
 VEED Fabric H3 is a talking-avatar API for developers who turn one image and a speech recording into a lip-synced video.
 

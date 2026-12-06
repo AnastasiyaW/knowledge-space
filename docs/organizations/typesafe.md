@@ -1,12 +1,12 @@
 ---
-title: "Typesafe: typesafe-jev-valuation — Typesafe Jev Valuation"
+title: "Typesafe"
 category: "organizations"
 date: 2026-11-30
 tags: ["organization", "typesafe", "typesafe-jev-valuation"]
-aliases: ["Typesafe: typesafe-jev-valuation"]
+aliases: ["Typesafe"]
 ---
 
-# Typesafe: typesafe-jev-valuation — Typesafe Jev Valuation
+# Typesafe
 
 Typesafe: typesafe-jev-valuation is an organization building Jev, a hosted decision model for software teams.
 

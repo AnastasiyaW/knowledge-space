@@ -1,12 +1,12 @@
 ---
-title: "Reall3Dviewer: reall3dviewer-release-line — Reall3Dviewer Release Line"
+title: "Reall3Dviewer"
 category: "projects"
 date: 2026-11-30
 tags: ["project", "reall3dviewer", "reall3dviewer-release-line"]
-aliases: ["Reall3Dviewer: reall3dviewer-release-line"]
+aliases: ["Reall3Dviewer"]
 ---
 
-# Reall3Dviewer: reall3dviewer-release-line — Reall3Dviewer Release Line
+# Reall3Dviewer
 
 Reall3dViewer is a Three.js web renderer for teams publishing 3D Gaussian Splatting scenes, with support for common splat formats and browser delivery controls.
 

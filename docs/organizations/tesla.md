@@ -1,12 +1,12 @@
 ---
-title: "Tesla: tesla-optimus-worker-resistance — Tesla Optimus Worker Resistance"
+title: "Tesla"
 category: "organizations"
 date: 2026-11-21
 tags: ["organization", "tesla", "tesla-optimus-worker-resistance"]
-aliases: ["Tesla: tesla-optimus-worker-resistance"]
+aliases: ["Tesla"]
 ---
 
-# Tesla: tesla-optimus-worker-resistance — Tesla Optimus Worker Resistance
+# Tesla
 
 **Development line:** organization:tesla · thread tesla-optimus-worker-resistance  
 **Last event:** 2026-11-21 · 1 dated since 2026-11-21 · **Researched:** 2026-11-22 · confidence: medium

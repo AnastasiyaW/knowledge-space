@@ -1,12 +1,12 @@
 ---
-title: "OpenAI Navier-Stokes proof: openai-navier-stokes-proof — Openai Navier Stokes Proof"
+title: "OpenAI Navier-Stokes proof"
 category: "projects"
 date: 2026-10-06
 tags: ["openai-navier-stokes-proof", "project"]
-aliases: ["OpenAI Navier-Stokes proof: openai-navier-stokes-proof"]
+aliases: ["OpenAI Navier-Stokes proof"]
 ---
 
-# OpenAI Navier-Stokes proof: openai-navier-stokes-proof — Openai Navier Stokes Proof
+# OpenAI Navier-Stokes proof
 
 **Development line:** project:openai-navier-stokes-proof · thread openai-navier-stokes-proof  
 **Last event:** 2026-10-06 · 8 dated since 2026-09-08 · **Researched:** 2026-11-25 · confidence: medium

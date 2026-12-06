@@ -1,12 +1,12 @@
 ---
-title: "Cryptography Incident Review Group (CIRG): cirg-rsa-ai-concerns-response — Cirg Rsa Ai Concerns Response"
+title: "CIRG response to RSA AI concerns"
 category: "projects"
 date: 2026-11-30
 tags: ["cirg-rsa-ai-concerns-response", "cryptography-incident-review-group", "project"]
-aliases: ["Cryptography Incident Review Group (CIRG): cirg-rsa-ai-concerns-response"]
+aliases: ["CIRG response to RSA AI concerns"]
 ---
 
-# Cryptography Incident Review Group \(CIRG\): cirg-rsa-ai-concerns-response — Cirg Rsa Ai Concerns Response
+# CIRG response to RSA AI concerns
 
 Cryptography Incident Review Group \(CIRG\) reviews cryptographic advances and advises people handling disclosures and resilience.
 

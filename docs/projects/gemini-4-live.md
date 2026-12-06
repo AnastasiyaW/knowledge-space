@@ -1,12 +1,12 @@
 ---
-title: "Gemini"
+title: "Gemini 4 Live"
 category: "projects"
 date: 2026-12-03
 tags: ["gemini", "gemini-4-live", "gemini-development", "project"]
-aliases: ["Gemini", "Gemini 1.5", "Gemini 3.7 Flash"]
+aliases: ["Gemini", "Gemini 1.5", "Gemini 3.7 Flash", "Gemini 4 Live"]
 ---
 
-# Gemini
+# Gemini 4 Live
 
 Gemini 4 Live and Gemini 4 Live Translate are Google's real-time voice and translation model family for developers and people using Gemini products.
 

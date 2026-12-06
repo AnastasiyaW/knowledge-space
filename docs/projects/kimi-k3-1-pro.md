@@ -1,12 +1,12 @@
 ---
-title: "Kimi K2"
+title: "Kimi K3.1 Pro"
 category: "projects"
 date: 2026-10-24
 tags: ["kimi", "kimi-k2-development", "kimi-k3-1-pro", "project"]
-aliases: ["Kimi", "Kimi K2"]
+aliases: ["Kimi", "Kimi K3.1 Pro"]
 ---
 
-# Kimi K2
+# Kimi K3.1 Pro
 
 **Development line:** project:kimi-k3-1-pro · thread kimi-k2-development  
 **Last event:** 2026-10-24 · 5 dated since 2025-07-13 · **Researched:** 2026-10-25 · confidence: medium

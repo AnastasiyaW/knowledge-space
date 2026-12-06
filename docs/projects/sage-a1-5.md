@@ -1,12 +1,12 @@
 ---
-title: "Sage-A1.5: sage-a1-5-release — Sage A1 5 Release"
+title: "Sage-A1.5"
 category: "projects"
 date: 2026-10-22
 tags: ["project", "sage-a1-5", "sage-a1-5-release"]
-aliases: ["Sage-A1.5: sage-a1-5-release"]
+aliases: ["Sage-A1.5"]
 ---
 
-# Sage-A1.5: sage-a1-5-release — Sage A1 5 Release
+# Sage-A1.5
 
 **Development line:** project:sage-a1-5 · thread sage-a1-5-release  
 **Last event:** 2026-10-22 · 2 dated since 2026-10-22 · **Researched:** 2026-10-23 · confidence: medium

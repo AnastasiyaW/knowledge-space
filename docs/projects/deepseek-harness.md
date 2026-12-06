@@ -1,12 +1,12 @@
 ---
-title: "DeepSeek Harness: deepseek-harness-agent-teams — Deepseek Harness Agent Teams"
+title: "DeepSeek Harness"
 category: "projects"
 date: 2026-11-27
 tags: ["deepseek-harness", "deepseek-harness-agent-teams", "project"]
-aliases: ["DeepSeek Harness: deepseek-harness-agent-teams"]
+aliases: ["DeepSeek Harness"]
 ---
 
-# DeepSeek Harness: deepseek-harness-agent-teams — Deepseek Harness Agent Teams
+# DeepSeek Harness
 
 DeepSeek Harness is an open-source agent runtime and benchmarking framework on the Cordis plugin architecture, for running and evaluating language models.
 

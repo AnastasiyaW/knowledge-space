@@ -1,12 +1,12 @@
 ---
-title: "Gooseinfer: gooseinfer-release-line — Gooseinfer Release Line"
+title: "Gooseinfer"
 category: "projects"
 date: 2026-11-29
 tags: ["gooseinfer", "gooseinfer-release-line", "project"]
-aliases: ["Gooseinfer: gooseinfer-release-line"]
+aliases: ["Gooseinfer"]
 ---
 
-# Gooseinfer: gooseinfer-release-line — Gooseinfer Release Line
+# Gooseinfer
 
 GooseInfer is a local LLM inference engine for practitioners running supported GGUF models on consumer hardware.
 

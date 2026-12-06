@@ -1,12 +1,12 @@
 ---
-title: "Fab: fab-human-motion-reconstruction — Fab Human Motion Reconstruction"
+title: "Fab"
 category: "projects"
 date: 2026-11-20
 tags: ["fab", "fab-human-motion-reconstruction", "project"]
-aliases: ["Fab: fab-human-motion-reconstruction"]
+aliases: ["Fab"]
 ---
 
-# Fab: fab-human-motion-reconstruction — Fab Human Motion Reconstruction
+# Fab
 
 FAB is a ViT-L student distilled from SAM 3D Body for real-time 3D human mesh recovery from monocular video.
 

@@ -1,12 +1,12 @@
 ---
-title: "Danio Rerio Connectome: connectome-mapping-danio-rerio — Connectome Mapping Danio Rerio"
+title: "Danio Rerio Connectome"
 category: "projects"
 date: 2026-09-19
 tags: ["connectome-mapping-danio-rerio", "danio-rerio-connectome", "project"]
-aliases: ["Danio Rerio Connectome: connectome-mapping-danio-rerio"]
+aliases: ["Danio Rerio Connectome"]
 ---
 
-# Danio Rerio Connectome: connectome-mapping-danio-rerio — Connectome Mapping Danio Rerio
+# Danio Rerio Connectome
 
 **Development line:** project:danio-rerio-connectome · thread connectome-mapping-danio-rerio  
 **Last event:** 2026-09-19 · 1 dated since 2026-09-19 · **Researched:** 2026-11-25 · confidence: medium

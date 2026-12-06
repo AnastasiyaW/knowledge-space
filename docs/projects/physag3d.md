@@ -1,12 +1,12 @@
 ---
-title: "PhysAg3D: physag3d-release-announcement — PhysAg3D Release Announcement"
+title: "PhysAg3D"
 category: "projects"
 date: 2026-11-03
 tags: ["physag3d", "physag3d-release-announcement", "project"]
-aliases: ["Physag3D: physag3d-release-announcement"]
+aliases: ["PhysAg3D", "Physag3D"]
 ---
 
-# PhysAg3D: physag3d-release-announcement — PhysAg3D Release Announcement
+# PhysAg3D
 
 **Development line:** project:physag3d · thread physag3d-release-announcement  
 **Last event:** 2026-11-03 · 1 dated since 2026-11-03 · **Researched:** 2026-11-25 · confidence: medium

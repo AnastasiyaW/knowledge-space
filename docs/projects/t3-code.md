@@ -1,12 +1,12 @@
 ---
-title: "T3 Code: t3-code — T3 Code"
+title: "T3 Code"
 category: "projects"
 date: 2026-11-27
 tags: ["project", "t3-code"]
-aliases: ["T3 Code: t3-code"]
+aliases: ["T3 Code"]
 ---
 
-# T3 Code: t3-code — T3 Code
+# T3 Code
 
 **Development line:** project:t3-code · thread t3-code  
 **Last event:** 2026-11-27 · 2 dated since 2026-11-27 · **Researched:** 2026-11-28 · confidence: medium

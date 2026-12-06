@@ -1,12 +1,12 @@
 ---
-title: "NeyroSummit 19.0: neyro-summit-19-0 — Neyro Summit 19 0"
+title: "NeyroSummit 19.0"
 category: "projects"
 date: 2026-09-06
 tags: ["neyro-summit-19-0", "project"]
-aliases: ["NeyroSummit 19.0: neyro-summit-19-0"]
+aliases: ["NeyroSummit 19.0"]
 ---
 
-# NeyroSummit 19.0: neyro-summit-19-0 — Neyro Summit 19 0
+# NeyroSummit 19.0
 
 **Development line:** project:neyro-summit-19-0 · thread neyro-summit-19-0  
 **Last event:** 2026-09-06 · 1 dated since 2026-09-06 · **Researched:** 2026-11-25 · confidence: medium

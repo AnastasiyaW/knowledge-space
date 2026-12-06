@@ -1,12 +1,12 @@
 ---
-title: "Tufazip: tufazip-lossless-neural-compressor — Tufazip Lossless Neural Compressor"
+title: "Tufazip"
 category: "projects"
 date: 2026-11-20
 tags: ["project", "tufazip", "tufazip-lossless-neural-compressor"]
-aliases: ["Tufazip: tufazip-lossless-neural-compressor"]
+aliases: ["Tufazip"]
 ---
 
-# Tufazip: tufazip-lossless-neural-compressor — Tufazip Lossless Neural Compressor
+# Tufazip
 
 **Development line:** project:tufazip · thread tufazip-lossless-neural-compressor  
 **Last event:** 2026-11-20 · 1 dated since 2026-11-20 · **Researched:** 2026-11-22 · confidence: medium

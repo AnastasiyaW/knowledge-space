@@ -1,12 +1,12 @@
 ---
-title: "Prusa Research: prusa-research-prusa-mcp-launch — Prusa Research Prusa Mcp Launch"
+title: "Prusa Research"
 category: "organizations"
 date: 2026-12-04
 tags: ["organization", "prusa-research", "prusa-research-prusa-mcp-launch"]
-aliases: ["Prusa Research: prusa-research-prusa-mcp-launch"]
+aliases: ["Prusa Research"]
 ---
 
-# Prusa Research: prusa-research-prusa-mcp-launch — Prusa Research Prusa Mcp Launch
+# Prusa Research
 
 Prusa Research’s Prusa MCP is a free beta MCP server that links Claude or ChatGPT to Prusa Connect printers.
 

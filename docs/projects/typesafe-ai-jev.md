@@ -1,12 +1,12 @@
 ---
-title: "TypeSafe AI: type-safe-ai-jev — Type Safe Ai Jev"
+title: "TypeSafe AI"
 category: "projects"
 date: 2026-10-07
 tags: ["project", "type-safe-ai-jev", "typesafe-ai-jev"]
-aliases: ["TypeSafe AI: type-safe-ai-jev"]
+aliases: ["TypeSafe AI"]
 ---
 
-# TypeSafe AI: type-safe-ai-jev — Type Safe Ai Jev
+# TypeSafe AI
 
 TypeSafe AI: Jev is a hosted typed-decision model for developers building routing, scoring, and binary gates instead of chat responses.
 

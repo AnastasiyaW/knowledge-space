@@ -1,12 +1,12 @@
 ---
-title: "Karpathy Output Style: karpathy-output-style-visual-explanations — Karpathy Output Style Visual Explanations"
+title: "Karpathy Output Style"
 category: "projects"
 date: 2026-10-22
 tags: ["karpathy-output-style", "karpathy-output-style-visual-explanations", "project"]
-aliases: ["Karpathy Output Style: karpathy-output-style-visual-explanations"]
+aliases: ["Karpathy Output Style"]
 ---
 
-# karpathy-output-style: visual explanations
+# Karpathy Output Style
 
 **Development line:** project:karpathy-output-style · thread karpathy-output-style-visual-explanations  
 **Last event:** 2026-10-22 · 2 dated since 2026-10-22 · **Researched:** 2026-10-23 · confidence: high

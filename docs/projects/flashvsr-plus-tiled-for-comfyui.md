@@ -1,12 +1,12 @@
 ---
-title: "ComfyUI"
+title: "FlashVSR+ Tiled for ComfyUI"
 category: "projects"
 date: 2026-10-31
 tags: ["comfy-cloud-pricing", "comfyui", "comfyui-development", "comfyui_core_updates", "comfyui_desktop", "ecosystem_grants", "flashvsr-plus-tiled-for-comfyui", "product_updates", "project"]
-aliases: ["Comfy Cloud", "ComfyUI"]
+aliases: ["Comfy Cloud", "FlashVSR+ Tiled for ComfyUI"]
 ---
 
-# ComfyUI
+# FlashVSR\+ Tiled for ComfyUI
 
 **Development line:** project:flashvsr-plus-tiled-for-comfyui · thread comfyui-development  
 **Last event:** 2026-10-31 · 20 dated since 2023-11-24 · **Researched:** 2026-11-28 · confidence: medium

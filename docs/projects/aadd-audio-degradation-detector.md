@@ -1,12 +1,12 @@
 ---
-title: "AADD (Automatic Audio Degradation Detection): aadd-audio-degradation-detector-release — Aadd Audio Degradation Detector Release"
+title: "AADD (Automatic Audio Degradation Detection)"
 category: "projects"
 date: 2026-11-19
 tags: ["aadd-audio-degradation-detector", "aadd-audio-degradation-detector-release", "project"]
-aliases: ["AADD (Automatic Audio Degradation Detection): aadd-audio-degradation-detector-release"]
+aliases: ["AADD (Automatic Audio Degradation Detection)"]
 ---
 
-# AADD \(Automatic Audio Degradation Detection\): aadd-audio-degradation-detector-release — Aadd Audio Degradation Detector Release
+# AADD (Automatic Audio Degradation Detection)
 
 AADD (Automatic Audio Degradation Detection) is an open-source toolkit that tags 12 types of speech degradation for dataset curators.
 

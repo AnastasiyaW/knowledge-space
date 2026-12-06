@@ -1,12 +1,12 @@
 ---
-title: "RuDecider-0.8B: rudecider-0-8b-development-series — Rudecider 0 8B Development Series"
+title: "RuDecider-0.8B"
 category: "projects"
 date: 2026-11-30
 tags: ["project", "rudecider-0-8b", "rudecider-0-8b-development-series"]
-aliases: ["RuDecider-0.8B: rudecider-0-8b-development-series"]
+aliases: ["RuDecider-0.8B"]
 ---
 
-# RuDecider-0.8B: rudecider-0-8b-development-series — Rudecider 0 8B Development Series
+# RuDecider-0.8B
 
 RuDecider-0.8B is a local Russian-language decision model for teams choosing an alternative to autoregressive LLM routing.
 

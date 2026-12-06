@@ -1,12 +1,12 @@
 ---
-title: "DataLens Platform: datalens-platform-ai-agents — Datalens Platform Ai Agents"
+title: "DataLens Platform"
 category: "projects"
 date: 2026-11-26
 tags: ["datalens-platform", "datalens-platform-ai-agents", "project"]
-aliases: ["DataLens Platform: datalens-platform-ai-agents"]
+aliases: ["DataLens Platform"]
 ---
 
-# DataLens Platform: datalens-platform-ai-agents — Datalens Platform Ai Agents
+# DataLens Platform
 
 **Development line:** project:datalens-platform · thread datalens-platform-ai-agents  
 **Last event:** 2026-11-26 · 2 dated since 2026-11-26 · **Researched:** 2026-11-27 · confidence: medium

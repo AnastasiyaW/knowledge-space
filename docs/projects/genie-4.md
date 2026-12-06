@@ -1,12 +1,12 @@
 ---
-title: "Genie 4: genie-world-model-line — Genie World Model Line"
+title: "Genie 4"
 category: "projects"
 date: 2026-11-18
 tags: ["genie-4", "genie-world-model-line", "luma_genie", "project"]
-aliases: ["Genie", "Genie 4: genie-world-model-line"]
+aliases: ["Genie", "Genie 4"]
 ---
 
-# Genie 4: genie-world-model-line — Genie World Model Line
+# Genie 4
 
 Genie 4 is a Google DeepMind world model for game developers and roboticists: real-time simulation, not pre-rendered video like Sora or Runway Gen-3.
 

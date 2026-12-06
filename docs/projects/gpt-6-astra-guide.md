@@ -1,12 +1,12 @@
 ---
-title: "GPT-6 Astra: gpt-6-astra-guide — Gpt 6 Astra Guide"
+title: "GPT-6 Astra"
 category: "projects"
 date: 2026-09-07
 tags: ["gpt-6-astra-guide", "project"]
-aliases: ["GPT-6 Astra: gpt-6-astra-guide"]
+aliases: ["GPT-6 Astra"]
 ---
 
-# GPT-6 Astra: gpt-6-astra-guide — Gpt 6 Astra Guide
+# GPT-6 Astra
 
 **Development line:** project:gpt-6-astra-guide · thread gpt-6-astra-guide  
 **Last event:** 2026-09-07 · 1 dated since 2026-09-07 · **Researched:** 2026-11-25 · confidence: medium

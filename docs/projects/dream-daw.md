@@ -1,12 +1,12 @@
 ---
-title: "Dream DAW: dream-daw-feature-updates — Dream Daw Feature Updates"
+title: "Dream DAW"
 category: "projects"
 date: 2026-11-19
 tags: ["dream-daw", "dream-daw-feature-updates", "project"]
-aliases: ["Dream DAW: dream-daw-feature-updates"]
+aliases: ["Dream DAW"]
 ---
 
-# Dream DAW: dream-daw-feature-updates — Dream Daw Feature Updates
+# Dream DAW
 
 Dream DAW is an open-source desktop DAW for producers and sound designers who want an alternative to Ableton Live and Bitwig Studio.
 

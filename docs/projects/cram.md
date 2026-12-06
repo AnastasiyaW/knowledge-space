@@ -1,12 +1,12 @@
 ---
-title: "Cram: cram-classical-energies-reasoning — Cram Classical Energies Reasoning"
+title: "Cram"
 category: "projects"
 date: 2026-12-02
 tags: ["cram", "cram-classical-energies-reasoning", "project"]
-aliases: ["Cram: cram-classical-energies-reasoning"]
+aliases: ["Cram"]
 ---
 
-# Cram: cram-classical-energies-reasoning — Cram Classical Energies Reasoning
+# Cram
 
 Cram: cram-classical-energies-reasoning is a research baseline for discrete constraint-puzzle solvers.
 

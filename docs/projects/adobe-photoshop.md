@@ -1,12 +1,12 @@
 ---
-title: "Photoshop — Product updates"
+title: "Adobe Photoshop Content Credentials"
 category: "projects"
 date: 2026-11-27
 tags: ["adobe-photoshop", "product-updates", "product_updates", "project"]
-aliases: ["Photoshop"]
+aliases: ["Adobe Photoshop Content Credentials", "Photoshop"]
 ---
 
-# Photoshop — Product updates
+# Adobe Photoshop Content Credentials
 
 Photoshop records AI use and edits as C2PA Content Credentials in image metadata; this page tracks its product updates for photographers.
 

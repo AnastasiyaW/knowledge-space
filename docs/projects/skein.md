@@ -1,12 +1,12 @@
 ---
-title: "Skein: skein-agent-task-graph-tracker — Skein Agent Task Graph Tracker"
+title: "Skein"
 category: "projects"
 date: 2026-11-21
 tags: ["project", "skein", "skein-agent-task-graph-tracker"]
-aliases: ["Skein: skein-agent-task-graph-tracker"]
+aliases: ["Skein"]
 ---
 
-# Skein: skein-agent-task-graph-tracker — Skein Agent Task Graph Tracker
+# Skein
 
 Skein is an experimental coding agent runtime that edits its own context through event logs, instead of the append-only ReAct history.
 

@@ -1,12 +1,12 @@
 ---
-title: "Sgne Cc: sgne-cc-weight-geometry-edit — Sgne Cc Weight Geometry Edit"
+title: "Sgne Cc"
 category: "projects"
 date: 2026-11-20
 tags: ["project", "sgne-cc", "sgne-cc-weight-geometry-edit"]
-aliases: ["Sgne Cc: sgne-cc-weight-geometry-edit"]
+aliases: ["Sgne Cc"]
 ---
 
-# Sgne Cc: sgne-cc-weight-geometry-edit — Sgne Cc Weight Geometry Edit
+# Sgne Cc
 
 SGNE-CC is a training-free weight edit that stops reasoning loops in small open-weights models, for developers without fine-tuning setups.
 

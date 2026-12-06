@@ -1,12 +1,12 @@
 ---
-title: "Dynamic Band Splitting: dynamic-band-splitting-release — Dynamic Band Splitting Release"
+title: "Dynamic Band Splitting"
 category: "projects"
 date: 2026-10-18
 tags: ["dynamic-band-splitting", "dynamic-band-splitting-release", "project"]
-aliases: ["Dynamic Band Splitting: dynamic-band-splitting-release"]
+aliases: ["Dynamic Band Splitting"]
 ---
 
-# Dynamic Band Splitting: dynamic-band-splitting-release — Dynamic Band Splitting Release
+# Dynamic Band Splitting
 
 **Development line:** project:dynamic-band-splitting · thread dynamic-band-splitting-release  
 **Last event:** 2026-10-18 · 3 dated since 2026-10-10 · **Researched:** 2026-10-18 · confidence: high

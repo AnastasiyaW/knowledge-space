@@ -1,12 +1,12 @@
 ---
-title: "OpenAI and Anthropic: ai-pacing-regulation — Ai Pacing Regulation"
+title: "OpenAI and Anthropic"
 category: "projects"
 date: 2026-09-14
 tags: ["ai-pacing-regulation", "openai-and-anthropic", "project"]
-aliases: ["OpenAI and Anthropic: ai-pacing-regulation"]
+aliases: ["OpenAI and Anthropic"]
 ---
 
-# OpenAI and Anthropic: ai-pacing-regulation — Ai Pacing Regulation
+# OpenAI and Anthropic
 
 **Development line:** project:openai-and-anthropic · thread ai-pacing-regulation  
 **Last event:** 2026-09-14 · 2 dated since 2019-02-14 · **Researched:** 2026-11-25 · confidence: medium

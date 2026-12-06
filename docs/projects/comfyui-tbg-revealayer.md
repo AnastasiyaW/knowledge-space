@@ -1,12 +1,12 @@
 ---
-title: "ComfyUI"
+title: "ComfyUI TBG RevealLayer"
 category: "projects"
 date: 2026-11-08
 tags: ["comfy-cloud-pricing", "comfyui", "comfyui-development", "comfyui-tbg-revealayer", "comfyui_core_updates", "comfyui_desktop", "ecosystem_grants", "product_updates", "project"]
-aliases: ["Comfy Cloud", "ComfyUI"]
+aliases: ["Comfy Cloud", "ComfyUI TBG RevealLayer"]
 ---
 
-# ComfyUI
+# ComfyUI TBG RevealLayer
 
 **Development line:** project:comfyui-tbg-revealayer · thread comfyui-development  
 **Last event:** 2026-11-08 · 22 dated since 2023-11-24 · **Researched:** 2026-11-25 · confidence: high

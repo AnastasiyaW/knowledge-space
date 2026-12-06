@@ -1,12 +1,12 @@
 ---
-title: "Hy3D: hy3d-model-release-line — Hy3D Model Release Line"
+title: "Hy3D"
 category: "projects"
 date: 2026-11-30
 tags: ["hy3d", "hy3d-model-release-line", "project"]
-aliases: ["Hy3D: hy3d-model-release-line"]
+aliases: ["Hy3D"]
 ---
 
-# Hy3D: hy3d-model-release-line — Hy3D Model Release Line
+# Hy3D
 
 Hy3D 3.6 is a Tencent Cloud API model for turning images into 3D assets for queued asset-generation pipelines.
 

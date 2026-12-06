@@ -1,12 +1,12 @@
 ---
-title: "Track Everything: track-everything-3d-tracker — Track Everything 3D Tracker"
+title: "Track Everything"
 category: "projects"
 date: 2026-09-28
 tags: ["project", "track-everything", "track-everything-3d-tracker"]
-aliases: ["Track Everything: track-everything-3d-tracker"]
+aliases: ["Track Everything"]
 ---
 
-# Track Everything: track-everything-3d-tracker — Track Everything 3D Tracker
+# Track Everything
 
 **Development line:** project:track-everything · thread track-everything-3d-tracker  
 **Last event:** 2026-09-28 · 1 dated since 2026-09-28 · **Researched:** 2026-11-25 · confidence: high

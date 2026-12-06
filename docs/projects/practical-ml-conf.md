@@ -1,9 +1,9 @@
 ---
-title: "Practical ML Conf: practical-ml-conf — Practical Ml Conf"
+title: "Practical ML Conf"
 category: "projects"
 date: 2026-09-19
 tags: ["practical-ml-conf", "project"]
-aliases: ["Practical ML Conf: practical-ml-conf"]
+aliases: ["Practical ML Conf"]
 ---
 
 # Practical ML Conf

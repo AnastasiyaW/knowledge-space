@@ -1,12 +1,12 @@
 ---
-title: "Openmotion: openmotion-open-source-release — Openmotion Open Source Release"
+title: "Openmotion"
 category: "projects"
 date: 2026-11-21
 tags: ["openmotion", "openmotion-open-source-release", "project"]
-aliases: ["Openmotion: openmotion-open-source-release"]
+aliases: ["Openmotion"]
 ---
 
-# Openmotion: openmotion-open-source-release — Openmotion Open Source Release
+# Openmotion
 
 OpenMotion is an open-source video and animation studio for developers and motion designers, an alternative to Claude Motion and CapCut.
 

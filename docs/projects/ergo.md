@@ -1,12 +1,12 @@
 ---
-title: "Ergo: ergo-open-weight-model-release — Ergo Open Weight Model Release"
+title: "Ergo"
 category: "projects"
 date: 2026-12-01
 tags: ["ergo", "ergo-open-weight-model-release", "project"]
-aliases: ["Ergo: ergo-open-weight-model-release"]
+aliases: ["Ergo"]
 ---
 
-# Ergo: ergo-open-weight-model-release — Ergo Open Weight Model Release
+# Ergo
 
 Ergo is Amazon’s open-weight mixture-of-experts model for developers building coding agents and long-running software workflows.
 

@@ -1,12 +1,12 @@
 ---
-title: "Thinking Machines: thinking-machines-inkling-2-small-release — Thinking Machines Inkling 2 Small Release"
+title: "Thinking Machines"
 category: "organizations"
 date: 2026-11-21
 tags: ["organization", "thinking-machines", "thinking-machines-inkling-2-small-release"]
-aliases: ["Thinking Machines: thinking-machines-inkling-2-small-release"]
+aliases: ["Thinking Machines"]
 ---
 
-# Thinking Machines: thinking-machines-inkling-2-small-release — Thinking Machines Inkling 2 Small Release
+# Thinking Machines
 
 **Development line:** organization:thinking-machines · thread thinking-machines-inkling-2-small-release  
 **Last event:** 2026-11-21 · 2 dated since 2026-11-21 · **Researched:** 2026-11-21 · confidence: high

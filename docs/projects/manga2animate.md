@@ -1,12 +1,12 @@
 ---
-title: "Manga2Animate: manga2animate-release — Manga2Animate Release"
+title: "Manga2Animate"
 category: "projects"
 date: 2026-10-21
 tags: ["manga2animate", "manga2animate-release", "project"]
-aliases: ["Manga2Animate: manga2animate-release"]
+aliases: ["Manga2Animate"]
 ---
 
-# Manga2Animate: manga2animate-release — Manga2Animate Release
+# Manga2Animate
 
 **Development line:** project:manga2animate · thread manga2animate-release  
 **Last event:** 2026-10-21 · 1 dated since 2026-10-21 · **Researched:** 2026-11-28 · confidence: high

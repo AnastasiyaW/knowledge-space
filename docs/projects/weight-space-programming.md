@@ -1,12 +1,12 @@
 ---
-title: "Weight-Space Programming: weight-space-programming-research — Weight Space Programming Research"
+title: "Weight-Space Programming"
 category: "projects"
 date: 2026-11-19
 tags: ["project", "weight-space-programming", "weight-space-programming-research"]
-aliases: ["Weight-Space Programming: weight-space-programming-research"]
+aliases: ["Weight-Space Programming"]
 ---
 
-# Weight-Space Programming: weight-space-programming-research — Weight Space Programming Research
+# Weight-Space Programming
 
 Weight-Space Programming is a POSTECH Efficient Learning Lab framework for building model weights without backpropagation or training loops.
 

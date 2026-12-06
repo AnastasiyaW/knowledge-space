@@ -1,12 +1,12 @@
 ---
-title: "Cocktailasr 1: cocktailasr-1 — Cocktailasr 1"
+title: "Cocktailasr 1"
 category: "projects"
 date: 2026-09-16
 tags: ["cocktailasr-1", "project"]
-aliases: ["Cocktailasr 1: cocktailasr-1"]
+aliases: ["Cocktailasr 1"]
 ---
 
-# Cocktailasr 1: cocktailasr-1 — Cocktailasr 1
+# Cocktailasr 1
 
 **Development line:** project:cocktailasr-1 · thread cocktailasr-1  
 **Last event:** 2026-09-16 · 2 dated since 2026-08-24 · **Researched:** 2026-11-25 · confidence: medium

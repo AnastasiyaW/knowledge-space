@@ -1,12 +1,12 @@
 ---
-title: "MiniMax"
+title: "MiniMax M4"
 category: "projects"
 date: 2026-12-04
 tags: ["minimax-generative-media", "minimax-m4", "minimax_speech_02", "minimax_video_generation", "project"]
-aliases: ["MiniMax"]
+aliases: ["MiniMax M4"]
 ---
 
-# MiniMax
+# MiniMax M4
 
 **Development line:** project:minimax-m4 · thread minimax-generative-media  
 **Last event:** 2026-12-04 · 1 dated since 2026-12-04 · **Researched:** 2026-12-05 · confidence: high

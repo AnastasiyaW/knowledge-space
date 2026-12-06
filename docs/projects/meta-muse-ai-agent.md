@@ -1,12 +1,12 @@
 ---
-title: "Muse"
+title: "Meta Muse"
 category: "projects"
 date: 2026-11-19
 tags: ["meta-muse-ai-agent", "muse", "muse-image-video-msl", "project"]
-aliases: ["Muse"]
+aliases: ["Meta Muse"]
 ---
 
-# Muse
+# Meta Muse
 
 **Development line:** project:meta-muse-ai-agent · thread muse-image-video-msl  
 **Last event:** 2026-11-19 · 2 dated since 2026-07-08 · **Researched:** 2026-11-20 · confidence: medium

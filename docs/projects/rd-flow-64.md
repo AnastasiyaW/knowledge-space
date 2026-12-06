@@ -1,12 +1,12 @@
 ---
-title: "RD Flow 64: rd-flow-64-release — Rd Flow 64 Release"
+title: "RD Flow 64"
 category: "projects"
 date: 2026-11-27
 tags: ["project", "rd-flow-64", "rd-flow-64-release"]
-aliases: ["RD Flow 64: rd-flow-64-release"]
+aliases: ["RD Flow 64"]
 ---
 
-# RD Flow 64: rd-flow-64-release — Rd Flow 64 Release
+# RD Flow 64
 
 RD Flow 64 is a 271M-parameter text-to-image model from Retro Diffusion that draws 64x64 pixel art sprites for game developers.
 

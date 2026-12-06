@@ -1,12 +1,12 @@
 ---
-title: "Baser: baser-self-improvement-line — Baser Self Improvement Line"
+title: "Baser"
 category: "projects"
 date: 2026-11-30
 tags: ["baser", "baser-self-improvement-line", "project"]
-aliases: ["Baser: baser-self-improvement-line"]
+aliases: ["Baser"]
 ---
 
-# Baser: baser-self-improvement-line — Baser Self Improvement Line
+# Baser
 
 Baser: BaseRSI is research code for teams testing vision-language-model improvement without gradient training.
 

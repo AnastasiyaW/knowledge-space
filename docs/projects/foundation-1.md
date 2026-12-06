@@ -1,12 +1,12 @@
 ---
-title: "Foundation 1: foundation-1 — Foundation 1"
+title: "Foundation 1"
 category: "projects"
 date: 2026-09-11
 tags: ["foundation-1", "project"]
-aliases: ["Foundation 1: foundation-1"]
+aliases: ["Foundation 1"]
 ---
 
-# Foundation 1: foundation-1 — Foundation 1
+# Foundation 1
 
 **Development line:** project:foundation-1 · thread foundation-1  
 **Last event:** 2026-09-11 · 2 dated since 2026-09-11 · **Researched:** 2026-11-25 · confidence: medium

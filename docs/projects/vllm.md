@@ -1,12 +1,12 @@
 ---
-title: "Vllm: v0-29-0rc5 — V0 29 0Rc5"
+title: "Vllm"
 category: "projects"
 date: 2026-10-05
 tags: ["project", "v0-29-0rc5", "vllm"]
-aliases: ["Vllm: v0-29-0rc5"]
+aliases: ["Vllm"]
 ---
 
-# Vllm: v0-29-0rc5 — V0 29 0Rc5
+# Vllm
 
 **Development line:** project:vllm · thread v0-29-0rc5  
 **Last event:** 2026-10-05 · 10 dated since 2026-09-08 · **Researched:** 2026-11-25 · confidence: high

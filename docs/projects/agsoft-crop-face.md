@@ -1,12 +1,12 @@
 ---
-title: "Agsoft Crop Face: agsoft-crop-face-update-line — Agsoft Crop Face Update Line"
+title: "Agsoft Crop Face"
 category: "projects"
 date: 2026-11-21
 tags: ["agsoft-crop-face", "agsoft-crop-face-update-line", "project"]
-aliases: ["Agsoft Crop Face: agsoft-crop-face-update-line"]
+aliases: ["Agsoft Crop Face"]
 ---
 
-# Agsoft Crop Face: agsoft-crop-face-update-line — Agsoft Crop Face Update Line
+# Agsoft Crop Face
 
 AGSoft Crop Face is a ComfyUI node suite that detects, crops and masks faces in images and video, with RetinaFace weights bundled.
 

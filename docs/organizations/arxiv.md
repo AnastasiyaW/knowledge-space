@@ -1,12 +1,12 @@
 ---
-title: "Arxiv: arxiv-submission-cap-policy — Arxiv Submission Cap Policy"
+title: "Arxiv"
 category: "organizations"
 date: 2026-11-28
 tags: ["arxiv", "arxiv-submission-cap-policy", "organization"]
-aliases: ["Arxiv: arxiv-submission-cap-policy"]
+aliases: ["Arxiv"]
 ---
 
-# Arxiv: arxiv-submission-cap-policy — Arxiv Submission Cap Policy
+# Arxiv
 
 **Development line:** organization:arxiv · thread arxiv-submission-cap-policy  
 **Last event:** 2026-11-28 · 3 dated since 2026-10-01 · **Researched:** 2026-11-29 · confidence: medium

@@ -1,12 +1,12 @@
 ---
-title: "OpenAI Daybreak: daybreak-civilian-defense — Daybreak Civilian Defense"
+title: "OpenAI Daybreak"
 category: "projects"
 date: 2026-12-02
 tags: ["daybreak-civilian-defense", "openai-daybreak", "project"]
-aliases: ["OpenAI Daybreak: daybreak-civilian-defense"]
+aliases: ["OpenAI Daybreak"]
 ---
 
-# OpenAI Daybreak: daybreak-civilian-defense — Daybreak Civilian Defense
+# OpenAI Daybreak
 
 OpenAI Daybreak is a cybersecurity suite for approved defenders using Codex tools or approved models.
 

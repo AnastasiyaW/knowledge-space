@@ -1,12 +1,12 @@
 ---
-title: "Yandex Pin: yandex-pin-development — Yandex Pin Development"
+title: "Yandex Pin"
 category: "projects"
 date: 2026-12-03
 tags: ["project", "yandex-pin", "yandex-pin-development"]
-aliases: ["Yandex Pin: yandex-pin-development"]
+aliases: ["Yandex Pin"]
 ---
 
-# Yandex Pin: yandex-pin-development — Yandex Pin Development
+# Yandex Pin
 
 Yandex Pin is a wearable Alice AI recorder for managers, creators and people who handle frequent conversations.
 

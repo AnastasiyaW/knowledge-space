@@ -1,12 +1,12 @@
 ---
-title: "Inkling 2 Mini: inkling-2-mini-release — Inkling 2 Mini Release"
+title: "Inkling 2 Mini"
 category: "projects"
 date: 2026-11-22
 tags: ["inkling-2-mini", "inkling-2-mini-release", "project"]
-aliases: ["Inkling 2 Mini: inkling-2-mini-release"]
+aliases: ["Inkling 2 Mini"]
 ---
 
-# Inkling 2 Mini: inkling-2-mini-release — Inkling 2 Mini Release
+# Inkling 2 Mini
 
 Inkling 2 Mini is an open-weights multimodal model for local coding agents, an alternative to Qwen3.8-27B.
 

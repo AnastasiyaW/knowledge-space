@@ -1,12 +1,12 @@
 ---
-title: "AGSoft Audio Concatenate Plus: agsoft-audio-concatenate-plus-releases — Agsoft Audio Concatenate Plus Releases"
+title: "AGSoft Audio Concatenate Plus"
 category: "projects"
 date: 2026-12-04
 tags: ["agsoft-audio-concatenate-plus", "agsoft-audio-concatenate-plus-releases", "project"]
-aliases: ["AGSoft Audio Concatenate Plus: agsoft-audio-concatenate-plus-releases"]
+aliases: ["AGSoft Audio Concatenate Plus"]
 ---
 
-# AGSoft Audio Concatenate Plus: agsoft-audio-concatenate-plus-releases — Agsoft Audio Concatenate Plus Releases
+# AGSoft Audio Concatenate Plus
 
 AGSoft Audio Concatenate Plus is a ComfyUI node that joins audio into one file, with concat or crossfade and loudness normalization.
 

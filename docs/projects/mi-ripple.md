@@ -1,12 +1,12 @@
 ---
-title: "Mi Ripple: mi-ripple — Mi Ripple"
+title: "Mi Ripple"
 category: "projects"
 date: 2026-09-12
 tags: ["mi-ripple", "project"]
-aliases: ["Mi Ripple: mi-ripple"]
+aliases: ["Mi Ripple"]
 ---
 
-# Mi Ripple: mi-ripple — Mi Ripple
+# Mi Ripple
 
 **Development line:** project:mi-ripple · thread mi-ripple  
 **Last event:** 2026-09-12 · 1 dated since 2026-09-12 · **Researched:** 2026-11-25 · confidence: medium

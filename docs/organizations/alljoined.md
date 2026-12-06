@@ -1,12 +1,12 @@
 ---
-title: "Alljoined: alljoined-bci-eeg-research — Alljoined Bci Eeg Research"
+title: "Alljoined"
 category: "organizations"
 date: 2026-11-20
 tags: ["alljoined", "alljoined-bci-eeg-research", "organization"]
-aliases: ["Alljoined: alljoined-bci-eeg-research"]
+aliases: ["Alljoined"]
 ---
 
-# Alljoined: alljoined-bci-eeg-research — Alljoined Bci Eeg Research
+# Alljoined
 
 Alljoined is an open research project on non-invasive EEG decoding, an alternative to Neuralink and lab fMRI image pipelines.
 

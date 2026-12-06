@@ -1,12 +1,12 @@
 ---
-title: "Vals AI: vals-ai-benchmark — Vals Ai Benchmark"
+title: "Vals AI"
 category: "organizations"
 date: 2026-11-18
 tags: ["organization", "vals-ai", "vals-ai-benchmark"]
-aliases: ["Vals AI: vals-ai-benchmark"]
+aliases: ["Vals AI"]
 ---
 
-# Vals AI: vals-ai-benchmark — Vals Ai Benchmark
+# Vals AI
 
 **Development line:** organization:vals-ai · thread vals-ai-benchmark  
 **Last event:** 2026-11-18 · 1 dated since 2026-11-18 · **Researched:** 2026-11-23 · confidence: medium

@@ -1,12 +1,12 @@
 ---
-title: "Sampling Is Not Curiosity Llm Agents: sampling-is-not-curiosity-llm-agents-curiosity-requirements — Sampling Is Not Curiosity Llm Agents Curiosity Requirements"
+title: "Sampling Is Not Curiosity Llm Agents"
 category: "projects"
 date: 2026-11-20
 tags: ["project", "sampling-is-not-curiosity-llm-agents", "sampling-is-not-curiosity-llm-agents-curiosity-requirements"]
-aliases: ["Sampling Is Not Curiosity Llm Agents: sampling-is-not-curiosity-llm-agents-curiosity-requirements"]
+aliases: ["Sampling Is Not Curiosity Llm Agents"]
 ---
 
-# Sampling Is Not Curiosity Llm Agents: sampling-is-not-curiosity-llm-agents-curiosity-requirements — Sampling Is Not Curiosity Llm Agents Curiosity Requirements
+# Sampling Is Not Curiosity Llm Agents
 
 Sampling Is Not Curiosity is a framework of five requirements for curiosity in LLM agents, set against temperature scaling and best-of-N.
 

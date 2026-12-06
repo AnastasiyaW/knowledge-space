@@ -1,12 +1,12 @@
 ---
-title: "Nexwise: nexwise-robot-dog-drone-hybrid — Nexwise Robot Dog Drone Hybrid"
+title: "Nexwise"
 category: "organizations"
 date: 2026-11-29
 tags: ["nexwise", "nexwise-robot-dog-drone-hybrid", "organization"]
-aliases: ["Nexwise: nexwise-robot-dog-drone-hybrid"]
+aliases: ["Nexwise"]
 ---
 
-# Nexwise: nexwise-robot-dog-drone-hybrid — Nexwise Robot Dog Drone Hybrid
+# Nexwise
 
 Nexwise Flying Robot Dog Pro “Jiechuang Xiaotianquan” is a hybrid emergency-response platform for fire and public-safety teams.
 

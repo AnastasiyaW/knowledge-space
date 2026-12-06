@@ -1,12 +1,12 @@
 ---
-title: "ComfyUI"
+title: "ComfyUI RefPacks"
 category: "projects"
 date: 2026-12-01
 tags: ["comfy-cloud-pricing", "comfyui", "comfyui-development", "comfyui-refpacks", "comfyui_core_updates", "comfyui_desktop", "ecosystem_grants", "product_updates", "project"]
-aliases: ["Comfy Cloud", "ComfyUI"]
+aliases: ["Comfy Cloud", "ComfyUI RefPacks"]
 ---
 
-# ComfyUI
+# ComfyUI RefPacks
 
 ComfyUI is a node-based image, video and audio workflow tool for people who need reusable model workflows and reference data.
 

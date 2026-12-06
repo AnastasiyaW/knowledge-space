@@ -1,12 +1,12 @@
 ---
-title: "ComfyUI"
+title: "NVIDIA RTX VFX Nodes for ComfyUI"
 category: "projects"
 date: 2026-10-14
 tags: ["comfy-cloud-pricing", "comfyui", "comfyui-development", "comfyui_core_updates", "comfyui_desktop", "ecosystem_grants", "nvidia-rtx-vfx-nodes-comfyui", "product_updates", "project"]
-aliases: ["Comfy Cloud", "ComfyUI"]
+aliases: ["Comfy Cloud", "NVIDIA RTX VFX Nodes for ComfyUI"]
 ---
 
-# ComfyUI
+# NVIDIA RTX VFX Nodes for ComfyUI
 
 **Development line:** project:nvidia-rtx-vfx-nodes-comfyui · thread comfyui-development  
 **Last event:** 2026-10-14 · 20 dated since 2023-11-24 · **Researched:** 2026-11-28 · confidence: high

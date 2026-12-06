@@ -1,12 +1,12 @@
 ---
-title: "Spotta: spotta-bed-pod-ai-bed-bug-monitoring — Spotta Bed Pod Ai Bed Bug Monitoring"
+title: "Spotta"
 category: "organizations"
 date: 2026-11-21
 tags: ["organization", "spotta", "spotta-bed-pod-ai-bed-bug-monitoring"]
-aliases: ["Spotta: spotta-bed-pod-ai-bed-bug-monitoring"]
+aliases: ["Spotta"]
 ---
 
-# Spotta: spotta-bed-pod-ai-bed-bug-monitoring — Spotta Bed Pod Ai Bed Bug Monitoring
+# Spotta
 
 Spotta Bed Pod is a bed-mounted bed-bug trap with a camera and AI alerts, for hotel operators and pest control contractors.
 

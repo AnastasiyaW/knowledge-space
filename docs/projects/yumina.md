@@ -1,12 +1,12 @@
 ---
-title: "Yumina: yumina-open-source-engine-releases — Yumina Open Source Engine Releases"
+title: "Yumina"
 category: "projects"
 date: 2026-11-26
 tags: ["project", "yumina", "yumina-open-source-engine-releases"]
-aliases: ["Yumina: yumina-open-source-engine-releases"]
+aliases: ["Yumina"]
 ---
 
-# Yumina: yumina-open-source-engine-releases — Yumina Open Source Engine Releases
+# Yumina
 
 Yumina is an open-source world engine and web player for interactive fiction, visual novels and roleplay, for authors who have outgrown SillyTavern.
 

@@ -1,12 +1,12 @@
 ---
-title: "Borrowed Matter: borrowed-matter-release — Borrowed Matter Release"
+title: "Borrowed Matter"
 category: "projects"
 date: 2026-12-01
 tags: ["borrowed-matter", "borrowed-matter-release", "project"]
-aliases: ["Borrowed Matter: borrowed-matter-release"]
+aliases: ["Borrowed Matter"]
 ---
 
-# Borrowed Matter: borrowed-matter-release — Borrowed Matter Release
+# Borrowed Matter
 
 Borrowed Matter is a browser-based digital sculpture for practitioners studying an authored generative-3D and Gaussian-splat web pipeline.
 

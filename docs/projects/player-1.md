@@ -1,12 +1,12 @@
 ---
-title: "Player 1: player-1-framework-release — Player 1 Framework Release"
+title: "Player 1"
 category: "projects"
 date: 2026-11-11
 tags: ["player-1", "player-1-framework-release", "project"]
-aliases: ["Player 1: player-1-framework-release"]
+aliases: ["Player 1"]
 ---
 
-# Player 1: player-1-framework-release — Player 1 Framework Release
+# Player 1
 
 **Development line:** project:player-1 · thread player-1-framework-release  
 **Last event:** 2026-11-11 · 2 dated since 2026-10-14 · **Researched:** 2026-11-25 · confidence: high

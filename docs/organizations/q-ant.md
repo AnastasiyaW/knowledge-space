@@ -1,12 +1,12 @@
 ---
-title: "Q.ANT: llm-inference-on-photonic-hardware — Llm Inference On Photonic Hardware"
+title: "Q.ANT"
 category: "organizations"
 date: 2026-11-18
 tags: ["llm-inference-on-photonic-hardware", "organization", "q-ant"]
-aliases: ["Q.ANT: llm-inference-on-photonic-hardware"]
+aliases: ["Q.ANT"]
 ---
 
-# Q.ANT: llm-inference-on-photonic-hardware — Llm Inference On Photonic Hardware
+# Q.ANT
 
 Q.ANT NPU Gen 2\+ is a PCIe photonic co-processor that runs Fourier transforms next to a GPU for hybrid LLM inference.
 

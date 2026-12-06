@@ -1,12 +1,12 @@
 ---
-title: "GPT-6.2 Astra and GPT-6.2 Sol: gpt-6-2-astra-sol-release — Gpt 6 2 Astra Sol Release"
+title: "GPT-6.2 Astra and GPT-6.2 Sol"
 category: "projects"
 date: 2026-11-22
 tags: ["gpt-6-2-astra-and-sol", "gpt-6-2-astra-sol-release", "project"]
-aliases: ["GPT-6.2 Astra and GPT-6.2 Sol: gpt-6-2-astra-sol-release"]
+aliases: ["GPT-6.2 Astra and GPT-6.2 Sol"]
 ---
 
-# GPT-6.2 Astra and GPT-6.2 Sol: gpt-6-2-astra-sol-release — Gpt 6 2 Astra Sol Release
+# GPT-6.2 Astra and GPT-6.2 Sol
 
 GPT-6.2 Astra and GPT-6.2 Sol are OpenAI's frontier and high-throughput models, an alternative to Claude for coding, research and automation.
 

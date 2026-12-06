@@ -1,12 +1,12 @@
 ---
-title: "AGSoft Save Image Plus: agsoft-save-image-plus-update — Agsoft Save Image Plus Update"
+title: "AGSoft Save Image Plus"
 category: "projects"
 date: 2026-11-19
 tags: ["agsoft-save-image-plus", "agsoft-save-image-plus-update", "project"]
-aliases: ["AGSoft Save Image Plus: agsoft-save-image-plus-update"]
+aliases: ["AGSoft Save Image Plus"]
 ---
 
-# AGSoft Save Image Plus: agsoft-save-image-plus-update — Agsoft Save Image Plus Update
+# AGSoft Save Image Plus
 
 AGSoft Save Image Plus is a ComfyUI node for saving images, an alternative to the standard Save Image node and to wcgrnway Save Image Plus.
 

@@ -1,12 +1,12 @@
 ---
-title: "LG Electronics: lg-smart-tv-data-privacy — Lg Smart Tv Data Privacy"
+title: "LG Electronics"
 category: "organizations"
 date: 2026-09-14
 tags: ["lg-electronics", "lg-smart-tv-data-privacy", "organization"]
-aliases: ["LG Electronics: lg-smart-tv-data-privacy"]
+aliases: ["LG Electronics"]
 ---
 
-# LG Electronics: smart TV data privacy
+# LG Electronics
 
 **Development line:** organization:lg-electronics · thread lg-smart-tv-data-privacy  
 **Last event:** 2026-09-14 · 2 dated since 2026-09-14 · **Researched:** 2026-11-18 · confidence: high

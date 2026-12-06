@@ -1,12 +1,12 @@
 ---
-title: "Green Neural Robots: animated-3d-avatars-head — Animated 3D Avatars Head"
+title: "Green Neural Robots"
 category: "projects"
 date: 2026-09-25
 tags: ["animated-3d-avatars-head", "green-neural-robots", "project"]
-aliases: ["Green Neural Robots: animated-3d-avatars-head"]
+aliases: ["Green Neural Robots"]
 ---
 
-# Green Neural Robots: animated-3d-avatars-head — Animated 3D Avatars Head
+# Green Neural Robots
 
 AGORA animates 3D Gaussian head avatars in real time.
 

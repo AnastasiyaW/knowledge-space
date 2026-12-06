@@ -1,12 +1,12 @@
 ---
-title: "Neuralink: neuralink-speech-restoration — Neuralink Speech Restoration"
+title: "Neuralink"
 category: "organizations"
 date: 2026-11-28
 tags: ["neuralink", "neuralink-speech-restoration", "neuralink_human_trials", "organization"]
-aliases: ["Neuralink", "Neuralink: neuralink-speech-restoration"]
+aliases: ["Neuralink"]
 ---
 
-# Neuralink: neuralink-speech-restoration — Neuralink Speech Restoration
+# Neuralink
 
 Neuralink Speech Restoration is an implant study for adults with severe speech and hand-function loss.
 

@@ -1,12 +1,12 @@
 ---
-title: "Cavc Convergence Adaptive Audio Visual Cache: cavc-audio-visual-diffusion-caching — Cavc Audio Visual Diffusion Caching"
+title: "Cavc Convergence Adaptive Audio Visual Cache"
 category: "projects"
 date: 2026-10-23
 tags: ["cavc-audio-visual-diffusion-caching", "cavc-convergence-adaptive-audio-visual-cache", "project"]
-aliases: ["Cavc Convergence Adaptive Audio Visual Cache: cavc-audio-visual-diffusion-caching"]
+aliases: ["Cavc Convergence Adaptive Audio Visual Cache"]
 ---
 
-# Cavc Convergence Adaptive Audio Visual Cache: cavc-audio-visual-diffusion-caching — Cavc Audio Visual Diffusion Caching
+# Cavc Convergence Adaptive Audio Visual Cache
 
 **Development line:** project:cavc-convergence-adaptive-audio-visual-cache · thread cavc-audio-visual-diffusion-caching  
 **Last event:** 2026-10-23 · 2 dated since 2026-10-23 · **Researched:** 2026-10-25 · confidence: medium

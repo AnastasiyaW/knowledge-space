@@ -1,12 +1,12 @@
 ---
-title: "T Decision 1: t-decision-1-open-model-release — T Decision 1 Open Model Release"
+title: "T Decision 1"
 category: "projects"
 date: 2026-12-02
 tags: ["project", "t-decision-1", "t-decision-1-open-model-release"]
-aliases: ["T Decision 1: t-decision-1-open-model-release"]
+aliases: ["T Decision 1"]
 ---
 
-# T Decision 1: t-decision-1-open-model-release — T Decision 1 Open Model Release
+# T Decision 1
 
 **Development line:** project:t-decision-1 · thread t-decision-1-open-model-release  
 **Last event:** 2026-12-02 · 8 dated since 2026-12-01 · **Researched:** 2026-12-02 · confidence: medium

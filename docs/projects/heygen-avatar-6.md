@@ -1,12 +1,12 @@
 ---
-title: "HeyGen Avatar 6: heygen-avatar-6-launch — Heygen Avatar 6 Launch"
+title: "HeyGen Avatar 6"
 category: "projects"
 date: 2026-11-19
 tags: ["heygen-avatar-6", "heygen-avatar-6-launch", "project"]
-aliases: ["HeyGen Avatar 6: heygen-avatar-6-launch"]
+aliases: ["HeyGen Avatar 6"]
 ---
 
-# HeyGen Avatar 6: heygen-avatar-6-launch — Heygen Avatar 6 Launch
+# HeyGen Avatar 6
 
 **Development line:** project:heygen-avatar-6 · thread heygen-avatar-6-launch  
 **Last event:** 2026-11-19 · 1 dated since 2026-11-19 · **Researched:** 2026-11-20 · confidence: medium

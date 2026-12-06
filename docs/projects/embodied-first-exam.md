@@ -1,12 +1,12 @@
 ---
-title: "Embodied First Exam: embodied-first-exam-benchmark-release — Embodied First Exam Benchmark Release"
+title: "Embodied First Exam"
 category: "projects"
 date: 2026-11-18
 tags: ["embodied-first-exam", "embodied-first-exam-benchmark-release", "project"]
-aliases: ["Embodied First Exam: embodied-first-exam-benchmark-release"]
+aliases: ["Embodied First Exam"]
 ---
 
-# Embodied First Exam: embodied-first-exam-benchmark-release — Embodied First Exam Benchmark Release
+# Embodied First Exam
 
 Embodied First Exam is a containerized benchmark that tests coding agents on physical robot control tasks.
 

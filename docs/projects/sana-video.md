@@ -1,12 +1,12 @@
 ---
-title: "Sana Video: sana-video-audio-update — Sana Video Audio Update"
+title: "Sana Video"
 category: "projects"
 date: 2026-11-30
 tags: ["project", "sana-video", "sana-video-audio-update"]
-aliases: ["Sana Video: sana-video-audio-update"]
+aliases: ["Sana Video"]
 ---
 
-# Sana Video: sana-video-audio-update — Sana Video Audio Update
+# Sana Video
 
 SANA-Video 2.5 is a 16B NVIDIA Research audio-video model for practitioners testing synchronized speech, music and effects in generated clips.
 

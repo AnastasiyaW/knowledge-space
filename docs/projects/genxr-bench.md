@@ -1,12 +1,12 @@
 ---
-title: "Genxr Bench: genxr-bench-release — Genxr Bench Release"
+title: "Genxr Bench"
 category: "projects"
 date: 2026-10-23
 tags: ["genxr-bench", "genxr-bench-release", "project"]
-aliases: ["Genxr Bench: genxr-bench-release"]
+aliases: ["Genxr Bench"]
 ---
 
-# Genxr Bench: genxr-bench-release — Genxr Bench Release
+# Genxr Bench
 
 **Development line:** project:genxr-bench · thread genxr-bench-release  
 **Last event:** 2026-10-23 · 1 dated since 2026-10-23 · **Researched:** 2026-10-25 · confidence: high

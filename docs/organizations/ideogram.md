@@ -1,12 +1,12 @@
 ---
-title: Ideogram
+title: "Ideogram (company)"
 category: projects
 date: 2025-07-31
 tags: [ideogram, ideogram_3_0, model-and-product-releases, project]
-aliases: ["Ideogram"]
+aliases: ["Ideogram (company)"]
 ---
 
-# Ideogram
+# Ideogram (company)
 
 **Development line:** `project:ideogram` · thread `model-and-product-releases`  
 **Last event:** 2025-07-31 · 3 dated since 2024-03-01 · **Researched:** 2026-09-04 · confidence: medium

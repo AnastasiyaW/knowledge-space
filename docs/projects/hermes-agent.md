@@ -1,12 +1,12 @@
 ---
-title: "Hermes Agent: hermes-agent-development — Hermes Agent Development"
+title: "Hermes Agent"
 category: "projects"
 date: 2026-11-20
 tags: ["hermes-agent", "hermes-agent-development", "project"]
-aliases: ["Hermes Agent: hermes-agent-development"]
+aliases: ["Hermes Agent"]
 ---
 
-# Hermes Agent: hermes-agent-development — Hermes Agent Development
+# Hermes Agent
 
 Hermes Agent is an open-source agent system for technical and enterprise teams, an alternative to Microsoft Copilot Studio and OpenAI Swarm.
 

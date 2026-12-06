@@ -1,12 +1,12 @@
 ---
-title: "Freedom Holding Corp.: freedom-holding-sec-fraud-complaint — Freedom Holding Sec Fraud Complaint"
+title: "Freedom Holding Corp."
 category: "organizations"
 date: 2026-12-04
 tags: ["freedom-holding-corp", "freedom-holding-sec-fraud-complaint", "organization"]
-aliases: ["Freedom Holding Corp.: freedom-holding-sec-fraud-complaint"]
+aliases: ["Freedom Holding Corp."]
 ---
 
-# Freedom Holding Corp.: freedom-holding-sec-fraud-complaint — Freedom Holding Sec Fraud Complaint
+# Freedom Holding Corp.
 
 Freedom Holding Corp. is a Nasdaq-listed broker and financial group facing an SEC civil fraud complaint over its overseas brokerage business.
 

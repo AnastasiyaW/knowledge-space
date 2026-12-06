@@ -13,9 +13,7 @@ aliases: ["Comfy Cloud", "ComfyUI"]
 
 ## What it is
 
-ComfyUI-H3VAE_TRT is a third-party ComfyUI extension by lihaoyun6. It compiles MiniMax-H3 VAE ONNX models into TensorRT engines and loads them as a VAE. This is a custom-node integration, not a release of the MiniMax-H3 model or a core ComfyUI update.
-
-ComfyUI itself is a node-graph interface and generation engine for images, video, 3D and audio. It runs locally (Desktop on Windows or macOS ARM, portable on Windows, or manual install) or as the managed Comfy Cloud. Cloud runs on RTX 6000 Pro with 96 GB VRAM. On the pricing page checked 2026-09-04, the Standard plan is $20 per month with 50,400 credits a year (4200 a month) and a 30-minute limit per run. Partner Nodes call paid closed-API models, App Mode hides a graph behind an input form, and Comfy MCP lets agents build and run workflows.
+ComfyUI is a node-graph interface and generation engine for images, video, 3D and audio. It runs locally (Desktop on Windows or macOS ARM, portable on Windows, or manual install) or as the managed Comfy Cloud. Cloud runs on RTX 6000 Pro with 96 GB VRAM. On the pricing page checked 2026-09-04, the Standard plan is $20 per month with 50,400 credits a year (4200 a month) and a 30-minute limit per run. Partner Nodes call paid closed-API models, App Mode hides a graph behind an input form, and Comfy MCP lets agents build and run workflows.
 
 ## Development line
 

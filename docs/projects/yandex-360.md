@@ -1,12 +1,12 @@
 ---
-title: "Yandex 360: yandex-360-mcp-server — Yandex 360 Mcp Server"
+title: "Yandex 360"
 category: "projects"
 date: 2026-11-20
 tags: ["project", "yandex-360", "yandex-360-mcp-server"]
-aliases: ["Yandex 360: yandex-360-mcp-server"]
+aliases: ["Yandex 360"]
 ---
 
-# Yandex 360: yandex-360-mcp-server — Yandex 360 Mcp Server
+# Yandex 360
 
 Yandex 360 MCP server lets AI agents use Yandex 360 mail, calendar and disk; a counterpart to Google Workspace and Microsoft 365 connectors.
 

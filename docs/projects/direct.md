@@ -1,12 +1,12 @@
 ---
-title: DIRECT
+title: "DIRECT (pose-controllable object insertion)"
 category: projects
 date: 2026-06-09
 tags: [direct, direct-development, project]
-aliases: ["DIRECT"]
+aliases: ["DIRECT", "DIRECT (pose-controllable object insertion)"]
 ---
 
-# DIRECT
+# DIRECT (pose-controllable object insertion)
 
 **Development line:** `project:direct` · thread `direct-development`  
 **Last event:** 2026-06-09 · 1 dated since 2026-06-09 · **Researched:** 2026-09-06 · confidence: medium

@@ -1,12 +1,12 @@
 ---
-title: "VideoMaMa++: videomamapp-release-line — Videomamapp Release Line"
+title: "VideoMaMa++"
 category: "projects"
 date: 2026-10-20
 tags: ["project", "videomamapp", "videomamapp-release-line"]
-aliases: ["VideoMaMa++: videomamapp-release-line"]
+aliases: ["VideoMaMa++"]
 ---
 
-# VideoMaMa\+\+: videomamapp-release-line — Videomamapp Release Line
+# VideoMaMa\+\+
 
 **Development line:** project:videomamapp · thread videomamapp-release-line  
 **Last event:** 2026-10-20 · 1 dated since 2026-10-20 · **Researched:** 2026-11-28 · confidence: medium

@@ -1,12 +1,12 @@
 ---
-title: "SANS AI: sans-ai-anti-ai-scraping-font-extension — Sans Ai Anti Ai Scraping Font Extension"
+title: "SANS AI"
 category: "projects"
 date: 2026-12-04
 tags: ["project", "sans-ai", "sans-ai-anti-ai-scraping-font-extension"]
-aliases: ["SANS AI: sans-ai-anti-ai-scraping-font-extension"]
+aliases: ["SANS AI"]
 ---
 
-# SANS AI: sans-ai-anti-ai-scraping-font-extension — Sans Ai Anti Ai Scraping Font Extension
+# SANS AI
 
 SANS AI is a Chrome extension that scrambles copied text, for writers and publishers who want to deter bulk AI scraping.
 

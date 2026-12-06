@@ -1,12 +1,12 @@
 ---
-title: "Windows 11: windows-11-memory-integrity — Windows 11 Memory Integrity"
+title: "Windows 11"
 category: "projects"
 date: 2026-11-20
 tags: ["project", "windows-11", "windows-11-memory-integrity", "windows_11"]
-aliases: ["Windows 11", "Windows 11: windows-11-memory-integrity"]
+aliases: ["Windows 11"]
 ---
 
-# Windows 11: windows-11-memory-integrity — Windows 11 Memory Integrity
+# Windows 11
 
 Windows 11 Memory Integrity is a hypervisor-enforced security feature that isolates kernel memory, for administrators and endpoint users.
 

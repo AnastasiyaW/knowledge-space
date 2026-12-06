@@ -1,12 +1,12 @@
 ---
-title: "Shortical: shortical-license-your-face-offer — Shortical License Your Face Offer"
+title: "Shortical"
 category: "organizations"
 date: 2026-11-23
 tags: ["organization", "shortical", "shortical-license-your-face-offer"]
-aliases: ["Shortical: shortical-license-your-face-offer"]
+aliases: ["Shortical"]
 ---
 
-# Shortical: shortical-license-your-face-offer — Shortical License Your Face Offer
+# Shortical
 
 Shortical License Your Face is a portal where people submit their likeness for AI-made mobile micro-dramas.
 

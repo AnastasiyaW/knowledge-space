@@ -1,12 +1,12 @@
 ---
-title: "Paint a plate (ComfyUI extension): paint-a-plate-comfyui-extension — Paint A Plate Comfyui Extension"
+title: "Paint a plate (ComfyUI extension)"
 category: "projects"
 date: 2026-11-30
 tags: ["paint-a-plate", "paint-a-plate-comfyui-extension", "project"]
-aliases: ["Paint a plate (ComfyUI extension): paint-a-plate-comfyui-extension"]
+aliases: ["Paint a plate (ComfyUI extension)"]
 ---
 
-# Paint a plate \(ComfyUI extension\): paint-a-plate-comfyui-extension — Paint A Plate Comfyui Extension
+# Paint a plate (ComfyUI extension)
 
 Paint a plate is a local ComfyUI node pack and web interface for VFX artists. It handles shot-level edits, finishing and export.
 

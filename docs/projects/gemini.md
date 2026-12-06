@@ -1,12 +1,12 @@
 ---
-title: Gemini
+title: "Gemini (model family)"
 category: projects
 date: 2026-08-14
 tags: [gemini, gemini-development, project]
-aliases: ["Gemini", "Gemini 1.5", "Gemini 3.7 Flash"]
+aliases: ["Gemini", "Gemini (model family)", "Gemini 1.5", "Gemini 3.7 Flash"]
 ---
 
-# Gemini
+# Gemini (model family)
 
 **Development line:** `project:gemini` · thread `gemini-development`  
 **Last event:** 2026-08-14 · 6 dated since 2024-02-16 · **Researched:** 2026-09-04 · confidence: high

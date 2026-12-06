@@ -1,12 +1,12 @@
 ---
-title: "Transformers: release-v5-20-0"
+title: "Transformers"
 category: "projects"
 date: 2026-07-16
 tags: ["project", "release-v5-20-0", "transformers"]
-aliases: ["Transformers: release-v5-20-0"]
+aliases: ["Transformers"]
 ---
 
-# Transformers: release-v5-20-0
+# Transformers
 
 **Development line:** project:transformers · thread release-v5-20-0  
 **Last event:** 2026-07-16 · 4 dated since 2026-07-03 · **Researched:** 2026-11-25 · confidence: high

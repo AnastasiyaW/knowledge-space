@@ -1,12 +1,12 @@
 ---
-title: "WAN"
+title: "WAN Skills"
 category: "projects"
 date: 2026-09-26
 tags: ["project", "wan", "wan-skills", "wan-video-generation"]
-aliases: ["WAN", "Wan", "Wan2.2 dyno"]
+aliases: ["WAN Skills", "Wan", "Wan2.2 dyno"]
 ---
 
-# WAN
+# WAN Skills
 
 **Development line:** project:wan-skills · thread wan-video-generation  
 **Last event:** 2026-09-26 · 6 dated since 2025-09-23 · **Researched:** 2026-09-26 · confidence: low

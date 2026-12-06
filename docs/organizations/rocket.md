@@ -1,12 +1,12 @@
 ---
-title: "Rocket: rocket-shutdown-2026 — Rocket Shutdown 2026"
+title: "Rocket"
 category: "organizations"
 date: 2026-11-30
 tags: ["organization", "rocket", "rocket-shutdown-2026"]
-aliases: ["Rocket: rocket-shutdown-2026"]
+aliases: ["Rocket"]
 ---
 
-# Rocket: rocket-shutdown-2026 — Rocket Shutdown 2026
+# Rocket
 
 Rocket: a prompt-based app-building service for people creating software with natural language.
 

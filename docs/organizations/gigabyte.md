@@ -1,12 +1,12 @@
 ---
-title: "Gigabyte: gigabyte-control-center-rgb-driver-stutter-fix — Gigabyte Control Center Rgb Driver Stutter Fix"
+title: "Gigabyte"
 category: "organizations"
 date: 2026-11-30
 tags: ["gigabyte", "gigabyte-control-center-rgb-driver-stutter-fix", "organization"]
-aliases: ["Gigabyte: gigabyte-control-center-rgb-driver-stutter-fix"]
+aliases: ["Gigabyte"]
 ---
 
-# Gigabyte: gigabyte-control-center-rgb-driver-stutter-fix — Gigabyte Control Center Rgb Driver Stutter Fix
+# Gigabyte
 
 Gigabyte: gigabyte-control-center-rgb-driver-stutter-fix — Gigabyte Control Center Rgb Driver Stutter Fix is a Windows utility for Gigabyte PCs and components.
 

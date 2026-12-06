@@ -1,12 +1,12 @@
 ---
-title: "Chat On Steroids: chatgpt-codex-workaround — Chatgpt Codex Workaround"
+title: "Chat On Steroids"
 category: "projects"
 date: 2026-11-29
 tags: ["chat-on-steroids", "chatgpt-codex-workaround", "project"]
-aliases: ["Chat On Steroids: chatgpt-codex-workaround"]
+aliases: ["Chat On Steroids"]
 ---
 
-# Chat On Steroids: chatgpt-codex-workaround — Chatgpt Codex Workaround
+# Chat On Steroids
 
 Chat On Steroids is a desktop workspace for ChatGPT users who need local development tools.
 

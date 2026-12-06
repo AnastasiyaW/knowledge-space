@@ -1,12 +1,12 @@
 ---
-title: "Qwen3.8-LiveTranslate: qwen3-8-livetranslate — Qwen3 8 Livetranslate"
+title: "Qwen3.8-LiveTranslate"
 category: "projects"
 date: 2026-09-22
 tags: ["project", "qwen3-8-livetranslate"]
-aliases: ["Qwen3.8-LiveTranslate: qwen3-8-livetranslate"]
+aliases: ["Qwen3.8-LiveTranslate"]
 ---
 
-# Qwen3.8-LiveTranslate: qwen3-8-livetranslate — Qwen3 8 Livetranslate
+# Qwen3.8-LiveTranslate
 
 **Development line:** project:qwen3-8-livetranslate · thread qwen3-8-livetranslate  
 **Last event:** 2026-09-22 · 6 dated since 2026-09-17 · **Researched:** 2026-11-25 · confidence: high

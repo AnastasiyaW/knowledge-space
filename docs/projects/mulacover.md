@@ -1,12 +1,12 @@
 ---
-title: "Mulacover: mulacover-model-release — Mulacover Model Release"
+title: "Mulacover"
 category: "projects"
 date: 2026-09-15
 tags: ["mulacover", "mulacover-model-release", "project"]
-aliases: ["Mulacover: mulacover-model-release"]
+aliases: ["Mulacover"]
 ---
 
-# Mulacover: mulacover-model-release — Mulacover Model Release
+# Mulacover
 
 **Development line:** project:mulacover · thread mulacover-model-release  
 **Last event:** 2026-09-15 · 1 dated since 2026-09-15 · **Researched:** 2026-11-25 · confidence: medium

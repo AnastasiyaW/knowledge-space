@@ -1,12 +1,12 @@
 ---
-title: "ComfyUI"
+title: "ComfyUI-Drama3"
 category: "projects"
 date: 2026-10-17
 tags: ["comfy-cloud-pricing", "comfyui", "comfyui-development", "comfyui-drama3", "comfyui_core_updates", "comfyui_desktop", "ecosystem_grants", "product_updates", "project"]
-aliases: ["Comfy Cloud", "ComfyUI"]
+aliases: ["Comfy Cloud", "ComfyUI-Drama3"]
 ---
 
-# ComfyUI
+# ComfyUI-Drama3
 
 **Development line:** project:comfyui-drama3 · thread comfyui-development  
 **Last event:** 2026-10-17 · 20 dated since 2023-11-24 · **Researched:** 2026-10-19 · confidence: high

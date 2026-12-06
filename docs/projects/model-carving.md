@@ -1,12 +1,12 @@
 ---
-title: "Model Carving: model-carving-training-transformers — Model Carving Training Transformers"
+title: "Model Carving"
 category: "projects"
 date: 2026-11-29
 tags: ["model-carving", "model-carving-training-transformers", "project"]
-aliases: ["Model Carving: model-carving-training-transformers"]
+aliases: ["Model Carving"]
 ---
 
-# Model Carving: model-carving-training-transformers — Model Carving Training Transformers
+# Model Carving
 
 **Development line:** project:model-carving · thread model-carving-training-transformers  
 **Last event:** 2026-11-29 · 1 dated since 2026-11-29 · **Researched:** 2026-11-30 · confidence: high

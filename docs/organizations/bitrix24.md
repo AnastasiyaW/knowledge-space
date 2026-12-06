@@ -1,12 +1,12 @@
 ---
-title: "Bitrix24: bitrix24-commercial-proposals — Bitrix24 Commercial Proposals"
+title: "Bitrix24"
 category: "organizations"
 date: 2026-12-02
 tags: ["bitrix24", "bitrix24-commercial-proposals", "organization"]
-aliases: ["Bitrix24: bitrix24-commercial-proposals"]
+aliases: ["Bitrix24"]
 ---
 
-# Bitrix24: bitrix24-commercial-proposals — Bitrix24 Commercial Proposals
+# Bitrix24
 
 Bitrix24 commercial proposals are CRM records and sales documents for teams sending priced offers to customers.
 

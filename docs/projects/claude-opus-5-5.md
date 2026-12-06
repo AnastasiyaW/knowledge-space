@@ -1,12 +1,12 @@
 ---
-title: "Claude"
+title: "Claude Opus 5.5"
 category: "projects"
 date: 2026-11-09
 tags: ["claude", "claude-opus-5-5", "claude-product-development", "project"]
-aliases: ["Claude", "Claude 2.1"]
+aliases: ["Claude 2.1", "Claude Opus 5.5"]
 ---
 
-# Claude
+# Claude Opus 5.5
 
 **Development line:** project:claude-opus-5-5 · thread claude-product-development  
 **Last event:** 2026-11-09 · 22 dated since 2023-05-12 · **Researched:** 2026-11-25 · confidence: high

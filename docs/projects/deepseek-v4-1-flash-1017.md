@@ -1,12 +1,12 @@
 ---
-title: "DeepSeek V4.1 Flash 1017: deepseek-v4-1-flash-line — Deepseek V4 1 Flash Line"
+title: "DeepSeek V4.1 Flash 1017"
 category: "projects"
 date: 2026-10-17
 tags: ["deepseek-v4-1-flash-1017", "deepseek-v4-1-flash-line", "project"]
-aliases: ["DeepSeek V4.1 Flash 1017: deepseek-v4-1-flash-line"]
+aliases: ["DeepSeek V4.1 Flash 1017"]
 ---
 
-# DeepSeek V4.1 Flash 1017: deepseek-v4-1-flash-line — Deepseek V4 1 Flash Line
+# DeepSeek V4.1 Flash 1017
 
 **Development line:** project:deepseek-v4-1-flash-1017 · thread deepseek-v4-1-flash-line  
 **Last event:** 2026-10-17 · 1 dated since 2026-10-17 · **Researched:** 2026-10-19 · confidence: medium

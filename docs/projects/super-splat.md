@@ -1,12 +1,12 @@
 ---
-title: "Super Splat: supersplat-snap — Supersplat Snap"
+title: "Super Splat"
 category: "projects"
 date: 2026-09-28
 tags: ["project", "super-splat", "supersplat-snap"]
-aliases: ["Super Splat: supersplat-snap"]
+aliases: ["Super Splat"]
 ---
 
-# Super Splat: supersplat-snap — Supersplat Snap
+# Super Splat
 
 **Development line:** project:super-splat · thread supersplat-snap  
 **Last event:** 2026-09-28 · 1 dated since 2026-09-28 · **Researched:** 2026-11-28 · confidence: high

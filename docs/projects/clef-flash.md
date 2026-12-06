@@ -1,12 +1,12 @@
 ---
-title: "Clef Flash: clef-flash-gpt-model-hub-listing — Clef Flash Gpt Model Hub Listing"
+title: "Clef Flash"
 category: "projects"
 date: 2026-12-04
 tags: ["clef-flash", "clef-flash-gpt-model-hub-listing", "project"]
-aliases: ["Clef Flash: clef-flash-gpt-model-hub-listing"]
+aliases: ["Clef Flash"]
 ---
 
-# Clef Flash: clef-flash-gpt-model-hub-listing — Clef Flash Gpt Model Hub Listing
+# Clef Flash
 
 Clef Flash is Cloudflare's 9B decision model for routing, classification and yes/no checks, on Workers AI and MWS GPT Model Hub.
 

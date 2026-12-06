@@ -1,12 +1,12 @@
 ---
-title: "Topaz Labs: topaz-labs-wonder-4-image-hdr-2026 — Topaz Labs Wonder 4 Image Hdr 2026"
+title: "Topaz Labs"
 category: "organizations"
 date: 2026-11-19
 tags: ["organization", "topaz-labs", "topaz-labs-wonder-4-image-hdr-2026"]
-aliases: ["Topaz Labs: topaz-labs-wonder-4-image-hdr-2026"]
+aliases: ["Topaz Labs"]
 ---
 
-# Topaz Labs: topaz-labs-wonder-4-image-hdr-2026 — Topaz Labs Wonder 4 Image Hdr 2026
+# Topaz Labs
 
 Topaz Wonder 4 and Image HDR are image restoration and HDR models, an alternative to multi-pass Adobe Photoshop and Magnific AI workflows.
 

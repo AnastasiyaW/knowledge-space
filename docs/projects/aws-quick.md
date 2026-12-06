@@ -1,12 +1,12 @@
 ---
-title: "AWS Quick: aws-quick-office-apps — Aws Quick Office Apps"
+title: "AWS Quick"
 category: "projects"
 date: 2026-11-30
 tags: ["aws-quick", "aws-quick-office-apps", "project"]
-aliases: ["AWS Quick: aws-quick-office-apps"]
+aliases: ["AWS Quick"]
 ---
 
-# AWS Quick: aws-quick-office-apps — Aws Quick Office Apps
+# AWS Quick
 
 AWS Quick is an AI workspace for teams that need research, data analysis, automation, and connected business tools.
 

@@ -1,12 +1,12 @@
 ---
-title: "Qwen3.8 NVFP4 prefiller (disaggregated quantization): qwen3-8-nvfp4-prefiller-disaggregated-quantization — Qwen3 8 Nvfp4 Prefiller Disaggregated Quantization"
+title: "Qwen3.8 NVFP4 prefiller (disaggregated quantization)"
 category: "projects"
 date: 2026-09-30
 tags: ["project", "qwen3-8-nvfp4-prefiller", "qwen3-8-nvfp4-prefiller-disaggregated-quantization"]
-aliases: ["Qwen3.8 NVFP4 prefiller (disaggregated quantization): qwen3-8-nvfp4-prefiller-disaggregated-quantization"]
+aliases: ["Qwen3.8 NVFP4 prefiller (disaggregated quantization)"]
 ---
 
-# Qwen3.8 NVFP4 prefiller \(disaggregated quantization\): qwen3-8-nvfp4-prefiller-disaggregated-quantization — Qwen3 8 Nvfp4 Prefiller Disaggregated Quantization
+# Qwen3.8 NVFP4 prefiller (disaggregated quantization)
 
 **Development line:** project:qwen3-8-nvfp4-prefiller · thread qwen3-8-nvfp4-prefiller-disaggregated-quantization  
 **Last event:** 2026-09-30 · 1 dated since 2026-09-30 · **Researched:** 2026-11-25 · confidence: medium

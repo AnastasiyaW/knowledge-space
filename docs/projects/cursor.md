@@ -1,12 +1,12 @@
 ---
-title: Cursor — Product development
+title: "Cursor"
 category: projects
 date: 2026-06-29
 tags: [cursor, product-development, project]
 aliases: ["Cursor"]
 ---
 
-# Cursor — Product development
+# Cursor
 
 **Development line:** `project:cursor` · thread `product-development`  
 **Last event:** 2026-06-29 · 1 dated since 2026-06-29 · **Researched:** 2026-09-04 · confidence: medium

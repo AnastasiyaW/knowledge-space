@@ -1,12 +1,12 @@
 ---
-title: "Nuance Labs: nuance-labs-nuplex-emma — Nuance Labs Nuplex Emma"
+title: "Nuance Labs"
 category: "organizations"
 date: 2026-11-12
 tags: ["nuance-labs", "nuance-labs-nuplex-emma", "organization"]
-aliases: ["Nuance Labs: nuance-labs-nuplex-emma"]
+aliases: ["Nuance Labs"]
 ---
 
-# Nuance Labs: nuance-labs-nuplex-emma — Nuance Labs Nuplex Emma
+# Nuance Labs
 
 **Development line:** organization:nuance-labs · thread nuance-labs-nuplex-emma  
 **Last event:** 2026-11-12 · 1 dated since 2026-11-12 · **Researched:** 2026-11-14 · confidence: medium

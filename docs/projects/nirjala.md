@@ -1,12 +1,12 @@
 ---
-title: "Nirjala: nirjala-underwater-gaussian-splatting — Nirjala Underwater Gaussian Splatting"
+title: "Nirjala"
 category: "projects"
 date: 2026-11-19
 tags: ["nirjala", "nirjala-underwater-gaussian-splatting", "project"]
-aliases: ["Nirjala: nirjala-underwater-gaussian-splatting"]
+aliases: ["Nirjala"]
 ---
 
-# Nirjala: nirjala-underwater-gaussian-splatting — Nirjala Underwater Gaussian Splatting
+# Nirjala
 
 NIRJALA is a 3D Gaussian Splatting framework that recovers water-free appearance and geometry for underwater scenes.
 

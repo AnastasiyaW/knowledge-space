@@ -1,12 +1,12 @@
 ---
-title: "Inworld Voice Isolator: inworld-voice-isolator-release — Inworld Voice Isolator Release"
+title: "Inworld Voice Isolator"
 category: "projects"
 date: 2026-11-19
 tags: ["inworld-voice-isolator", "inworld-voice-isolator-release", "project"]
-aliases: ["Inworld Voice Isolator: inworld-voice-isolator-release"]
+aliases: ["Inworld Voice Isolator"]
 ---
 
-# Inworld Voice Isolator: inworld-voice-isolator-release — Inworld Voice Isolator Release
+# Inworld Voice Isolator
 
 **Development line:** project:inworld-voice-isolator · thread inworld-voice-isolator-release  
 **Last event:** 2026-11-19 · 1 dated since 2026-11-19 · **Researched:** 2026-11-25 · confidence: medium

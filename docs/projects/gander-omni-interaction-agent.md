@@ -1,9 +1,9 @@
 ---
-title: "Gander Omni Interaction Agent: gander-omni-interaction-agent — Gander Omni Interaction Agent"
+title: "Gander Omni Interaction Agent"
 category: "projects"
 date: 2026-09-10
 tags: ["gander-omni-interaction-agent", "project"]
-aliases: ["Gander Omni Interaction Agent: gander-omni-interaction-agent"]
+aliases: ["Gander Omni Interaction Agent"]
 ---
 
 # Gander Omni Interaction Agent

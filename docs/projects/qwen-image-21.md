@@ -1,12 +1,12 @@
 ---
-title: "Qwen"
+title: "Qwen Image 2.1"
 category: "projects"
 date: 2026-09-30
 tags: ["project", "qwen", "qwen-image-21", "qwen-model-and-capability-releases", "qwen-video", "qwen_model_updates"]
-aliases: ["Qwen", "Qwen3.5-122B-A10B-FP8"]
+aliases: ["Qwen", "Qwen Image 2.1", "Qwen3.5-122B-A10B-FP8"]
 ---
 
-# Qwen
+# Qwen Image 2.1
 
 **Development line:** project:qwen-image-21 · thread qwen-model-and-capability-releases  
 **Last event:** 2026-09-30 · 5 dated since 2026-03-03 · **Researched:** 2026-11-28 · confidence: medium

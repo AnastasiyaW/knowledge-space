@@ -1,12 +1,12 @@
 ---
-title: "Clipstral (Mistral Multimodal Embed): clipstral-multimodal-embed-release — Clipstral Multimodal Embed Release"
+title: "Clipstral (Mistral Multimodal Embed)"
 category: "projects"
 date: 2026-12-01
 tags: ["clipstral", "clipstral-multimodal-embed-release", "project"]
-aliases: ["Clipstral (Mistral Multimodal Embed): clipstral-multimodal-embed-release"]
+aliases: ["Clipstral (Mistral Multimodal Embed)"]
 ---
 
-# Clipstral (Mistral Multimodal Embed) — Clipstral Multimodal Embed Release
+# Clipstral (Mistral Multimodal Embed)
 
 Mistral Multimodal Embed, also called Clipstral, is a 1.24B-parameter open-weight encoder for teams building search over images, short videos and multilingual text.
 

@@ -1,12 +1,12 @@
 ---
-title: "ComfyUI"
+title: "ComfyUI-Dettato"
 category: "projects"
 date: 2026-11-21
 tags: ["comfy-cloud-pricing", "comfyui", "comfyui-dettato", "comfyui-development", "comfyui_core_updates", "comfyui_desktop", "ecosystem_grants", "product_updates", "project"]
-aliases: ["Comfy Cloud", "ComfyUI"]
+aliases: ["Comfy Cloud", "ComfyUI-Dettato"]
 ---
 
-# ComfyUI
+# ComfyUI-Dettato
 
 **Development line:** project:comfyui-dettato · thread comfyui-development  
 **Last event:** 2026-11-21 · 21 dated since 2023-11-24 · **Researched:** 2026-11-22 · confidence: medium

@@ -1,12 +1,12 @@
 ---
-title: "Gitlab: gitlab-critical-vulnerability-patch-19-5-1 — Gitlab Critical Vulnerability Patch 19 5 1"
+title: "Gitlab"
 category: "projects"
 date: 2026-10-22
 tags: ["gitlab", "gitlab-critical-vulnerability-patch-19-5-1", "project"]
-aliases: ["Gitlab: gitlab-critical-vulnerability-patch-19-5-1"]
+aliases: ["Gitlab"]
 ---
 
-# Gitlab: gitlab-critical-vulnerability-patch-19-5-1 — Gitlab Critical Vulnerability Patch 19 5 1
+# Gitlab
 
 **Development line:** project:gitlab · thread gitlab-critical-vulnerability-patch-19-5-1  
 **Last event:** 2026-10-22 · 2 dated since 2026-10-22 · **Researched:** 2026-10-23 · confidence: high

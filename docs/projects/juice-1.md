@@ -1,12 +1,12 @@
 ---
-title: "Juice 1: juice-1-launch — Juice 1 Launch"
+title: "Juice 1"
 category: "projects"
 date: 2026-12-04
 tags: ["juice-1", "juice-1-launch", "project"]
-aliases: ["Juice 1: juice-1-launch"]
+aliases: ["Juice 1"]
 ---
 
-# Juice 1: juice-1-launch — Juice 1 Launch
+# Juice 1
 
 Juice-1 is a design model for web pages and app screens, with an API and MCP integration for coding agents.
 
