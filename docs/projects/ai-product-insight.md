@@ -1,12 +1,12 @@
 ---
-title: "AI Product Insight: ai-product-insight-alfa-bank — Ai Product Insight Alfa Bank"
+title: "AI Product Insight"
 category: "projects"
 date: 2026-12-02
 tags: ["ai-product-insight", "ai-product-insight-alfa-bank", "project"]
-aliases: ["AI Product Insight: ai-product-insight-alfa-bank"]
+aliases: ["AI Product Insight"]
 ---
 
-# AI Product Insight: ai-product-insight-alfa-bank — Ai Product Insight Alfa Bank
+# AI Product Insight
 
 AI Product Insight is Alfa-Bank's internal research system for corporate-banking product teams and their customer hypotheses.
 

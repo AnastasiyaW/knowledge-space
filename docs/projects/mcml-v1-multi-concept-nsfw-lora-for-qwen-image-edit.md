@@ -1,12 +1,12 @@
 ---
-title: "Qwen"
+title: "MCNL v1 (Multi Concept NSFW LoRA)"
 category: "projects"
 date: 2026-09-06
 tags: ["mcml-v1-multi-concept-nsfw-lora-for-qwen-image-edit", "project", "qwen", "qwen-model-and-capability-releases", "qwen-video", "qwen_model_updates"]
-aliases: ["Qwen", "Qwen3.5-122B-A10B-FP8"]
+aliases: ["MCNL v1 (Multi Concept NSFW LoRA)", "Qwen", "Qwen3.5-122B-A10B-FP8"]
 ---
 
-# Qwen
+# MCNL v1 (Multi Concept NSFW LoRA)
 
 **Development line:** project:mcml-v1-multi-concept-nsfw-lora-for-qwen-image-edit · thread qwen-model-and-capability-releases  
 **Last event:** 2026-09-06 · 3 dated since 2026-03-03 · **Researched:** 2026-11-25 · confidence: medium

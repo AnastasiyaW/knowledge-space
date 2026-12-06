@@ -1,12 +1,12 @@
 ---
-title: Gemini
+title: "Google Gemini apps"
 category: projects
 date: 2026-07-22
 tags: [gemini, gemini-app, gemini-gems, gemini-product-development, google-gemini, project]
-aliases: ["Gemini", "Google Gemini"]
+aliases: ["Gemini", "Google Gemini", "Google Gemini apps"]
 ---
 
-# Gemini
+# Google Gemini apps
 
 **Development line:** `project:google-gemini` · thread `gemini-product-development`  
 **Last event:** 2026-07-22 · 1 dated since 2026-07-22 · **Researched:** 2026-09-04 · confidence: medium

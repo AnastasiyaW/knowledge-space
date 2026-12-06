@@ -1,12 +1,12 @@
 ---
-title: "Nginx: nginx-http2-vulnerability-disclosure — Nginx Http2 Vulnerability Disclosure"
+title: "Nginx"
 category: "projects"
 date: 2026-11-19
 tags: ["nginx", "nginx-http2-vulnerability-disclosure", "project"]
-aliases: ["Nginx: nginx-http2-vulnerability-disclosure"]
+aliases: ["Nginx"]
 ---
 
-# Nginx: nginx-http2-vulnerability-disclosure — Nginx Http2 Vulnerability Disclosure
+# Nginx
 
 Nginx HTTP/2 vulnerability disclosure covers two memory-corruption flaws in NGINX, fixed in 1.30.7 and 1.31.9, for admins running HTTP/2.
 

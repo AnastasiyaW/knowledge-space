@@ -1,12 +1,12 @@
 ---
-title: "Gemini"
+title: "Gemini app"
 category: "projects"
 date: 2026-11-20
 tags: ["gemini", "gemini-app", "gemini-development", "project"]
-aliases: ["Gemini", "Gemini 1.5", "Gemini 3.7 Flash"]
+aliases: ["Gemini", "Gemini 1.5", "Gemini 3.7 Flash", "Gemini app"]
 ---
 
-# Gemini
+# Gemini app
 
 Gemini is Google's model line and app; on Mac it now runs desktop tasks in a background window for US subscribers.
 

@@ -1,12 +1,12 @@
 ---
-title: "Tripo"
+title: "Tripo Studio"
 category: "projects"
 date: 2026-12-01
 tags: ["project", "tripo", "tripo-development", "tripo-studio", "triposg_triposf"]
-aliases: ["Tripo", "Tripo 2.0", "Tripo 3.0"]
+aliases: ["Tripo 2.0", "Tripo 3.0", "Tripo Studio"]
 ---
 
-# Tripo
+# Tripo Studio
 
 Tripo Studio is a browser-based AI 3D workspace for creators who generate, refine and export assets from text, single images or multi-view images.
 

@@ -1,12 +1,12 @@
 ---
-title: "Cognition: cognition-funding-and-valuation — Cognition Funding And Valuation"
+title: "Cognition"
 category: "organizations"
 date: 2026-12-04
 tags: ["cognition", "cognition-funding-and-valuation", "organization"]
-aliases: ["Cognition: cognition-funding-and-valuation"]
+aliases: ["Cognition"]
 ---
 
-# Cognition: cognition-funding-and-valuation — Cognition Funding And Valuation
+# Cognition
 
 Cognition makes Devin, an AI coding agent for software teams. Its funding rounds and valuations are tracked below.
 

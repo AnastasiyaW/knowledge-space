@@ -1,12 +1,12 @@
 ---
-title: "Steppe-Wan2.1: steppe-wan2-1-latent-upscaler-release — Steppe Wan2 1 Latent Upscaler Release"
+title: "Steppe-Wan2.1"
 category: "projects"
 date: 2026-11-22
 tags: ["project", "steppe-wan2-1", "steppe-wan2-1-latent-upscaler-release"]
-aliases: ["Steppe-Wan2.1: steppe-wan2-1-latent-upscaler-release"]
+aliases: ["Steppe-Wan2.1"]
 ---
 
-# Steppe-Wan2.1: steppe-wan2-1-latent-upscaler-release — Steppe Wan2 1 Latent Upscaler Release
+# Steppe-Wan2.1
 
 **Development line:** project:steppe-wan2-1 · thread steppe-wan2-1-latent-upscaler-release  
 **Last event:** 2026-11-22 · 2 dated since 2026-11-22 · **Researched:** 2026-11-23 · confidence: high

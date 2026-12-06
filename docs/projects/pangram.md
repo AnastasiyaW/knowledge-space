@@ -1,12 +1,12 @@
 ---
-title: "Pangram: pangram-attack-dog-shaming-campaign — Pangram Attack Dog Shaming Campaign"
+title: "Pangram"
 category: "projects"
 date: 2026-11-18
 tags: ["pangram", "pangram-attack-dog-shaming-campaign", "project"]
-aliases: ["Pangram: pangram-attack-dog-shaming-campaign"]
+aliases: ["Pangram"]
 ---
 
-# Pangram: pangram-attack-dog-shaming-campaign — Pangram Attack Dog Shaming Campaign
+# Pangram
 
 Pangram is an AI text detector for publishers, universities and content platforms that checks long-form writing for machine-generated prose.
 

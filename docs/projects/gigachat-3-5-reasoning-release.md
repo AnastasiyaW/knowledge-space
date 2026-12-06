@@ -1,12 +1,12 @@
 ---
-title: "GigaChat"
+title: "GigaChat 3.5 Reasoning"
 category: "projects"
 date: 2026-09-14
 tags: ["gigachat", "gigachat-3-5-reasoning-release", "gigachat-development", "project"]
-aliases: ["GigaChat", "GigaChat 2"]
+aliases: ["GigaChat 2", "GigaChat 3.5 Reasoning"]
 ---
 
-# GigaChat
+# GigaChat 3.5 Reasoning
 
 **Development line:** project:gigachat-3-5-reasoning-release · thread gigachat-development  
 **Last event:** 2026-09-14 · 2 dated since 2026-09-14 · **Researched:** 2026-11-18 · confidence: high

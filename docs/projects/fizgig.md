@@ -1,12 +1,12 @@
 ---
-title: "Fizgig: fizgig-v6-0-1-refmod-support — Fizgig V6 0 1 Refmod Support"
+title: "Fizgig"
 category: "projects"
 date: 2026-10-17
 tags: ["fizgig", "fizgig-v6-0-1-refmod-support", "project"]
-aliases: ["Fizgig: fizgig-v6-0-1-refmod-support"]
+aliases: ["Fizgig"]
 ---
 
-# Fizgig: fizgig-v6-0-1-refmod-support — Fizgig V6 0 1 Refmod Support
+# Fizgig
 
 **Development line:** project:fizgig · thread fizgig-v6-0-1-refmod-support  
 **Last event:** 2026-10-17 · 1 dated since 2026-10-17 · **Researched:** 2026-10-19 · confidence: medium

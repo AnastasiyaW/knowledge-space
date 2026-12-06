@@ -1,12 +1,12 @@
 ---
-title: "Diffusers ControlNet SDXL: v0-35-1"
+title: "Diffusers ControlNet SDXL"
 category: "projects"
 date: 2026-07-03
 tags: ["diffusers", "diffusers_controlnet", "project", "v0-35-1"]
-aliases: ["Diffusers ControlNet SDXL", "Diffusers ControlNet SDXL: v0-35-1"]
+aliases: ["Diffusers ControlNet SDXL"]
 ---
 
-# Diffusers ControlNet SDXL: v0-35-1
+# Diffusers ControlNet SDXL
 
 **Development line:** project:diffusers · thread v0-35-1  
 **Last event:** 2026-07-03 · 1 dated since 2026-07-03 · **Researched:** 2026-11-25 · confidence: medium

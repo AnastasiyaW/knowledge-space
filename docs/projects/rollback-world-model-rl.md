@@ -1,12 +1,12 @@
 ---
-title: "Rollback world-model RL (GE-Sim 2.0): rollback-world-model-rl-research — Rollback World Model Rl Research"
+title: "Rollback world-model RL (GE-Sim 2.0)"
 category: "projects"
 date: 2026-11-01
 tags: ["project", "rollback-world-model-rl", "rollback-world-model-rl-research"]
-aliases: ["Rollback world-model RL (GE-Sim 2.0): rollback-world-model-rl-research"]
+aliases: ["Rollback world-model RL (GE-Sim 2.0)"]
 ---
 
-# Rollback world-model RL \(GE-Sim 2.0\): rollback-world-model-rl-research — Rollback World Model Rl Research
+# Rollback world-model RL (GE-Sim 2.0)
 
 **Development line:** project:rollback-world-model-rl · thread rollback-world-model-rl-research  
 **Last event:** 2026-11-01 · 1 dated since 2026-11-01 · **Researched:** 2026-11-25 · confidence: medium

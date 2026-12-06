@@ -1,12 +1,12 @@
 ---
-title: "Selective Image Analogy (SIA): selective-image-analogy-release — Selective Image Analogy Release"
+title: "Selective Image Analogy (SIA)"
 category: "projects"
 date: 2026-11-29
 tags: ["project", "selective-image-analogy", "selective-image-analogy-release"]
-aliases: ["Selective Image Analogy (SIA): selective-image-analogy-release"]
+aliases: ["Selective Image Analogy (SIA)"]
 ---
 
-# Selective Image Analogy \(SIA\): selective-image-analogy-release — Selective Image Analogy Release
+# Selective Image Analogy (SIA)
 
 Selective Image Analogy is an open image-editing research implementation for practitioners who want to transfer selected changes between image pairs.
 

@@ -1,12 +1,12 @@
 ---
-title: "Energy-Based Reasoners (EBR): energy-based-reasoners-development — Energy Based Reasoners Development"
+title: "Energy-Based Reasoners (EBR)"
 category: "projects"
 date: 2026-12-04
 tags: ["energy-based-reasoners", "energy-based-reasoners-development", "project"]
-aliases: ["Energy-Based Reasoners (EBR): energy-based-reasoners-development"]
+aliases: ["Energy-Based Reasoners (EBR)"]
 ---
 
-# Energy-Based Reasoners \(EBR\): energy-based-reasoners-development — Energy Based Reasoners Development
+# Energy-Based Reasoners (EBR)
 
 **Development line:** project:energy-based-reasoners · thread energy-based-reasoners-development  
 **Last event:** 2026-12-04 · 1 dated since 2026-12-04 · **Researched:** 2026-12-05 · confidence: medium

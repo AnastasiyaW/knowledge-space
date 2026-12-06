@@ -1,12 +1,12 @@
 ---
-title: "Pami: pami-part-anchored-hoi-generation — Pami Part Anchored Hoi Generation"
+title: "Pami"
 category: "projects"
 date: 2026-11-20
 tags: ["pami", "pami-part-anchored-hoi-generation", "project"]
-aliases: ["Pami: pami-part-anchored-hoi-generation"]
+aliases: ["Pami"]
 ---
 
-# Pami: pami-part-anchored-hoi-generation — Pami Part Anchored Hoi Generation
+# Pami
 
 **Development line:** project:pami · thread pami-part-anchored-hoi-generation  
 **Last event:** 2026-11-20 · 2 dated since 2026-11-20 · **Researched:** 2026-11-21 · confidence: medium

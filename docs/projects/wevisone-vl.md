@@ -1,12 +1,12 @@
 ---
-title: "Wevisone Vl: wevisone-vl-release — Wevisone Vl Release"
+title: "Wevisone Vl"
 category: "projects"
 date: 2026-10-28
 tags: ["project", "wevisone-vl", "wevisone-vl-release"]
-aliases: ["Wevisone Vl: wevisone-vl-release"]
+aliases: ["Wevisone Vl"]
 ---
 
-# Wevisone Vl: wevisone-vl-release — Wevisone Vl Release
+# Wevisone Vl
 
 **Development line:** project:wevisone-vl · thread wevisone-vl-release  
 **Last event:** 2026-10-28 · 2 dated since 2026-10-23 · **Researched:** 2026-11-28 · confidence: high

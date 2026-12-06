@@ -1,12 +1,12 @@
 ---
-title: "Semantica AI: semantica-ai-frii-investment — Semantica Ai Frii Investment"
+title: "Semantica AI"
 category: "organizations"
 date: 2026-11-21
 tags: ["organization", "semantica-ai", "semantica-ai-frii-investment"]
-aliases: ["Semantica AI: semantica-ai-frii-investment"]
+aliases: ["Semantica AI"]
 ---
 
-# Semantica AI: semantica-ai-frii-investment — Semantica Ai Frii Investment
+# Semantica AI
 
 Semantica AI is a GEO platform that tracks brand mentions in ChatGPT, Perplexity, Claude and Gemini for marketing teams.
 

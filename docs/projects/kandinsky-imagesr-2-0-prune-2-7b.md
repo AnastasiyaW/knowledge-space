@@ -1,12 +1,12 @@
 ---
-title: "Kandinsky"
+title: "Kandinsky-ImageSR-2.0-Prune-2.7B"
 category: "projects"
 date: 2026-11-30
 tags: ["feature_update", "kandinsky", "kandinsky-development", "kandinsky-imagesr-2-0-prune-2-7b", "project"]
-aliases: ["Kandinsky", "Kandinsky 2", "Kandinsky 2.1", "Kandinsky 5.0 T2V Pro"]
+aliases: ["Kandinsky 2", "Kandinsky 2.1", "Kandinsky 5.0 T2V Pro", "Kandinsky-ImageSR-2.0-Prune-2.7B"]
 ---
 
-# Kandinsky
+# Kandinsky-ImageSR-2.0-Prune-2.7B
 
 The Kandinsky materials recorded here include a local image-enhancement derivative for pixel-space upscaling and practitioners who need ×2 or ×4 output.
 

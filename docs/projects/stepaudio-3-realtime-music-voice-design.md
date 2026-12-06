@@ -1,12 +1,12 @@
 ---
-title: "StepAudio 3: stepaudio-3-realtime-music-voice-design — Stepaudio 3 Realtime Music Voice Design"
+title: "StepAudio 3"
 category: "projects"
 date: 2026-09-17
 tags: ["project", "stepaudio-3-realtime-music-voice-design"]
-aliases: ["StepAudio 3: stepaudio-3-realtime-music-voice-design"]
+aliases: ["StepAudio 3"]
 ---
 
-# StepAudio 3: stepaudio-3-realtime-music-voice-design — Stepaudio 3 Realtime Music Voice Design
+# StepAudio 3
 
 **Development line:** project:stepaudio-3-realtime-music-voice-design · thread stepaudio-3-realtime-music-voice-design  
 **Last event:** 2026-09-17 · 1 dated since 2026-09-17 · **Researched:** 2026-11-25 · confidence: medium

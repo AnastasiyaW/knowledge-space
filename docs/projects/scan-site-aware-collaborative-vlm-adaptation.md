@@ -1,12 +1,12 @@
 ---
-title: "Scan Site Aware Collaborative Vlm Adaptation: scan-site-aware-collaborative-vlm-adaptation-research — Scan Site Aware Collaborative Vlm Adaptation Research"
+title: "Scan Site Aware Collaborative Vlm Adaptation"
 category: "projects"
 date: 2026-11-18
 tags: ["project", "scan-site-aware-collaborative-vlm-adaptation", "scan-site-aware-collaborative-vlm-adaptation-research"]
-aliases: ["Scan Site Aware Collaborative Vlm Adaptation: scan-site-aware-collaborative-vlm-adaptation-research"]
+aliases: ["Scan Site Aware Collaborative Vlm Adaptation"]
 ---
 
-# Scan Site Aware Collaborative Vlm Adaptation: scan-site-aware-collaborative-vlm-adaptation-research — Scan Site Aware Collaborative Vlm Adaptation Research
+# Scan Site Aware Collaborative Vlm Adaptation
 
 SCAN adapts 3D medical vision-language models across hospitals without sharing brain MRI scans or retraining them.
 

@@ -1,12 +1,12 @@
 ---
-title: "Gemini"
+title: "Gemini 4 Argon"
 category: "projects"
 date: 2026-11-18
 tags: ["gemini", "gemini-4-argon", "gemini-development", "project"]
-aliases: ["Gemini", "Gemini 1.5", "Gemini 3.7 Flash"]
+aliases: ["Gemini", "Gemini 1.5", "Gemini 3.7 Flash", "Gemini 4 Argon"]
 ---
 
-# Gemini
+# Gemini 4 Argon
 
 **Development line:** project:gemini-4-argon · thread gemini-development  
 **Last event:** 2026-11-18 · 22 dated since 2024-02-16 · **Researched:** 2026-11-25 · confidence: medium

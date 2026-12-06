@@ -1,9 +1,9 @@
 ---
-title: "Fantastic HuggingFace Downloader: fantastic-huggingface-downloader — Fantastic Huggingface Downloader"
+title: "Fantastic HuggingFace Downloader"
 category: "projects"
 date: 2026-09-09
 tags: ["fantastic-huggingface-downloader", "project"]
-aliases: ["Fantastic HuggingFace Downloader: fantastic-huggingface-downloader"]
+aliases: ["Fantastic HuggingFace Downloader"]
 ---
 
 # Fantastic HuggingFace Downloader

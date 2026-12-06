@@ -1,12 +1,12 @@
 ---
-title: "Mailchimp: mailchimp-sale-to-bending-spoons — Mailchimp Sale To Bending Spoons"
+title: "Mailchimp"
 category: "organizations"
 date: 2026-11-21
 tags: ["mailchimp", "mailchimp-sale-to-bending-spoons", "organization"]
-aliases: ["Mailchimp: mailchimp-sale-to-bending-spoons"]
+aliases: ["Mailchimp"]
 ---
 
-# Mailchimp: mailchimp-sale-to-bending-spoons — Mailchimp Sale To Bending Spoons
+# Mailchimp
 
 **Development line:** organization:mailchimp · thread mailchimp-sale-to-bending-spoons  
 **Last event:** 2026-11-21 · 2 dated since 2026-11-21 · **Researched:** 2026-11-22 · confidence: medium

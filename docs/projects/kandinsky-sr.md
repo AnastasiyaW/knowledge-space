@@ -1,12 +1,12 @@
 ---
-title: "Kandinsky"
+title: "Kandinsky SR"
 category: "projects"
 date: 2026-11-28
 tags: ["feature_update", "kandinsky", "kandinsky-development", "kandinsky-sr", "project"]
-aliases: ["Kandinsky", "Kandinsky 2", "Kandinsky 2.1", "Kandinsky 5.0 T2V Pro"]
+aliases: ["Kandinsky 2", "Kandinsky 2.1", "Kandinsky 5.0 T2V Pro", "Kandinsky SR"]
 ---
 
-# Kandinsky
+# Kandinsky SR
 
 Kandinsky SR is a ComfyUI package around Kandinsky ImageSR 2.0 and Kandinsky 6.0 Video SR 2.0 for local image and video enlargement.
 

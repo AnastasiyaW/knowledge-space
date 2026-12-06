@@ -1,12 +1,12 @@
 ---
-title: "GEORank: georank-product-development — Georank Product Development"
+title: "GEORank"
 category: "projects"
 date: 2026-11-18
 tags: ["georank", "georank-product-development", "project"]
-aliases: ["GEORank: georank-product-development"]
+aliases: ["GEORank"]
 ---
 
-# GEORank: georank-product-development — Georank Product Development
+# GEORank
 
 GEORank monitors brand visibility across conversational AI models. It is built for marketing and search optimization teams.
 

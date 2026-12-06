@@ -1,12 +1,12 @@
 ---
-title: "Lift: lift-controllable-video-generation — Lift Controllable Video Generation"
+title: "Lift"
 category: "projects"
 date: 2026-10-09
 tags: ["lift", "lift-controllable-video-generation", "project"]
-aliases: ["Lift: lift-controllable-video-generation"]
+aliases: ["Lift"]
 ---
 
-# Lift: lift-controllable-video-generation — Lift Controllable Video Generation
+# Lift
 
 **Development line:** project:lift · thread lift-controllable-video-generation  
 **Last event:** 2026-10-09 · 2 dated since 2026-09-29 · **Researched:** 2026-11-28 · confidence: high

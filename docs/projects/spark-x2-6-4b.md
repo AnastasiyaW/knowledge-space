@@ -1,12 +1,12 @@
 ---
-title: "Spark-X2.6-4B: spark-x-model-line — Spark X Model Line"
+title: "Spark-X2.6-4B"
 category: "projects"
 date: 2026-10-23
 tags: ["project", "spark-x-model-line", "spark-x2-6-4b"]
-aliases: ["Spark-X2.6-4B: spark-x-model-line"]
+aliases: ["Spark-X2.6-4B"]
 ---
 
-# Spark-X2.6-4B: spark-x-model-line — Spark X Model Line
+# Spark-X2.6-4B
 
 **Development line:** project:spark-x2-6-4b · thread spark-x-model-line  
 **Last event:** 2026-10-23 · 2 dated since 2026-10-23 · **Researched:** 2026-10-25 · confidence: medium

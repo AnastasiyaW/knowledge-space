@@ -1,12 +1,12 @@
 ---
-title: "AMD Instinct MI350P: amd-instinct-mi350p-launch — Amd Instinct Mi350P Launch"
+title: "AMD Instinct MI350P"
 category: "projects"
 date: 2026-12-01
 tags: ["amd-instinct-mi350p", "amd-instinct-mi350p-launch", "project"]
-aliases: ["AMD Instinct MI350P: amd-instinct-mi350p-launch"]
+aliases: ["AMD Instinct MI350P"]
 ---
 
-# AMD Instinct MI350P: amd-instinct-mi350p-launch — Amd Instinct Mi350P Launch
+# AMD Instinct MI350P
 
 AMD Instinct MI350P is a CDNA 4 PCIe data-center accelerator for organizations running generative-AI workloads in existing servers.
 

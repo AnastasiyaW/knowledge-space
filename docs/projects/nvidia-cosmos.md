@@ -1,12 +1,12 @@
 ---
-title: "Cosmos-1.0-Diffusion: nvidia-cosmos-world-model-platform — Nvidia Cosmos World Model Platform"
+title: "Cosmos-1.0-Diffusion"
 category: "projects"
 date: 2026-10-22
 tags: ["nvidia-cosmos", "nvidia-cosmos-world-model-platform", "project"]
-aliases: ["Cosmos-1.0-Diffusion", "Cosmos-1.0-Diffusion: nvidia-cosmos-world-model-platform"]
+aliases: ["Cosmos-1.0-Diffusion"]
 ---
 
-# Cosmos-1.0-Diffusion: nvidia-cosmos-world-model-platform — Nvidia Cosmos World Model Platform
+# Cosmos-1.0-Diffusion
 
 **Development line:** project:nvidia-cosmos · thread nvidia-cosmos-world-model-platform  
 **Last event:** 2026-10-22 · 1 dated since 2026-10-22 · **Researched:** 2026-10-23 · confidence: medium

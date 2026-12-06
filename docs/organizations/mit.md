@@ -1,12 +1,12 @@
 ---
-title: "Mit: mit-ai-in-education-committee-report — Mit Ai In Education Committee Report"
+title: "Mit"
 category: "organizations"
 date: 2026-11-28
 tags: ["mit", "mit-ai-in-education-committee-report", "organization"]
-aliases: ["Mit: mit-ai-in-education-committee-report"]
+aliases: ["Mit"]
 ---
 
-# Mit: mit-ai-in-education-committee-report — Mit Ai In Education Committee Report
+# Mit
 
 Mit: mit-ai-in-education-committee-report is MIT guidance for instructors and academic leaders using generative AI.
 

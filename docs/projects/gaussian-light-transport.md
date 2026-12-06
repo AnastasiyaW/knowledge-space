@@ -1,9 +1,9 @@
 ---
-title: "Gaussian Light Transport: gaussian-light-transport — Gaussian Light Transport"
+title: "Gaussian Light Transport"
 category: "projects"
 date: 2026-09-13
 tags: ["gaussian-light-transport", "project"]
-aliases: ["Gaussian Light Transport: gaussian-light-transport"]
+aliases: ["Gaussian Light Transport"]
 ---
 
 # Gaussian Light Transport

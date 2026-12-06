@@ -1,12 +1,12 @@
 ---
-title: "Google Antigravity: feature-swarm — Feature Swarm"
+title: "Google Antigravity"
 category: "projects"
 date: 2026-11-30
 tags: ["feature-swarm", "google-antigravity", "project"]
-aliases: ["Google Antigravity: feature-swarm"]
+aliases: ["Google Antigravity"]
 ---
 
-# Google Antigravity: feature-swarm — Feature Swarm
+# Google Antigravity
 
 Google Antigravity /swarm is a multi-agent coding command for developers who can split work across independent tracks.
 

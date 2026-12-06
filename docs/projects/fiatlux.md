@@ -1,12 +1,12 @@
 ---
-title: "Fiatlux: fiatlux-video-relighting — Fiatlux Video Relighting"
+title: "Fiatlux"
 category: "projects"
 date: 2026-12-02
 tags: ["fiatlux", "fiatlux-video-relighting", "project"]
-aliases: ["Fiatlux: fiatlux-video-relighting"]
+aliases: ["Fiatlux"]
 ---
 
-# Fiatlux: fiatlux-video-relighting — Fiatlux Video Relighting
+# Fiatlux
 
 FiatLux is an interactive video-relighting research system for creators and researchers who need to edit lighting after capture.
 

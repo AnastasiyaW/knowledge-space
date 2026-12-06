@@ -1,12 +1,12 @@
 ---
-title: "Pillowfort: pillowfort-google-labs-launch — Pillowfort Google Labs Launch"
+title: "Pillowfort"
 category: "projects"
 date: 2026-12-04
 tags: ["pillowfort", "pillowfort-google-labs-launch", "project"]
-aliases: ["Pillowfort: pillowfort-google-labs-launch"]
+aliases: ["Pillowfort"]
 ---
 
-# Pillowfort: pillowfort-google-labs-launch — Pillowfort Google Labs Launch
+# Pillowfort
 
 Pillowfort is a Google Labs experiment for making small browser-playable 2D and 3D games from prompts, sketches or remixes.
 

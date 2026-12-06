@@ -1,12 +1,12 @@
 ---
-title: "Cua Driver: cua-driver-antigravity-mcp-integration — Cua Driver Antigravity Mcp Integration"
+title: "Cua Driver"
 category: "projects"
 date: 2026-12-03
 tags: ["cua-driver", "cua-driver-antigravity-mcp-integration", "project"]
-aliases: ["Cua Driver: cua-driver-antigravity-mcp-integration"]
+aliases: ["Cua Driver"]
 ---
 
-# Cua Driver: cua-driver-antigravity-mcp-integration — Cua Driver Antigravity Mcp Integration
+# Cua Driver
 
 Cua Driver is a local computer-use tool for Antigravity users who need agents to operate macOS, Windows, or Linux applications.
 

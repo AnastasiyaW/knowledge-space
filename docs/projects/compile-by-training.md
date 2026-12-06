@@ -1,12 +1,12 @@
 ---
-title: "Compile By Training: compile-by-training — Compile By Training"
+title: "Compile By Training"
 category: "projects"
 date: 2026-09-05
 tags: ["compile-by-training", "project"]
-aliases: ["Compile By Training: compile-by-training"]
+aliases: ["Compile By Training"]
 ---
 
-# Compile by Training
+# Compile By Training
 
 **Development line:** project:compile-by-training · thread compile-by-training  
 **Last event:** 2026-09-05 · 1 dated since 2026-09-05 · **Researched:** 2026-11-25 · confidence: medium

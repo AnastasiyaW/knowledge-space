@@ -1,12 +1,12 @@
 ---
-title: "Cryptography Incident Review Group (CIRG): cirg-rsa-ai-concerns-response — Cirg Rsa Ai Concerns Response"
+title: "Cryptography Incident Review Group (CIRG)"
 category: "organizations"
 date: 2026-11-29
 tags: ["cirg-rsa-ai-concerns-response", "cryptography-incident-review-group", "organization"]
-aliases: ["Cryptography Incident Review Group (CIRG): cirg-rsa-ai-concerns-response"]
+aliases: ["Cryptography Incident Review Group (CIRG)"]
 ---
 
-# Cryptography Incident Review Group (CIRG): cirg-rsa-ai-concerns-response — Cirg Rsa Ai Concerns Response
+# Cryptography Incident Review Group (CIRG)
 
 Cryptography Incident Review Group (CIRG) is an advisory group for researchers and security teams handling possible cryptanalytic advances.
 

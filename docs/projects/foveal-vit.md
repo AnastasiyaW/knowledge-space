@@ -1,12 +1,12 @@
 ---
-title: "Foveal ViT: foveal-vit-compute-reduction — Foveal Vit Compute Reduction"
+title: "Foveal ViT"
 category: "projects"
 date: 2026-12-02
 tags: ["foveal-vit", "foveal-vit-compute-reduction", "project"]
-aliases: ["Foveal ViT: foveal-vit-compute-reduction"]
+aliases: ["Foveal ViT"]
 ---
 
-# Foveal ViT: foveal-vit-compute-reduction — Foveal Vit Compute Reduction
+# Foveal ViT
 
 Foveal ViT is a foveated Vision Transformer for fine-grained image classification and selective high-resolution refinement.
 

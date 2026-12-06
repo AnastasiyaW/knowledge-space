@@ -1,12 +1,12 @@
 ---
-title: "Project Genie: project-genie-genie-4-rollout — Project Genie Genie 4 Rollout"
+title: "Project Genie"
 category: "projects"
 date: 2026-11-19
 tags: ["luma_genie", "project", "project-genie", "project-genie-genie-4-rollout"]
-aliases: ["Genie", "Project Genie: project-genie-genie-4-rollout"]
+aliases: ["Genie", "Project Genie"]
 ---
 
-# Project Genie: project-genie-genie-4-rollout — Project Genie Genie 4 Rollout
+# Project Genie
 
 Project Genie is Google DeepMind's tool that builds real-time 3D worlds from text or images, for researchers, game designers and AI developers.
 

@@ -1,12 +1,12 @@
 ---
-title: "Canai: canai-public-release — Canai Public Release"
+title: "Canai"
 category: "projects"
 date: 2026-10-23
 tags: ["canai", "canai-public-release", "project"]
-aliases: ["Canai: canai-public-release"]
+aliases: ["Canai"]
 ---
 
-# Canai: canai-public-release — Canai Public Release
+# Canai
 
 **Development line:** project:canai · thread canai-public-release  
 **Last event:** 2026-10-23 · 3 dated since 2026-10-23 · **Researched:** 2026-10-23 · confidence: medium

@@ -1,12 +1,12 @@
 ---
-title: "NVIDIA Dynamo: dynamo-recipes — Dynamo Recipes"
+title: "NVIDIA Dynamo"
 category: "projects"
 date: 2026-11-19
 tags: ["describe_anything", "dynamo-recipes", "nvidia-dynamo", "project"]
-aliases: ["Describe Anything", "NVIDIA Dynamo: dynamo-recipes"]
+aliases: ["Describe Anything", "NVIDIA Dynamo"]
 ---
 
-# NVIDIA Dynamo: dynamo-recipes — Dynamo Recipes
+# NVIDIA Dynamo
 
 NVIDIA Dynamo is an open-source serving layer for RL post-training, with KV-aware routing and RDMA weight sync alongside verl and NeMo RL.
 

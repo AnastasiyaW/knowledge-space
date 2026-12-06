@@ -1,12 +1,12 @@
 ---
-title: "Cerebras: grok-bot-muse-sol-release — Grok Bot Muse Sol Release"
+title: "Cerebras"
 category: "organizations"
 date: 2026-12-01
 tags: ["cerebras", "grok-bot-muse-sol-release", "organization"]
-aliases: ["Cerebras: grok-bot-muse-sol-release"]
+aliases: ["Cerebras"]
 ---
 
-# Cerebras: grok-bot-muse-sol-release — Grok Bot Muse Sol Release
+# Cerebras
 
 Cerebras is an AI-infrastructure provider for developers and data-center operators running generative-model inference.
 

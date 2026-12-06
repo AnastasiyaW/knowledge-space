@@ -1,12 +1,12 @@
 ---
-title: "FLUX.2"
+title: "FLUX 3.1 Image"
 category: "projects"
 date: 2026-12-04
 tags: ["flux", "flux-2-development", "flux-3-1-image", "project"]
-aliases: ["1.58-bit FLUX", "FLUX", "FLUX.1", "FLUX.2", "FLUX.2 [dev] Turbo"]
+aliases: ["1.58-bit FLUX", "FLUX", "FLUX 3.1 Image", "FLUX.1", "FLUX.2 [dev] Turbo"]
 ---
 
-# FLUX.2
+# FLUX 3.1 Image
 
 This page follows the flux-2-development thread of Black Forest Labs image models. Its latest entry is FLUX 3.1 Image, a hosted API model for developers and creative teams.
 

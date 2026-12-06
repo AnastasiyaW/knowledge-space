@@ -1,12 +1,12 @@
 ---
-title: "MedGemma 2: medgemma-2-release — Medgemma 2 Release"
+title: "MedGemma 2"
 category: "projects"
 date: 2026-12-04
 tags: ["medgemma-2", "medgemma-2-release", "project"]
-aliases: ["MedGemma 2: medgemma-2-release"]
+aliases: ["MedGemma 2"]
 ---
 
-# MedGemma 2: medgemma-2-release — Medgemma 2 Release
+# MedGemma 2
 
 **Development line:** project:medgemma-2 · thread medgemma-2-release  
 **Last event:** 2026-12-04 · 1 dated since 2026-12-04 · **Researched:** 2026-12-05 · confidence: high

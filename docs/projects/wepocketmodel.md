@@ -1,12 +1,12 @@
 ---
-title: "Wepocketmodel: wepocketmodel-release-line — Wepocketmodel Release Line"
+title: "Wepocketmodel"
 category: "projects"
 date: 2026-11-23
 tags: ["project", "wepocketmodel", "wepocketmodel-release-line"]
-aliases: ["Wepocketmodel: wepocketmodel-release-line"]
+aliases: ["Wepocketmodel"]
 ---
 
-# Wepocketmodel: wepocketmodel-release-line — Wepocketmodel Release Line
+# Wepocketmodel
 
 **Development line:** project:wepocketmodel · thread wepocketmodel-release-line  
 **Last event:** 2026-11-23 · 2 dated since 2026-11-23 · **Researched:** 2026-11-24 · confidence: high

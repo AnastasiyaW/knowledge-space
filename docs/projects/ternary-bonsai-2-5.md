@@ -1,12 +1,12 @@
 ---
-title: "Ternary Bonsai 2.5: ternary-bonsai-model-line — Ternary Bonsai Model Line"
+title: "Ternary Bonsai 2.5"
 category: "projects"
 date: 2026-11-26
 tags: ["project", "ternary-bonsai-2-5", "ternary-bonsai-model-line"]
-aliases: ["Ternary Bonsai 2.5: ternary-bonsai-model-line"]
+aliases: ["Ternary Bonsai 2.5"]
 ---
 
-# Ternary Bonsai 2.5: ternary-bonsai-model-line — Ternary Bonsai Model Line
+# Ternary Bonsai 2.5
 
 Ternary Bonsai 2.5 is an open-weight 27B language and vision model that runs locally on consumer GPUs with 12 GB VRAM.
 

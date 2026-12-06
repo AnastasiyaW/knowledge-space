@@ -1,12 +1,12 @@
 ---
-title: Photoshop — Product updates
+title: "Adobe Photoshop"
 category: projects
 
 tags: [photoshop, product-updates, product_updates, project]
-aliases: ["Photoshop"]
+aliases: ["Adobe Photoshop", "Photoshop"]
 ---
 
-# Photoshop — Product updates
+# Adobe Photoshop
 
 **Development line:** `project:photoshop` · thread `product-updates`  
 **Last event:** - · 0 dated since - · **Researched:** 2026-11-21 · confidence: low

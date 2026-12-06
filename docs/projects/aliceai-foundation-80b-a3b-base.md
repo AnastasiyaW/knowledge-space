@@ -1,12 +1,12 @@
 ---
-title: "Aliceai Foundation 80B A3B Base: aliceai-foundation-80b-a3b-base — Aliceai Foundation 80B A3B Base"
+title: "Aliceai Foundation 80B A3B Base"
 category: "projects"
 date: 2026-09-29
 tags: ["aliceai-foundation-80b-a3b-base", "project"]
-aliases: ["Aliceai Foundation 80B A3B Base: aliceai-foundation-80b-a3b-base"]
+aliases: ["Aliceai Foundation 80B A3B Base"]
 ---
 
-# Aliceai Foundation 80B A3B Base: aliceai-foundation-80b-a3b-base — Aliceai Foundation 80B A3B Base
+# Aliceai Foundation 80B A3B Base
 
 **Development line:** project:aliceai-foundation-80b-a3b-base · thread aliceai-foundation-80b-a3b-base  
 **Last event:** 2026-09-29 · 7 dated since 2026-09-21 · **Researched:** 2026-11-25 · confidence: high

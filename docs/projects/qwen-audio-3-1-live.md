@@ -1,12 +1,12 @@
 ---
-title: "Qwen"
+title: "Qwen-Audio-3.1-Live"
 category: "projects"
 date: 2026-11-30
 tags: ["project", "qwen", "qwen-audio-3-1-live", "qwen-model-and-capability-releases", "qwen-video", "qwen_model_updates"]
-aliases: ["Qwen", "Qwen3.5-122B-A10B-FP8"]
+aliases: ["Qwen", "Qwen-Audio-3.1-Live", "Qwen3.5-122B-A10B-FP8"]
 ---
 
-# Qwen
+# Qwen-Audio-3.1-Live
 
 Qwen includes Qwen-Audio-3.1-Live, a QwenCloud speech-to-speech service for voice agents that converse while software handles tasks.
 

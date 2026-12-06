@@ -1,12 +1,12 @@
 ---
-title: "Plato's Key: platos-key-internal-representation-transfer — Platos Key Internal Representation Transfer"
+title: "Plato's Key"
 category: "projects"
 date: 2026-11-28
 tags: ["platos-key", "platos-key-internal-representation-transfer", "project"]
-aliases: ["Plato's Key: platos-key-internal-representation-transfer"]
+aliases: ["Plato's Key"]
 ---
 
-# Plato's Key: platos-key-internal-representation-transfer — Platos Key Internal Representation Transfer
+# Plato's Key
 
 Plato's Key: platos-key-internal-representation-transfer — Platos Key Internal Representation Transfer maps model states for researchers studying recall.
 

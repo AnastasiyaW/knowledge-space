@@ -1,12 +1,12 @@
 ---
-title: "Steprefine: steprefine-mdlm-denoising-refinement — Steprefine Mdlm Denoising Refinement"
+title: "Steprefine"
 category: "projects"
 date: 2026-11-18
 tags: ["project", "steprefine", "steprefine-mdlm-denoising-refinement"]
-aliases: ["Steprefine: steprefine-mdlm-denoising-refinement"]
+aliases: ["Steprefine"]
 ---
 
-# Steprefine: steprefine-mdlm-denoising-refinement — Steprefine Mdlm Denoising Refinement
+# Steprefine
 
 StepRefine is a training-free decoding method for multimodal diffusion language models, aimed at stopping hallucinations during iterative token generation.
 

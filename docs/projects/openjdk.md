@@ -1,12 +1,12 @@
 ---
-title: "Openjdk: openjdk-java4shell-vulnerability — Openjdk Java4Shell Vulnerability"
+title: "Openjdk"
 category: "projects"
 date: 2026-11-18
 tags: ["openjdk", "openjdk-java4shell-vulnerability", "project"]
-aliases: ["Openjdk: openjdk-java4shell-vulnerability"]
+aliases: ["Openjdk"]
 ---
 
-# Openjdk: openjdk-java4shell-vulnerability — Openjdk Java4Shell Vulnerability
+# Openjdk
 
 **Development line:** project:openjdk · thread openjdk-java4shell-vulnerability  
 **Last event:** 2026-11-18 · 5 dated since 2026-11-17 · **Researched:** 2026-11-23 · confidence: high

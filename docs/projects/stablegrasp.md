@@ -1,12 +1,12 @@
 ---
-title: "Stablegrasp: stablegrasp-physically-stable-hand-grasp-reconstruction — Stablegrasp Physically Stable Hand Grasp Reconstruction"
+title: "Stablegrasp"
 category: "projects"
 date: 2026-11-20
 tags: ["project", "stablegrasp", "stablegrasp-physically-stable-hand-grasp-reconstruction"]
-aliases: ["Stablegrasp: stablegrasp-physically-stable-hand-grasp-reconstruction"]
+aliases: ["Stablegrasp"]
 ---
 
-# Stablegrasp: stablegrasp-physically-stable-hand-grasp-reconstruction — Stablegrasp Physically Stable Hand Grasp Reconstruction
+# Stablegrasp
 
 StableGrasp refines single-image hand grasps so they stay stable in a physics simulator, for robotics and interactive simulation.
 

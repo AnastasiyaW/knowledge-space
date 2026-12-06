@@ -1,12 +1,12 @@
 ---
-title: "Osmo: osmo-ai-smell-model-development — Osmo Ai Smell Model Development"
+title: "Osmo"
 category: "organizations"
 date: 2026-11-19
 tags: ["organization", "osmo", "osmo-ai-smell-model-development"]
-aliases: ["Osmo: osmo-ai-smell-model-development"]
+aliases: ["Osmo"]
 ---
 
-# Osmo: osmo-ai-smell-model-development — Osmo Ai Smell Model Development
+# Osmo
 
 Osmo is a digital olfaction and scent-generation platform for industrial fragrance designers, materials authenticators and sensory researchers.
 

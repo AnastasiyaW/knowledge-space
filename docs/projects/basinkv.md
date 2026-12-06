@@ -1,12 +1,12 @@
 ---
-title: "Basinkv: basinkv-release-and-integrations — Basinkv Release And Integrations"
+title: "Basinkv"
 category: "projects"
 date: 2026-12-03
 tags: ["basinkv", "basinkv-release-and-integrations", "project"]
-aliases: ["Basinkv: basinkv-release-and-integrations"]
+aliases: ["Basinkv"]
 ---
 
-# Basinkv: basinkv-release-and-integrations — Basinkv Release And Integrations
+# Basinkv
 
 BasinKV is an open-source KV-cache layer for operators running long-context local LLMs.
 

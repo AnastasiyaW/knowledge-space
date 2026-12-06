@@ -1,12 +1,12 @@
 ---
-title: "ComfyUI"
+title: "ComfyUI-OutpaintMask"
 category: "projects"
 date: 2026-09-19
 tags: ["comfy-cloud-pricing", "comfyui", "comfyui-development", "comfyui-outpainting-mask-editor", "comfyui_core_updates", "comfyui_desktop", "ecosystem_grants", "product_updates", "project"]
-aliases: ["Comfy Cloud", "ComfyUI"]
+aliases: ["Comfy Cloud", "ComfyUI-OutpaintMask"]
 ---
 
-# ComfyUI
+# ComfyUI-OutpaintMask
 
 **Development line:** project:comfyui-outpainting-mask-editor · thread comfyui-development  
 **Last event:** 2026-09-19 · 20 dated since 2023-11-24 · **Researched:** 2026-11-25 · confidence: medium

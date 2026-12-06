@@ -1,12 +1,12 @@
 ---
-title: "Baser I: baser-i-self-improving-vlm-development — Baser I Self Improving Vlm Development"
+title: "Baser I"
 category: "projects"
 date: 2026-12-01
 tags: ["baser-i", "baser-i-self-improving-vlm-development", "project"]
-aliases: ["Baser I: baser-i-self-improving-vlm-development"]
+aliases: ["Baser I"]
 ---
 
-# Baser I: baser-i-self-improving-vlm-development — Baser I Self Improving Vlm Development
+# Baser I
 
 BaseRSI is a research implementation for visual-language-model practitioners.
 

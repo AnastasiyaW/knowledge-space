@@ -1,12 +1,12 @@
 ---
-title: "YuE2 GGUF audio model: yu-e2-gguf-integration — Yu E2 Gguf Integration"
+title: "YuE2 GGUF audio model"
 category: "projects"
 date: 2026-09-15
 tags: ["project", "yu-e2-gguf-integration"]
-aliases: ["YuE2 GGUF audio model: yu-e2-gguf-integration"]
+aliases: ["YuE2 GGUF audio model"]
 ---
 
-# YuE2 GGUF audio model: yu-e2-gguf-integration — Yu E2 Gguf Integration
+# YuE2 GGUF audio model
 
 **Development line:** project:yu-e2-gguf-integration · thread yu-e2-gguf-integration  
 **Last event:** 2026-09-15 · 2 dated since 2026-09-13 · **Researched:** 2026-11-25 · confidence: medium

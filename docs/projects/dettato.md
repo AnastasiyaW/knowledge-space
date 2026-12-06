@@ -1,12 +1,12 @@
 ---
-title: "Dettato: dettato-audio-to-midi-model — Dettato Audio To Midi Model"
+title: "Dettato"
 category: "projects"
 date: 2026-11-22
 tags: ["dettato", "dettato-audio-to-midi-model", "project"]
-aliases: ["Dettato: dettato-audio-to-midi-model"]
+aliases: ["Dettato"]
 ---
 
-# Dettato: dettato-audio-to-midi-model — Dettato Audio To Midi Model
+# Dettato
 
 Dettato is an open-source multi-instrument audio-to-MIDI transcription pipeline for music producers and developers.
 

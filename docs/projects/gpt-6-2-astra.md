@@ -1,12 +1,12 @@
 ---
-title: "GPT-6.2 Astra: gpt-6-2-astra-release — Gpt 6 2 Astra Release"
+title: "GPT-6.2 Astra"
 category: "projects"
 date: 2026-11-23
 tags: ["gpt-6-2-astra", "gpt-6-2-astra-release", "project"]
-aliases: ["GPT-6.2 Astra: gpt-6-2-astra-release"]
+aliases: ["GPT-6.2 Astra"]
 ---
 
-# GPT-6.2 Astra: gpt-6-2-astra-release — Gpt 6 2 Astra Release
+# GPT-6.2 Astra
 
 **Development line:** project:gpt-6-2-astra · thread gpt-6-2-astra-release  
 **Last event:** 2026-11-23 · 1 dated since 2026-11-23 · **Researched:** 2026-11-24 · confidence: medium

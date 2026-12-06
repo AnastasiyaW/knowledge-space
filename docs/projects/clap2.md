@@ -1,12 +1,12 @@
 ---
-title: "Clap2: clap2-release-and-comparison — Clap2 Release And Comparison"
+title: "Clap2"
 category: "projects"
 date: 2026-11-23
 tags: ["clap2", "clap2-release-and-comparison", "project"]
-aliases: ["Clap2: clap2-release-and-comparison"]
+aliases: ["Clap2"]
 ---
 
-# Clap2: clap2-release-and-comparison — Clap2 Release And Comparison
+# Clap2
 
 **Development line:** project:clap2 · thread clap2-release-and-comparison  
 **Last event:** 2026-11-23 · 2 dated since 2026-11-23 · **Researched:** 2026-11-24 · confidence: medium

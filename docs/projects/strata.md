@@ -1,12 +1,12 @@
 ---
-title: "Strata engine: strata-inference-engine — Strata Inference Engine"
+title: "Strata engine"
 category: "projects"
 date: 2026-11-21
 tags: ["project", "strata", "strata-inference-engine"]
-aliases: ["Strata engine: strata-inference-engine"]
+aliases: ["Strata engine"]
 ---
 
-# Strata engine: strata-inference-engine — Strata Inference Engine
+# Strata engine
 
 Strata is a C\+\+ inference engine that runs large Mixture-of-Experts models on consumer hardware, an alternative to vLLM and llama.cpp.
 

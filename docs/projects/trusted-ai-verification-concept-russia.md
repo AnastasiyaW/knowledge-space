@@ -1,12 +1,12 @@
 ---
-title: "Trusted AI system verification concept (Russia): trusted-ai-verification-concept-russia — Trusted Ai Verification Concept Russia"
+title: "Trusted AI system verification concept (Russia)"
 category: "projects"
 date: 2026-11-26
 tags: ["project", "trusted-ai-verification-concept-russia"]
-aliases: ["Trusted AI system verification concept (Russia): trusted-ai-verification-concept-russia"]
+aliases: ["Trusted AI system verification concept (Russia)"]
 ---
 
-# Trusted AI system verification concept \(Russia\): trusted-ai-verification-concept-russia — Trusted Ai Verification Concept Russia
+# Trusted AI system verification concept (Russia)
 
 Trusted AI system verification concept (Russia) is a plan for independent labs to test AI systems and agents in sandboxes.
 

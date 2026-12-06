@@ -1,12 +1,12 @@
 ---
-title: "Cayleypy: cayleypy-math-collaboration — Cayleypy Math Collaboration"
+title: "Cayleypy"
 category: "projects"
 date: 2026-11-30
 tags: ["cayleypy", "cayleypy-math-collaboration", "project"]
-aliases: ["Cayleypy: cayleypy-math-collaboration"]
+aliases: ["Cayleypy"]
 ---
 
-# Cayleypy: cayleypy-math-collaboration — Cayleypy Math Collaboration
+# Cayleypy
 
 CayleyPy is an open-source Python library and research collaboration project for mathematicians and developers studying large Cayley and Schreier graphs.
 

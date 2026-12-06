@@ -1,12 +1,12 @@
 ---
-title: "Playtime AI celebrity lora library: playtime-ai-celebrity-lora-release — Playtime Ai Celebrity Lora Release"
+title: "Playtime AI celebrity lora library"
 category: "projects"
 date: 2026-09-05
 tags: ["playtime-ai-celebrity-lora-release", "project"]
-aliases: ["Playtime AI celebrity lora library: playtime-ai-celebrity-lora-release"]
+aliases: ["Playtime AI celebrity lora library"]
 ---
 
-# Playtime AI celebrity lora library: playtime-ai-celebrity-lora-release — Playtime Ai Celebrity Lora Release
+# Playtime AI celebrity lora library
 
 **Development line:** project:playtime-ai-celebrity-lora-release · thread playtime-ai-celebrity-lora-release  
 **Last event:** 2026-09-05 · 1 dated since 2026-09-05 · **Researched:** 2026-11-25 · confidence: medium

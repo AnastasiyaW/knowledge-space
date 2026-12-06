@@ -1,12 +1,12 @@
 ---
-title: "Autodesk: autodesk-maya-3ds-max-2027-3-ai-assistant — Autodesk Maya 3Ds Max 2027 3 Ai Assistant"
+title: "Autodesk"
 category: "organizations"
 date: 2026-11-26
 tags: ["autodesk", "autodesk-maya-3ds-max-2027-3-ai-assistant", "autodesk-siggraph-2023", "organization"]
-aliases: ["Autodesk", "Autodesk: autodesk-maya-3ds-max-2027-3-ai-assistant"]
+aliases: ["Autodesk"]
 ---
 
-# Autodesk: autodesk-maya-3ds-max-2027-3-ai-assistant — Autodesk Maya 3Ds Max 2027 3 Ai Assistant
+# Autodesk
 
 Autodesk Assistant in Maya and 3ds Max 2027.3 is an in-app AI agent with MCP servers, for 3D artists and pipeline developers.
 

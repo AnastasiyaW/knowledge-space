@@ -1,12 +1,12 @@
 ---
-title: "CorridorKey 2.0: corridorkey-keying-tool — Corridorkey Keying Tool"
+title: "CorridorKey 2.0"
 category: "projects"
 date: 2026-10-22
 tags: ["corridorkey-2-0", "corridorkey-keying-tool", "project"]
-aliases: ["CorridorKey 2.0: corridorkey-keying-tool"]
+aliases: ["CorridorKey 2.0"]
 ---
 
-# CorridorKey 2.0: corridorkey-keying-tool — Corridorkey Keying Tool
+# CorridorKey 2.0
 
 **Development line:** project:corridorkey-2-0 · thread corridorkey-keying-tool  
 **Last event:** 2026-10-22 · 1 dated since 2026-10-22 · **Researched:** 2026-11-28 · confidence: medium

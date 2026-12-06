@@ -1,12 +1,12 @@
 ---
-title: "Greenneuralrobots Scantic: greenneuralrobots-iphone-3d-scanning — Greenneuralrobots Iphone 3D Scanning"
+title: "Greenneuralrobots Scantic"
 category: "projects"
 date: 2026-09-05
 tags: ["greenneuralrobots-iphone-3d-scanning", "greenneuralrobots-scantic", "project"]
-aliases: ["Greenneuralrobots Scantic: greenneuralrobots-iphone-3d-scanning"]
+aliases: ["Greenneuralrobots Scantic"]
 ---
 
-# Greenneuralrobots Scantic: greenneuralrobots-iphone-3d-scanning — Greenneuralrobots Iphone 3D Scanning
+# Greenneuralrobots Scantic
 
 Scantic is a free iPhone app for 3D room and object scanning.
 

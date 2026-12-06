@@ -1,12 +1,12 @@
 ---
-title: "Kodacode: kodacode-releases — Kodacode Releases"
+title: "Kodacode"
 category: "projects"
 date: 2026-11-30
 tags: ["kodacode", "kodacode-releases", "project"]
-aliases: ["Kodacode: kodacode-releases"]
+aliases: ["Kodacode"]
 ---
 
-# Kodacode: kodacode-releases — Kodacode Releases
+# Kodacode
 
 Kodacode is an AI coding agent for developers using VS Code, JetBrains, Desktop, or a terminal.
 

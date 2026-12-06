@@ -1,12 +1,12 @@
 ---
-title: "Riemann hypothesis proof claims: riemann-hypothesis-proof-claims-ai-attribution — Riemann Hypothesis Proof Claims Ai Attribution"
+title: "Riemann hypothesis proof claims"
 category: "projects"
 date: 2026-11-21
 tags: ["project", "riemann-hypothesis-proof-claims", "riemann-hypothesis-proof-claims-ai-attribution"]
-aliases: ["Riemann hypothesis proof claims: riemann-hypothesis-proof-claims-ai-attribution"]
+aliases: ["Riemann hypothesis proof claims"]
 ---
 
-# Riemann hypothesis proof claims: riemann-hypothesis-proof-claims-ai-attribution — Riemann Hypothesis Proof Claims Ai Attribution
+# Riemann hypothesis proof claims
 
 Riemann hypothesis proof claims: two concurrent claims on the Generalized Riemann Hypothesis, one AI-assisted with Claude, one written by a human.
 

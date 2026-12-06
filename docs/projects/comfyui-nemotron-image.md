@@ -1,12 +1,12 @@
 ---
-title: "ComfyUI"
+title: "ComfyUI-Nemotron-Image"
 category: "projects"
 date: 2026-11-28
 tags: ["comfy-cloud-pricing", "comfyui", "comfyui-development", "comfyui-nemotron-image", "comfyui_core_updates", "comfyui_desktop", "ecosystem_grants", "product_updates", "project"]
-aliases: ["Comfy Cloud", "ComfyUI"]
+aliases: ["Comfy Cloud", "ComfyUI-Nemotron-Image"]
 ---
 
-# ComfyUI
+# ComfyUI-Nemotron-Image
 
 ComfyUI-Nemotron-Image is an unofficial ComfyUI custom-node package for users who want to run NVIDIA Nemotron-Labs-Image-30B-A3B locally.
 

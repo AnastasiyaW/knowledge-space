@@ -1,12 +1,12 @@
 ---
-title: "Sber: ai-native-people — Ai Native People"
+title: "Sber"
 category: "organizations"
 date: 2026-11-27
 tags: ["ai-native-people", "organization", "sber", "sber_kandinsky"]
-aliases: ["Sber", "Sber: ai-native-people"]
+aliases: ["Sber"]
 ---
 
-# Sber: ai-native-people — Ai Native People
+# Sber
 
 Sber ai-native-people is Sber's research track on human-AI symbiosis, agentic systems and sociomorphic AI for engineering teams.
 

@@ -1,12 +1,12 @@
 ---
-title: "Pixelmatte: pixelmatte-pixel-space-matting-release — Pixelmatte Pixel Space Matting Release"
+title: "Pixelmatte"
 category: "projects"
 date: 2026-11-26
 tags: ["pixelmatte", "pixelmatte-pixel-space-matting-release", "project"]
-aliases: ["Pixelmatte: pixelmatte-pixel-space-matting-release"]
+aliases: ["Pixelmatte"]
 ---
 
-# Pixelmatte: pixelmatte-pixel-space-matting-release — Pixelmatte Pixel Space Matting Release
+# Pixelmatte
 
 PixelMatte is a pixel-space diffusion transformer for alpha matting, built for VFX artists and computer vision engineers who need clean hair edges.
 

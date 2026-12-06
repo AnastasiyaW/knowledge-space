@@ -1,12 +1,12 @@
 ---
-title: "DIRECT"
+title: "Yandex Direct skill for Claude Code"
 category: "projects"
 date: 2026-09-09
 tags: ["direct", "direct-development", "project", "yandex-direct-skill"]
-aliases: ["DIRECT"]
+aliases: ["DIRECT", "Yandex Direct skill for Claude Code"]
 ---
 
-# DIRECT
+# Yandex Direct skill for Claude Code
 
 **Development line:** project:yandex-direct-skill · thread direct-development  
 **Last event:** 2026-09-09 · 2 dated since 2026-06-09 · **Researched:** 2026-11-25 · confidence: medium

@@ -1,12 +1,12 @@
 ---
-title: "Rtx 30 Bf16 Unlock: rtx-30-bf16-unlock-gpu-selector-kernel-module — Rtx 30 Bf16 Unlock Gpu Selector Kernel Module"
+title: "Rtx 30 Bf16 Unlock"
 category: "projects"
 date: 2026-10-23
 tags: ["project", "rtx-30-bf16-unlock", "rtx-30-bf16-unlock-gpu-selector-kernel-module"]
-aliases: ["Rtx 30 Bf16 Unlock: rtx-30-bf16-unlock-gpu-selector-kernel-module"]
+aliases: ["Rtx 30 Bf16 Unlock"]
 ---
 
-# Rtx 30 Bf16 Unlock: rtx-30-bf16-unlock-gpu-selector-kernel-module — Rtx 30 Bf16 Unlock Gpu Selector Kernel Module
+# Rtx 30 Bf16 Unlock
 
 **Development line:** project:rtx-30-bf16-unlock · thread rtx-30-bf16-unlock-gpu-selector-kernel-module  
 **Last event:** 2026-10-23 · 1 dated since 2026-10-23 · **Researched:** 2026-11-28 · confidence: low

@@ -1,12 +1,12 @@
 ---
-title: "Vidu"
+title: "Vidu Q4 Preview"
 category: "projects"
 date: 2026-10-10
 tags: ["project", "vidu", "vidu-q4"]
-aliases: ["Vidu"]
+aliases: ["Vidu Q4 Preview"]
 ---
 
-# Vidu
+# Vidu Q4 Preview
 
 **Development line:** project:vidu-q4 · thread vidu  
 **Last event:** 2026-10-10 · 9 dated since 2024-04-27 · **Researched:** 2026-11-28 · confidence: medium

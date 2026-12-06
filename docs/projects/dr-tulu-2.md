@@ -1,12 +1,12 @@
 ---
-title: "DR Tulu 2: dr-tulu-2-release — Dr Tulu 2 Release"
+title: "DR Tulu 2"
 category: "projects"
 date: 2026-12-01
 tags: ["dr-tulu-2", "dr-tulu-2-release", "project"]
-aliases: ["DR Tulu 2: dr-tulu-2-release"]
+aliases: ["DR Tulu 2"]
 ---
 
-# DR Tulu 2: dr-tulu-2-release — Dr Tulu 2 Release
+# DR Tulu 2
 
 DR Tulu 2 is a 4B-parameter deep-research agent for teams using search and web-terminal tools.
 

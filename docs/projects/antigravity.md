@@ -1,12 +1,12 @@
 ---
-title: "Antigravity: antigravity-pro-subscriber-access — Antigravity Pro Subscriber Access"
+title: "Antigravity"
 category: "projects"
 date: 2026-11-29
 tags: ["antigravity", "antigravity-pro-subscriber-access", "project"]
-aliases: ["Antigravity: antigravity-pro-subscriber-access"]
+aliases: ["Antigravity"]
 ---
 
-# Antigravity: antigravity-pro-subscriber-access — Antigravity Pro Subscriber Access
+# Antigravity
 
 ## What it is
 

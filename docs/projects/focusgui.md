@@ -1,12 +1,12 @@
 ---
-title: "Focusgui: focusgui-adapter-release — Focusgui Adapter Release"
+title: "Focusgui"
 category: "projects"
 date: 2026-10-21
 tags: ["focusgui", "focusgui-adapter-release", "project"]
-aliases: ["Focusgui: focusgui-adapter-release"]
+aliases: ["Focusgui"]
 ---
 
-# Focusgui: focusgui-adapter-release — Focusgui Adapter Release
+# Focusgui
 
 **Development line:** project:focusgui · thread focusgui-adapter-release  
 **Last event:** 2026-10-21 · 1 dated since 2026-10-21 · **Researched:** 2026-11-28 · confidence: medium

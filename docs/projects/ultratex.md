@@ -1,12 +1,12 @@
 ---
-title: "Ultratex: ultratex-release-line — Ultratex Release Line"
+title: "Ultratex"
 category: "projects"
 date: 2026-11-19
 tags: ["project", "ultratex", "ultratex-release-line"]
-aliases: ["Ultratex: ultratex-release-line"]
+aliases: ["Ultratex"]
 ---
 
-# Ultratex: ultratex-release-line — Ultratex Release Line
+# Ultratex
 
 UltraTex generates 4K PBR textures for 3D meshes from a reference image, an alternative to TEXTure and Paint3D.
 

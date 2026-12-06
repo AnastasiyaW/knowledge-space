@@ -1,12 +1,12 @@
 ---
-title: "Llmmini: llmmini-local-ai-agent-mac-app — Llmmini Local Ai Agent Mac App"
+title: "Llmmini"
 category: "projects"
 date: 2026-12-03
 tags: ["llmmini", "llmmini-local-ai-agent-mac-app", "project"]
-aliases: ["Llmmini: llmmini-local-ai-agent-mac-app"]
+aliases: ["Llmmini"]
 ---
 
-# Llmmini: llmmini-local-ai-agent-mac-app — Llmmini Local Ai Agent Mac App
+# Llmmini
 
 LLMmini is a local AI coding agent for people who want chat, project-folder work, computer use, document questions, model comparison, and MCP tools on a Mac.
 

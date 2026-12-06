@@ -1,12 +1,12 @@
 ---
-title: "TokenWave AI: ai-agent-evaluation — Ai Agent Evaluation"
+title: "TokenWave AI"
 category: "organizations"
 date: 2026-11-28
 tags: ["ai-agent-evaluation", "organization", "tokenwave-ai"]
-aliases: ["TokenWave AI: ai-agent-evaluation"]
+aliases: ["TokenWave AI"]
 ---
 
-# TokenWave AI: ai-agent-evaluation — Ai Agent Evaluation
+# TokenWave AI
 
 TokenWave AI: ai-agent-evaluation — Ai Agent Evaluation is a coding-agent benchmark for teams assessing agents in simulated software organizations.
 

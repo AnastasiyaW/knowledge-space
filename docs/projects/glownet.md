@@ -1,12 +1,12 @@
 ---
-title: "Glownet: glownet-netflix-hdr-pipeline — Glownet Netflix Hdr Pipeline"
+title: "Glownet"
 category: "projects"
 date: 2026-12-04
 tags: ["glownet", "glownet-netflix-hdr-pipeline", "project"]
-aliases: ["Glownet: glownet-netflix-hdr-pipeline"]
+aliases: ["Glownet"]
 ---
 
-# Glownet: glownet-netflix-hdr-pipeline — Glownet Netflix Hdr Pipeline
+# Glownet
 
 GlowNet is Netflix’s internal post-production system for restoring compressed SDR video to 16-bit HDR in ACES2065-1.
 

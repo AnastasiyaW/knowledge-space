@@ -1,12 +1,12 @@
 ---
-title: "Xiaomi Lens-0: xiaomi-lens-0-release — Xiaomi Lens 0 Release"
+title: "Xiaomi Lens-0"
 category: "projects"
 date: 2026-12-01
 tags: ["project", "xiaomi-lens-0", "xiaomi-lens-0-release"]
-aliases: ["Xiaomi Lens-0: xiaomi-lens-0-release"]
+aliases: ["Xiaomi Lens-0"]
 ---
 
-# Xiaomi Lens-0 — Xiaomi Lens 0 Release
+# Xiaomi Lens-0
 
 Xiaomi Lens-0 is a 4B multimodal model for developers who need text answers tied to image regions.
 

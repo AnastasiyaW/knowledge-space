@@ -1,12 +1,12 @@
 ---
-title: "Decart: amazon-decart-acquisition-talks — Amazon Decart Acquisition Talks"
+title: "Decart"
 category: "organizations"
 date: 2026-11-23
 tags: ["amazon-decart-acquisition-talks", "decart", "organization"]
-aliases: ["Decart: amazon-decart-acquisition-talks"]
+aliases: ["Decart"]
 ---
 
-# Decart: amazon-decart-acquisition-talks — Amazon Decart Acquisition Talks
+# Decart
 
 **Development line:** organization:decart · thread amazon-decart-acquisition-talks  
 **Last event:** 2026-11-23 · 2 dated since 2026-11-23 · **Researched:** 2026-11-24 · confidence: medium

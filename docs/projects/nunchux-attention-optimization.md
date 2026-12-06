@@ -1,12 +1,12 @@
 ---
-title: "Nunchux Attention Optimization: vc-attention-optimization — Vc Attention Optimization"
+title: "Nunchux Attention Optimization"
 category: "projects"
 date: 2026-09-17
 tags: ["nunchux-attention-optimization", "project", "vc-attention-optimization"]
-aliases: ["Nunchux Attention Optimization: vc-attention-optimization"]
+aliases: ["Nunchux Attention Optimization"]
 ---
 
-# Nunchux Attention Optimization: vc-attention-optimization — Vc Attention Optimization
+# Nunchux Attention Optimization
 
 **Development line:** project:nunchux-attention-optimization · thread vc-attention-optimization  
 **Last event:** 2026-09-17 · 2 dated since 2026-09-16 · **Researched:** 2026-11-25 · confidence: medium

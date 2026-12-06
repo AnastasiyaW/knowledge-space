@@ -1,12 +1,12 @@
 ---
-title: "Molmo 3: molmo-vision-language-models — Molmo Vision Language Models"
+title: "Molmo 3"
 category: "projects"
 date: 2026-12-03
 tags: ["molmo-3", "molmo-vision-language-models", "project"]
-aliases: ["Molmo 3: molmo-vision-language-models"]
+aliases: ["Molmo 3"]
 ---
 
-# Molmo 3: molmo-vision-language-models — Molmo Vision Language Models
+# Molmo 3
 
 Molmo 3 is an open vision-language model family from Ai2 for visual grounding and 3D spatial perception, in 4B and 8B variants.
 

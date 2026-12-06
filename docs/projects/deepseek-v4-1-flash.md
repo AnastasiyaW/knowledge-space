@@ -1,9 +1,9 @@
 ---
-title: "DeepSeek V4.1 Flash: deepseek-v4-1-flash — Deepseek V4 1 Flash"
+title: "DeepSeek V4.1 Flash"
 category: "projects"
 date: 2026-10-18
 tags: ["deepseek-v4-1-flash", "project"]
-aliases: ["DeepSeek V4.1 Flash: deepseek-v4-1-flash"]
+aliases: ["DeepSeek V4.1 Flash"]
 ---
 
 # DeepSeek V4.1 Flash

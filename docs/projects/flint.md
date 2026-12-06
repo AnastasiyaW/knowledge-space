@@ -1,12 +1,12 @@
 ---
-title: "Flint: recursive-flint-model-release — Recursive Flint Model Release"
+title: "Flint"
 category: "projects"
 date: 2026-12-04
 tags: ["flint", "project", "recursive-flint-model-release"]
-aliases: ["Flint: recursive-flint-model-release"]
+aliases: ["Flint"]
 ---
 
-# Flint: recursive-flint-model-release — Recursive Flint Model Release
+# Flint
 
 Flint 1.1 is Recursive's open-weight coding model for developers running software agents, with 39.8B parameters and 262,144-token context.
 

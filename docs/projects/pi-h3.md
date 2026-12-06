@@ -1,12 +1,12 @@
 ---
-title: "Pi H3: pi-h3-acceleration — Pi H3 Acceleration"
+title: "Pi H3"
 category: "projects"
 date: 2026-11-22
 tags: ["pi-h3", "pi-h3-acceleration", "project"]
-aliases: ["Pi H3: pi-h3-acceleration"]
+aliases: ["Pi H3"]
 ---
 
-# Pi H3: pi-h3-acceleration — Pi H3 Acceleration
+# Pi H3
 
 **Development line:** project:pi-h3 · thread pi-h3-acceleration  
 **Last event:** 2026-11-22 · 3 dated since 2026-11-22 · **Researched:** 2026-11-24 · confidence: high

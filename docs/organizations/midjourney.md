@@ -1,12 +1,12 @@
 ---
-title: Midjourney
+title: "Midjourney (company)"
 category: projects
 date: 2025-04-04
 tags: [midjourney, midjourney-beta-access, midjourney-model-and-feature-releases, midjourney_blend_command, midjourney_v4, midjourney_v5, project, releases]
-aliases: ["Midjourney"]
+aliases: ["Midjourney (company)"]
 ---
 
-# Midjourney
+# Midjourney (company)
 
 **Development line:** `project:midjourney` · thread `midjourney-model-and-feature-releases`  
 **Last event:** 2025-04-04 · 6 dated since 2022-07-12 · **Researched:** 2026-09-04 · confidence: medium

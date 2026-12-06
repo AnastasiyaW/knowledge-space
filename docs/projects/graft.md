@@ -1,12 +1,12 @@
 ---
-title: "Graft: graft-execution-guided-agent-design — Graft Execution Guided Agent Design"
+title: "Graft"
 category: "projects"
 date: 2026-11-20
 tags: ["graft", "graft-execution-guided-agent-design", "project"]
-aliases: ["Graft: graft-execution-guided-agent-design"]
+aliases: ["Graft"]
 ---
 
-# Graft: graft-execution-guided-agent-design — Graft Execution Guided Agent Design
+# Graft
 
 **Development line:** project:graft · thread graft-execution-guided-agent-design  
 **Last event:** 2026-11-20 · 1 dated since 2026-11-20 · **Researched:** 2026-11-21 · confidence: medium

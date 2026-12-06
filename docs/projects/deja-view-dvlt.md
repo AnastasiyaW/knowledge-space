@@ -1,12 +1,12 @@
 ---
-title: "Déjà View (DVLT): deja-view-dvlt-open-release — Deja View Dvlt Open Release"
+title: "Déjà View (DVLT)"
 category: "projects"
 date: 2026-11-13
 tags: ["deja-view-dvlt", "deja-view-dvlt-open-release", "project"]
-aliases: ["Déjà View (DVLT): deja-view-dvlt-open-release"]
+aliases: ["Déjà View (DVLT)"]
 ---
 
-# Déjà View \(DVLT\): open release
+# Déjà View (DVLT)
 
 **Development line:** project:deja-view-dvlt · thread deja-view-dvlt-open-release  
 **Last event:** 2026-11-13 · 1 dated since 2026-11-13 · **Researched:** 2026-11-14 · confidence: high

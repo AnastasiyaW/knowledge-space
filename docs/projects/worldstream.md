@@ -1,12 +1,12 @@
 ---
-title: "Worldstream: worldstream-3d-world-model — Worldstream 3D World Model"
+title: "Worldstream"
 category: "projects"
 date: 2026-10-22
 tags: ["project", "worldstream", "worldstream-3d-world-model"]
-aliases: ["Worldstream: worldstream-3d-world-model"]
+aliases: ["Worldstream"]
 ---
 
-# Worldstream: worldstream-3d-world-model — Worldstream 3D World Model
+# Worldstream
 
 **Development line:** project:worldstream · thread worldstream-3d-world-model  
 **Last event:** 2026-10-22 · 2 dated since 2026-10-22 · **Researched:** 2026-10-23 · confidence: high

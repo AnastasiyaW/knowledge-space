@@ -1,12 +1,12 @@
 ---
-title: "ComfyUI"
+title: "ComfyUI-Universal-Inpaint"
 category: "projects"
 date: 2026-12-04
 tags: ["comfy-cloud-pricing", "comfyui", "comfyui-development", "comfyui-universal-inpaint", "comfyui_core_updates", "comfyui_desktop", "ecosystem_grants", "product_updates", "project"]
-aliases: ["Comfy Cloud", "ComfyUI"]
+aliases: ["Comfy Cloud", "ComfyUI-Universal-Inpaint"]
 ---
 
-# ComfyUI
+# ComfyUI-Universal-Inpaint
 
 ComfyUI-Universal-Inpaint is a ComfyUI node pack for editing selected regions of video: removal, redraw and replacement.
 

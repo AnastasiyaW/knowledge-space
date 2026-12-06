@@ -1,12 +1,12 @@
 ---
-title: "Metr: metr-ai-capability-evaluation-warnings — Metr Ai Capability Evaluation Warnings"
+title: "Metr"
 category: "organizations"
 date: 2026-11-22
 tags: ["metr", "metr-ai-capability-evaluation-warnings", "organization"]
-aliases: ["Metr: metr-ai-capability-evaluation-warnings"]
+aliases: ["Metr"]
 ---
 
-# Metr: metr-ai-capability-evaluation-warnings — Metr Ai Capability Evaluation Warnings
+# Metr
 
 **Development line:** organization:metr · thread metr-ai-capability-evaluation-warnings  
 **Last event:** 2026-11-22 · 1 dated since 2026-11-22 · **Researched:** 2026-11-24 · confidence: medium

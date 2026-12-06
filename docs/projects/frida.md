@@ -1,12 +1,12 @@
 ---
-title: "Frida: frida-v2-release — Frida V2 Release"
+title: "Frida"
 category: "projects"
 date: 2026-11-28
 tags: ["frida", "frida-v2-release", "project"]
-aliases: ["Frida: frida-v2-release"]
+aliases: ["Frida"]
 ---
 
-# Frida: frida-v2-release — Frida V2 Release
+# Frida
 
 FRIDA V2 is a model family for teams building semantic search and fixed-option document decisions.
 

@@ -1,12 +1,12 @@
 ---
-title: "Mistral Multimodal Embed: mistral-multimodal-embed-release — Mistral Multimodal Embed Release"
+title: "Mistral Multimodal Embed"
 category: "projects"
 date: 2026-12-01
 tags: ["mistral-multimodal-embed", "mistral-multimodal-embed-release", "project"]
-aliases: ["Mistral Multimodal Embed: mistral-multimodal-embed-release"]
+aliases: ["Mistral Multimodal Embed"]
 ---
 
-# Mistral Multimodal Embed: mistral-multimodal-embed-release — Mistral Multimodal Embed Release
+# Mistral Multimodal Embed
 
 Mistral Multimodal Embed is a dual encoder for teams building one vector index for text, images and video.
 

@@ -1,12 +1,12 @@
 ---
-title: "Perplexity: perplexity-hybrid-compute — Perplexity Hybrid Compute"
+title: "Perplexity"
 category: "organizations"
 date: 2026-12-03
 tags: ["organization", "perplexity", "perplexity-hybrid-compute"]
-aliases: ["Perplexity", "Perplexity: perplexity-hybrid-compute"]
+aliases: ["Perplexity"]
 ---
 
-# Perplexity: perplexity-hybrid-compute — Perplexity Hybrid Compute
+# Perplexity
 
 Perplexity: hybrid compute is Perplexity infrastructure used with Computer for security operations and incident response.
 

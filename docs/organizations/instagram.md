@@ -1,12 +1,12 @@
 ---
-title: "Instagram: age-assurance-and-teen-protection — Age Assurance And Teen Protection"
+title: "Instagram"
 category: "organizations"
 date: 2026-12-02
 tags: ["age-assurance-and-teen-protection", "instagram", "organization"]
-aliases: ["Instagram: age-assurance-and-teen-protection"]
+aliases: ["Instagram"]
 ---
 
-# Instagram: age-assurance-and-teen-protection — Age Assurance And Teen Protection
+# Instagram
 
 Instagram: age-assurance-and-teen-protection is an Instagram safety-policy topic for people managing accounts.
 

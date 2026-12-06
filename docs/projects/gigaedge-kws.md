@@ -1,12 +1,12 @@
 ---
-title: "GigaEdge KWS: gigaedge-kws — Gigaedge Kws"
+title: "GigaEdge KWS"
 category: "projects"
 date: 2026-11-27
 tags: ["gigaedge-kws", "project"]
-aliases: ["GigaEdge KWS: gigaedge-kws"]
+aliases: ["GigaEdge KWS"]
 ---
 
-# GigaEdge KWS: gigaedge-kws — Gigaedge Kws
+# GigaEdge KWS
 
 **Development line:** project:gigaedge-kws · thread gigaedge-kws  
 **Last event:** 2026-11-27 · 2 dated since 2026-11-27 · **Researched:** 2026-11-28 · confidence: high

@@ -1,12 +1,12 @@
 ---
-title: "PaddleOCR-VL-1.8: paddleocr-vl-release-line — Paddleocr Vl Release Line"
+title: "PaddleOCR-VL-1.8"
 category: "projects"
 date: 2026-12-03
 tags: ["paddleocr-vl-1-8", "paddleocr-vl-release-line", "project"]
-aliases: ["PaddleOCR-VL-1.8: paddleocr-vl-release-line"]
+aliases: ["PaddleOCR-VL-1.8"]
 ---
 
-# PaddleOCR-VL-1.8: paddleocr-vl-release-line — Paddleocr Vl Release Line
+# PaddleOCR-VL-1.8
 
 PaddleOCR-VL-1.8 is Baidu's document parser. It turns scans, photos and PDFs into Markdown or JSON for teams extracting structured text.
 

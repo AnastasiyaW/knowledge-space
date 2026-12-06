@@ -1,12 +1,12 @@
 ---
-title: "HY-MT3 translation model: hy-mt-translation-models — Hy Mt Translation Models"
+title: "HY-MT3 translation model"
 category: "projects"
 date: 2026-11-30
 tags: ["hy-mt-translation-models", "hy-mt3", "project"]
-aliases: ["HY-MT3 translation model: hy-mt-translation-models"]
+aliases: ["HY-MT3 translation model"]
 ---
 
-# HY-MT3 translation model: hy-mt-translation-models — Hy Mt Translation Models
+# HY-MT3 translation model
 
 HY-MT3 is a multilingual translation model family for teams that need local inference or an API migration path.
 

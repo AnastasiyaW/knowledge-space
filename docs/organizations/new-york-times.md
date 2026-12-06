@@ -1,12 +1,12 @@
 ---
-title: "The New York Times: top-100-best-series-21st-century — Top 100 Best Series 21St Century"
+title: "The New York Times"
 category: "organizations"
 date: 2026-11-30
 tags: ["new-york-times", "organization", "top-100-best-series-21st-century"]
-aliases: ["The New York Times: top-100-best-series-21st-century"]
+aliases: ["The New York Times"]
 ---
 
-# The New York Times: top-100-best-series-21st-century — Top 100 Best Series 21St Century
+# The New York Times
 
 The New York Times is a newsroom with Photoshop rules for freelance photographers, editors and agencies delivering documentary images.
 

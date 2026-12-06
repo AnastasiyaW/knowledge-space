@@ -1,12 +1,12 @@
 ---
-title: "H3 Ncnn Vulkan: h3-ncnn-vulkan-release-line — H3 Ncnn Vulkan Release Line"
+title: "H3 Ncnn Vulkan"
 category: "projects"
 date: 2026-12-02
 tags: ["h3-ncnn-vulkan", "h3-ncnn-vulkan-release-line", "project"]
-aliases: ["H3 Ncnn Vulkan: h3-ncnn-vulkan-release-line"]
+aliases: ["H3 Ncnn Vulkan"]
 ---
 
-# H3 Ncnn Vulkan: h3-ncnn-vulkan-release-line — H3 Ncnn Vulkan Release Line
+# H3 Ncnn Vulkan
 
 H3 Ncnn Vulkan is a portable Vulkan runtime for local MiniMax-H3 video and stereo-audio generation. It is for users without CUDA.
 

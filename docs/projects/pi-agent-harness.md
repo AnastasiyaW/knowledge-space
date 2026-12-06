@@ -1,12 +1,12 @@
 ---
-title: "Pi Agent Harness: pi-agent-harness-1-0-release — Pi Agent Harness 1 0 Release"
+title: "Pi Agent Harness"
 category: "projects"
 date: 2026-10-04
 tags: ["pi-agent-harness", "pi-agent-harness-1-0-release", "project"]
-aliases: ["Pi Agent Harness: pi-agent-harness-1-0-release"]
+aliases: ["Pi Agent Harness"]
 ---
 
-# Pi Agent Harness: pi-agent-harness-1-0-release — Pi Agent Harness 1 0 Release
+# Pi Agent Harness
 
 **Development line:** project:pi-agent-harness · thread pi-agent-harness-1-0-release  
 **Last event:** 2026-10-04 · 1 dated since 2026-10-04 · **Researched:** 2026-11-28 · confidence: high

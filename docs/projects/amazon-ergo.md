@@ -1,12 +1,12 @@
 ---
-title: "Amazon Ergo: amazon-ergo-model-release — Amazon Ergo Model Release"
+title: "Amazon Ergo"
 category: "projects"
 date: 2026-12-01
 tags: ["amazon-ergo", "amazon-ergo-model-release", "project"]
-aliases: ["Amazon Ergo: amazon-ergo-model-release"]
+aliases: ["Amazon Ergo"]
 ---
 
-# Amazon Ergo: amazon-ergo-model-release — Amazon Ergo Model Release
+# Amazon Ergo
 
 Amazon Ergo is an open-weight, text-only MoE model for developers and AI engineers building coding agents and professional automation.
 

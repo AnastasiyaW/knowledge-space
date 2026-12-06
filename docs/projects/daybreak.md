@@ -1,12 +1,12 @@
 ---
-title: "Daybreak: daybreak-government-access — Daybreak Government Access"
+title: "Daybreak"
 category: "projects"
 date: 2026-11-30
 tags: ["daybreak", "daybreak-government-access", "project"]
-aliases: ["Daybreak: daybreak-government-access"]
+aliases: ["Daybreak"]
 ---
 
-# Daybreak: daybreak-government-access — Daybreak Government Access
+# Daybreak
 
 Daybreak is OpenAI’s cybersecurity suite for engineering and security teams using Codex.
 

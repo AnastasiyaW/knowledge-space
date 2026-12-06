@@ -1,12 +1,12 @@
 ---
-title: "Gemini"
+title: "Gemini 4 Neon"
 category: "projects"
 date: 2026-12-01
 tags: ["gemini", "gemini-4-neon", "gemini-development", "project"]
-aliases: ["Gemini", "Gemini 1.5", "Gemini 3.7 Flash"]
+aliases: ["Gemini", "Gemini 1.5", "Gemini 3.7 Flash", "Gemini 4 Neon"]
 ---
 
-# Gemini
+# Gemini 4 Neon
 
 Gemini 4 Neon is Google's model for developers and teams doing coding, agents, and multimodal knowledge work.
 

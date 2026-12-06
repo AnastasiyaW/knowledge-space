@@ -1,12 +1,12 @@
 ---
-title: "HiDream-O1-Video-1.0: hidream-o1-video — Hidream O1 Video"
+title: "HiDream-O1-Video-1.0"
 category: "projects"
 date: 2026-09-17
 tags: ["hidream-o1-video", "project"]
-aliases: ["HiDream-O1-Video-1.0: hidream-o1-video"]
+aliases: ["HiDream-O1-Video-1.0"]
 ---
 
-# HiDream-O1-Video-1.0: hidream-o1-video — Hidream O1 Video
+# HiDream-O1-Video-1.0
 
 **Development line:** project:hidream-o1-video · thread hidream-o1-video  
 **Last event:** 2026-09-17 · 1 dated since 2026-09-17 · **Researched:** 2026-11-25 · confidence: medium

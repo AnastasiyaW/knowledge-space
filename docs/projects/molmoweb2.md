@@ -1,12 +1,12 @@
 ---
-title: "Molmoweb2: molmoweb2-release — Molmoweb2 Release"
+title: "Molmoweb2"
 category: "projects"
 date: 2026-12-02
 tags: ["molmoweb2", "molmoweb2-release", "project"]
-aliases: ["Molmoweb2: molmoweb2-release"]
+aliases: ["Molmoweb2"]
 ---
 
-# Molmoweb2: molmoweb2-release — Molmoweb2 Release
+# Molmoweb2
 
 MolmoWeb2 is a family of open visual web agents for developers and researchers. It reads webpage screenshots, remembers recent actions, and emits browser actions such as click, type, scroll, and navigate.
 

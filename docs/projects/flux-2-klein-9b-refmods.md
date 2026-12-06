@@ -1,12 +1,12 @@
 ---
-title: "FLUX.2"
+title: "FLUX.2 RefMods (Reference Latent Adapters)"
 category: "projects"
 date: 2026-09-13
 tags: ["flux", "flux-2-development", "flux-2-klein-9b-refmods", "project"]
-aliases: ["1.58-bit FLUX", "FLUX", "FLUX.1", "FLUX.2", "FLUX.2 [dev] Turbo"]
+aliases: ["1.58-bit FLUX", "FLUX", "FLUX.1", "FLUX.2 RefMods (Reference Latent Adapters)", "FLUX.2 [dev] Turbo"]
 ---
 
-# FLUX.2
+# FLUX.2 RefMods (Reference Latent Adapters)
 
 **Development line:** project:flux-2-klein-9b-refmods · thread flux-2-development  
 **Last event:** 2026-09-13 · 6 dated since 2024-11-07 · **Researched:** 2026-11-25 · confidence: medium

@@ -1,12 +1,12 @@
 ---
-title: "Riemann hypothesis AI-assisted proof: riemann-hypothesis-ai-assisted-proof-claim — Riemann Hypothesis Ai Assisted Proof Claim"
+title: "Riemann hypothesis AI-assisted proof"
 category: "projects"
 date: 2026-12-03
 tags: ["project", "riemann-hypothesis-ai-assisted-proof", "riemann-hypothesis-ai-assisted-proof-claim"]
-aliases: ["Riemann hypothesis AI-assisted proof: riemann-hypothesis-ai-assisted-proof-claim"]
+aliases: ["Riemann hypothesis AI-assisted proof"]
 ---
 
-# Riemann hypothesis AI-assisted proof: riemann-hypothesis-ai-assisted-proof-claim — Riemann Hypothesis Ai Assisted Proof Claim
+# Riemann hypothesis AI-assisted proof
 
 **Development line:** project:riemann-hypothesis-ai-assisted-proof · thread riemann-hypothesis-ai-assisted-proof-claim  
 **Last event:** 2026-12-03 · 4 dated since 2026-11-20 · **Researched:** 2026-12-04 · confidence: medium

@@ -1,12 +1,12 @@
 ---
-title: "A2 Makehuman Image To Uv Texture: a2-makehuman-image-to-uv-texture-workflow — A2 Makehuman Image To Uv Texture Workflow"
+title: "A2 Makehuman Image To Uv Texture"
 category: "projects"
 date: 2026-10-13
 tags: ["a2-makehuman-image-to-uv-texture", "a2-makehuman-image-to-uv-texture-workflow", "project"]
-aliases: ["A2 Makehuman Image To Uv Texture: a2-makehuman-image-to-uv-texture-workflow"]
+aliases: ["A2 Makehuman Image To Uv Texture"]
 ---
 
-# A2 Makehuman Image To Uv Texture: a2-makehuman-image-to-uv-texture-workflow — A2 Makehuman Image To Uv Texture Workflow
+# A2 Makehuman Image To Uv Texture
 
 **Development line:** project:a2-makehuman-image-to-uv-texture · thread a2-makehuman-image-to-uv-texture-workflow  
 **Last event:** 2026-10-13 · 1 dated since 2026-10-13 · **Researched:** 2026-11-28 · confidence: low

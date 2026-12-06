@@ -1,12 +1,12 @@
 ---
-title: "Nova AI: nova-ai — Nova Ai"
+title: "Nova AI"
 category: "projects"
 date: 2026-09-13
 tags: ["nova-ai", "project", "soundhear-inc"]
-aliases: ["Nova AI: nova-ai"]
+aliases: ["Nova AI"]
 ---
 
-# Nova AI: nova-ai — Nova Ai
+# Nova AI
 
 **Development line:** project:soundhear-inc · thread nova-ai  
 **Last event:** 2026-09-13 · 1 dated since 2026-09-13 · **Researched:** 2026-11-25 · confidence: medium

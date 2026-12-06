@@ -1,12 +1,12 @@
 ---
-title: "Harness^2: harness2-open-source-release — Harness2 Open Source Release"
+title: "Harness^2"
 category: "projects"
 date: 2026-10-18
 tags: ["harness2", "harness2-open-source-release", "project"]
-aliases: ["Harness^2: harness2-open-source-release"]
+aliases: ["Harness^2"]
 ---
 
-# Harness^2: harness2-open-source-release — Harness2 Open Source Release
+# Harness^2
 
 **Development line:** project:harness2 · thread harness2-open-source-release  
 **Last event:** 2026-10-18 · 3 dated since 2026-10-18 · **Researched:** 2026-10-19 · confidence: high

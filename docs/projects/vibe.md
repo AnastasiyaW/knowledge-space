@@ -1,12 +1,12 @@
 ---
-title: "Vibe: vibe-max-subscription-tier — Vibe Max Subscription Tier"
+title: "Vibe"
 category: "projects"
 date: 2026-11-27
 tags: ["project", "vibe", "vibe-max-subscription-tier"]
-aliases: ["VIBE", "Vibe: vibe-max-subscription-tier"]
+aliases: ["VIBE", "Vibe"]
 ---
 
-# Vibe: vibe-max-subscription-tier — Vibe Max Subscription Tier
+# Vibe
 
 **Development line:** project:vibe · thread vibe-max-subscription-tier  
 **Last event:** 2026-11-27 · 1 dated since 2026-11-27 · **Researched:** 2026-11-28 · confidence: medium

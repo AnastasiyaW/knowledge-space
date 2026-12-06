@@ -1,12 +1,12 @@
 ---
-title: "Gigaagent: gigaagent-presentation-aij-2026 — Gigaagent Presentation Aij 2026"
+title: "Gigaagent"
 category: "projects"
 date: 2026-11-28
 tags: ["gigaagent", "gigaagent-presentation-aij-2026", "project"]
-aliases: ["Gigaagent: gigaagent-presentation-aij-2026"]
+aliases: ["Gigaagent"]
 ---
 
-# Gigaagent: gigaagent-presentation-aij-2026 — Gigaagent Presentation Aij 2026
+# Gigaagent
 
 GigaAgent is Sber’s personal AI agent for people who need help with calendars, documents, correspondence, research and multi-step work.
 

@@ -1,12 +1,12 @@
 ---
-title: "Deepmind: multi-agent-ai-safety-research — Multi Agent Ai Safety Research"
+title: "Deepmind"
 category: "organizations"
 date: 2026-11-23
 tags: ["deepmind", "deepmind_research", "multi-agent-ai-safety-research", "organization"]
-aliases: ["DeepMind", "Deepmind: multi-agent-ai-safety-research"]
+aliases: ["DeepMind", "Deepmind"]
 ---
 
-# Deepmind: multi-agent-ai-safety-research — Multi Agent Ai Safety Research
+# Deepmind
 
 Deepmind: multi-agent-ai-safety-research covers quantum circuit design, where Gemini agents propose circuits and Lean 4 proofs check them.
 

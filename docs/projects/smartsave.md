@@ -1,12 +1,12 @@
 ---
-title: "Smartsave: comfyui-smartsave — Comfyui Smartsave"
+title: "Smartsave"
 category: "projects"
 date: 2026-09-15
 tags: ["comfyui-smartsave", "project", "smartsave"]
-aliases: ["Smartsave: comfyui-smartsave"]
+aliases: ["Smartsave"]
 ---
 
-# Smartsave: comfyui-smartsave — Comfyui Smartsave
+# Smartsave
 
 **Development line:** project:smartsave · thread comfyui-smartsave  
 **Last event:** 2026-09-15 · 2 dated since 2026-09-06 · **Researched:** 2026-11-25 · confidence: high

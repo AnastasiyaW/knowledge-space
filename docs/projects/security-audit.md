@@ -1,12 +1,12 @@
 ---
-title: "Security Audit: security-audit — Security Audit"
+title: "Security Audit"
 category: "projects"
 date: 2026-09-17
 tags: ["project", "security-audit"]
-aliases: ["Security Audit: security-audit"]
+aliases: ["Security Audit"]
 ---
 
-# Security Audit: security-audit — Security Audit
+# Security Audit
 
 **Development line:** project:security-audit · thread security-audit  
 **Last event:** 2026-09-17 · 1 dated since 2026-09-17 · **Researched:** 2026-11-25 · confidence: high

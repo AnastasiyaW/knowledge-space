@@ -1,12 +1,12 @@
 ---
-title: "Kling Image 4.0: kling-image-4-release — Kling Image 4 Release"
+title: "Kling Image 4.0"
 category: "projects"
 date: 2026-11-18
 tags: ["kling", "kling-image-4", "kling-image-4-release", "project"]
-aliases: ["Kling", "Kling Image 4.0: kling-image-4-release"]
+aliases: ["Kling", "Kling Image 4.0"]
 ---
 
-# Kling Image 4.0: kling-image-4-release — Kling Image 4 Release
+# Kling Image 4.0
 
 Kling Image 4.0 is Kuaishou's image model for designers and advertisers, a direct alternative to Midjourney and FLUX.
 

@@ -1,12 +1,12 @@
 ---
-title: "Perf Gs: perf-gs-release — Perf Gs Release"
+title: "Perf Gs"
 category: "projects"
 date: 2026-11-26
 tags: ["perf-gs", "perf-gs-release", "project"]
-aliases: ["Perf Gs: perf-gs-release"]
+aliases: ["Perf Gs"]
 ---
 
-# Perf Gs: perf-gs-release — Perf Gs Release
+# Perf Gs
 
 PERF-GS is Electronic Arts' open-source 3D Gaussian Splatting training engine that runs on NVIDIA and AMD GPUs without CUDA.
 

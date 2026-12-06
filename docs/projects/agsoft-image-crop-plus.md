@@ -1,12 +1,12 @@
 ---
-title: "AGSoft Image Crop Plus: agsoft-image-crop-plus-releases — Agsoft Image Crop Plus Releases"
+title: "AGSoft Image Crop Plus"
 category: "projects"
 date: 2026-11-20
 tags: ["agsoft-image-crop-plus", "agsoft-image-crop-plus-releases", "project"]
-aliases: ["AGSoft Image Crop Plus: agsoft-image-crop-plus-releases"]
+aliases: ["AGSoft Image Crop Plus"]
 ---
 
-# AGSoft Image Crop Plus: agsoft-image-crop-plus-releases — Agsoft Image Crop Plus Releases
+# AGSoft Image Crop Plus
 
 AGSoft Image Crop Plus is a ComfyUI custom node for manual in-graph image cropping, an alternative to external editors for inpainting.
 

@@ -1,12 +1,12 @@
 ---
-title: "Posterior Matching Distillation: posterior-matching-distillation-release — Posterior Matching Distillation Release"
+title: "Posterior Matching Distillation"
 category: "projects"
 date: 2026-11-23
 tags: ["posterior-matching-distillation", "posterior-matching-distillation-release", "project"]
-aliases: ["Posterior Matching Distillation: posterior-matching-distillation-release"]
+aliases: ["Posterior Matching Distillation"]
 ---
 
-# Posterior Matching Distillation: posterior-matching-distillation-release — Posterior Matching Distillation Release
+# Posterior Matching Distillation
 
 Posterior Matching Distillation \(PMD\) distills diffusion and flow models into few-step stochastic students for ML practitioners.
 

@@ -1,12 +1,12 @@
 ---
-title: "Hy4 Flash: hy4-flash-release — Hy4 Flash Release"
+title: "Hy4 Flash"
 category: "projects"
 date: 2026-11-18
 tags: ["hy4-flash", "hy4-flash-release", "project"]
-aliases: ["Hy4 Flash: hy4-flash-release"]
+aliases: ["Hy4 Flash"]
 ---
 
-# Hy4 Flash: hy4-flash-release — Hy4 Flash Release
+# Hy4 Flash
 
 Hy4 Flash is Tencent's open-weights multimodal mixture-of-experts model for document processing, visual analysis and agent workflows.
 

@@ -1,9 +1,9 @@
 ---
-title: "Mask Forcing: mask-forcing — Mask Forcing"
+title: "Mask Forcing"
 category: "projects"
 date: 2026-09-14
 tags: ["mask-forcing", "project"]
-aliases: ["Mask Forcing: mask-forcing"]
+aliases: ["Mask Forcing"]
 ---
 
 # Mask Forcing

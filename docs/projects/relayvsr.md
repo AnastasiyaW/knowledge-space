@@ -1,12 +1,12 @@
 ---
-title: "Relayvsr: relayvsr-release — Relayvsr Release"
+title: "Relayvsr"
 category: "projects"
 date: 2026-11-12
 tags: ["project", "relayvsr", "relayvsr-release"]
-aliases: ["Relayvsr: relayvsr-release"]
+aliases: ["Relayvsr"]
 ---
 
-# RelayVSR: relayvsr-release — RelayVSR Release
+# Relayvsr
 
 **Development line:** project:relayvsr · thread relayvsr-release  
 **Last event:** 2026-11-12 · 1 dated since 2026-11-12 · **Researched:** 2026-11-14 · confidence: high
