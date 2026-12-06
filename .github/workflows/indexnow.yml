@@ -23,9 +23,9 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
         run: |
-          # A manual run resubmits the last commit that touched docs/.
+          # A manual run resubmits the last commit that changed pages (derived commits touch only docs/*.txt).
           ref=HEAD
-          if [ "$EVENT" = "workflow_dispatch" ]; then ref=$(git log -1 --format=%H -- docs); fi
+          if [ "$EVENT" = "workflow_dispatch" ]; then ref=$(git log -1 --format=%H -- 'docs/**/*.md'); fi
           # indexnow.org accepts up to 10 000 URLs per request
           changed=$(git diff --name-only "${ref}~1" "$ref" -- 'docs/**/*.md' | head -10000)
           if [ -z "$changed" ]; then
