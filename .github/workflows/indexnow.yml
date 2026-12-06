@@ -8,6 +8,7 @@ on:
     paths:
       - 'docs/**'
       - 'mkdocs.yml'
+  workflow_dispatch:
 
 jobs:
   indexnow:
@@ -15,13 +16,18 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          fetch-depth: 2
+          fetch-depth: 50
 
       - name: Get changed documentation files
         id: changed
+        env:
+          EVENT: ${{ github.event_name }}
         run: |
-          # Get list of changed .md files in docs/
-          changed=$(git diff --name-only HEAD~1 HEAD -- 'docs/**/*.md' | head -50)
+          # A manual run resubmits the last commit that touched docs/.
+          ref=HEAD
+          if [ "$EVENT" = "workflow_dispatch" ]; then ref=$(git log -1 --format=%H -- docs); fi
+          # indexnow.org accepts up to 10 000 URLs per request
+          changed=$(git diff --name-only "${ref}~1" "$ref" -- 'docs/**/*.md' | head -10000)
           if [ -z "$changed" ]; then
             echo "no_changes=true" >> "$GITHUB_OUTPUT"
           else
@@ -34,44 +40,48 @@ jobs:
       - name: Convert file paths to URLs
         if: steps.changed.outputs.no_changes == 'false'
         id: urls
+        env:
+          FILES: ${{ steps.changed.outputs.files }}
         run: |
           base="https://happyin.space"
-          urls=""
-          while IFS= read -r file; do
-            # docs/kafka/consumer-groups.md -> /kafka/consumer-groups/
+          printf '%s\n' "$FILES" | while IFS= read -r file; do
+            [ -n "$file" ] || continue
+            # docs/kafka/consumer-groups.md -> /kafka/consumer-groups/; index.md -> its directory
             path="${file#docs/}"
             path="${path%.md}/"
-            # index.md -> just the directory
             path="${path%index/}"
-            urls="${urls}\"${base}/${path}\","
-          done <<< "${{ steps.changed.outputs.files }}"
-          # Remove trailing comma
-          urls="${urls%,}"
-          echo "url_list=[${urls}]" >> "$GITHUB_OUTPUT"
+            printf '%s/%s\n' "$base" "$path"
+          done | jq -R . | jq -cs . > url-list.json
+          echo "count=$(jq length url-list.json)" >> "$GITHUB_OUTPUT"
 
       - name: Submit to IndexNow
         if: steps.changed.outputs.no_changes == 'false'
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: |
-          if [ -z "$INDEXNOW_KEY" ]; then
+          # A stray newline or space in the secret makes the request invalid (HTTP 400).
+          key=$(printf '%s' "$INDEXNOW_KEY" | tr -d '[:space:]')
+          if [ -z "$key" ]; then
             echo "::warning::INDEXNOW_KEY secret not set. Skipping IndexNow submission."
             echo "To enable: set INDEXNOW_KEY as a repository secret and as a Pages variable"
             echo "(functions/indexnow-key.txt.js serves it at /indexnow-key.txt)"
             exit 0
           fi
 
+          # The engines reject a key that the host does not serve; say so instead of a bare 400.
+          served=$(curl -s https://happyin.space/indexnow-key.txt | tr -d '[:space:]')
+          if [ "$served" != "$key" ]; then
+            echo "::error::INDEXNOW_KEY (length ${#key}) differs from https://happyin.space/indexnow-key.txt (length ${#served})"
+            exit 1
+          fi
+
           # The key is never committed: the public-repo push scan blocks a 32-char token.
           # IndexNow accepts any keyLocation on the host; the Pages Function serves it.
+          jq -n --arg key "$key" --slurpfile urls url-list.json \
+            '{host: "happyin.space", key: $key, keyLocation: "https://happyin.space/indexnow-key.txt", urlList: $urls[0]}' > body.json
           code=$(curl -s -o indexnow-response.txt -w '%{http_code}' -X POST "https://api.indexnow.org/IndexNow" \
-            -H "Content-Type: application/json; charset=utf-8" \
-            -d "{
-              \"host\": \"happyin.space\",
-              \"key\": \"${INDEXNOW_KEY}\",
-              \"keyLocation\": \"https://happyin.space/indexnow-key.txt\",
-              \"urlList\": ${{ steps.urls.outputs.url_list }}
-            }")
-          echo "IndexNow HTTP ${code}"
+            -H "Content-Type: application/json; charset=utf-8" --data-binary @body.json)
+          echo "IndexNow HTTP ${code} for ${{ steps.urls.outputs.count }} URLs"
           cat indexnow-response.txt || true
           # 200 = accepted, 202 = accepted, key check pending. Anything else is a failure, not a silent skip.
           case "$code" in 200|202) ;; *) exit 1 ;; esac
