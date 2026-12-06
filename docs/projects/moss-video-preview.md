@@ -56,7 +56,7 @@ As of 2026-06-10, practitioners should use the linked GitHub repository and Hugg
 - The supplied Hugging Face collection endpoint did not return readable content during this check, so its creation date and the exact collection state on 2026-06-10 are unverified.
 - No first-party source examined declares MOSS-Video-Preview formally deprecated or states that MOSS-VL supersedes it; MOSS-VL is therefore recorded as a related successor development line, not a formal replacement.
 - The project’s current README still describes further scaling, distributed training, and broader code/data releases as future work; production readiness, maintained release cadence, and third-party serving support are unverified.
-- event_findings:[2026-06-10] The project documentation identifies the linked release as an approximately 10.7B (marketed as 11B) model family with 40 decoder layers, including 8 gated cross-attention layers; it separates Base, offline SFT, and Real-Time-SFT rather than shipping one interchangeable checkpoint. Source date: 2026-06-01 project news entry; source URL: https://github.com/OpenMOSS/MOSS-Video-Preview.
+- [2026-06-10] The project documentation identifies the linked release as an approximately 10.7B (marketed as 11B) model family with 40 decoder layers, including 8 gated cross-attention layers; it separates Base, offline SFT, and Real-Time-SFT rather than shipping one interchangeable checkpoint. Source date: 2026-06-01 project news entry; source URL: https://github.com/OpenMOSS/MOSS-Video-Preview.
 
 ## Sources
 

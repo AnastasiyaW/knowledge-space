@@ -13,45 +13,44 @@ aliases: ["Krea2 TextFusion Refusal-Reduction LoRA"]
 
 ## What it is
 
-Krea2 TextFusion Refusal-Reduction LoRA — rank-64 LoRA для Krea 2, предназначенная уменьшать подавление уже известных базовой модели концептов. — изменяет attention и MLP в четырёх TextFusion-блоках; — не добавляет стили, персонажей или новые визуальные концепты; — не меняет image transformer, txtmlp или 1×12 tap projector. Текущая доступная версия — v2.0; публично заявленная рекомендация силы: 0.75–1.00.
+Krea2 TextFusion Refusal-Reduction LoRA is a rank-64 LoRA for Krea 2, intended to reduce the suppression of concepts that the base model already knows. — it changes attention and MLP in four TextFusion blocks; — it does not add styles, characters or new visual concepts; — it does not change the image transformer, txtmlp or the 1×12 tap projector. The current available version is v2.0; the publicly stated strength recommendation: 0.75–1.00.
 
 ## Development line
 
-- **2026-07-15 — Civitai reference recorded for Krea2 TextFusion Refusal-Reduction LoRA.** Rank-64 TextFusion-only LoRA для Krea 2; независимая копия описания подтверждает четыре целевых блока и силу 1.00, но не даёт собственной даты публикации, поэтому это не датированное дополнение к событию.
+- **2026-07-15 — Civitai reference recorded for Krea2 TextFusion Refusal-Reduction LoRA.** A rank-64 TextFusion-only LoRA for Krea 2; an independent copy of the description confirms the four target blocks and strength 1.00, but gives no publication date of its own, so this is not a dated addition to the event.
 
 ## What changed
 
-2026-07-15 — опубликована ветка v1.0: rank-64 TextFusion-only LoRA для Krea 2; независимая копия описания подтверждает четыре целевых блока и силу 1.00, но не даёт собственной даты публикации, поэтому это не датированное дополнение к событию. 2026-08-29 — v2.0: заявлены лучшее следование промпту и менее сглаженные текстуры; рекомендован диапазон 0.75–1.00, 1.50 отмечена как рабочая, но не рекомендуемая.
+2026-07-15 — the v1.0 branch was published: a rank-64 TextFusion-only LoRA for Krea 2; an independent copy of the description confirms the four target blocks and strength 1.00, but gives no publication date of its own, so this is not a dated addition to the event. 2026-08-29 — v2.0: better prompt following and less smoothed textures are claimed; a range of 0.75–1.00 is recommended, and 1.50 is noted as working but not recommended.
 
 ## How to use this
 
 From 2026-07-15, practitioners should use the linked Civitai page as the discovery reference for this LoRA and verify its current version, license, and usage details there before adoption; the sealed evidence supports no stronger operational recommendation.
 
-1. Подготовьте локальный workflow Krea 2 Turbo в ComfyUI и установите базовые веса, Qwen3VL text encoder и VAE по официальной схеме.
+1. Prepare a local Krea 2 Turbo workflow in ComfyUI and install the base weights, the Qwen3VL text encoder and the VAE per the official scheme.
   — <https://docs.comfy.org/tutorials/image/krea/krea-2>
-2. Скачайте файл LoRA, положите его в `ComfyUI/models/loras/`, выберите этот файл в LoRA-узле Krea 2 и включите LoRA.
+2. Download the LoRA file, put it in `ComfyUI/models/loras/`, select this file in the Krea 2 LoRA node and enable the LoRA.
   — <https://docs.comfy.org/tutorials/image/krea/krea-2>
-3. Для v2.0 начните с силы 0.75–1.00; сравните результат с тем же seed без LoRA, прежде чем менять sampler или prompt.
+3. For v2.0, start at strength 0.75–1.00; compare the result with the same seed without the LoRA before changing the sampler or prompt.
   — <https://tungsten.run/model/GJjkvTwp3m>
 
 ## Best practices
 
-- Не используйте этот адаптер как style или concept LoRA: он заявлен для маршрута TextFusion, а не для добавления обученных визуальных понятий.
+- Do not use this adapter as a style or concept LoRA: it is declared for the TextFusion route, not for adding trained visual concepts.
   — <https://huggingface.co/Quiho/Krea2_TextFusion_Refusal-Reduction_LoRA_v1.0_lora>
-- Держите базовый Krea 2 workflow воспроизводимым: используйте официальный шаблон и включайте LoRA отдельным переключателем, чтобы можно было проверить её вклад.
+- Keep the base Krea 2 workflow reproducible: use the official template and enable the LoRA with a separate switch so that its contribution can be checked.
   — <https://docs.comfy.org/tutorials/image/krea/krea-2>
-- Не повышайте v2.0 сразу до 1.50: страница запуска помечает это значение как нерекомендуемое.
+- Do not raise v2.0 straight to 1.50: the launch page marks this value as not recommended.
   — <https://tungsten.run/model/GJjkvTwp3m>
 
 ## Superseded by this
 
-- 2026-08-29: для v2.0 прежняя рекомендация v1.0 «strength 1.00» заменена текущим стартовым диапазоном 0.75–1.00; это относится к настройке, а не доказывает прекращение доступности v1.0.
+- 2026-08-29: for v2.0, the earlier v1.0 recommendation "strength 1.00" was replaced by the current starting range of 0.75–1.00; this concerns the setting, not proof that v1.0 stopped being available.
 
 ## Still unknown
 
-- Первичная карточка Civitai не открылась при проверке, поэтому её исходная дата публикации и авторское описание v1.0 не подтверждены напрямую.
-- Не найден независимый датированный changelog, связывающий v2.0 с той же авторской публикацией; совпадают название и Civitai model ID в ссылке на странице v2.0.
-- Схема ответа не содержит отдельных полей event_findings и new_events: датированные сведения включены в what_changed.
+- The primary Civitai card did not open during checking, so its original publication date and the author's description of v1.0 are not confirmed directly.
+- No independent dated changelog was found linking v2.0 to the same author publication; the name and the Civitai model ID on the v2.0 page match.
 
 ## Sources
 

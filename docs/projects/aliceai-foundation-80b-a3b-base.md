@@ -24,7 +24,7 @@ Use it for controlled fine-tuning, continued training, or raw-completion researc
 
 ## Development line
 
-- **2026-09-21 — Yandex opens AliceAI-Foundation-80B-A3B-Base language model weights.** Yandex released weights for AliceAI-Foundation-80B-A3B-Base, a model trained from scratch. Benchmark scores beat DeepSeek-V4-Flash-Base and Nemotron-3-Super. The release fits Yandex's unified reasoning model \(ЕРМ\) strategy. A technical report and dataset updates came out alongside the weights.
+- **2026-09-21 — Yandex opens AliceAI-Foundation-80B-A3B-Base language model weights.** Yandex released weights for AliceAI-Foundation-80B-A3B-Base, a model trained from scratch. Benchmark scores beat DeepSeek-V4-Flash-Base and Nemotron-3-Super. The release fits Yandex's unified reasoning model \(ERM\) strategy. A technical report and dataset updates came out alongside the weights.
 - **2026-09-21 — Yandex opens AliceAI-Foundation-80B-A3B-Base language model weights.** Yandex published the AliceAI-Foundation-80B-A3B-Base model weights under an Apache 2.0 license. Yandex trained the model from scratch to outperform larger open models on benchmarks. The technical report details data pipelines, evaluation protocols, and scaling laws.
 - **2026-09-21 — Yandex releases AliceAI-Foundation-80B-A3B-Base model.** Yandex released the AliceAI-Foundation-80B-A3B-Base model. The strategic shift toward training models from scratch directly affects Sber's GigaChat positioning in the government sector.
 - **2026-09-21 — Yandex open-sources AliceAI-Foundation-80B-A3B-Base large language model.** Yandex open-sourced the AliceAI-Foundation-80B-A3B-Base model. The release provides Hugging Face access to weights, associated datasets \(WikiWebFacts, HardMultiQA\), and evaluation protocols.

@@ -13,7 +13,7 @@ aliases: ["LlamaServerLauncher"]
 
 ## What it is
 
-LlamaServerLauncher: кроссплатформенное .NET 8/Avalonia-приложение для пользователей llama.cpp, которым нужны профили, запуск нескольких серверов и настройка GGUF-моделей через интерфейс. — выбирает `llama-server`, локальный GGUF или Hugging Face repo; — настраивает контекст, GPU-слои, сэмплирование и сетевой доступ; — следит за `/health`, `/slots`, логами и скоростью инференса; — умеет скачать и переключать сборки llama.cpp. Ограничение: нужен совместимый бинарник `llama-server`; приложение не заменяет сам движок и модель. Вывод: это практичная альтернатива ручным командным строкам llama.cpp, когда нужны повторяемые профили и наблюдаемость.
+LlamaServerLauncher: a cross-platform .NET 8/Avalonia app for llama.cpp users who need profiles, running several servers and configuring GGUF models through an interface. - selects `llama-server`, a local GGUF or a Hugging Face repo; - configures context, GPU layers, sampling and network access; - monitors `/health`, `/slots`, logs and inference speed; - can download and switch llama.cpp builds. Limitation: a compatible `llama-server` binary is required; the app does not replace the engine itself or the model. Verdict: this is a practical alternative to hand-written llama.cpp command lines when repeatable profiles and observability are needed.
 
 ## Development line
 
@@ -21,43 +21,45 @@ LlamaServerLauncher: кроссплатформенное .NET 8/Avalonia-при
 
 ## What changed
 
-2026-06-17 — LlamaServerLauncher был представлен как GUI для запуска llama.cpp и локального инференса вместо ручной настройки командной строки.
+2026-06-17 — LlamaServerLauncher was presented as a GUI for launching llama.cpp and local inference instead of manual command-line setup.
 
 ## How to use this
 
 As of 2026-06-17, practitioners should consult the LlamaServerLauncherAvalonia repository as the identified source for this development line, while treating its version, capabilities, and setup requirements as unverified until the repository is researched.
 
-1. Скачайте актуальный бинарник для своей платформы со страницы релизов и запустите приложение.
+1. Download the current binary for your platform from the releases page and run the app.
   — <https://github.com/pytraveler/LlamaServerLauncherAvalonia#installation>
-2. Укажите `llama-server` либо скачайте llama.cpp из приложения, затем выберите GGUF-модель или Hugging Face repo/file.
+2. Specify `llama-server` or download llama.cpp from within the app, then choose a GGUF model or a Hugging Face repo/file.
   — <https://github.com/pytraveler/LlamaServerLauncherAvalonia>
-3. Создайте профиль: задайте контекст, число GPU-слоёв, порт, при необходимости API key и параметры генерации; запустите сервер.
+3. Create a profile: set the context, number of GPU layers, port, an API key if needed, and generation parameters; start the server.
   — <https://github.com/pytraveler/LlamaServerLauncherAvalonia>
-4. Дождитесь состояния готовности, затем скопируйте OpenAI-compatible base URL `/v1` или готовую `curl`-команду для клиента.
+4. Wait for the ready state, then copy the OpenAI-compatible base URL `/v1` or a ready-made `curl` command for the client.
   — <https://github.com/pytraveler/LlamaServerLauncherAvalonia>
 
 ## Best practices
 
-- Проверяйте бинарник через GitHub provenance attestation и SHA-256: релизы не подписаны кодовой подписью.
+- Check the binary through the GitHub provenance attestation and SHA-256: releases are not signed with a code signature.
   — <https://github.com/pytraveler/LlamaServerLauncherAvalonia#verifying-releases>
-- Оставляйте сервер на `127.0.0.1`, если LAN-доступ не нужен; при сетевом доступе задайте API key.
+- Keep the server on `127.0.0.1` if LAN access is not needed; for network access, set an API key.
   — <https://github.com/pytraveler/LlamaServerLauncherAvalonia>
-- Перед запуском сверяйте поддержку флагов с выбранной сборкой llama.cpp: приложение читает `llama-server --help` и отмечает неподдерживаемые опции.
+- Before launching, check flag support against the chosen llama.cpp build: the app reads `llama-server --help` and marks unsupported options.
   — <https://github.com/pytraveler/LlamaServerLauncherAvalonia>
-- Для MCP учитывайте, что дочерние серверы запускаются с правами лаунчера; включение MCP ограничивает CORS localhost, если не настроить его явно.
+- For MCP, note that child servers start with the launcher's rights; enabling MCP restricts localhost CORS unless it is configured explicitly.
   — <https://github.com/pytraveler/LlamaServerLauncherAvalonia/releases>
 
 ## Superseded by this
 
-- 2026-08-23 — на Windows прежнее ожидание, что дочерние MCP-процессы могут остаться после остановки сервера, больше не является поведением по умолчанию: сервер и его потомки удерживаются Windows Job Object; исключение доступно в настройках поведения.
+- 2026-08-23 — on Windows, the earlier expectation that child MCP processes may stay alive after the server stops is no longer the default behavior: the server and its descendants are held by a Windows Job Object; an exception is available in the behavior settings.
 
 ## Still unknown
 
-- Первичный репозиторий подтверждает текущее назначение и последующие релизы, но не содержит отдельного датированного релизного описания именно за 2026-06-17; поэтому подробности исходного состояния ограничены contemporaneous упоминанием GUI для llama.cpp.
-- Текущий README перечисляет возможности, которые могли появиться после последнего опубликованного релиза v1.9 от 2026-08-23; для каждой функции не проверялась отдельная граница версии.
-- event_findings and new_events are included below as requested.
-- event_findings: [{"event_date":"2026-06-17","finding":"Независимое упоминание того же дня уточняет практический смысл исходного шага: это GUI для llama.cpp, предназначенный для локального инференса LLM; конкретный номер версии в источнике не указан.","source_url":"https://2ch.org/ai/res/1633496.html","source_date":"2026-06-17"}]
-- new_events: [{"date":"2026-06-20","summary":"v1.2 добавил автоматический подбор `-t`, batch/ubatch size, `-ngl`, Flash Attention, tensor overrides и CPU MoE через серию бенчмарков; реализация портирована на C#/.NET без зависимости от Python.","source_url":"https://github.com/pytraveler/LlamaServerLauncherAvalonia/releases","source_date":"2026-06-20"},{"date":"2026-06-25","summary":"v1.3 добавил OpenAI-compatible proxy, который загружает профиль по полю `model`, поддерживает streaming и выгружает модель по idle timeout; одновременно в VRAM держится одна модель.","source_url":"https://github.com/pytraveler/LlamaServerLauncherAvalonia/releases","source_date":"2026-06-25"},{"date":"2026-07-22","summary":"v1.5 добавил сохраняемые бенчмарки, монитор CPU/RAM/GPU/VRAM, чтение GGUF-метаданных, проверку готовности через `/health` и live-метрики через `/slots` и серверный лог.","source_url":"https://github.com/pytraveler/LlamaServerLauncherAvalonia/releases","source_date":"2026-07-22"},{"date":"2026-08-23","summary":"v1.9 добавил профильные MCP-серверы через `--mcp-servers-config`, проверку обнаруженных инструментов до загрузки модели, Windows Job Object для дочернего дерева и prompt-run в бенчмарках.","source_url":"https://github.com/pytraveler/LlamaServerLauncherAvalonia/releases","source_date":"2026-08-23"}]
+- The primary repository confirms the current purpose and later releases, but contains no separate dated release note for 2026-06-17; therefore the details of the initial state are limited to the contemporaneous mention of a GUI for llama.cpp.
+- The current README lists capabilities that may have appeared after the last published release, v1.9 of 2026-08-23; the version boundary of each feature was not checked separately.
+- 2026-06-17 — An independent mention from the same day clarifies the practical meaning of the original step: it is a GUI for llama.cpp intended for local LLM inference; the source does not state a specific version number ([source](https://2ch.org/ai/res/1633496.html)).
+- 2026-06-20 — v1.2 added automatic selection of `-t`, batch/ubatch size, `-ngl`, Flash Attention, tensor overrides and CPU MoE through a series of benchmarks; the implementation was ported to C#/.NET with no Python dependency ([source](https://github.com/pytraveler/LlamaServerLauncherAvalonia/releases)).
+- 2026-06-25 — v1.3 added an OpenAI-compatible proxy that loads a profile by the `model` field, supports streaming and unloads the model after an idle timeout; only one model is held in VRAM at a time ([source](https://github.com/pytraveler/LlamaServerLauncherAvalonia/releases)).
+- 2026-07-22 — v1.5 added saved benchmarks, a CPU/RAM/GPU/VRAM monitor, reading of GGUF metadata, a readiness check via `/health`, and live metrics via `/slots` and the server log ([source](https://github.com/pytraveler/LlamaServerLauncherAvalonia/releases)).
+- 2026-08-23 — v1.9 added profile-based MCP servers via `--mcp-servers-config`, a check of discovered tools before the model is loaded, a Windows Job Object for the child process tree, and prompt runs in benchmarks ([source](https://github.com/pytraveler/LlamaServerLauncherAvalonia/releases)).
 
 ## Sources
 

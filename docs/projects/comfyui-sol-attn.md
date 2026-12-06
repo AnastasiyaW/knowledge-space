@@ -13,50 +13,49 @@ aliases: ["ComfyUI Sol-Attn"]
 
 ## What it is
 
-ComfyUI Sol-Attn — общее имя для двух community-расширений ComfyUI, которые подменяют attention в MiniMax H3 разреженным вариантом Sol-Attn. — Kijai: экспериментальный Triton-вариант, заявленно проверенный с MiniMax H3 на RTX 4090 и RTX 5090. — KingGore: вариант для RTX 5090 (SM120), использующий PyTorch flex_attention. Ограничение: измерение KingGore — 1,46× на 4K и 9,00× на 32K токенов против SDPA после прогрева, только для его MiniMax H3/RTX 5090 конфигурации. Вердикт: это инструмент для A/B-проверки длинных H3-рендеров, не универсальный ускоритель ComfyUI.
+ComfyUI Sol-Attn is a common name for two community extensions for ComfyUI that replace attention in MiniMax H3 with the sparse Sol-Attn variant. — Kijai: an experimental Triton variant, reportedly tested with MiniMax H3 on RTX 4090 and RTX 5090. — KingGore: a variant for RTX 5090 (SM120) that uses PyTorch flex_attention. Limit: KingGore's measurement is 1.46× at 4K and 9.00× at 32K tokens against SDPA after warm-up, only for its MiniMax H3/RTX 5090 configuration. Verdict: this is a tool for A/B testing of long H3 renders, not a universal ComfyUI accelerator.
 
 ## Development line
 
-- **2026-08-07 — ComfyUI Sol-Attn implementations for Blackwell and Triton were linked.** Triton-вариант Kijai и Blackwell-вариант KingGore.
+- **2026-08-07 — ComfyUI Sol-Attn implementations for Blackwell and Triton were linked.** The Triton variant by Kijai and the Blackwell variant by KingGore.
 
 ## What changed
 
-2026-07-27 — опубликована первая версия работы Sol-Attn: training-free разреженный attention с коррекцией пропущенных блоков. 2026-07-28 — NVIDIA выпустила upstream-ядра Sol-Attn для SM89/SM90/SM100/SM120 и интеграции HunyuanVideo-13B и Wan2.1-T2V-14B. 2026-08-04 — KingGore добавил v2 с точным attention для conditioning-префикса и плотными финальными шагами; Kijai принял исправление импорта для pre-SM90 GPU. 2026-08-06 — upstream Sol-Engine добавил MiniMax H3 на GB10 и RTX 5090; это не выпуск ComfyUI-ноды. 2026-08-07 — ComfyUI-ветка зафиксировала две самостоятельные реализации: Triton-вариант Kijai и Blackwell-вариант KingGore. 2026-08-17 — upstream Sol-Engine добавил оптимизированное SM89-ядро для RTX 4090; совместимость конкретной ноды Kijai остаётся её собственным вопросом.
+2026-07-27 — the first version of the Sol-Attn work was published: training-free sparse attention with correction of skipped blocks. 2026-07-28 — NVIDIA released upstream Sol-Attn kernels for SM89/SM90/SM100/SM120 and integrations for HunyuanVideo-13B and Wan2.1-T2V-14B. 2026-08-04 — KingGore added v2 with exact attention for the conditioning prefix and dense final steps; Kijai accepted an import fix for pre-SM90 GPUs. 2026-08-06 — upstream Sol-Engine added MiniMax H3 on GB10 and RTX 5090; this is not a ComfyUI node release. 2026-08-07 — the ComfyUI branch recorded two independent implementations: Kijai's Triton variant and KingGore's Blackwell variant. 2026-08-17 — upstream Sol-Engine added an optimized SM89 kernel for RTX 4090; compatibility of Kijai's specific node remains Kijai's own question.
 
 ## How to use this
 
 As of 2026-08-07, practitioners evaluating ComfyUI Sol-Attn should distinguish the Blackwell-targeted implementation from the Triton-targeted implementation and verify environment compatibility before adopting either.
 
-1. Для MiniMax H3 на RTX 5090 установите Blackwell-вариант в ComfyUI/custom_nodes и перезапустите ComfyUI; ему требуется PyTorch 2.6+ и CUDA 12.x или 13.x.
+1. For MiniMax H3 on RTX 5090, install the Blackwell variant into ComfyUI/custom_nodes and restart ComfyUI; it requires PyTorch 2.6+ and CUDA 12.x or 13.x.
   — <https://github.com/KingGore/ComfyUI_sol-attn_Blackwell/blob/main/README.md>
-2. Вставьте Sol-Attn MiniMax H3 Patcher между Load Diffusion Model и KSampler.
+2. Insert the Sol-Attn MiniMax H3 Patcher between Load Diffusion Model and KSampler.
   — <https://github.com/KingGore/ComfyUI_sol-attn_Blackwell/blob/main/README.md>
-3. Начните с tau=1.0; для Blackwell-варианта документирован диапазон 0.8–1.5. При артефактах включите dense_steps или step_off для плотного финала и exact_kv для точного conditioning-префикса.
+3. Start with tau=1.0; the Blackwell variant documents the range 0.8–1.5. If artifacts appear, enable dense_steps or step_off for a dense final, and exact_kv for the exact conditioning prefix.
   — <https://github.com/KingGore/ComfyUI_sol-attn_Blackwell/blob/main/README.md>
-4. Для Triton-варианта Kijai ограничьте первый тест MiniMax H3 на RTX 4090 или RTX 5090 и подберите start_percent, end_percent и tau на одинаковом seed.
+4. For Kijai's Triton variant, limit the first MiniMax H3 test to RTX 4090 or RTX 5090, and tune start_percent, end_percent and tau on the same seed.
   — <https://github.com/kijai/ComfyUI-SolAttn_triton/blob/main/readme.md>
 
 ## Best practices
 
-- Не измеряйте первый запуск: Triton-компиляция происходит при первом использовании и делает его медленнее.
+- Do not measure the first run: Triton compilation happens on first use and makes it slower.
   — <https://github.com/kijai/ComfyUI-SolAttn_triton/blob/main/readme.md>
-- Сравнивайте скорость и изображение на одной модели, seed, разрешении, числе шагов и GPU: даже upstream-измерения фиксируют все эти условия.
+- Compare speed and image on the same model, seed, resolution, step count and GPU: even upstream measurements record all these conditions.
   — <https://github.com/NVlabs/Sana/tree/sol-engine>
-- На MiniMax H3 сохраняйте финальные denoise-шаги плотными, если разреженный attention оставляет заметную ошибку; exact_kv даёт точный attention для conditioning-префикса примерно за 3% дополнительной стоимости.
+- On MiniMax H3, keep the final denoise steps dense if sparse attention leaves a noticeable error; exact_kv gives exact attention for the conditioning prefix at roughly 3% extra cost.
   — <https://github.com/KingGore/ComfyUI_sol-attn_Blackwell/blob/main/README.md>
 
 ## Superseded by this
 
-- 2026-08-04 — для KingGore устарел исходный sparse-only режим: v2 добавил dense_steps/step_off и exact_kv/exact_kv_and_rows для сохранения качества MiniMax H3.
-- 2026-08-04 — для Kijai устарела необходимость терпеть ModuleNotFoundError TensorDescriptor на pre-SM90 Triton-сборках: исправление принято, но подтверждение ограничено RTX 3060 и не является гарантией для RTX 20/10.
+- 2026-08-04 — for KingGore, the original sparse-only mode is outdated: v2 added dense_steps/step_off and exact_kv/exact_kv_and_rows to preserve MiniMax H3 quality.
+- 2026-08-04 — for Kijai, the need to put up with a TensorDescriptor ModuleNotFoundError on pre-SM90 Triton builds is outdated: the fix was accepted, but confirmation is limited to RTX 3060 and is not a guarantee for RTX 20/10.
 
 ## Still unknown
 
-- ComfyUI Sol-Attn не является единым проектом: Kijai и KingGore — отдельные репозитории с разными backend, поддержкой GPU и параметрами. Их совместимость друг с другом не документирована.
-- В тексте события от 2026-08-07 нет доступного содержимого, поэтому event_findings намеренно пуст: ни одно дополнительное датированное утверждение нельзя честно привязать именно к этому дню.
-- Kijai называет проект work in progress и документирует тесты только на RTX 4090 и RTX 5090; merge для RTX 3060 не доказывает поддержку всех pre-SM90 GPU.
-- Ни один использованный upstream-источник NVIDIA не объявляет официальную ComfyUI-ноду; Sol-Engine и community-ноды следует считать разными путями интеграции.
-- Китайский поисковый проход не дал первичного китайскоязычного источника, относящегося именно к этим двум репозиториям.
+- ComfyUI Sol-Attn is not a single project: Kijai and KingGore are separate repositories with different backends, GPU support and parameters. Their compatibility with each other is not documented.
+- Kijai calls the project work in progress and documents tests only on RTX 4090 and RTX 5090; a merge for RTX 3060 does not prove support for all pre-SM90 GPUs.
+- None of the NVIDIA upstream sources used declares an official ComfyUI node; Sol-Engine and community nodes should be treated as different integration paths.
+- The Chinese search pass did not yield a primary Chinese-language source specific to these two repositories.
 
 ## Sources
 

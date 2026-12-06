@@ -13,7 +13,7 @@ aliases: ["Netflix"]
 
 ## What it is
 
-Netflix — подписной сервис и заказчик/дистрибьютор экранного контента, конкурент Disney+ для зрителей, студий и рекламодателей. Возможности: фильмы и сериалы, игры, персонализированные рекомендации и поиск, рекламный инвентарь, GenAI-процессы в производстве. Мера/ограничение: партнёрский GenAI не является публичным продуктом и для рискованных сценариев требует контакта Netflix и письменного согласования. Вердикт: работать с Netflix здесь следует как с контрактной площадкой распространения и производства, а не как с открытой AI-моделью.
+Netflix is a subscription service and a commissioner and distributor of screen content, and a competitor of Disney+ for viewers, studios and advertisers. Capabilities: films and series, games, personalised recommendations and search, advertising inventory, and GenAI processes in production. Measure/limitation: partner GenAI is not a public product, and risky scenarios require contact with Netflix and written approval. Verdict: work with Netflix here as a contractual platform for distribution and production, not as an open AI model.
 
 ## Development line
 
@@ -23,48 +23,48 @@ Netflix — подписной сервис и заказчик/дистрибь
 
 ## What changed
 
-2023-02-02 — после публикации «The Dog & The Boy» Netflix Anime Creators’ Base, rinna и WIT STUDIO описали эксперимент по поддержке фоновой графики в анимации; это был пилот, а не общий продукт для авторов. 2023-07-12 — MGS перенёс исследование в виртуальное производство: зелёный фон и красно-синее фронтальное освещение дают маску, а ML восстанавливает цвет переднего плана; авторами указаны Netflix и Netflix Eyeline Studios. 2026-07-18 — в отчёте за Q2, датированном 2026-07-16, Netflix сообщил об использовании GenAI-процессов примерно в 300 тайтлах, преимущественно в постпродакшене, а также в поиске, рекомендациях и рекламе. 2026-09-04, найдено сегодня — действующее руководство для партнёров требует заранее сообщать Netflix о намеренном использовании GenAI и получать письменное одобрение для финальных материалов, likeness, персональных данных и стороннего IP.
+2023-02-02 — after the publication of "The Dog & The Boy", Netflix Anime Creators' Base, rinna and WIT STUDIO described an experiment in supporting background art in animation; it was a pilot, not a general product for creators. 2023-07-12 — MGS moved the research into virtual production: a green background and red-blue frontal lighting give a mask, and ML restores the foreground colour; the authors are listed as Netflix and Netflix Eyeline Studios. 2026-07-18 — in the Q2 report, dated 2026-07-16, Netflix reported using GenAI processes in roughly 300 titles, mainly in post-production, as well as in search, recommendations and advertising. 2026-09-04, found today — the current partner guide requires advance notice to Netflix of intentional GenAI use and written approval for final materials, likeness, personal data and third-party IP.
 
 ## How to use this
 
 As of 2026-07-18, practitioners should treat Netflix's AI activity as potentially scaled beyond isolated experiments and verify programme-specific workflows and governance before using it as an operational reference, because the linked earnings report says roughly 300 programs had used AI that year.
 
-1. Работая над производством Netflix или у его поставщика, назначьте контакт Netflix до запуска GenAI: это партнёрский процесс, а не публичный API.
+1. When working on Netflix production or with its supplier, appoint a Netflix contact before launching GenAI: this is a partner process, not a public API.
   — <https://partnerhelp.netflixstudios.com/hc/en-us/articles/43393929218323-Using-Generative-AI-in-Content-Production>
-2. Опишите сценарий: входные данные, статус результата как временного или финального, затронутые права, likeness, персональные данные и работу по профсоюзным договорам.
+2. Describe the scenario: inputs, whether the output is temporary or final, the rights affected, likeness, personal data, and work under union agreements.
   — <https://partnerhelp.netflixstudios.com/hc/en-us/articles/43393929218323-Using-Generative-AI-in-Content-Production>
-3. Сообщите предполагаемое использование контакту Netflix; до начала работ получите письменное одобрение, если сценарий затрагивает финальные материалы, талант, персональные данные или чужой IP.
+3. Report the intended use to the Netflix contact; before work starts, obtain written approval if the scenario affects final materials, talent, personal data or third-party IP.
   — <https://partnerhelp.netflixstudios.com/hc/en-us/articles/43393929218323-Using-Generative-AI-in-Content-Production>
-4. Используйте только защищённый инструментальный контур, в котором входы и выходы не сохраняются, не переиспользуются и не идут на обучение без согласования.
+4. Use only a protected tool environment in which inputs and outputs are not stored, not reused, and not used for training without agreement.
   — <https://partnerhelp.netflixstudios.com/hc/en-us/articles/43393929218323-Using-Generative-AI-in-Content-Production>
-5. Для цифровой реплики или существенной правки исполнения зафиксируйте согласие, проведите раннюю техническую и творческую проверку и эскалируйте задачу до выпуска.
+5. For a digital replica or a substantial change to a performance, record consent, carry out early technical and creative review, and escalate the task before release.
   — <https://partnerhelp.netflixstudios.com/hc/en-us/articles/43393929218323-Using-Generative-AI-in-Content-Production>
 
 ## Best practices
 
-- Сначала проверяйте пять условий: права на материалы, отсутствие обучения на данных производства, защищённый контур, временный характер результата и отсутствие замены таланта или профсоюзной работы без согласия.
+- First check five conditions: rights to the materials, no training on production data, a protected environment, the temporary nature of the output, and no replacement of talent or union work without consent.
   — <https://partnerhelp.netflixstudios.com/hc/en-us/articles/43393929218323-Using-Generative-AI-in-Content-Production>
-- Помечайте GenAI-элементы, которые попадут в финальный кадр, как ранний legal/rights gate, даже если это фоновые объекты.
+- Flag GenAI elements that will appear in the final frame as an early legal/rights gate, even if they are background objects.
   — <https://partnerhelp.netflixstudios.com/hc/en-us/articles/43393929218323-Using-Generative-AI-in-Content-Production>
-- Не загружайте неопубликованные ассеты, сценарии, данные актёров или команды в сторонний сервис без явного одобрения и проверки его условий хранения и обучения.
+- Do not upload unpublished assets, scripts, actor data or crew data to a third-party service without explicit approval and a check of its storage and training terms.
   — <https://partnerhelp.netflixstudios.com/hc/en-us/articles/43393929218323-Using-Generative-AI-in-Content-Production>
-- Не считайте кастомный multi-tool pipeline исключением: для него действуют те же требования к данным, правам, согласию и согласованию.
+- Do not treat a custom multi-tool pipeline as an exception: the same requirements for data, rights, consent and approval apply to it.
   — <https://partnerhelp.netflixstudios.com/hc/en-us/articles/43393929218323-Using-Generative-AI-in-Content-Production>
-- Для изменений голоса, лица или исполнения планируйте согласие и качественную проверку до съёмки или постпродакшена, а не после сборки финального кадра.
+- For changes to voice, face or performance, plan consent and quality checks before shooting or post-production, not after the final frame is assembled.
   — <https://partnerhelp.netflixstudios.com/hc/en-us/articles/43393929218323-Using-Generative-AI-in-Content-Production>
 
 ## Superseded by this
 
-- 2023-02-02 — представление о Netflix AI только как об эксперименте с фоновым артом в японской анимации устарело: к 2026 году использование охватывает производство, discovery и рекламу.
-- 2023-07-12 — представление о MGS как об универсальном текущем процессе Netflix устарело: это исследовательская техника виртуального производства, тогда как внешняя работа с GenAI регулируется отдельным партнёрским руководством.
-- До 2026-07-16 — неформальная практика «сначала сделать, потом сообщить» устарела для производства Netflix: намеренное использование GenAI нужно раскрывать заранее, а рискованные случаи требуют письменного одобрения.
+- 2023-02-02 — the notion of Netflix AI only as an experiment with background art in Japanese animation is obsolete: by 2026 its use covers production, discovery and advertising.
+- 2023-07-12 — the notion of MGS as a universal current Netflix process is obsolete: it is a virtual-production research technique, whereas external GenAI work is governed by a separate partner guide.
+- Until 2026-07-16 — the informal practice of "do it first, report later" is obsolete for Netflix production: intentional GenAI use must be disclosed in advance, and risky cases require written approval.
 
 ## Still unknown
 
-- Netflix Japan’s anime pilot, Netflix/Eyeline’s MGS research and company-wide 2026 GenAI deployment are different teams and use cases; no public source establishes a direct technical or organisational lineage between them.
-- Доступный основной документ по MGS — препринт и конференционная программа; заголовок Habr называет технологию патентом, но патентный статус и коммерческая доступность здесь не подтверждены.
-- Netflix не раскрывает полный список примерно 300 тайтлов, конкретные модели, лицензии или правила доступа к ним.
-- Нет публичного подтверждения, что MGS выпущен как коммерческий инструмент, опубликован как код/модель или применён в конкретном тайтле Netflix.
+- Netflix Japan's anime pilot, Netflix/Eyeline's MGS research and company-wide 2026 GenAI deployment are different teams and use cases; no public source establishes a direct technical or organisational lineage between them.
+- The available main MGS document is a preprint and conference programme; the Habr headline calls the technology a patent, but patent status and commercial availability are not confirmed here.
+- Netflix does not disclose the full list of about 300 titles, the specific models, licences, or access rules for them.
+- There is no public confirmation that MGS was released as a commercial tool, published as code or a model, or applied to a specific Netflix title.
 
 ## Sources
 

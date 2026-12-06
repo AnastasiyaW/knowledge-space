@@ -13,49 +13,49 @@ aliases: ["Wan2.2-NVFP4-Sparse"]
 
 ## What it is
 
-Wan2.2-NVFP4-Sparse, с 27 июля в карточке именуемый LightWan2.2-A14B, — версия Wan2.2-T2V/I2V-A14B для владельцев Blackwell, которым нужен четырёхшаговый локальный видеогенератор. Возможности: T2V; I2V; NVFP4-пары high/low; dynamic sparse attention. Мера и предел: авторская таблица на RTX 5090 даёт 9,1–26,7 с при 4 шагах для 480p/720p, но путь требует RTX 50/Blackwell, T5/VAE, а I2V — image encoder. Вердикт: имеет смысл как специализированный LightX2V-пайплайн; на другом железе его заявленные преимущества не подтверждены.
+Wan2.2-NVFP4-Sparse, named LightWan2.2-A14B on the card since 27 July, is a version of Wan2.2-T2V/I2V-A14B for Blackwell owners who need a four-step local video generator. Capabilities: T2V; I2V; NVFP4 high/low pairs; dynamic sparse attention. Measure and limit: the author's table on RTX 5090 gives 9.1–26.7 s at 4 steps for 480p/720p, but the path requires RTX 50/Blackwell and T5/VAE, and I2V also requires an image encoder. Verdict: it makes sense as a specialized LightX2V pipeline; its claimed advantages on other hardware are not confirmed.
 
 ## Development line
 
-- **2026-06-05 — Hugging Face reference for Wan2.2-NVFP4-Sparse.** Wan2.2-NVFP4-Sparse — появились и были переупорядочены именованные T2V/I2V high/low NVFP4-веса, включая Comfy-варианты; из корня удалили два неоднозначных дубликата.
+- **2026-06-05 — Hugging Face reference for Wan2.2-NVFP4-Sparse.** Wan2.2-NVFP4-Sparse — named T2V/I2V high/low NVFP4 weights, including Comfy variants, appeared and were reordered; two ambiguous duplicates were removed from the root.
 
 ## What changed
 
-2026-05-28: Wan2.2-NVFP4-Sparse — репозиторий модели был инициализирован на Hugging Face. 2026-05-29: Wan2.2-NVFP4-Sparse — LightX2V объявил вариант Wan 2.2 14B для T2V и I2V с NVFP4 quantization-aware step distillation и sparse attention для Blackwell; заявлено свыше 50× на одной RTX 5090. 2026-06-05: Wan2.2-NVFP4-Sparse — появились и были переупорядочены именованные T2V/I2V high/low NVFP4-веса, включая Comfy-варианты; из корня удалили два неоднозначных дубликата. 2026-06-09: Wan2.2-NVFP4-Sparse — карточка формализовала I2V как базовую модель и добавила отдельный путь запуска с image encoder и входным изображением. 2026-07-18: Wan2.2-NVFP4-Sparse — инструкции перенесли с устаревшего каталога distill на текущие скрипты wan22/extreme и добавили варианты sequence parallel для нескольких GPU. 2026-07-27: Wan2.2-NVFP4-Sparse — карточка переименована в LightWan2.2-A14B; старый адрес теперь перенаправляет на новый.
+2026-05-28: Wan2.2-NVFP4-Sparse — the model repository was initialized on Hugging Face. 2026-05-29: Wan2.2-NVFP4-Sparse — LightX2V announced the Wan 2.2 14B variant for T2V and I2V with NVFP4 quantization-aware step distillation and sparse attention for Blackwell; more than 50× on a single RTX 5090 is claimed. 2026-06-05: Wan2.2-NVFP4-Sparse — named T2V/I2V high/low NVFP4 weights, including Comfy variants, appeared and were reordered; two ambiguous duplicates were removed from the root. 2026-06-09: Wan2.2-NVFP4-Sparse — the card formalized I2V as the base model and added a separate launch path with an image encoder and input image. 2026-07-18: Wan2.2-NVFP4-Sparse — the instructions were moved from the outdated distill catalog to the current wan22/extreme scripts, and sequence-parallel variants for multiple GPUs were added. 2026-07-27: Wan2.2-NVFP4-Sparse — the card was renamed LightWan2.2-A14B; the old address now redirects to the new one.
 
 ## How to use this
 
 From 2026-06-05, practitioners should treat the linked Hugging Face repository as a candidate source for Wan2.2-NVFP4-Sparse and verify its model card, files, license, and compatibility before use.
 
-1. Проверьте платформу: этот путь требует NVIDIA RTX 50-series или другую Blackwell-архитектуру; на иной GPU не рассчитывайте на заявленный NVFP4-режим.
+1. Check the platform: this path requires NVIDIA RTX 50-series or another Blackwell architecture; on other GPUs, do not count on the claimed NVFP4 mode.
   — <https://huggingface.co/lightx2v/LightWan2.2-A14B>
-2. Поднимите рекомендованный контейнер lightx2v/lightx2v:26052801-cu130-5090 либо соберите LightX2V и NVFP4 kernel с CUTLASS по инструкции карточки.
+2. Run the recommended container lightx2v/lightx2v:26052801-cu130-5090, or build LightX2V and the NVFP4 kernel with CUTLASS following the card's instructions.
   — <https://huggingface.co/lightx2v/LightWan2.2-A14B>
-3. Скачайте соответствующую задаче пару high/low NVFP4-весов T2V или I2V, подготовьте Wan2.2 T5 и VAE; для I2V дополнительно подготовьте image encoder и исходное изображение.
+3. Download the high/low NVFP4 weight pair that matches the task, T2V or I2V, and prepare Wan2.2 T5 and VAE; for I2V, also prepare the image encoder and the source image.
   — <https://huggingface.co/lightx2v/LightWan2.2-A14B>
-4. В конфигурации пропишите пути к обоим checkpoint files, high_noise_quantized_ckpt и low_noise_quantized_ckpt; стартовая T2V-конфигурация задаёт 4 шага, 81 кадр, 480×832 и sparse-attention ratio 0.9.
+4. In the configuration, specify the paths to both checkpoint files, high_noise_quantized_ckpt and low_noise_quantized_ckpt; the starting T2V configuration sets 4 steps, 81 frames, 480×832 and a sparse-attention ratio of 0.9.
   — <https://github.com/ModelTC/LightX2V/blob/main/configs/wan22/extreme/wan_moe_t2v_distill_nvfp4_sparse_attn.json>
-5. Для T2V задайте lightx2v_path и model_path в текущем run_wan22_moe_t2v_extreme.sh, затем запускайте его; скрипт вызывает model_cls wan2.2_moe с T2V extreme config.
+5. For T2V, set lightx2v_path and model_path in the current run_wan22_moe_t2v_extreme.sh, then run it; the script calls model_cls wan2.2_moe with the T2V extreme config.
   — <https://github.com/ModelTC/LightX2V/blob/main/scripts/wan22/extreme/run_wan22_moe_t2v_extreme.sh>
-6. Для I2V задайте те же пути и image_path в run_wan22_moe_i2v_extreme.sh; скрипт использует I2V extreme config и сохраняет MP4-результат.
+6. For I2V, set the same paths and image_path in run_wan22_moe_i2v_extreme.sh; the script uses the I2V extreme config and saves an MP4 result.
   — <https://github.com/ModelTC/LightX2V/blob/main/scripts/wan22/extreme/run_wan22_moe_i2v_extreme.sh>
 
 ## Best practices
 
-- Используйте рекомендованный Docker-образ и официальные extreme-скрипты: они являются документированным маршрутом для этой модели, а не только общим Hub-виджетом Diffusers.
+- Use the recommended Docker image and the official extreme scripts: they are the documented route for this model, not just a general Hub widget for Diffusers.
   — <https://huggingface.co/lightx2v/LightWan2.2-A14B>
-- Храните high- и low-noise веса парой и задавайте оба явных пути в конфигурации; не возвращайтесь к удалённым generic high_nvfp4/low_nvfp4 filenames.
+- Keep the high- and low-noise weights as a pair and set both explicit paths in the configuration; do not go back to the removed generic high_nvfp4/low_nvfp4 filenames.
   — <https://github.com/ModelTC/LightX2V/blob/main/configs/wan22/extreme/wan_moe_t2v_distill_nvfp4_sparse_attn.json>
-- Применяйте sparse attention прежде всего на высоком разрешении; CPU offload включайте только при нехватке памяти, потому что карточка предупреждает о падении throughput.
+- Apply sparse attention primarily at high resolution; enable CPU offload only when memory is short, because the card warns about lower throughput.
   — <https://huggingface.co/lightx2v/LightWan2.2-A14B>
-- Перед рабочим применением сравните собственный набор prompts с FP8-базой по prompt adherence: один открытый, но не закрытый issue сообщил о худшем следовании промпту у FP4, и это не равно подтверждённому общему регрессу качества.
+- Before production use, compare your own prompt set with the FP8 base for prompt adherence: one open but unresolved issue reported worse prompt following in FP4, and this does not equal a confirmed general quality regression.
   — <https://github.com/ModelTC/LightX2V/issues/1147>
 
 ## Superseded by this
 
-- {"claim":"Инструкции, ссылающиеся на generic high_nvfp4.safetensors и low_nvfp4.safetensors, устарели: оба файла были удалены из репозитория.","obsolete_since":"2026-06-05","source_url":"https://huggingface.co/lightx2v/LightWan2.2-A14B/commit/0191e9d9499dfc0bc7fcfbc24b678e94b918c405"}
-- {"claim":"Инструкции с путями scripts/wan22/distill/run_wan22_moe_*_extreme.sh устарели: карточка перевела запуск на scripts/wan22/extreme и добавила sequence-parallel варианты.","obsolete_since":"2026-07-18","source_url":"https://huggingface.co/lightx2v/LightWan2.2-A14B/commit/3eef5caddabe719c0a96fd8f3f703f5f1f235f8b"}
-- {"claim":"Wan2.2-NVFP4-Sparse как текущее имя карточки устарело: в карточке оно заменено на LightWan2.2-A14B; старый URL сохраняется как redirect.","obsolete_since":"2026-07-27","source_url":"https://huggingface.co/lightx2v/LightWan2.2-A14B/commit/27213d1d4a6cfb1ecd9c60d214764c917d0f6c45"}
+- Instructions referring to the generic high_nvfp4.safetensors and low_nvfp4.safetensors are outdated: both files were removed from the repository. Obsolete since 2026-06-05 ([source](https://huggingface.co/lightx2v/LightWan2.2-A14B/commit/0191e9d9499dfc0bc7fcfbc24b678e94b918c405)).
+- Instructions with the paths scripts/wan22/distill/run_wan22_moe_*_extreme.sh are outdated: the card moved the launch to scripts/wan22/extreme and added sequence-parallel variants. Obsolete since 2026-07-18 ([source](https://huggingface.co/lightx2v/LightWan2.2-A14B/commit/3eef5caddabe719c0a96fd8f3f703f5f1f235f8b)).
+- Wan2.2-NVFP4-Sparse as the current card name is outdated: on the card it is replaced by LightWan2.2-A14B; the old URL is kept as a redirect. Obsolete since 2026-07-27 ([source](https://huggingface.co/lightx2v/LightWan2.2-A14B/commit/27213d1d4a6cfb1ecd9c60d214764c917d0f6c45)).
 
 ## Still unknown
 

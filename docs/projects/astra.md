@@ -62,7 +62,6 @@ No practitioner workflow change is proposed as of 2025-06-25: the dated link alo
 ## Still unknown
 
 - The source post text from 2025-06-25 is not available to automated inspection, so we cannot verify whether it was a launch announcement, a review, or a link to an active service.
-- The response schema lacks event_findings and new_events fields, so dated changes sit in what_changed.
 - No dated primary announcement confirms a public launch on 2025-06-25; a Topaz staff reply that day confirms only the separate subscription web app.
 
 ## Sources

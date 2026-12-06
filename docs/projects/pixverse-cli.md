@@ -66,7 +66,6 @@ As of 2026-03-17, we can use PixVerse from the terminal for image and video gene
 
 - The official source does not confirm that the original link from 2026-03-17 was published that day: the current practical guide is dated 2026-07-13, and the official CLI availability announcement is dated 2026-03-31.
 - The ClawHub card lists Node.js 20+, while the current official README specifies Node.js 22.12+; follow the README or the installed package help for installation.
-- The system response schema lacks separate event_findings and new_events fields; relevant clarifications sit in what_changed, supersedes, and unknowns.
 
 ## Sources
 

@@ -52,7 +52,6 @@ As of 2026-04-09, practitioners evaluating model-weight storage or transfer can 
 
 ## Still unknown
 
-- The requested response schema has no `event_findings` or `new_events` fields; the event-specific additions and later dated events are therefore represented in `what_changed`.
 - The original GitHub repository URL returned 404 when checked, so repository code, changelog, and current maintainership could not be independently audited.
 - The PyPI README reports runtime benchmarks and support claims, but its public technical and benchmark documentation is marked as forthcoming; treat those measurements as maintainer claims rather than independently reproduced results.
 

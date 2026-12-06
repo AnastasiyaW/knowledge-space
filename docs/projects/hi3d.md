@@ -13,7 +13,7 @@ aliases: ["Hi3D"]
 
 ## What it is
 
-Hi3D: сервис image-/multi-view-to-3D с текстурированием, разбиением модели для печати, подготовкой цветов и API/плагинами для ComfyUI. Текущая модель v3.0 предлагает режимы 2048³ Quality и Master, с заявленными текстурами до 8K; в API также остаются более дешёвые v2.1 Fast и Pro. Вывод: v3.0 разумно выбирать для финальной детализации, а v2.1 — для быстрых итераций, с обязательной проверкой mesh перед производством.
+Hi3D is an image- and multi-view-to-3D service with texturing, model splitting for printing, color preparation, and API/plugins for ComfyUI. The current model v3.0 offers 2048³ Quality and Master modes, with claimed textures up to 8K; the API also keeps the cheaper v2.1 Fast and Pro. Conclusion: choose v3.0 for final detail and v2.1 for fast iterations, with a mandatory mesh check before production.
 
 ## Development line
 
@@ -21,30 +21,30 @@ Hi3D: сервис image-/multi-view-to-3D с текстурированием, 
 
 ## What changed
 
-2026-08-13: Hi3D V3.0 появилась в независимом blind Arena; для Quality-выводов зафиксированы около 2 млн треугольников и текстуры 8192 px, поэтому сравнение с Meshy 7 означает проверку тяжёлых производственных файлов, а не только рендеров. 2026-08-18: Hi3D объявила запуск V3.0: геометрия выросла с 1536³ до 2048³ (в 2,37 раза больше вокселей), потолок текстур — до 8K; также заявлены обновлённые UV completion и межракурсная структурная согласованность. 2026-08-25: сравнение Hitem3D V3.0 с Meshy 7 относится к уже вышедшей V3.0; Arena указывала семь сопоставлений, но на момент чтения недостаточно blind-голосов, чтобы утверждать превосходство Hi3D над Meshy 7.
+2026-08-13: Hi3D V3.0 appeared in the independent blind Arena; for Quality outputs about 2 million triangles and 8192 px textures were recorded, so a comparison with Meshy 7 means checking heavy production files, not only renders. 2026-08-18: Hi3D announced the launch of V3.0: geometry grew from 1536³ to 2048³ (2.37 times more voxels), and the texture ceiling rose to 8K; updated UV completion and cross-view structural consistency were also claimed. 2026-08-25: the comparison of Hitem3D V3.0 with Meshy 7 refers to the already released V3.0; Arena listed seven matchups, but at the time of reading there were not enough blind votes to claim Hi3D's superiority over Meshy 7.
 
 ## How to use this
 
 As of 2026-08-25, make no workflow change from this line; verify any Hi3D/Hitem3D v3.0 comparison claim against a dated primary source before relying on it.
 
-1. Создайте аккаунт, выберите ресурсный пакет и выпустите включённый API key; затем вызывайте API через указанный endpoint.
+1. Create an account, choose a resource package and issue the included API key; then call the API through the specified endpoint.
   — <https://docs.hi3d.ai/en/api/getting-started/quickstart>
-2. Для ComfyUI установите Hitem3D через ComfyUI Manager, перезапустите ComfyUI и задайте API key в ноде.
+2. For ComfyUI, install Hitem3D via ComfyUI Manager, restart ComfyUI and set the API key in the node.
   — <https://blog.hi3d.ai/blog/en-How-to-Generate-AI-3D-Models-in-ComfyUI-Using-the-Hitem3D-Plugin-Step-by-Step-Guide/>
-3. Соберите цепочку Load Image → hi3d:ImageTo3D → Save/Preview; для сложного объекта подключите несколько ракурсов, затем при необходимости выполните текстурирование отдельной стадией.
+3. Build the chain Load Image → hi3d:ImageTo3D → Save/Preview; for a complex object, connect several views, then, if needed, do the texturing as a separate stage.
   — <https://blog.hi3d.ai/blog/en-How-to-Generate-AI-3D-Models-in-ComfyUI-Using-the-Hitem3D-Plugin-Step-by-Step-Guide/>
-4. Выберите v3.0 2048³ Quality для финальной детализации либо Master для сложной сцены; учитывайте опубликованную цену 105 или 455 кредитов соответственно.
+4. Choose v3.0 2048³ Quality for final detail or Master for a complex scene; account for the published price of 105 or 455 credits respectively.
   — <https://docs.hi3d.ai/en/api/getting-started/pricing>
 
 ## Best practices
 
-- Начинайте с чистого, хорошо освещённого изображения с простым фоном; для сложной формы используйте несколько ракурсов.
+- Start with a clean, well-lit image with a simple background; for a complex shape, use several views.
   — <https://blog.hi3d.ai/blog/en-How-to-Generate-AI-3D-Models-in-ComfyUI-Using-the-Hitem3D-Plugin-Step-by-Step-Guide/>
-- Для прототипа сначала используйте более низкое разрешение, а дорогой высокий режим оставляйте на финальный проход.
+- For a prototype, first use a lower resolution, and keep the expensive high mode for the final pass.
   — <https://blog.hi3d.ai/blog/en-How-to-Generate-AI-3D-Models-in-ComfyUI-Using-the-Hitem3D-Plugin-Step-by-Step-Guide/>
-- Планируйте хранение и downstream-обработку: Quality-результаты Arena были около 2 млн треугольников с 8192-px текстурами.
+- Plan storage and downstream processing: the Arena Quality results were about 2 million triangles with 8192 px textures.
   — <https://www.top3d.ai/learn/hitem3d-v3-arena-results>
-- Перед 3D-печатью конвертируйте GLB в формат слайсера и проверьте/исправьте mesh; плагин экспортирует GLB.
+- Before 3D printing, convert the GLB to the slicer's format and check/fix the mesh; the plugin exports GLB.
   — <https://blog.hi3d.ai/blog/en-How-to-Generate-AI-3D-Models-in-ComfyUI-Using-the-Hitem3D-Plugin-Step-by-Step-Guide/>
 
 ## Superseded by this
@@ -53,9 +53,8 @@ As of 2026-08-25, make no workflow change from this line; verify any Hi3D/Hitem3
 
 ## Still unknown
 
-- Отдельные результаты сравнения по ссылке testId=58 не были извлечены: вывод о V3.0 против Meshy 7 ограничен методикой и состоянием Arena, а не исходом конкретного матча.
-- Заявления о 2048³, 8K, UV completion и структурной согласованности исходят от Hi3D; независимая Arena на момент чтения прямо считала голосов недостаточно для сравнительного вердикта.
-- В предоставленной схеме ответа нет полей event_findings и new_events; их датированные факты отражены в what_changed.
+- Separate results of the comparison via testId=58 were not extracted: the conclusion about V3.0 versus Meshy 7 is limited by the methodology and the Arena state, not by the outcome of a specific match.
+- The claims about 2048³, 8K, UV completion and structural consistency come from Hi3D; at the time of reading, the independent Arena stated directly that there were not enough votes for a comparative verdict.
 
 ## Sources
 

@@ -53,7 +53,7 @@ OpenSandbox development: 2026-03-03 — the `opensandbox-server` 0.1.5 package w
 
 ## Superseded by this
 
-- {"claim":"`opensandbox-server` 0.1.8 is a usable server release.","obsolete_since":"2026-03-22","source_url":"https://pypi.org/project/opensandbox-server/"}
+- `opensandbox-server` 0.1.8 is a usable server release. Obsolete since 2026-03-22 ([source](https://pypi.org/project/opensandbox-server/)).
 
 ## Still unknown
 

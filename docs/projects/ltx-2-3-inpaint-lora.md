@@ -13,7 +13,7 @@ aliases: ["LTX-2.3 inpaint LoRA"]
 
 ## What it is
 
-LTX-2.3 inpaint LoRA — набор community LoRA для видеомаскирования в Lightricks/LTX-2.3: text-only inpaint, inpaint с референсом и выбор checkpoint по следованию промпту или использованию маски. — заменяет или добавляет объекты только внутри подготовленной области; — MR2V-вариант принимает визуальный референс либо пустой референс для text-only режима; — это не официальный LTX In-Outpainting IC-LoRA и не заявленное решение для face/body swap. Лимит: для MR2V критичны размер и подготовка маски; автор указывает, что ниже FP8 качество заметно падает. Вердикт: подходит для объектных правок короткого видео, если workflow воспроизводит его цветовую разметку; для лиц и официального LTX-2.5 in/outpainting нужен другой адаптер.
+LTX-2.3 inpaint LoRA is a set of community LoRAs for video masking in Lightricks/LTX-2.3: text-only inpaint, inpaint with a reference, and a choice of checkpoint by prompt following or by mask use. — it replaces or adds objects only inside the prepared area; — the MR2V variant accepts a visual reference, or an empty reference for text-only mode; — it is not the official LTX In-Outpainting IC-LoRA and not a declared solution for face/body swap. Limit: for MR2V the size and preparation of the mask are critical; the author states that quality drops noticeably below FP8. Verdict: suitable for object edits in short video if the workflow reproduces its colour coding; for faces and for the official LTX-2.5 in/outpainting, a different adapter is needed.
 
 ## Development line
 
@@ -21,42 +21,43 @@ LTX-2.3 inpaint LoRA — набор community LoRA для видеомаскир
 
 ## What changed
 
-2026-03-24 — LTX-2.3 inpaint LoRA был показан как готовый workflow для замены объектов, локальной правки кадров и исправления отдельной области без перегенерации всего клипа. 2026-04-06 — опубликован экспериментальный MR2V-вариант `ltx23_inpaint_masked_r2v_rank32_v1_3000steps.safetensors`: reference-guided inpaint внутри маски, ориентированный на объекты, не face/body swap. 2026-04-08 — README исправил имена двух text-to-video checkpoint: прежние `ltx23_inpaint_rank128...` заменены на `ltx23_inpaint_masked_t2v_rank128...`.
+2026-03-24 — the LTX-2.3 inpaint LoRA was shown as a ready workflow for object replacement, local frame editing and fixing a separate area without regenerating the whole clip. 2026-04-06 — the experimental MR2V variant `ltx23_inpaint_masked_r2v_rank32_v1_3000steps.safetensors` was published: reference-guided inpaint inside a mask, aimed at objects, not face/body swap. 2026-04-08 — the README corrected the names of two text-to-video checkpoints: the earlier `ltx23_inpaint_rank128...` names were replaced by `ltx23_inpaint_masked_t2v_rank128...`.
 
 ## How to use this
 
 As of 2026-03-24, practitioners should treat the linked Hugging Face and Civitai locations as sources to inspect and verify before use, rather than assuming they provide a confirmed LTX-2.3 inpainting LoRA or a particular compatibility claim.
 
-1. Установить LTX-2 pipeline через `uv sync --frozen`, скачать набор LoRA и Gemma text encoder.
+1. Install the LTX-2 pipeline via `uv sync --frozen`, then download the LoRA set and the Gemma text encoder.
   — <https://huggingface.co/Alissonerdx/LTX-LoRAs/tree/main>
-2. Для native pipeline загрузить нужный файл через `--lora` и начать с веса 1.0; для image-to-video добавить `--image`.
+2. For the native pipeline, load the required file via `--lora` and start with a weight of 1.0; for image-to-video, add `--image`.
   — <https://huggingface.co/Alissonerdx/LTX-LoRAs/tree/main>
-3. Для inpaint не передавать маску отдельным каналом: встроить её в guide video и подать через `LTXVAddGuideMulti`; маска — magenta `(255,0,255)`, reference area — chroma-key green `(0,255,0)`.
+3. For inpaint, do not pass the mask as a separate channel: embed it in the guide video and feed it through `LTXVAddGuideMulti`; the mask is magenta `(255,0,255)`, the reference area is chroma-key green `(0,255,0)`.
   — <https://huggingface.co/Alissonerdx/LTX-LoRAs/blob/main/README.md>
-4. Для замены объекта с референсом выбрать `ltx23_inpaint_masked_r2v_rank32_v1_3000steps.safetensors`; для text-only режима использовать пустой reference и подробный prompt.
+4. For object replacement with a reference, choose `ltx23_inpaint_masked_r2v_rank32_v1_3000steps.safetensors`; for text-only mode, use an empty reference and a detailed prompt.
   — <https://www.reddit.com/r/StableDiffusion/comments/1secygl/inpainting_with_reference_to_ltx23_mr2v/>
 
 ## Best practices
 
-- Сначала сравнить 2500-step и 10000-step варианты: первый ориентирован на следование промпту, второй — на заполнение маски; не считать один checkpoint универсально лучшим.
+- First compare the 2500-step and 10000-step variants: the first is oriented to prompt following, the second to filling the mask; do not treat one checkpoint as universally best.
   — <https://huggingface.co/Alissonerdx/LTX-LoRAs/blob/main/README.md>
-- Для MR2V начать с Blockify Mask size 8 и при необходимости расширять маску: training distribution использовал блочную разметку, а тесная маска ухудшает замену объекта.
+- For MR2V, start with Blockify Mask size 8 and widen the mask if needed: the training distribution used block-based marking, and a tight mask worsens object replacement.
   — <https://huggingface.co/Alissonerdx/LTX-LoRAs/blob/main/README.md>
-- Не применять MR2V как face/body-swap модель; она обучалась преимущественно на объектах. Проверять результат как минимум в FP8, поскольку более низкая точность у автора дала заметное падение качества.
+- Do not apply MR2V as a face/body-swap model; it was trained mainly on objects. Check the result at least in FP8, since the author's lower precision gave a noticeable drop in quality.
   — <https://www.reddit.com/r/StableDiffusion/comments/1secygl/inpainting_with_reference_to_ltx23_mr2v/>
 
 ## Superseded by this
 
-- 2026-04-08: имена `ltx23_inpaint_rank128_v1_02500steps.safetensors` и `ltx23_inpaint_rank128_v1_10000steps.safetensors` в примерах заменены на `ltx23_inpaint_masked_t2v_rank128_v1_02500steps.safetensors` и `ltx23_inpaint_masked_t2v_rank128_v1_10000steps.safetensors`.
-- Официальный LTX-2.5 In-Outpainting IC-LoRA не заменяет автоматически этот community-набор: это отдельный checkpoint и workflow.
+- 2026-04-08: the names `ltx23_inpaint_rank128_v1_02500steps.safetensors` and `ltx23_inpaint_rank128_v1_10000steps.safetensors` in the examples were replaced by `ltx23_inpaint_masked_t2v_rank128_v1_02500steps.safetensors` and `ltx23_inpaint_masked_t2v_rank128_v1_10000steps.safetensors`.
+- The official LTX-2.5 In-Outpainting IC-LoRA does not automatically replace this community set: it is a separate checkpoint and workflow.
 
 ## Still unknown
 
-- Civitai returned no readable page content during research, поэтому его наличие подтверждено только как ссылка из события, без независимой проверки текущих файлов или версии.
-- Временная метка первоначальной загрузки каждого файла Hugging Face не получена; 24.03.2026 подтверждает публичное представление workflow, а не Git timestamp конкретного weight.
-- Официальный `ltx-2.3-22b-ic-lora-in-outpainting-0.9.safetensors`, который LTX использует в LTX-2.5, не доказан как совместимый или взаимозаменяемый с community-файлами Alissonerdx.
-- event_findings:[{"event_date":"2026-03-24","finding":"В этот день набор был описан как workflow для удаления или замены объектов, точечной правки кадров и исправления одной области без перегенерации всего клипа.","source_date":"2026-03-24","source_url":"https://www.youtube.com/watch?v=PX3-OqOz6rE"}]
-- new_events:[{"date":"2026-04-06","finding":"Автор назвал точный экспериментальный MR2V-файл `ltx23_inpaint_masked_r2v_rank32_v1_3000steps.safetensors`; он делает reference-based inpaint внутри маски, ориентирован на объекты и не предназначен для face/body swap.","source_date":"2026-04-06","source_url":"https://www.reddit.com/r/StableDiffusion/comments/1secygl/inpainting_with_reference_to_ltx23_mr2v/"},{"date":"2026-04-08","finding":"README переименовал два T2V inpaint checkpoint в варианты с `masked_t2v`, исправив ранее показанные имена файлов.","source_date":"2026-04-08","source_url":"https://huggingface.co/Alissonerdx/LTX-LoRAs/commit/345088ffcbda7ea9680bd73e145371e527450ff6"}]
+- Civitai returned no readable page content during research, so its existence is confirmed only as a link from the event, without independent checking of current files or version.
+- The timestamp of the initial upload of each Hugging Face file was not obtained; 24.03.2026 confirms the public presentation of the workflow, not the Git timestamp of a specific weight.
+- The official `ltx-2.3-22b-ic-lora-in-outpainting-0.9.safetensors`, which LTX uses in LTX-2.5, has not been shown to be compatible with or interchangeable with the community files from Alissonerdx.
+- 2026-03-24 — On this day the set was described as a workflow for removing or replacing objects, targeted frame editing, and fixing one area without regenerating the whole clip ([source](https://www.youtube.com/watch?v=PX3-OqOz6rE)).
+- 2026-04-06 — The author named the exact experimental MR2V file `ltx23_inpaint_masked_r2v_rank32_v1_3000steps.safetensors`; it performs reference-based inpaint inside a mask, is aimed at objects, and is not intended for face/body swap ([source](https://www.reddit.com/r/StableDiffusion/comments/1secygl/inpainting_with_reference_to_ltx23_mr2v/)).
+- 2026-04-08 — The README renamed two T2V inpaint checkpoints to variants with `masked_t2v`, correcting the file names shown earlier ([source](https://huggingface.co/Alissonerdx/LTX-LoRAs/commit/345088ffcbda7ea9680bd73e145371e527450ff6)).
 
 ## Sources
 

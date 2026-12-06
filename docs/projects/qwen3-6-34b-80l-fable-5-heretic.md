@@ -55,7 +55,6 @@ From 2026-06-29, locate the Qwen3.6-34B-80L-Fable-5-Heretic entry on Hugging Fac
 
 - The model card is an author claim from a personal repository; we found no independent evaluations, reproducible training runs, or verified speedups.
 - Primary sources omit exact publication and update dates, so we cannot confirm the release occurred on 2026-06-29.
-- The schema lacks `event_findings` and `new_events` fields; we recorded relevant findings in `what_changed` and `unknowns`.
 
 ## Sources
 

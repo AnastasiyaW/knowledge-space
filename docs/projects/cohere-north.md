@@ -57,7 +57,6 @@ From 2026-06-30, check the distinct Hugging Face pages for the base North-Mini-C
 ## Still unknown
 
 - Primary sources confirm the 2026-06-09 release, but do not explain what distinct change occurred on 2026-06-30; that date may reflect repo recording or link publication rather than a new model release.
-- The system response schema lacks `event_findings` and `new_events` fields; details on earlier releases and event clarification appear in `what_changed` and `unknowns`.
 
 ## Sources
 

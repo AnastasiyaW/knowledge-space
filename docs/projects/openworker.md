@@ -61,7 +61,6 @@ Start from the OpenWorker GitHub repository as of 2026-08-05. Treat capabilities
 
 ## Still unknown
 
-- The response schema omits event_findings and new_events fields, so new dated facts sit in what_changed.
 - No primary source published on 2026-08-05 was found that adds verifiable detail to the step itself.
 
 ## Sources

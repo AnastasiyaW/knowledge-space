@@ -61,7 +61,6 @@ As of 2026-08-05, we treat the linked GitHub repository as the confirmed project
 ## Still unknown
 
 - The repository does not publish formal release tags in the sources inspected, so the August 2026 changes are identified by commit date rather than a versioned release.
-- The output schema lacks dedicated fields for event findings and new events; `what_changed` records their required content.
 
 ## Sources
 

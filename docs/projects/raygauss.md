@@ -61,8 +61,8 @@ To reproduce or assess RayGauss as of 2024-11-17, start with the public project 
 
 - No independent dated primary source for 2024-11-17 adds facts specific to that date beyond describing the current repository state.
 - No stable versioned release or supported API exists in available primary sources; verify compatibility on the specific CUDA, OptiX, and driver setup.
-- event_findings: [{"event_date":"2024-08-08","finding":"The 2024-08-06 preprint clarifies the method: radiance and density are represented by Gaussian basis functions with spherical harmonics and spherical Gaussians, with slab-by-slab integration via GPU BVH; 25 FPS is reported on the Blender dataset.","source_url":"https://arxiv.org/abs/2408.03356","source_date":"2024-08-06"}]
-- new_events: [{"date":"2025-09-09","finding":"The authors introduced RayGaussX: empty-space skipping, adaptive sampling, increased ray coherence, scale regularization, and a new densification criterion; the paper reports 5–12 times faster training, 50–80 times faster rendering, and up to 0.56 dB PSNR gain on real datasets.","source_url":"https://arxiv.org/abs/2509.07782","source_date":"2025-09-09"}]
+- 2024-08-08 — The 2024-08-06 preprint clarifies the method: radiance and density are represented by Gaussian basis functions with spherical harmonics and spherical Gaussians, with slab-by-slab integration via GPU BVH; 25 FPS is reported on the Blender dataset ([source](https://arxiv.org/abs/2408.03356)).
+- 2025-09-09 — The authors introduced RayGaussX: empty-space skipping, adaptive sampling, increased ray coherence, scale regularization, and a new densification criterion; the paper reports 5–12 times faster training, 50–80 times faster rendering, and up to 0.56 dB PSNR gain on real datasets ([source](https://arxiv.org/abs/2509.07782)).
 
 ## Sources
 

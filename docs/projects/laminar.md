@@ -67,7 +67,6 @@ As of 2026-03-18, make no implementation or adoption change yet; first verify th
 ## Still unknown
 
 - The supplied Hugging Face short link could not be retrieved, so we did not use it as evidence.
-- The schema omitted event_findings and new_events fields, so we incorporated their supported facts into What changed.
 
 ## Sources
 

@@ -64,7 +64,6 @@ From 2026-07-27, treat the linked bradautomates/claude-video GitHub repository a
 ## Still unknown
 
 - The dated event provides only the repository URL. No first-party release or commit dated 2026-07-27 was found, so there is no source-backed addition for that date.
-- The schema lacks `event_findings` and `new_events` fields; the 2026-06-29 release stays in `what_changed` rather than as a separate structured event.
 
 ## Sources
 

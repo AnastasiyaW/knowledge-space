@@ -59,7 +59,6 @@ From 2026-06-18, practitioners should treat https://mcp.tutu.ru/mcp as the publi
 
 ## Still unknown
 
-- The response schema lacks `event_findings` and `new_events` fields; development updates stay in `what_changed` without unsupported fields.
 - A secondary source confirms branded train recognition for the 2026-06-18 update, but its publication date was unavailable.
 - No primary dated Tutu source was found for release statuses on 2026-06-23, 2026-07-01, 2026-07-08, 2026-07-09, and 2026-07-16, so they remain unconfirmed product chronology.
 

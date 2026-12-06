@@ -54,7 +54,6 @@ From 2026-07-25, practitioners should use the linked OmniRoute GitHub repository
 
 ## Still unknown
 
-- The given schema lacks event_findings and new_events fields. Event detail for 2026-07-25 and subsequent event 2026-08-06 are saved in what_changed; the primary source for the first addition is dated 2026-07-26.
 - The current stable published release is unconfirmed by these sources: the repository shows release/v3.8.51, but that does not prove a published release.
 
 ## Sources

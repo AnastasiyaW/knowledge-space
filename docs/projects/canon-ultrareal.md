@@ -53,7 +53,6 @@ From 2026-07-19, use the linked Civitai and Hugging Face pages to discover Canon
 
 - Civitai mirror URL for the 2026-07-19 event failed to load, leaving version metadata, publication timestamp, and workflow guidance unverified.
 - No first-party source matches the 2026-07-19 publication timestamp directly. The primary model card confirms technical scope and base model, but not the exact release-day record.
-- The output schema lacks event_findings and new_events fields, so event evidence appears under what_changed and unknowns.
 
 ## Sources
 

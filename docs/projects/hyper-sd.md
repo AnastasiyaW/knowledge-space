@@ -13,7 +13,7 @@ aliases: ["Hyper-SD"]
 
 ## What it is
 
-Hyper-SD — дистиллированные LoRA и один SDXL UNet для генерации за меньшее число шагов вместо обычного многосшагового сэмплинга. — N-step LoRA для SDXL, SD1.5, SD3 и FLUX.1-dev. — Unified LoRA на 1–8 шагов для SDXL и SD1.5. — Примеры ControlNet и готовые ComfyUI workflow для SDXL/SD1.5. Лимит: это не универсальная базовая модель; FLUX.1-dev и SD3 требуют доступа к закрытым базовым весам. Вывод: использовать стоит только с точно названной поддерживаемой базой, не перенося настройки на новые семейства моделей без проверки.
+Hyper-SD is a set of distilled LoRAs and one SDXL UNet for generating images in fewer steps instead of regular multi-step sampling. — N-step LoRA for SDXL, SD1.5, SD3 and FLUX.1-dev. — Unified LoRA for 1–8 steps for SDXL and SD1.5. — ControlNet examples and ready-made ComfyUI workflows for SDXL/SD1.5. Limit: this is not a universal base model; FLUX.1-dev and SD3 require access to closed base weights. Conclusion: use it only with an exactly named supported base, and do not transfer settings to new model families without testing.
 
 ## Development line
 
@@ -22,44 +22,44 @@ Hyper-SD — дистиллированные LoRA и один SDXL UNet для 
 
 ## What changed
 
-Hyper-SD — линия развития от ускорения SDXL/SD1.5 к четырём конкретным семействам базовых моделей. — 2024-04-22: появились практические точки входа — репозиторий весов, Hyper-SDXL one-step text-to-image и Hyper-SD15 Scribble. — 2024-04-30 и 2024-05-13 [найдено сегодня]: добавлены CFG-preserved LoRA на 8 и 12 шагов для SDXL и SD1.5, рассчитанные на CFG 5–8. — 2024-08-19 [найдено сегодня]: добавлены CFG LoRA для SD3 на 4, 8 и 16 шагов. — 2024-08-28: добавлены Hyper-FLUX.1-dev LoRA на 8 и 16 шагов; официальная карточка датирует их доступность 2024-08-26. — 2024-11-04 [найдено сегодня]: статья обновлена до v3 и принята на NeurIPS 2024; новый checkpoint в этой записи не заявлен. — 2026-09-04 [найдено сегодня]: текущая официальная карточка всё ещё документирует FLUX.1-dev, SD3-Medium, SDXL Base 1.0 и SD v1.5, но не заявляет поддержку более новых семейств. Мера: каждый из проверенных FLUX LoRA на 8 и 16 шагов занимает 1,39 GB. Вывод: актуальная практическая область — ускорение этих зафиксированных баз, а не общий адаптер для новых diffusion-моделей.
+Hyper-SD is a development line that moved from accelerating SDXL/SD1.5 to four specific base-model families. — 2024-04-22: practical entry points appeared — the weights repository, Hyper-SDXL one-step text-to-image and Hyper-SD15 Scribble. — 2024-04-30 and 2024-05-13 [found today]: CFG-preserved LoRAs for 8 and 12 steps were added for SDXL and SD1.5, designed for CFG 5–8. — 2024-08-19 [found today]: CFG LoRAs for SD3 for 4, 8 and 16 steps were added. — 2024-08-28: Hyper-FLUX.1-dev LoRAs for 8 and 16 steps were added; the official card dates their availability to 2024-08-26. — 2024-11-04 [found today]: the paper was updated to v3 and accepted at NeurIPS 2024; no new checkpoint is claimed in this record. — 2026-09-04 [found today]: the current official card still documents FLUX.1-dev, SD3-Medium, SDXL Base 1.0 and SD v1.5, but does not claim support for newer families. Measure: each verified FLUX LoRA for 8 and 16 steps takes 1.39 GB. Conclusion: the current practical scope is accelerating these fixed bases, not a general adapter for new diffusion models.
 
 ## How to use this
 
 From 2024-04-22, practitioners could evaluate Hyper-SD through its public model and demo resources. From 2024-08-28, practitioners working with FLUX.1-dev should select and test the 8-step or 16-step Hyper-SD LoRA variant rather than assuming the earlier Hyper-SD assets apply unchanged.
 
-1. Hyper-SD: выберите ровно одну поддерживаемую базу и LoRA того же семейства с нужным числом шагов; не используйте один файл как универсальный для SDXL, SD1.5, SD3 и FLUX.
+1. Hyper-SD: choose exactly one supported base and a LoRA of the same family with the needed number of steps; do not use one file as universal for SDXL, SD1.5, SD3 and FLUX.
   — <https://huggingface.co/ByteDance/Hyper-SD>
-2. Hyper-SD: для FLUX.1-dev или SD3 сначала получите доступ к базовой модели, затем загрузите LoRA через совместимый Diffusers pipeline, fuse-ните её и перенесите pipeline на CUDA.
+2. Hyper-SD: for FLUX.1-dev or SD3, first get access to the base model, then load the LoRA through a compatible Diffusers pipeline, fuse it, and move the pipeline to CUDA.
   — <https://huggingface.co/ByteDance/Hyper-SD>
-3. Hyper-SD: начните с официальных настроек семейства — для FLUX.1-dev используйте LoRA scale около 0.125, 8 или 16 шагов и guidance 3.5; для SD3 используйте scale 0.125 и guidance 3/5/7 на 4/8/16 шагах.
+3. Hyper-SD: start with the official settings of the family — for FLUX.1-dev use a LoRA scale of about 0.125, 8 or 16 steps and guidance 3.5; for SD3 use scale 0.125 and guidance 3/5/7 at 4/8/16 steps.
   — <https://huggingface.co/ByteDance/Hyper-SD>
-4. Hyper-SD: для SDXL/SD1.5 N-step LoRA задайте DDIM с timestep spacing trailing; для unified LoRA используйте TCDScheduler и подберите число шагов с eta.
+4. Hyper-SD: for the SDXL/SD1.5 N-step LoRA, set DDIM with trailing timestep spacing; for the unified LoRA, use TCDScheduler and tune the step count with eta.
   — <https://huggingface.co/ByteDance/Hyper-SD>
-5. Hyper-SD: в ComfyUI импортируйте workflow, соответствующий семейству весов; для one-step SDXL UNet установите приложенный custom scheduler в custom_nodes.
+5. Hyper-SD: in ComfyUI, import the workflow that matches the weight family; for the one-step SDXL UNet, install the attached custom scheduler into custom_nodes.
   — <https://huggingface.co/ByteDance/Hyper-SD/tree/main/comfyui>
 
 ## Best practices
 
-- Hyper-SD: сначала воспроизведите официальный baseline на одном prompt и целевом числе шагов, а уже затем меняйте LoRA scale, CFG или eta.
+- Hyper-SD: first reproduce the official baseline on one prompt and the target step count, and only then change the LoRA scale, CFG or eta.
   — <https://huggingface.co/ByteDance/Hyper-SD>
-- Hyper-SD: не смешивайте scheduler-подходы — N-step варианты используют DDIM trailing, unified варианты используют TCDScheduler.
+- Hyper-SD: do not mix scheduler approaches — N-step variants use DDIM trailing, unified variants use TCDScheduler.
   — <https://huggingface.co/ByteDance/Hyper-SD>
-- Hyper-SD: при работе с ControlNet сохраняйте тот же базовый model family и sampler-рецепт, что в официальном примере, вместо переноса настроек между SDXL и SD1.5.
+- Hyper-SD: when working with ControlNet, keep the same base model family and sampler recipe as in the official example, instead of transferring settings between SDXL and SD1.5.
   — <https://huggingface.co/ByteDance/Hyper-SD>
-- Hyper-SD: для ComfyUI берите опубликованный workflow как стартовую конфигурацию; one-step SDXL UNet без требуемого scheduler custom node не воспроизводит заявленный режим timestep 800.
+- Hyper-SD: for ComfyUI, use the published workflow as the starting configuration; the one-step SDXL UNet without the required scheduler custom node does not reproduce the stated timestep-800 mode.
   — <https://huggingface.co/ByteDance/Hyper-SD/tree/main/comfyui>
 
 ## Superseded by this
 
-- 2024-04-22 — представление Hyper-SD только как ускорителя SDXL/SD1.5 стало неполным после официальных LoRA для SD3 от 2024-08-19 и FLUX.1-dev от 2024-08-26.
-- 2024-04-22 — перенос настроек one-step demo на все базы больше не годится: поздние официальные инструкции разделяют FLUX, SD3, SDXL и SD1.5 по LoRA, scheduler, CFG и числу шагов. Ни один ранний checkpoint официально не помечен deprecated.
+- 2024-04-22 — presenting Hyper-SD only as an accelerator for SDXL/SD1.5 became incomplete after the official LoRAs for SD3 of 2024-08-19 and FLUX.1-dev of 2024-08-26.
+- 2024-04-22 — transferring the one-step demo settings to all bases no longer works: later official instructions separate FLUX, SD3, SDXL and SD1.5 by LoRA, scheduler, CFG and step count. No early checkpoint is officially marked deprecated.
 
 ## Still unknown
 
-- Официальная поддержка Flux.1 Kontext, Flux.2, SD3.5, SDXL-derived checkpoints и текущих версий ComfyUI/Diffusers не подтверждена.
-- Текущая карточка заканчивает список анонсов checkpoint на 2024-08-26; это не доказывает прекращение проекта, но более новый roadmap не найден.
-- Пространства Hugging Face существуют, но их успешная генерация под текущей нагрузкой не проверялась.
+- Official support for Flux.1 Kontext, Flux.2, SD3.5, SDXL-derived checkpoints and current ComfyUI/Diffusers versions is not confirmed.
+- The current card ends the checkpoint announcement list at 2024-08-26; this does not prove the project has stopped, but no newer roadmap was found.
+- The Hugging Face Spaces exist, but their successful generation under current load was not tested.
 
 ## Sources
 

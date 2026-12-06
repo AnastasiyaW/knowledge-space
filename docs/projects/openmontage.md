@@ -60,7 +60,6 @@ As of 2026-06-28, we use the OpenMontage GitHub repository as the starting refer
 
 ## Still unknown
 
-- No primary dated material describes a functional change on 2026-06-28; event_findings remains empty.
 - The report of a lookalike malware repository comes from a GitHub issue, not an independent antivirus audit.
 
 ## Sources

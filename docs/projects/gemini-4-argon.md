@@ -13,7 +13,7 @@ aliases: ["Gemini", "Gemini 1.5", "Gemini 3.7 Flash", "Gemini 4 Argon"]
 
 ## What it is
 
-Gemini 4 Argon — мультимодальная MoE-модель Google для разработчиков, компаний и платных пользователей Gemini. Она работает с текстом, изображениями и аудио, выполняет многошаговые исследования, программирование, анализ документов и задачи киберзащиты. Предел одной траектории — до 1 млн токенов вывода; заявленный срез знаний заканчивается мартом 2026 года. Модель доступна через платный Gemini API, AI Studio, Gemini for Business, Antigravity и приложения Google, но для новых внедрений нужно сравнивать её с более поздними моделями Gemini 4.
+Gemini 4 Argon is Google's multimodal MoE model for developers, companies and paid Gemini users. It works with text, images and audio, and runs multi-step research, programming, document analysis and cybersecurity tasks. The limit of one trajectory is up to 1M output tokens; the stated knowledge cutoff is March 2026. The model is available through the paid Gemini API, AI Studio, Gemini for Business, Antigravity and Google apps, but for new deployments it should be compared with later Gemini 4 models.
 
 ## Development line
 
@@ -37,83 +37,83 @@ Gemini 4 Argon — мультимодальная MoE-модель Google для
 - **2026-09-30 — Google announces Gemini 4 Argon frontier model.** Google officially presented Gemini 4 Argon, a frontier model for long-horizon coding, finance, legal, multimodal, business automation and cybersecurity tasks, with up to 1M output tokens per pass, priced at $2 per 1M input and $10 per 1M output tokens. Google reports benchmark leads and internal uses, and is starting a limited closed rollout with API and Google AI Ultra access planned next.
 - **2026-09-30 — Google releases Gemini 4 Argon.** Google released Gemini 4 Argon, its latest Gemini model, which it markets as its most powerful model yet and as a workhorse for coding and cybersecurity work.
 - **2026-09-30 — other reporting on this date.**
-  - Официальный анонс уточняет, что это был поэтапный, а не общий выпуск: доступ получила ограниченная группа проверенных киберзащитников Fairwind, а расширение для разработчиков, компаний и потребителей было только обещано. (2026-09-30) — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/>
-  - Вводная цена составляла $2 за миллион входных и $10 за миллион выходных токенов; кэшированный ввод стоил на 95% дешевле. Точная дата окончания акции появилась позднее, поэтому в момент анонса это ещё не было общедоступной тарифной опцией. (2026-09-30) — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/>
-  - Публичные таблицы Google не подтверждают формулировку «лучше почти во всех тестах»: Argon уступал конкурентам, например, на FrontierSWE v2, Terminal-bench 4.0, PostTrainBench и Terminal-Bench Science, а на CWE-bench v1 делил результат 68% с GPT-6 Astra. (2026-10-13) — <https://deepmind.google/models/model-cards/gemini-4-argon/>
-  - Один миллион относится к максимальному объёму вывода в длительной траектории, увеличенному с 64 тыс. токенов, а не к гарантированной длине каждого ответа или общедоступному контекстному окну на дату анонса. (2026-09-30) — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/>
-  - Google описывала событие как announcement и начало ограниченного развёртывания через Fairwind; общая доступность появилась только 13 октября 2026 года. (2026-09-30) — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/>
-  - Google приводит конкретные внутренние результаты: до 300 TiB уже высвобожденной памяти с оценкой 500 TiB–1 PiB, миграции до 800 тыс. строк и ускорение Rust-версии libgav1 в 2,7 раза; это внутренние отчёты Google, а не независимые оценки. (2026-09-30) — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/>
-  - Официальная таблица подтверждает заявленные результаты: DeepSWE v1.1 — 77,9%, AutomationBench — 51,3%, LVBench — 91,7%, CWE-bench v1 — 68,0%; это оценки Google с указанной методологией, а не независимый пользовательский тест. (2026-10-13) — <https://deepmind.google/models/model-cards/gemini-4-argon/>
-  - Модельная карточка уточняет архитектуру: крупная разреженная Mixture-of-Experts-модель на Transformer с нативной поддержкой текстовых, визуальных и аудиовходов. (2026-10-13) — <https://deepmind.google/models/model-cards/gemini-4-argon/?hl=zh-cn>
-  - Позднее Google зафиксировала срок акции: цена $2/$10 действует до 30 ноября 2026 года, затем стандартная цена должна стать $4/$20 за миллион входных/выходных токенов. (2026-10-13) — <https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud>
-  - Reuters уточнил позиционирование: Argon — более крупная модель, чем прежние Pro-модели Google, и верхний уровень поколения Gemini 4; это не подтверждает безусловное лидерство над OpenAI или Anthropic. (2026-09-30) — <https://www.reuters.com/legal/litigation/google-announces-gemini-4-flagship-ai-model-after-months-delays-2026-09-30/>
-  - Модельная карточка показывает смешанный результат относительно конкурентов: Argon лидировал на части тестов, но не на FrontierSWE v2, Terminal-bench 4.0, PostTrainBench, Terminal-Bench Science или OSWorld-2.0. (2026-10-13) — <https://deepmind.google/models/model-cards/gemini-4-argon/>
-  - Первоначальный круг использования включал разработку, финансовые исследования, юридические документы и автономное исправление уязвимостей; неограниченную киберверсию выдавали только проверенным защитникам Fairwind. (2026-10-13) — <https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud>
-  - Google определяет назначение шире кодинга и киберзащиты: многоходовые исследования, инженерные задачи, визуальный анализ, мультимодальный синтез документов, юридическая и финансовая работа, наука и математика. (2026-10-13) — <https://deepmind.google/models/model-cards/gemini-4-argon/>
-- **2026-10-13 — Gemini update.** Google открыла глобальный платный доступ: API и AI Studio для разработчиков, Gemini platform и Gemini for Business для компаний, Antigravity для Ultra, а Gemini app и AI Mode — для Pro и Ultra. (found in research)
-- **2026-11-10 — Gemini update.** Google выпустила Gemini 4 Carbon, построенную на Argon и использующую его контур безопасности; Argon стал базой для более позднего варианта семейства. (found in research)
-- **2026-11-18 — Gemini update.** Пользователи Google AI Pro сообщили, что Gemini 4 Neon заменил Argon в режиме Deeper analysis приложения Gemini, при этом Argon остался доступен в Antigravity. (found in research)
+  - The official announcement clarifies that this was a staged rollout, not a general release: a limited group of verified Fairwind cyber defenders received access, and expansion to developers, companies and consumers was only promised. (2026-09-30) — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/>
+  - The introductory price was $2 per million input and $10 per million output tokens; cached input cost 95% less. The exact end date of the promotion appeared later, so at the time of the announcement this was not yet a generally available pricing option. (2026-09-30) — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/>
+  - Google's public tables do not confirm the wording "better in almost all tests": Argon trailed competitors on, for example, FrontierSWE v2, Terminal-bench 4.0, PostTrainBench and Terminal-Bench Science, and on CWE-bench v1 it shared the 68% result with GPT-6 Astra. (2026-10-13) — <https://deepmind.google/models/model-cards/gemini-4-argon/>
+  - One million refers to the maximum output volume in a long-running trajectory, increased from 64k tokens, not to a guaranteed length of each response or a generally available context window on the announcement date. (2026-09-30) — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/>
+  - Google described the event as an announcement and the start of limited rollout through Fairwind; general availability appeared only on 13 October 2026. (2026-09-30) — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/>
+  - Google cites specific internal results: up to 300 TiB of memory already freed, with an estimate of 500 TiB–1 PiB, migrations of up to 800 thousand lines, and a 2.7x speedup of the Rust version of libgav1; these are Google's internal reports, not independent assessments. (2026-09-30) — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/>
+  - The official table confirms the stated results: DeepSWE v1.1 — 77.9%, AutomationBench — 51.3%, LVBench — 91.7%, CWE-bench v1 — 68.0%; these are Google's scores under the stated methodology, not an independent user test. (2026-10-13) — <https://deepmind.google/models/model-cards/gemini-4-argon/>
+  - The model card specifies the architecture: a large sparse Mixture-of-Experts model on a Transformer, with native support for text, visual and audio inputs. (2026-10-13) — <https://deepmind.google/models/model-cards/gemini-4-argon/?hl=zh-cn>
+  - Google later fixed the promotion term: the $2/$10 price is valid until 30 November 2026, after which the standard price should become $4/$20 per million input/output tokens. (2026-10-13) — <https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud>
+  - Reuters clarified the positioning: Argon is a larger model than Google's earlier Pro models and the top tier of the Gemini 4 generation; this does not confirm unconditional leadership over OpenAI or Anthropic. (2026-09-30) — <https://www.reuters.com/legal/litigation/google-announces-gemini-4-flagship-ai-model-after-months-delays-2026-09-30/>
+  - The model card shows a mixed result against competitors: Argon led on some tests, but not on FrontierSWE v2, Terminal-bench 4.0, PostTrainBench, Terminal-Bench Science or OSWorld-2.0. (2026-10-13) — <https://deepmind.google/models/model-cards/gemini-4-argon/>
+  - The initial range of use included development, financial research, legal documents and autonomous vulnerability fixing; the unrestricted cyber version was given only to verified Fairwind defenders. (2026-10-13) — <https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud>
+  - Google defines the purpose more broadly than coding and cyber defence: multi-step research, engineering tasks, visual analysis, multimodal document synthesis, legal and financial work, science and mathematics. (2026-10-13) — <https://deepmind.google/models/model-cards/gemini-4-argon/>
+- **2026-10-13 — Gemini update.** Google opened global paid access: API and AI Studio for developers, Gemini platform and Gemini for Business for companies, Antigravity for Ultra, and the Gemini app and AI Mode for Pro and Ultra. (found in research)
+- **2026-11-10 — Gemini update.** Google released Gemini 4 Carbon, built on Argon and using its safety layer; Argon became the base for a later variant of the family. (found in research)
+- **2026-11-18 — Gemini update.** Google AI Pro users reported that Gemini 4 Neon replaced Argon in the Deeper analysis mode of the Gemini app, while Argon remained available in Antigravity. (found in research)
 
 ## What changed
 
-2026-10-13 — закрытый запуск расширился до глобального платного доступа через Gemini API, AI Studio, Gemini platform, Gemini for Business, Antigravity, Gemini app и AI Mode. 2026-11-10 — Google выпустила Gemini 4 Carbon как более позднюю модель, построенную на Argon, поэтому Argon перестал быть единственным актуальным вариантом семейства. 2026-11-18 — пользователи сообщили, что Gemini 4 Neon заменил Argon в режиме Deeper analysis приложения Gemini, хотя Argon сохранился в Antigravity.
+2026-10-13 — the closed launch expanded to global paid access through the Gemini API, AI Studio, Gemini platform, Gemini for Business, Antigravity, the Gemini app and AI Mode. 2026-11-10 — Google released Gemini 4 Carbon as a later model built on Argon, so Argon stopped being the only current variant of the family. 2026-11-18 — users reported that Gemini 4 Neon replaced Argon in the Deeper analysis mode of the Gemini app, although Argon remained in Antigravity.
 
 ## How to use this
 
-1. Для API откройте платный проект в Google AI Studio или Gemini platform и выберите идентификатор модели \`gemini-4-argon\`; бесплатный доступ в источниках не заявлен.
+1. For the API, open a paid project in Google AI Studio or Gemini platform and select the model ID \`gemini-4-argon\`; the sources do not state free access.
   — <https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud>
-2. Для работы без кода используйте Gemini app или AI Mode с подпиской Google AI Pro либо Ultra; корпоративные пользователи могут выбрать Gemini for Business.
+2. For work without code, use the Gemini app or AI Mode with a Google AI Pro or Ultra subscription; enterprise users can choose Gemini for Business.
   — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/>
-3. Для агентной разработки откройте Argon в Google Antigravity; доступность зависит от плана и поверхности продукта.
+3. For agentic development, open Argon in Google Antigravity; availability depends on the plan and product surface.
   — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/>
-4. Перед внедрением проверьте модельную карточку: каналы распространения, ограничения, срез знаний и результаты по тестам заметно различаются между классами задач.
+4. Before deployment, check the model card: distribution channels, limitations, knowledge cutoff and test results differ noticeably between task classes.
   — <https://deepmind.google/models/model-cards/gemini-4-argon/>
 
 ## Best practices
 
-- Используйте Argon для задач, которым действительно нужны длинные многошаговые траектории; для коротких запросов сравните стоимость и задержку с более быстрыми моделями.
+- Use Argon for tasks that really need long multi-step trajectories; for short requests, compare cost and latency with faster models.
   — <https://deepmind.google/models/model-cards/gemini-4-argon/>
-- Проверяйте юридические, финансовые, научные и программные результаты внешними инструментами: Google прямо указывает на галлюцинации, возможную медлительность и тайм-ауты.
+- Verify legal, financial, scientific and software results with external tools: Google explicitly points to hallucinations, possible slowness and timeouts.
   — <https://deepmind.google/models/model-cards/gemini-4-argon/>
-- Перед длинным запуском учитывайте оплачиваемые выходные и reasoning-токены и переход тарифа с $2/$10 на $4/$20 после 30 ноября 2026 года.
+- Before a long run, account for paid output and reasoning tokens, and for the price change from $2/$10 to $4/$20 after 30 November 2026.
   — <https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud>
-- Не переносите лидерство с одного теста на весь набор задач: официальная таблица содержит как победы, так и отставание от конкурентов.
+- Do not transfer a lead on one test to the whole task set: the official table contains both wins and lags behind competitors.
   — <https://deepmind.google/models/model-cards/gemini-4-argon/>
 
 ## What practitioners say
 
-- Некоторые пользователи Pro сообщали о неравномерном развёртывании по аккаунтам и странам; наличие подписки не означало одновременного появления модели у всех. (2026-10-13)
+- Some Pro users reported uneven rollout across accounts and countries; having a subscription did not mean the model appeared for everyone at the same time. (2026-10-13)
   — <https://www.reddit.com/r/GeminiAI/comments/1wzxstl/4_argon_available_on_pro_subscription/>
-- Один пользователь счёл Argon слабее Claude Opus 5.5 даже в базовых задачах PowerShell и Python; это личный опыт, а не сравнительный тест. (2026-10-13)
+- One user rated Argon weaker than Claude Opus 5.5 even on basic PowerShell and Python tasks; this is personal experience, not a comparative test. (2026-10-13)
   — <https://www.reddit.com/r/GeminiAI/comments/1wzxstl/4_argon_available_on_pro_subscription/>
-- Участники Hacker News критиковали задержку между анонсом и широким доступом: первые недели большинство не могло проверить заявленные возможности самостоятельно. (2026-10-14)
+- Hacker News participants criticised the delay between the announcement and broad access: for the first weeks most people could not verify the claimed capabilities themselves. (2026-10-14)
   — <https://news.ycombinator.com/item?id=50073879>
-- Китайскоязычный практический обзор предупреждает, что после окончания вводного тарифа длительные API-задачи становятся заметно дороже и требуют контроля расхода токенов. (2026-11-19)
+- A Chinese-language practical review warns that after the introductory rate ends, long API tasks become noticeably more expensive and require token-usage control. (2026-11-19)
   — <https://jishuzhan.net/article/2123219799808147458>
-- Пользователь Pro сообщил, что Neon заменил Argon в приложении Gemini, но Argon остался доступен в Antigravity; доступность зависит от конкретной поверхности. (2026-11-18)
+- A Pro user reported that Neon replaced Argon in the Gemini app, but Argon remained available in Antigravity; availability depends on the specific surface. (2026-11-18)
   — <https://www.reddit.com/r/GoogleGeminiAI/comments/1xzsgwe/gemini_4_neon_is_live_across_the_gemini_app/>
 
 ## Superseded by this
 
-- Gemini 4 Argon доступна только проверенным участникам Fairwind.
+- Gemini 4 Argon is available only to verified Fairwind participants.
   — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/>
-- Разработчики пока не могут вызывать Gemini 4 Argon через публичный API.
+- Developers cannot yet call Gemini 4 Argon through the public API.
   — <https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud>
-- Вводная цена $2/$10 не имеет объявленной даты окончания.
+- The introductory $2/$10 price has no announced end date.
   — <https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud>
-- Argon — единственная актуальная старшая модель поколения Gemini 4.
+- Argon is the only current senior model of the Gemini 4 generation.
   — <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/>
-- Argon является текущей моделью режима Deeper analysis во всех приложениях Gemini.
+- Argon is the current model of the Deeper analysis mode in all Gemini apps.
   — <https://www.reddit.com/r/GoogleGeminiAI/comments/1xzsgwe/gemini_4_neon_is_live_across_the_gemini_app/>
 
 ## Still unknown
 
-- Google называет предел в 1 млн токенов output limit или long decode, но публичные страницы не дают достаточно точного единого контракта для всех продуктовых поверхностей; доступные пределы следует проверять в текущей API-документации.
-- Большинство сравнительных чисел опубликовано Google; независимая воспроизводимость полного набора тестов не установлена.
-- Точные даты отдельных Reddit-дискуссий восстановлены по относительным меткам и контексту публикации; они менее надёжны, чем даты официальных материалов.
-- Нельзя подтвердить, что замена Argon моделью Neon произошла одновременно для всех регионов, планов и аккаунтов.
-- Указанный в исходных событиях URL DeepMind с заголовком «our next era» не использован: поисковая проверка вывела каноническую страницу Google Blog, а не отдельную доступную страницу по этому адресу.
-- Локальный skill news-to-knowledge был выбран по инструкции проекта, но чтение файла было заблокировано политикой файловой песочницы; исследование выполнено по предоставленному контракту и публичным источникам.
+- Google names a 1M-token limit as an output limit or long decode, but public pages do not give a sufficiently precise single contract for all product surfaces; the available limits should be checked in the current API documentation.
+- Most comparative figures are published by Google; independent reproducibility of the full test set is not established.
+- Exact dates of individual Reddit discussions were recovered from relative labels and publication context; they are less reliable than the dates of official materials.
+- It cannot be confirmed that the replacement of Argon by Neon happened at the same time for all regions, plans and accounts.
+- The DeepMind URL with the title "our next era" given in the source events was not used: the search check led to the canonical Google Blog page, not to a separate accessible page at that address.
+- The local news-to-knowledge skill was selected per the project instruction, but reading the file was blocked by the file-sandbox policy; the research was done under the supplied contract and public sources.
 
 ## Sources
 

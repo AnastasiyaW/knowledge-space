@@ -13,7 +13,7 @@ aliases: ["dots.mocr"]
 
 ## What it is
 
-dots.mocr — 3B VLM для команд, которым нужно извлекать из PDF и изображений не только текст, но и layout, таблицы, формулы и графику; конкурент PaddleOCR-VL и DeepSeek-OCR. Возможности: OCR и bbox, Markdown/HTML/LaTex-вывод, web/scene parsing, image-to-SVG через отдельную dots.mocr-svg. Ограничение: сложные таблицы, формулы и SVG ещё могут давать нестабильный результат. Вывод: для self-hosted document parsing разумно начинать с vLLM и валидировать сложные страницы на своих данных.
+dots.mocr is a 3B VLM for teams that need to extract from PDFs and images not only text but also layout, tables, formulas and graphics; a competitor to PaddleOCR-VL and DeepSeek-OCR. Capabilities: OCR and bbox, Markdown/HTML/LaTeX output, web/scene parsing, image-to-SVG via the separate dots.mocr-svg. Limitation: complex tables, formulas and SVG may still give unstable results. Conclusion: for self-hosted document parsing, it is sensible to start with vLLM and validate complex pages on your own data.
 
 ## Development line
 
@@ -21,28 +21,28 @@ dots.mocr — 3B VLM для команд, которым нужно извлек
 
 ## What changed
 
-2026-03-22 — стали доступны основная 3B dots.mocr и отдельная 3B dots.mocr-svg; первичный анонс проекта датирован 2026-03-19, а не 22 марта. Для этого шага: GitHub называет основной релиз от 2026-03-19, указывает 3B-параметровую модель и вариант dots.mocr-svg для image-to-SVG; Hugging Face указывает BF16 и размер 3B для обеих моделей. Новые события: 2026-03-13 — статья MOCR впервые подана на arXiv; 2026-03-19 — статья обновлена до v2, опубликованы код и обе модели; 2026-03-20 — в репозитории были два последующих коммита с сообщениями «fix ignore» и «update».
+2026-03-22 — the main 3B dots.mocr and the separate 3B dots.mocr-svg became available; the project's primary announcement is dated 2026-03-19, not 22 March. For this step: GitHub names the main release of 2026-03-19, states the 3B-parameter model and the dots.mocr-svg variant for image-to-SVG; Hugging Face lists BF16 and 3B size for both models. New events: 2026-03-13 — the MOCR paper was first submitted to arXiv; 2026-03-19 — the paper was updated to v2, and the code and both models were published; 2026-03-20 — the repository had two subsequent commits with the messages "fix ignore" and "update".
 
 ## How to use this
 
 As of 2026-03-22, practitioners should evaluate dots.mocr through the linked GitHub repository, project site, and the distinct Hugging Face resources—including the SVG-related resource—before choosing it for an OCR workflow; the dated links alone do not support capability or benchmark claims.
 
-1. Разверните основной документный парсер через vLLM: `vllm serve rednote-hilab/dots.mocr --trust-remote-code`; для SVG выберите `rednote-hilab/dots.mocr-svg`.
+1. Deploy the main document parser via vLLM: `vllm serve rednote-hilab/dots.mocr --trust-remote-code`; for SVG, choose `rednote-hilab/dots.mocr-svg`.
   — <https://github.com/rednote-hilab/dots.mocr>
-2. Передайте изображение или PDF в `dots_mocr/parser.py`; результат включает JSON с элементами layout, Markdown и изображение с bbox.
+2. Pass an image or PDF to `dots_mocr/parser.py`; the result includes JSON with layout elements, Markdown, and an image with bboxes.
   — <https://github.com/rednote-hilab/dots.mocr>
-3. Если нужен OpenAI-совместимый endpoint, запустите модель через vLLM и отправляйте image-plus-text сообщения в `/v1/chat/completions`.
+3. If you need an OpenAI-compatible endpoint, serve the model via vLLM and send image-plus-text messages to `/v1/chat/completions`.
   — <https://huggingface.co/rednote-hilab/dots.mocr>
 
 ## Best practices
 
-- Для production-инференса используйте vLLM: авторы рекомендуют его, а Transformers отмечен как более медленный путь.
+- For production inference, use vLLM: the authors recommend it, and Transformers is marked as the slower path.
   — <https://github.com/rednote-hilab/dots.mocr>
-- Выбирайте `dots.mocr-svg` для image-to-SVG; основная модель ограничена ёмкостью 3B и не одинаково сильна во всех SVG-задачах.
+- Choose `dots.mocr-svg` for image-to-SVG; the main model is limited by 3B capacity and is not equally strong on all SVG tasks.
   — <https://github.com/rednote-hilab/dots.mocr>
-- Не используйте точки в имени локальной папки весов: документация приводит `DotsMOCR` как временный обходной путь.
+- Do not use dots in the name of a local weights folder: the documentation gives `DotsMOCR` as a temporary workaround.
   — <https://github.com/rednote-hilab/dots.mocr>
-- Проверяйте сложные таблицы, формулы и графику на целевом наборе: это прямо названные ограничения модели.
+- Check complex tables, formulas and graphics on your target set: these are the limitations the model explicitly names.
   — <https://github.com/rednote-hilab/dots.mocr>
 
 ## Superseded by this
@@ -51,8 +51,8 @@ As of 2026-03-22, practitioners should evaluate dots.mocr through the linked Git
 
 ## Still unknown
 
-- Поле event_findings отсутствует в предоставленной выходной схеме; его содержимое включено в what_changed. На GitHub нет versioned releases, поэтому текущую сборку нельзя привязать к формальному тегу или release asset.
-- Репозиторий и model cards перенаправляют с rednote-hilab на studio-dots; источники не объясняют, является ли это только переименованием/переносом организации или сменой владельца.
+- GitHub has no versioned releases, so the current build cannot be tied to a formal tag or release asset.
+- The repository and model cards redirect from rednote-hilab to studio-dots; the sources do not explain whether this is only a rename/transfer of the organization or a change of ownership.
 
 ## Sources
 

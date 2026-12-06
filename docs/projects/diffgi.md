@@ -13,7 +13,7 @@ aliases: ["DiffGI"]
 
 ## What it is
 
-DiffGI — исследовательский метод image-to-3D для одежды и каркасной мебели с тонкими, открытыми поверхностями. — заменяет бинарную occupancy-карту непрерывным 2D TSDF; — восстанавливает mesh через дифференцируемый Marching Squares и использует DiffGI-VAE с latent diffusion; — авторы сообщают 1,21 с и 3,22 ГБ VRAM на RTX 4070 12 ГБ либо 8,52 с на CPU MacBook M4. Вердикт: сегодня это статья и проектная страница для исследования или собственной реализации, а не выпущенный inference-инструмент.
+DiffGI is a research method for image-to-3D of clothing and frame furniture with thin, open surfaces. — it replaces the binary occupancy map with a continuous 2D TSDF; — it recovers the mesh through differentiable Marching Squares and uses DiffGI-VAE with latent diffusion; — the authors report 1.21 s and 3.22 GB VRAM on an RTX 4070 12 GB, or 8.52 s on a MacBook M4 CPU. Verdict: today this is a paper and project page for research or for your own implementation, not a released inference tool.
 
 ## Development line
 
@@ -21,22 +21,22 @@ DiffGI — исследовательский метод image-to-3D для од
 
 ## What changed
 
-2026-07-15: DiffGI вышел как arXiv v1 — метод с непрерывным 2D TSDF, Differentiable Marching Squares, DiffGI-VAE и transformer-based latent diffusion. 2026-08-06: проектная страница относилась к уже опубликованной v1; отдельного paper revision, model release или runnable-code release на эту дату не подтверждено.
+2026-07-15: DiffGI was released as arXiv v1 — a method with a continuous 2D TSDF, Differentiable Marching Squares, DiffGI-VAE and transformer-based latent diffusion. 2026-08-06: the project page referred to the already published v1; no separate paper revision, model release or runnable-code release is confirmed for that date.
 
 ## How to use this
 
-1. DiffGI сегодня используйте как технический ориентир для собственной реализации, если нужны тонкие незамкнутые поверхности, а не готовая модель для скачивания и запуска.
+1. Use DiffGI today as a technical reference for your own implementation if you need thin, non-closed surfaces, not as a ready model to download and run.
   — <https://arxiv.org/abs/2607.13365>
-2. Перед планированием локального inference проверьте официальный исходник демо: URL моделей оставлены заглушками, а pipeline не подключён, поэтому команды установки или воспроизводимый запуск отсутствуют.
+2. Before planning local inference, check the official demo source: the model URLs are left as placeholders and the pipeline is not connected, so installation commands or a reproducible run are absent.
   — <https://github.com/EJShim/diffgi/blob/main/docs/demo/index.html>
 
 ## Best practices
 
-- DiffGI: сохраняйте 1,21 с и 3,22 ГБ как авторский benchmark для RTX 4070 12 ГБ, а не как обещание производительности или аппаратное требование для другого workflow.
+- DiffGI: keep 1.21 s and 3.22 GB as the author's benchmark for an RTX 4070 12 GB, not as a promise of performance or a hardware requirement for another workflow.
   — <https://ejshim.github.io/diffgi/>
-- DiffGI: не планируйте интеграцию как готового open-source пакета — официальный репозиторий описан как статическая project page, а опубликованный демо-код не выполняет inference.
+- DiffGI: do not plan integration as a ready open-source package — the official repository is described as a static project page, and the published demo code does not perform inference.
   — <https://github.com/EJShim/diffgi>
-- DiffGI: перед применением в production отдельно проверяйте topology, UV charts и пригодность mesh для downstream simulation; результаты статьи не заменяют собственную валидацию ассета.
+- DiffGI: before any production use, separately check topology, UV charts and the suitability of the mesh for downstream simulation; the paper's results do not replace your own asset validation.
   — <https://arxiv.org/abs/2607.13365>
 
 ## Superseded by this

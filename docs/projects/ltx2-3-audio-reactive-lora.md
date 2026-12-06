@@ -61,7 +61,6 @@ From 2026-06-13, treat this as a distinct fal-linked LTX video-model line and in
 
 ## Still unknown
 
-- No external primary source dated 2026-06-13 adds facts to the step itself; `event_findings` remains empty.
 - Training data, rank/alpha, target modules, and a reproducible training recipe for this specific adapter are not published.
 - No independent benchmark compares V1 against V2; the claim of stronger audio reactivity comes from the author's card.
 - Local execution, weight downloads, and fal API calls were not tested in this pass; current documentation does not serve as runtime verification.

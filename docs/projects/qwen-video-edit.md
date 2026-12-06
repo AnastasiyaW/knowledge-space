@@ -61,7 +61,6 @@ From 2026-08-18, evaluate Qwen-Video-Edit through the project page, repository, 
 
 ## Still unknown
 
-- The target schema omits event_findings and new_events fields, so the dated clarification for 2026-08-18 and the separate 2026-08-20 event appear in what_changed and supersedes instead.
 - Independent benchmarks have not verified visual quality, VRAM requirements, or reliability on arbitrary input video; current data comes solely from the project authors.
 
 ## Sources
