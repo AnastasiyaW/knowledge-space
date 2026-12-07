@@ -671,3 +671,37 @@ A public paper reports a Claude-produced counterexample proof formalized in Lean
 
 
 <!-- Retained base: 88d7150ce4e268529c98cdfe066c9593df63bb39; article blob: 22fc0d9b43da88c198c0eb4ce2fd6b62666fe4ec -->
+
+<!-- live-update:e70bfbc90e156277f62105e88f3e93917a40a99af9c0fcdb02e953dd8008d4b0 -->
+## 2026-12-04 — Anthropic set to join Nasdaq-100
+
+Nasdaq announced that Anthropic, PBC will join the Nasdaq-100 before the market opens on December 21, 2026. Entry is under its Fast Entry provisions, alongside the annual December reconstitution.
+
+## 2026-12-04 — Anthropic set to join Nasdaq-100
+
+Nasdaq announced that Anthropic, PBC will join the Nasdaq-100 before the market opens on December 21, 2026. Entry is under its Fast Entry provisions, alongside the annual December reconstitution.
+
+### Usage and practices
+
+- Create a Claude Console account, pick an authentication method, and start with the Messages API or a managed-agent setup. [Source](https://platform.claude.com/docs/en/api/overview)
+- Send requests to the Claude API with an official SDK or direct REST calls. Then use the Models API to see which models are available. [Source](https://platform.claude.com/docs/en/api/overview)
+- Pick the first-party API or a supported cloud platform based on feature availability, compliance needs, billing and infrastructure. [Source](https://platform.claude.com/docs/en/api/overview)
+- State the task and the required output explicitly, so Claude does not have to guess from implied context. [Source](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-templates-and-variables)
+- For long documents, put the source material before the request. Structure multiple documents with XML tags, and ask for relevant quotations before the analysis. [Source](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-templates-and-variables)
+
+### What practitioners say
+
+- One experienced Claude Code user reports better results when the supplied context stays small and each new topic gets a fresh conversation. (2026-01-14) [Source](https://www.reddit.com/r/ClaudeAI/comments/1qcan9z/my_top_10_claude_code_tips_from_11_months_of/)
+
+### Additional evidence
+
+- 2026-12-04: Nasdaq said Anthropic, PBC \(Nasdaq: ANT\) will enter the Nasdaq-100 before the market opens on December 21, 2026, under the index methodology's Fast Entry provisions. The full annual reconstitution results were scheduled for December 11. [Source](https://ir.nasdaq.com/node/111401/pdf#page=1)
+- 2026-12-04: Nasdaq said Anthropic, PBC \(Nasdaq: ANT\) will enter the Nasdaq-100 before the market opens on December 21, 2026, under the index methodology's Fast Entry provisions. The full annual reconstitution results were scheduled for December 11. [Source](https://ir.nasdaq.com/node/111401/pdf#page=1)
+
+### Limits and open questions
+
+- The two references appear to describe the same Nasdaq-100 action and share one link. Public material does not show two separate developments.
+- The Nasdaq announcement confirms the inclusion and the date. It does not say how much index-tracking funds will buy.
+
+
+<!-- Retained base: af6802aac24a51982c27dd15bb171e67a70bc144; article blob: b93cc4408dc27ef6428e11888332ee14158bc771 -->
