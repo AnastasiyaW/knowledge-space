@@ -199,3 +199,31 @@ Yandex’s YaC 2026 report says Alice AI’s Act agent is open to Alice Plus use
 
 
 <!-- Retained base: 5f66ff8b8a012d7a110492db5aa83e996bdde421; article blob: 3edfb7bd57cc5e7a2f69b03daaea13713e06aa7b -->
+
+<!-- live-update:b664cc3345306a72491819f5dfd891a37101217d205900df2ac31812d93e816a -->
+## 2026-12-07 — Yandex shows how expert trainers improve Alice AI and Search
+
+Yandex says specialists compare model answers, check facts and sources, and write the reference answers used to tune the AI behind Alice AI and Search.
+
+### Usage and practices
+
+- Ask a specific question in Yandex Search. Open the Alice AI chat when you need a fuller response, then check the linked sources in the generated answer. [Source](https://www.yandex.ru/support/search/ru/alice)
+- Write detailed prompts and check important claims against the cited sources, because Yandex states that AI answers can contain inaccuracies. [Source](https://www.yandex.ru/support/search/ru/alice)
+
+### Additional evidence
+
+- 2026-12-07: Coverage from the time says one in five model queries needs specialist input. Trainers compare alternative answers, check facts and sources, and write reference answers for fine-tuning. Medicine, finance, biology and law are named as expert domains. [Source](https://tvgram.ru/codecamp/11957)
+- 2026-12-07: The film published by Yandex describes the trainers as experts from different fields who train Alice. They also handle evaluation where a question has no single correct answer. [Source](https://www.youtube.com/watch?v=GzDIAPeJ1ns)
+
+### Subsequent developments
+
+- 2026-09-14: Yandex open-sourced Alice AI Search Pretrain, the base model behind AI answers in Yandex Search, under Apache 2.0. Yandex says the deployed fine-tuned Alice AI Search has run in Search since July 2026. [Source](https://ir.yandex/press-releases?id=2026-09-14-01&year=2026)
+
+### Limits and open questions
+
+- Public evidence does not say which internal model or models were fine-tuned from the trainer material shown at the December event.
+- The public trainer-career page now says 2,000\+ trainers. The event and the coverage at the time say nearly 2,000. The date of the page's figure is not stated.
+- No qualifying practitioner discussion of the December documentary, or of its effect on product quality, was found.
+
+
+<!-- Retained base: 6b3ed6d6ecc5aa02e43f19d7cd9df89f98e50c61; article blob: 1f0a1b17228a70a7bfe5312010dee7a7536593a0 -->
