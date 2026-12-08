@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1610+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1611+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -696,6 +696,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [OpenAI](https://happyin.space/organizations/openai/): OpenAI provides ChatGPT, ChatGPT Work, Codex and the API for individual users, teams and developers. By reach, it competes with the Anthropic Claude + API and Google Gemini + Vertex AI combinations...
 - [OpenRouter](https://happyin.space/organizations/openrouter/): OpenRouter is an OpenAI-compatible API gateway for builders who want to switch among providers without maintaining a separate integration for every vendor.
 - [Osmo](https://happyin.space/organizations/osmo/): Osmo is a digital olfaction and scent-generation platform for industrial fragrance designers, materials authenticators and sensory researchers.
+- [Pangram](https://happyin.space/organizations/pangram/): Pangram is an AI-text detection service for publishers, educators, recruiters and reviewers who need to check where a piece of prose came from.
 - [Perplexity](https://happyin.space/organizations/perplexity/): Perplexity: hybrid compute is Perplexity infrastructure used with Computer for security operations and incident response.
 - [Pika (company)](https://happyin.space/organizations/pika/): Pika is an unresearched product development line. We have not run present-state research yet, so this page carries only the dated events and the practical note below.
 - [Prusa Research](https://happyin.space/organizations/prusa-research/): Prusa Research’s Prusa MCP is a free beta MCP server that links Claude or ChatGPT to Prusa Connect printers.
