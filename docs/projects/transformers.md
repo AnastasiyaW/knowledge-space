@@ -308,3 +308,30 @@ Transformers v5.27.0 adds Cohere ASR v2, also called Cohere Transcribe 2.0 in th
 
 
 <!-- Retained base: defc9b9e85b8735cd6173eb4f656f17d04de6a95; article blob: b80692c920faabab5ca9226c0246f62574f2cd16 -->
+
+<!-- live-update:443b7c222d1032495594f7d2204f320564e4ca722ae3be3a30bcfceadf2af363 -->
+## 2026-12-07 — Transformers v5.27.0 adds Cohere ASR v2 support
+
+Transformers v5.27.0 adds Cohere ASR v2, in 2.15B and 0.45B Nano variants. The release also brings kernel updates, breaking changes and fixes.
+
+### Usage and practices
+
+- Create a virtual environment, install a supported PyTorch build, then install Transformers. Run the documented pipeline smoke test. [Source](https://huggingface.co/docs/transformers/en/installation)
+- Create a pipeline for the task. Name a supported Hub model when the default model is not appropriate. [Source](https://huggingface.co/docs/transformers/en/main_classes/pipelines)
+- Use a virtual environment and a released package for normal deployments. The documentation notes that source installs track the latest code and may not be stable. [Source](https://huggingface.co/docs/transformers/en/installation)
+- Read the release's breaking changes before upgrading, particularly if you use Flash Attention, Granite Docling, or cache behavior the release affects. [Source](https://github.com/huggingface/transformers/releases/tag/v5.27.0)
+
+### What practitioners say
+
+- One practitioner reported that the full Cohere Transcribe 2 model worked well for medical dictation. Earlier ASR models had missed a drug name. Some specialized names still needed post-processing. (2026-12-07) [Source](https://www.reddit.com/r/LocalLLaMA/comments/1yf38ub/coherelabscoheretranscribe20_hugging_face/)
+
+### Additional evidence
+
+- 2026-12-07: Cohere ASR v2 is a Conformer encoder-decoder and the successor to Cohere ASR. It comes in 2.15B and 0.45B Nano variants. The release states support for 14 languages, optional language detection, verbatim or clean transcripts, long-audio chunking, and word-level timestamps at 10 ms or 80 ms resolution. [Source](https://github.com/huggingface/transformers/releases/tag/v5.27.0)
+
+### Limits and open questions
+
+- No first-party implementation documentation for the v5.27.0 Cohere ASR v2 integration was accessible, so we give no model-specific code or hardware requirements.
+
+
+<!-- Retained base: 4b315e3f3744559579bee6a84329f2d935ee3776; article blob: 54aafe23b7d79cb7ab272ec8b2c54c1cd9265f9a -->
