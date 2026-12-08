@@ -232,3 +232,46 @@ The pi-H3 adapters for MiniMax H3 come in two-step and four-step workflows. Both
 - The current model card documents pi-H3 1.5 but gives no precise publication date for the 1.5 update.
 
 <!-- Retained base: 6ebb39380b0e58d05edafb9de6b6e5d3e9566a8e; article blob: 1977b38ca09fe7aca0e8ed56a385197776dfb46c -->
+
+<!-- live-update:64e325b4ebd055424b8a393be16ff9dcb61997c8772298224efa5f10541c21de -->
+## 2026-12-07 — CodecOPSD LoRA integration released for MiniMax-H3 Ref2VA
+
+CodecOPSD adds reference-token pruning and a companion LoRA workflow for MiniMax-H3 Ref2VA in ComfyUI. It uses two custom nodes, so loading the LoRA alone does not reproduce the documented workflow.
+
+### Usage and practices
+
+- Clone CodecOPSD and copy its comfyui folder into ComfyUI/custom\_nodes/ComfyUI-CodecOPSD. Install the folder requirements with ComfyUI's Python, then restart ComfyUI. [Source](https://github.com/Kiteretsu77/CodecOPSD/blob/main/comfyui/README_H3_Ref2VA.md)
+- Put the listed MiniMax-H3 Ref2VA base files, the Pika H3 Flex LoRA and codecopsd\_minimax\_h3\_ref2va.safetensors in the ComfyUI model folders that the integration guide names. [Source](https://github.com/Kiteretsu77/CodecOPSD/blob/main/comfyui/README_H3_Ref2VA.md)
+- Load a supplied Ref2VA workflow and keep both CodecOPSD nodes in the model path. The reference-to-video node does the pruning. The CodecOPSD LoRA node adapts the model to the retained tokens. [Source](https://github.com/Kiteretsu77/CodecOPSD/blob/main/comfyui/README_H3_Ref2VA.md)
+- Start with the supplied defaults. A 70% priority drop is described as the most stable setting for ordinary RGB reference video. Lower the drop for strong camera motion or busy scenes. [Source](https://github.com/Kiteretsu77/CodecOPSD)
+- Do not install the full CodecOPSD repository into ComfyUI, because it pins its own PyTorch. Install only the ComfyUI-node requirements, using ComfyUI's Python. [Source](https://github.com/Kiteretsu77/CodecOPSD/blob/main/comfyui/README_H3_Ref2VA.md)
+- Compare against the baseline on the same GPU, references, resolution, frame count, sampler and seed. The published accelerated configurations combine pruning with other optimizations, so a different setup skews the result. [Source](https://github.com/Kiteretsu77/CodecOPSD)
+
+### What practitioners say
+
+- One practitioner found large speed gains with motion-video references on a 12 GB RTX 5070, and little or no gain with photo-only references. One tested output also missed a requested action. The creator advised reading the result by reference type, not as a universal speedup. (2026-12-05) [Source](https://www.youtube.com/watch?v=rCKSvvPOYDs)
+
+### Additional evidence
+
+- 2026-12-07: The MiniMax-H3 Ref2VA implementation needs two companion ComfyUI nodes. One does reference encoding and codec pruning. The other applies the CodecOPSD LoRA to reference rows and removes pruned tokens before the DiT. It is therefore not equivalent to loading the LoRA alone. [Source](https://github.com/Kiteretsu77/CodecOPSD/blob/main/comfyui/README_H3_Ref2VA.md)
+
+### Subsequent developments
+
+- 2026-11-22: CodecOPSD released inference and training code for MiniMax-H3 Ref2VA and MiniMax-H3-Image, including one-command inference and Gradio demos. [Source](https://github.com/Kiteretsu77/CodecOPSD)
+- 2026-11-23: The CodecOPSD research paper was submitted to arXiv. It defines codec-based condition-token pruning and on-policy self-distillation for a DiT adapter. [Source](https://arxiv.org/abs/2611.31184)
+- 2026-11-24: CodecOPSD-H3-Ref2VA weights were released on Hugging Face for MiniMax-H3 reference-to-video generation. [Source](https://github.com/Kiteretsu77/CodecOPSD)
+- 2026-11-27: CodecOPSD-H3-Image weights were released for the separate MiniMax-H3-Image reference-to-image workflow. [Source](https://github.com/Kiteretsu77/CodecOPSD)
+- 2026-12-02: Native ComfyUI support for MiniMax-H3 Ref2VA was added, with example workflows and two custom nodes. [Source](https://github.com/Kiteretsu77/CodecOPSD)
+- 2026-12-08: Native ComfyUI support for MiniMax-H3-Image was added, with Standard and Extra Accelerated workflows. [Source](https://github.com/Kiteretsu77/CodecOPSD)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-02: The old advice to treat CodecOPSD as a conventional LoRA, loaded without reference-token pruning, no longer applies to the native Ref2VA ComfyUI integration. [Source](https://github.com/Kiteretsu77/CodecOPSD/blob/main/comfyui/README_H3_Ref2VA.md)
+
+### Limits and open questions
+
+- The repository URL for the 2026-12-07 release could not be opened in a public browser during research. The exact converted-checkpoint filename and revision history are therefore unconfirmed.
+- Published speed figures are author-reported. They depend on reference count, reference type, resolution, frame count, hardware and additional acceleration settings.
+- The public evidence does not establish that the converted community artifact and the upstream HikariDawn checkpoint are byte-identical.
+
+<!-- Retained base: 10e83d62d6634640186c27a278638897546b1250; article blob: 57d1d694ec01203b72ca5d75c61c200e20969f8a -->
