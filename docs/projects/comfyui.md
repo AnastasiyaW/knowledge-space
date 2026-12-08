@@ -284,3 +284,29 @@ ComfyUI tagged v0.47.4 at commit d7ccaa8 and published two release assets. The r
 
 
 <!-- Retained base: 5953552d6f010c69e76c92d44ce0c533ebb2be06; article blob: 506e26b07da15dfb857251154de386290dcbab83 -->
+
+<!-- live-update:21315e56e17cbc747dd3df4dd9427d5165626a83bd411f8f41a0d6c56617032f -->
+## 2026-12-04 — ComfyUI v0.47.2 published
+
+ComfyUI v0.47.2 was tagged at commit 99f408e with two release assets. The release page has no feature-level notes.
+
+### Usage and practices
+
+- Install through Comfy Desktop, a portable build, Comfy CLI, or a manual Python and PyTorch setup. Take the manual route only when you need control of those dependencies. [Source](https://github.com/Comfy-Org/ComfyUI)
+- Put model files in the documented model directories, or add other locations with extra\_model\_paths.yaml. Then load a template or build a node graph on the canvas. [Source](https://github.com/Comfy-Org/ComfyUI)
+- Set node parameters and run the graph from the Run bar. Use the queue for repeated or batched runs, and save the workflow as JSON for reuse. [Source](https://github.com/Comfy-Org/docs/blob/main/zh/interface/overview.mdx)
+- When adopting a model, start from a maintained workflow template. Save the resulting graph as JSON so the pipeline can be reproduced and shared. [Source](https://github.com/Comfy-Org/ComfyUI)
+- When troubleshooting, disable custom nodes before changing core settings. The project also recommends removing unverified performance flags rather than piling them up. [Source](https://github.com/Comfy-Org/ComfyUI)
+- While developing a graph, keep the default click-to-run queue mode. Automatic rerun modes can enqueue work again and again after each graph change. [Source](https://github.com/Comfy-Org/docs/blob/main/zh/interface/overview.mdx)
+
+### Additional evidence
+
+- 2026-12-04: The release is tagged at commit 99f408e, shows two release assets, and was tagged at 01:28. The page has no feature-level notes, so no specific capability change can be attributed to this version. [Source](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2)
+
+### Limits and open questions
+
+- The v0.47.2 release page has no prose notes, so the feature-level scope of this version cannot be established from it.
+- We found no dated public source that attributes any further development event to this subject beyond this release.
+
+
+<!-- Retained base: 581dc8d02c6de142142dbd9bb5f7eac8c008e5db; article blob: 5996435d2d1f0904b4adb4b5975da7621029c570 -->
