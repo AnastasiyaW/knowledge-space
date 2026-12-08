@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1603+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1605+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -763,6 +763,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [ARDY — Public availability](https://happyin.space/projects/ardy/): ARDY is an autoregressive diffusion system for real-time humanoid motion across Core and Unitree G1 rigs.
 - [Arena.ai — Agent Mode](https://happyin.space/projects/arena-ai/): Arena.ai Agent Mode is a browser workspace for multi-step tasks rather than isolated chat responses.
 - [Topaz Labs Astra — Astra development](https://happyin.space/projects/astra/): Topaz Labs Astra is a cloud tool for AI video creators and restoration.
+- [Atlas Viewfinder](https://happyin.space/projects/atlas-viewfinder/): Atlas Viewfinder is a workflow on the Atlas world model that turns photos or generated images into explorable 3D scenes.
 - [AuraFlow](https://happyin.space/projects/auraflow/): A flow-based text-to-image model for local Diffusers and ComfyUI setups or hosted fal inference.
 - [Auto1111SDK](https://happyin.space/projects/auto1111sdk/): Auto1111SDK is a Python library for developers driving local Stable Diffusion workflows from code instead of the Automatic1111 WebUI.
 - [AutoClaw](https://happyin.space/projects/autoclaw/): AutoClaw is a desktop application for delegating research, documents, data analysis, automation, and engineering tasks to an agent.
@@ -1126,6 +1127,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Nano Banana Pro](https://happyin.space/projects/nano-banana-pro/): Nano Banana Pro is Google's Gemini 3 Pro Image model for creators and developers making complex visual assets.
 - [NanoVDR](https://happyin.space/projects/nanovdr/): NanoVDR is a visual-document retrieval system for teams searching PDF pages, reports, and page images. It acts as a query-side replacement rather than a standalone document indexer.
 - [NAVA](https://happyin.space/projects/nava/): NAVA is a local joint audio-video model for text-to-audio-video, first-frame image continuation, audio-only generation, and reference-timbre speech.
+- [Nedo](https://happyin.space/projects/nedo/): NeDO is a 110K-parameter graph-network cloth solver for developers comparing learned solvers with VBD, Newton, or GIPC.
 - [Needle 3](https://happyin.space/projects/needle-automation-model/): Needle 3 is a foundation model from Cactus Compute for mobile, wearables, robots, smart home, automotive and microcontrollers.
 - [Nemotron 3 Super](https://happyin.space/projects/nemotron-3-super/): Nemotron 3 Super is NVIDIA's open hybrid Mamba-Transformer MoE model for teams building agentic systems, programming and long context. Capabilities: reasoning, tool calling, code, context up to 1 m...
 - [NeumaTex](https://happyin.space/projects/neumatex/): NeuMatEx — a research pipeline for graphics and 3D-asset teams that turns a known 3D model plus multi-view images into a relightable neural material rather than PBR texture maps.
