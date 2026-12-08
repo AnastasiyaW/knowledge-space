@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1605+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1606+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1365,6 +1365,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [VLC media player — Video enhancement](https://happyin.space/projects/vlc-media-player/): VLC media player is an open-source media player for users who need a single client instead of the OS default player: local files, discs, network URLs, NAS, and Chromecast.
 - [Vllm](https://happyin.space/projects/vllm/): vLLM is an open-source engine for teams serving language and multimodal models through Python or an OpenAI-compatible HTTP API.
 - [Volumography](https://happyin.space/projects/volumography/): A directory for artists, coders and researchers working with Gaussian Splatting, photogrammetry, NeRF, LiDAR and related 3D/4D capture.
+- [Voxtream3](https://happyin.space/projects/voxtream3/): VoXtream3 is a zero-shot streaming text-to-speech model for developers who need local multilingual speech generation.
 - [WAN 2.2 — WAN](https://happyin.space/projects/wan-2-2/): WAN 2.2 is a line of open video-diffusion models for developers and creators: text-to-video, image-to-video, text-image-to-video, speech-to-video and character animation. Limit: TI2V-5B is stated f...
 - [Wan-Dancer](https://happyin.space/projects/wan-dancer/): Wan-Dancer is a 14B music-to-dance video system for creators who need a long choreographed clip from a portrait, music track and style prompt rather than manually stitching short clips.
 - [WAN Skills](https://happyin.space/projects/wan-skills/): WAN Skills is an Alibaba Wan GitHub package for agent builders. It includes a wan2.7 image-generation-and-editing skill and a PPTX-generation skill. It provides API-call scripts, upload and task-st...
