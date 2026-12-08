@@ -112,3 +112,52 @@ As of 2025-12-27, evaluate MiniMax models by each listed route—MiniMax Agent, 
 - **Subject:** `organization:minimax`, thread `minimax-models-and-products`, 3 dated events 2025-06-18 → 2025-12-27.
 - **Practical note:** As of 2025-12-27, practitioners should evaluate MiniMax model use by the explicitly listed route—MiniMax Agent, the text API, OpenRouter, or Ollama—rather than assuming one interface covers all MiniMax products.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:7dd4b2c5c26e3cbdc68230f95d610ab271173458892743946ad8afda0681486f -->
+## 2026-12-04 — MiniMax details M4 support for Ascend and Zhenwu hardware
+
+MiniMax says M4 runs on Huawei Ascend 950DT and T-Head Zhenwu M890 systems. It credits sparse attention and SSD-backed KV-cache handling. The efficiency claims are the vendor's own.
+
+## 2026-12-04 — MiniMax lists M4 specifications and hosted-service pricing
+
+MiniMax lists M4 as a natively multimodal model with 2.74 trillion total parameters, 66 billion active parameters per token, and one million tokens of context. It is available through MiniMax's hosted services.
+
+## 2026-12-04 — MiniMax research materials report reduced-round ARADI attacks
+
+MiniMax's public research repository reports practical key recovery through eight ARADI rounds. It reports theoretical results for nine through twelve rounds. It does not claim a break of full-round ARADI.
+
+### Usage and practices
+
+- Pick the access route by task: API for integration, M Plan for subscription access, MiniMax Code for coding workflows. [Source](https://www.minimax.io/blog/m4)
+- Estimate token spend before production use. The pricing page lists separate input, output and cached-input rates for MiniMax-M4. [Source](https://platform.minimax.io/docs/pricing/overview)
+- Use the hosted M4 service. Do not plan a local deployment until the weights are published, since the official repository says they come later. [Source](https://github.com/MiniMax-AI/MiniMax-M4)
+- Budget long-context and agent workloads with the documented input, output and cache-read prices, not one blended token rate. [Source](https://platform.minimax.io/docs/pricing/overview)
+- Do not carry reduced-round cryptanalysis results over to deployed encryption standards. MiniMax says its MIM research concerns academic designs, past competition candidates and public challenge parameters. [Source](https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model)
+- Treat M4 throughput and benchmark comparisons as vendor claims until someone reproduces them on comparable hardware and serving conditions. [Source](https://www.minimax.io/blog/m4)
+
+### What practitioners say
+
+- Practitioner commenters noted that the ARADI result concerns a narrow-use cipher and that the full 16-round construction remains unbroken. They cautioned against calling it a general encryption break. (2026-12-04) [Source](https://www.xitter.cf/superalesha/status/2128587653893300526)
+
+### Additional evidence
+
+- 2026-12-04: MiniMax calls M4 natively multimodal. It says its hardware work covers both Huawei Ascend 950DT and T-Head Zhenwu M890 SuperNode systems. It attributes the lower HBM demand to MSA2 sparse attention and MFlashKV SSD cache offload. These are vendor technical claims. [Source](https://www.minimax.io/blog/m4)
+- 2026-12-04: MiniMax lists M4 at 2.74 trillion total parameters, 66 billion active parameters per token and a one-million-token context window. Its official pricing page lists $0.80 per million input tokens, $3.10 per million output tokens and $0.05 per million cached-input tokens. [Source](https://platform.minimax.io/docs/pricing/overview)
+- 2026-12-04: MiniMax's public research repository describes ARADI results as practical key recovery through eight rounds in at most 16 seconds. It characterizes attacks on nine through twelve rounds as theoretical. It does not claim a break of full-round ARADI. [Source](https://github.com/MiniMax-AI/Research)
+
+### Subsequent developments
+
+- 2026-11-20: MiniMax released its cryptanalysis research materials. The company says its internal-only MIM model produced practical key recovery through eight rounds of ARADI and theoretical results for nine through twelve rounds. It states that the work does not affect deployed cryptographic standards. [Source](https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-04: Any guidance that says M4 weights are already available for local deployment is obsolete. The official repository says the weights are still to be released. [Source](https://github.com/MiniMax-AI/MiniMax-M4)
+
+### Limits and open questions
+
+- M4's published benchmark, throughput and hardware-efficiency results are mostly vendor claims. No independent reproduction has been verified.
+- M4 is described as open-weight, but the official repository says weights will be released later. It gives no release date or license in the material reviewed.
+- The M4 release and the internal MIM cryptanalysis project are separate MiniMax development tracks. Public evidence does not show that M4 and MIM share the same capabilities or access conditions.
+
+
+<!-- Retained base: 581dc8d02c6de142142dbd9bb5f7eac8c008e5db; article blob: ad093823e2d43f0b92fb803f0541c4c4bd752074 -->
