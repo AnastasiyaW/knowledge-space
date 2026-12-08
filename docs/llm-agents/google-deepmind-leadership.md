@@ -179,3 +179,42 @@ Google DeepMind leader Koray Kavukcuoglu said progress in recursive self-improve
 - The official sources reviewed do not publicly document the exact internal mechanism, measurements or causal contribution of recursive self-improvement to each release.
 
 <!-- Retained base: 4a10185435270b9a829fe9d4222aceab596efc9c; article blob: cd81194c531a449b118f02a7299782273b9d87c3 -->
+
+<!-- live-update:64acbf5e46474d110cb8901361dd98d5a6e8a9e670db1d640f5bda4c13e0b278 -->
+## 2026-12-07 — Google DeepMind Formal Papers provides Lean 4 formalizations
+
+Google DeepMind's public Formal Papers project provides experimental Lean 4 formalizations and shared supporting code. Its own documentation says kernel checking does not show that a formalization matches the original paper. So the release is not a finished audit of published mathematics.
+
+### Usage and practices
+
+- Open the Formal Papers Atlas, find the work in the catalog, and read its formalization metadata and notes before relying on a formal statement. [Source](https://google-deepmind.github.io/formal-papers/)
+- Clone only the repository for the period you need. Follow the Quickstart and build instructions in the root project, since each period repository is a standalone Lean package. [Source](https://github.com/google-deepmind/formal-papers/blob/main/README.md)
+- If a result depends on background theory, inspect the tracked axiom dependencies with the supplied Lean tooling. Do this before calling it fully proved from the standard trusted base. [Source](https://github.com/google-deepmind/formal-papers/blob/main/README.md)
+- A compiling Lean formalization is evidence about the formal statement. It does not show that the statement matches the original paper. [Source](https://google-deepmind.github.io/formal-papers/)
+- Check for tagged megatheorems and their transitive dependencies before treating a theorem as independently formalized. [Source](https://github.com/google-deepmind/formal-papers/blob/main/README.md)
+- To report a suspected discrepancy, give the source work, the repository path, and the affected Lean module or declaration. A project note is not a correction of the published paper. [Source](https://github.com/google-deepmind/formal-papers/blob/main/README.md)
+
+### What practitioners say
+
+- One mathematics-community discussion points out that a Lean proof may establish only the formalized version. Readers should separate a machine-checked statement from the intended informal problem. (2026-12-06) [Source](https://www.reddit.com/r/mathematics/comments/1ye83bv/formal_papers_a_project_that_has_generated_lean_4/)
+
+### Additional evidence
+
+- 2026-12-07: The public project is narrower than an audit of 60,000 papers. It is an experimental collection of Lean 4 formalizations. Lean checks the generated code. The project says explicitly that a human must verify whether it matches an informal paper's meaning, the megatheorem formulations, and the formalization remarks. A December 7 clarification added that the expected mistakes are in the AI formalizations, not claims that source papers contain errors. [Source](https://google-deepmind.github.io/formal-papers/)
+- 2026-12-07: PaperLib can represent missing background theory as tagged megatheorems backed by private Lean axioms. Users can inspect a formalization's tracked axiom dependencies, so not every downstream theorem should be read as fully derived from standard Lean foundations. [Source](https://github.com/google-deepmind/formal-papers/blob/main/README.md)
+
+### Subsequent developments
+
+- 2026-12-04: Google DeepMind's Formal Papers index repository appeared publicly. PaperLib is a shared library, and formalized works sit in separate period-sharded repositories. This is a formalization release, not a published leadership change. [Source](https://traictory.com/news/2026-12-07-google-deepmind-formal-papers-lean)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-07: The reading that discrepancy or refutation labels in Formal Papers show the corresponding source papers to be erroneous is obsolete. [Source](https://aipingnews.com/en/news/2723-deepmind-formal-papers-clarifies-ai-formalization-errors)
+
+### Limits and open questions
+
+- The subject is labeled as Google DeepMind leadership. Its only dated event and all qualifying public evidence concern the separate Formal Papers project, so no current leadership roles can be established from this material.
+- The public evidence does not support the stated figure of 60,000 papers audited, an ongoing error-audit program, or a direct operational connection between Formal Papers and Left to Solve.
+
+
+<!-- Retained base: f62038c8ca1f2cfbee6e092be54e002ade7c2d45; article blob: a54e23d3e774914ea8652eaea0efed06f687cb6b -->
