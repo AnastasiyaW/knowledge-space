@@ -72,3 +72,42 @@ As of 2026-12-04, SANS AI has three conversion paths: Social, Web, and PDF or Wo
 - **Subject:** project:sans-ai, thread sans-ai-anti-ai-scraping-font-extension, 2 dated events 2026-12-03 → 2026-12-04.
 - **Practical note:** See the usage and practice sections above, with their limits.
 - **Confidence:** medium. The dated supersedes above decide what is obsolete.
+
+<!-- live-update:e53d064456ff6c4247d26e2ebd8064b120501f7cbc68438297b4b8a4f69f0696 -->
+## 2026-12-07 — RMIT releases SANS AI text-scrambling font workflow
+
+SANS AI turns selected text into document-specific glyph mappings. The text stays readable to a person, but ordinary text extraction breaks. It deters passive scraping. It does not stop screenshots or OCR, and it has accessibility costs.
+
+### Usage and practices
+
+- Install SANS AI from the Chrome Web Store. [Source](https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj?hl=en)
+- Pick the workflow you need: Social for supported post editors, Web for an HTML or embed block, PDF and Word for document conversion. [Source](https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj?hl=en)
+- Write normally, select the text, right-click and choose “Obscure with Sans AI”. For the web, paste the generated code into the site’s HTML or embed block. [Source](https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj?hl=en)
+- For a screenplay or manuscript, give the converter a PDF or .docx file and download the converted PDF. [Source](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai)
+- Treat it as a deterrent, not a guarantee. It cannot stop screen capture or text recognition from images. [Source](https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj?hl=en)
+- Test copy, search and machine translation before publishing, because the altered underlying text can break them. [Source](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai)
+- Do not use it for new RMIT student learning resources until screen-reader compatibility exists. RMIT's project page says the current tool is not compatible with screen readers. [Source](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai)
+- Apply it before the material is scraped. Converting a page that is already published does not remove copies that were scraped, downloaded or archived. [Source](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai)
+
+### What practitioners say
+
+- Commenters argued that a scraper could decode a glyph-mapping scheme by reading the page font. They see it as a speed bump for broad ingestion, not lasting protection. They also raised accessibility concerns. (2026-12-04) [Source](https://www.reddit.com/r/ArtificialInteligence/comments/1yd0doe/rmit_launches_sans_ai_a_new_machine_resistant/)
+
+### Additional evidence
+
+- 2026-12-07: The Chrome Web Store lists the extension as version 4.5.8, updated on 2026-12-03. It describes three outputs: social posts, HTML/embed web pages, and protected PDF from PDF or Word input. [Source](https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj?hl=en)
+- 2026-12-07: A hands-on test could not reach the expected right-click action in Google Docs. The tester could still paste text into the extension's conversion field. So the claimed workflow holds only where the context-menu integration is available. [Source](https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475)
+- 2026-12-07: Another report adds that the extension processes text locally and needs no account sign-in. It repeats the screenshot and OCR limit. [Source](https://technews.tw/2026/12/07/ai-proof-font-launched-by-australian-university/)
+
+### Subsequent developments
+
+- 2026-12-03: The Chrome Web Store listing was updated to SANS AI version 4.5.8. [Source](https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj?hl=en)
+
+### Limits and open questions
+
+- No public benchmark shows which crawlers, browser automation, OCR or assistive-technology setups SANS AI defeats or supports.
+- The product materials give no release roadmap and no date for screen-reader compatibility.
+- The reviewed sources do not establish the extension's licensing terms beyond its Chrome Web Store distribution.
+
+
+<!-- Retained base: defc9b9e85b8735cd6173eb4f656f17d04de6a95; article blob: e0138eb43a383ae759a92eef77b4182efcf9fa4c -->
