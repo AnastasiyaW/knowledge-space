@@ -152,3 +152,38 @@ The stated two-day free-v6 giveaway was not independently corroborated by public
 - The subject combines model development, licensing relationships and temporary commercial promotions; these are related but not the same development line.
 
 <!-- Retained base: 7876a70825aba9e9ded52b3d7d82d6d03cd3db6b; article blob: b616b294fc202d5254b81caea0fca26a689fbb4d -->
+
+<!-- live-update:6aa5ea744a9cc0d41f11faa11e849217834a3f5015acd064ad44252ed7a27858 -->
+## 2026-12-07 — Suno plans a human-authored badge and Liner Notes
+
+Suno says creators will be able to opt into private, read-only Liner Notes. For songs with a minimum verifiable amount of human creativity, they will also be able to apply a human-authored badge. The criteria and platform acceptance are not yet published.
+
+### Usage and practices
+
+- For hybrid productions, keep demos, recorded performances, generated material and production records. One practitioner reports that an audio-only AI label does not reliably describe authorship. [Source](https://www.reddit.com/r/SunoAI/comments/1ybir54/ai_detection_is_flawed_and_provenance_will_remain/)
+
+### What practitioners say
+
+- One practitioner reports that a track they wrote and recorded themselves, then remastered with Suno, received an AI label. They argue that distributors need process provenance, not audio-only detection. (2026-12-03) [Source](https://www.reddit.com/r/SunoAI/comments/1ybir54/ai_detection_is_flawed_and_provenance_will_remain/)
+
+### Additional evidence
+
+- 2026-12-07: Suno said Liner Notes will be private, read-only links. Creators can opt in and share them with platforms, distributors or collaborators. The planned human-authored badge requires a minimum verifiable amount of human creativity, but Suno did not specify the threshold. [Source](https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem)
+- 2026-12-07: Suno said more than 80% of tracks on its platform use Custom Mode, where creators define lyrics, style and title separately. It did not say that this alone qualifies a work for the planned badge. [Source](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
+- 2026-12-07: Suno says creators of songs with a minimum verifiable amount of human creativity will have the option to apply a human-authored badge. [Source](https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem)
+
+### Subsequent developments
+
+- 2026-09-09: Suno introduced the v6 model family and said it was released in partnership with artists and producers including WMG and BMG. v6 became the current generation, and earlier models were retired for new generations. [Source](https://help.suno.com/en/articles/13924481)
+
+### Superseded guidance (retained for history)
+
+- 2026-09-09: Guidance to pick a pre-v6 Suno model for a new generation is obsolete. Earlier models are retired, but their existing songs remain available and can still be shared, remastered or covered. [Source](https://help.suno.com/en/articles/13924481)
+
+### Limits and open questions
+
+- Suno has not published the minimum verifiable human-creativity threshold for the planned badge.
+- The public sources do not establish a release date, a workflow, or acceptance by platforms or distributors for Liner Notes or the badge.
+- Suno's product development and its industry relationships are both in play here. The evidence connects them through provenance and monetization policy, but does not document a formal joint industry standard.
+
+<!-- Retained base: c04069ab5b917078ea74ea3732e8dca0f775ed1f; article blob: fef1ae004adb1506b1f340a6a5a931c6e788d6e1 -->
