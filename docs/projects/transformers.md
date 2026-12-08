@@ -271,3 +271,40 @@ Transformers v5.27.0 adds Cohere ASR v2 support for the Cohere Transcribe 2.0 ch
 
 
 <!-- Retained base: 5953552d6f010c69e76c92d44ce0c533ebb2be06; article blob: 6ec381af95980081788ca2eef0ebaa1f92e0203a -->
+
+<!-- live-update:058ee4f75b30dc1f79e4c6cdb7eefe5e81626687d4ab6c043985cbd00c4674af -->
+## 2026-12-07 — Transformers v5.27.0 adds Cohere ASR v2 support
+
+Transformers v5.27.0 adds Cohere ASR v2, also called Cohere Transcribe 2.0 in the integration work. It comes with model-specific long-audio chunking and timestamp alignment.
+
+### Usage and practices
+
+- Install a Transformers release that contains Cohere ASR v2. Load \`CohereLabs/cohere-transcribe-2.0\` with \`AutoProcessor\` and transcribe through the model-specific processor. [Source](https://github.com/huggingface/transformers/issues/51851)
+- For word timestamps, request alignment logits during generation, then call \`align\_word\_timestamps\`. Check Japanese and Chinese results before publishing timestamps. [Source](https://github.com/huggingface/transformers/issues/51851)
+- Do not assume the generic \`automatic-speech-recognition\` pipeline builds the required transcription prompt. Use the documented model-specific request flow. [Source](https://www.arex-research.com/articles/ea496dbe-29a5-456b-9a45-9bb89734cb35)
+- Read the breaking-change list before upgrading. Flash Attention mask overlays now fail loudly instead of being ignored, and MoE and cache behavior changed. [Source](https://github.com/huggingface/transformers/releases/tag/v5.27.0)
+- For CJK transcription with word timestamps, test representative audio and inspect the returned chunks. An unresolved report says byte-fallback characters go missing. [Source](https://github.com/huggingface/transformers/issues/51851)
+
+### What practitioners say
+
+- One practitioner reports that the new word-timestamp alignment can omit byte-fallback Japanese and Chinese characters. As a local workaround they propose merging byte pieces before CTC-label mapping. (2026-12-08) [Source](https://github.com/huggingface/transformers/issues/51851)
+
+### Additional evidence
+
+- 2026-12-07: The implementation entered the library through PR \#51833 under the name Cohere Transcribe 2.0. It adds a Conformer encoder, a Transformer decoder, processor-level long-audio chunking and word-timestamp alignment. The alignment combines a CTC timestamp head with a word-boundary head. [Source](https://github.com/huggingface/transformers/pull/51833)
+
+### Subsequent developments
+
+- 2026-12-08: An open issue reports that CohereAsrV2Processor word-timestamp alignment can omit Japanese or Chinese characters encoded through byte fallback. The report gives a local workaround, not an upstream fix. Validate CJK timestamps before relying on them. [Source](https://github.com/huggingface/transformers/issues/51851)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-07: The old assumption that Flash Attention silently ignores mask overlays no longer holds. v5.27.0 raises an error for that incompatible combination. [Source](https://github.com/huggingface/transformers/releases/tag/v5.27.0)
+
+### Limits and open questions
+
+- The release label says release-v5-20-0, but the dated entry and all checked evidence concern v5.27.0. It looks like a label mismatch.
+- The CJK timestamp issue was reported against main as 5.28.0.dev0, not a confirmed packaged v5.27.0 install. Whether it affects the release package is unverified.
+
+
+<!-- Retained base: defc9b9e85b8735cd6173eb4f656f17d04de6a95; article blob: b80692c920faabab5ca9226c0246f62574f2cd16 -->
