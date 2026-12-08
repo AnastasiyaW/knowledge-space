@@ -121,3 +121,45 @@ Tesla Reality View is a real-time third-person view of the car and its surroundi
 
 
 <!-- Retained base: 334a38d410834ee22372638afd4e803b614ae2b4; article blob: 8db8e0891d82f3ff14b5068f993405acec534b83 -->
+
+<!-- live-update:e26b71ed6822d5c71f52bc20b9d31829c1559a2f9c7965348164a7de27bfcf58 -->
+## 2026-12-07 — Tesla and SpaceX terminate merger discussions
+
+Tesla's December 7 filing says the two companies ended talks on a possible business combination. Their special committees could not agree on terms, including valuation. Tesla dissolved its committee and ended its advisers' engagements.
+
+## 2026-12-07 — Tesla and SpaceX terminate merger discussions
+
+Tesla's December 7 filing says the two companies ended talks on a possible business combination. Their special committees could not agree on terms, including valuation. Tesla dissolved its committee and ended its advisers' engagements.
+
+### Usage and practices
+
+- Check Tesla's latest regulatory filing to see whether a deal is under evaluation, signed, or terminated. [Source](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm?embed=true)
+- Read the outcome as terminated talks, not as a product, service or operational integration to adopt. [Source](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm?embed=true)
+- A special committee is a way to evaluate a deal, not proof that one will happen. Tesla's earlier disclosure said no transaction was assured. [Source](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm)
+- For a corporate-action decision, use the issuer's filed status. Tesla's later 8-K records the termination, the valuation impasse, the committee's dissolution and the end of the adviser engagements. [Source](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm?embed=true)
+
+### What practitioners say
+
+- One community discussion argued that valuation expectations between two similarly sized companies made approval difficult. This is a participant's opinion, not a company disclosure. (2026-12-07) [Source](https://www.reddit.com/r/SpaceXLounge/comments/1yf6jc9/tesla_and_spacex_end_talks_over_merger_in/)
+
+### Additional evidence
+
+- 2026-12-07: Tesla's filing adds that both special committees negotiated the potential combination and could not agree on terms, including valuation. Tesla ended its advisers' engagements when it dissolved its committee. [Source](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm?embed=true)
+- 2026-12-07: Tesla's filing adds that both special committees negotiated the potential combination and could not agree on terms, including valuation. Tesla ended its advisers' engagements when it dissolved its committee. [Source](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm?embed=true)
+
+### Earlier development
+
+- 2026-10-21: Tesla disclosed that its board had formed a special committee of disinterested directors to explore a deeper relationship with SpaceX, including a potential business combination. It said a transaction was not assured. [Source](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm)
+
+### Superseded guidance (retained for history)
+
+- The claim that a potential Tesla-SpaceX business combination remained under active special-committee evaluation was obsolete as of 2026-12-07, when Tesla's filing recorded the termination. [Source](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm?embed=true)
+
+### Limits and open questions
+
+- The supplied subject name refers to Tesla Optimus worker resistance, but the reviewed events and verified sources concern Tesla-SpaceX merger discussions. No source found connects the reported merger outcome to an Optimus worker-resistance development.
+- The two reviewed event entries share the same Reuters URL and the same-day corporate outcome. No source identified distinct underlying developments for them.
+- No practitioner workflow exists for adopting a terminated corporate-combination discussion as a tool or product.
+
+
+<!-- Retained base: 5953552d6f010c69e76c92d44ce0c533ebb2be06; article blob: ef5a52b2280d32fc43195da63c61cecc49fdf5b3 -->
