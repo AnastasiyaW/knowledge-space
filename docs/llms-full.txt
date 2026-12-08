@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1611+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1612+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1083,6 +1083,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [MAGI-2](https://happyin.space/projects/magi-2/): MAGI-2 Preview is a 114B-parameter unified audio-video MoE model for teams generating 10-second clips with synchronized audio locally from text or images.
 - [MagicMakeup Transfer](https://happyin.space/projects/magicmakeup/): MagicMakeup Transfer is an image-to-image makeup-transfer system with region control for research users who prepare face crops and masks.
 - [MagicQuill](https://happyin.space/projects/magicquill/): MagicQuill is a research image editor for artists who need local control beyond prompt-only inpainting.
+- [MAI Transcribe 2.5](https://happyin.space/projects/mai-transcribe-2-5/): MAI Transcribe 2.5 is a Microsoft speech-to-text model for captions, meetings, call analysis and voice agents.
 - [Mamba GPU-kernel optimization](https://happyin.space/projects/mamba/): Mamba GPU-kernel optimization is a research-and-implementation path for practitioners using Mamba-2 and Mamba-3 sequence-model layers.
 - [Manga2Animate](https://happyin.space/projects/manga2animate/): Manga2Animate is a multi-agent framework from National Yang Ming Chiao Tung University that turns a few manga pages and a character reference into an animation faithful to the source. It follows re...
 - [Marionette — Public project release](https://happyin.space/projects/marionette/): Marionette is Alaya Lab's pipeline for world-model researchers: ActionGPT and PoseGPT predict a 276-dimensional articulated state, a deterministic bridge renders the geometry, and a fine-tuned Wan2...
