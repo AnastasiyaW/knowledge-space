@@ -322,3 +322,35 @@ Claude is an Apple Watch voice app for conversations on all plans, subject to wa
 - The official documentation does not give a global rollout schedule beyond the listed plan and organization restrictions.
 
 <!-- Retained base: 38028c8df88bdf24db8f3e65fe50e44225b557ff; article blob: 8db8802f8ab8f19a1049297325a99f7e3a973e57 -->
+
+<!-- live-update:e2e66fa1f7053abf0f295772cb54e4bcd25b34d42256ed4bafaedba9471fbffa -->
+## 2026-12-07 — Third-party Claude prototype guides Ryze Tello to a reference painting
+
+A third-party prototype used an unnamed Claude model to pick constrained Ryze Tello drone moves. External software checked depth, blocked unsafe moves and verified that a reference painting was centered. It was not an announced Anthropic flight-control feature.
+
+### Usage and practices
+
+- Choose between direct Messages API calls and Managed Agents for stateful agent sessions. With direct calls the developer manages conversation state and tool loops. [Source](https://platform.claude.com/docs/zh-CN/home)
+- Select a model against the capability, latency and cost the application needs. Test it with representative prompts and data before changing models or effort settings. [Source](https://platform.claude.com/docs/zh-CN/about-claude/models/choosing-a-model)
+- Build an evaluation set from real prompts and data. Compare accuracy, response quality and edge-case behavior, then weigh the result against cost before changing models. [Source](https://platform.claude.com/docs/zh-CN/about-claude/models/choosing-a-model)
+- For physical prototypes, keep model decisions behind independent controls: constrained tool calls, an external collision veto and an outcome checker. Do not let the model issue flight commands directly. [Source](https://oleksgorpynich.com/blog/claude-drone)
+
+### What practitioners say
+
+- One practitioner reports that a model decision time of roughly 5.6 seconds is unsuitable for real-time drone control. They recommend cutting latency with a specialized provider or model, possibly with local inference. (2026-12-05) [Source](https://oleksgorpynich.com/blog/claude-drone)
+
+### Additional evidence
+
+- 2026-12-07: The build ran an unnamed Claude model on a Mac. Claude chose tool calls and did not send drone commands itself. Depth Anything V2 estimated depth. A collision guard rejected moves that ended within 0.35 m of observed obstacles. A separate matcher checked whether the painting was centered. The reported median loop was about 9 seconds, of which 5.6 seconds was Claude's decision. [Source](https://oleksgorpynich.com/blog/claude-drone)
+
+### Subsequent developments
+
+- 2026-07-24: Anthropic and Andon Labs published Project Pilot and Drone-Bench. They evaluated 15 models on indoor drone reconstruction, localization, navigation, detection and following. Claude Fable 5 performed best. Reconstruction errors still prevented autonomous room-to-room navigation in the physical demonstration. [Source](https://www.anthropic.com/research/project-pilot)
+
+### Limits and open questions
+
+- The drone prototype does not name the exact Claude model, the API configuration or a reproducible success rate.
+- This is a third-party implementation report, not an Anthropic product-development announcement.
+
+
+<!-- Retained base: defc9b9e85b8735cd6173eb4f656f17d04de6a95; article blob: cbd4a5824e20ce617c203383abb27ddaf54eeea3 -->
