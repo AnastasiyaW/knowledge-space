@@ -238,3 +238,36 @@ Transformers v5.26.0 adds the Qwen4 and Qwen4 MoE model classes, Molmo3 groundin
 - No useful Simplified Chinese-language source was qualified.
 
 <!-- Retained base: ee066b8f18764621b487e9175453e56423a07a3f; article blob: a562ec9022c779a6bfb98a346572607d752c77fd -->
+
+<!-- live-update:7e1464bbf9881bc8039bf2c760f1b4ba9f9a60b34aa85828d04655e90cf41434 -->
+## 2026-12-07 — Transformers v5.27.0 adds Cohere ASR v2 support
+
+Transformers v5.27.0 adds Cohere ASR v2 support for the Cohere Transcribe 2.0 checkpoint. It covers long-audio processing and word-timestamp alignment. The release also fixes kernels, device maps and tensor parallelism.
+
+### Usage and practices
+
+- Create an isolated Python environment. Install the stable Transformers release with its PyTorch extra and pin the version, so deployments stay reproducible. [Source](https://huggingface.co/docs/transformers/main/en/installation)
+- Load the checkpoint and its processor from the Hub. For Cohere Transcribe 2.0, use the processor and model support added by the Cohere ASR v2 integration. [Source](https://github.com/huggingface/transformers/pull/51833)
+- Before moving an existing application to v5.27.0, apply the v5 migration guide. Retest the model-loading, generation, preprocessing and training paths your application uses. [Source](https://github.com/huggingface/transformers/blob/main/MIGRATION_GUIDE_V5.md)
+- Read the model card for every checkpoint. Model-specific arguments, chat templates and minimum Transformers versions can differ. [Source](https://github.com/huggingface/transformers/blob/main/README.md?plain=1)
+- Treat a v5 upgrade as a migration. Replace removed APIs and validate behavior, so nothing depends on deprecated v4 interfaces. [Source](https://github.com/huggingface/transformers/blob/main/MIGRATION_GUIDE_V5.md)
+- For Cohere ASR v2 word timestamps in Japanese or Chinese, check that every expected character appears in the timestamp chunks until the open byte-fallback issue is resolved. [Source](https://github.com/huggingface/transformers/issues/51851)
+
+### What practitioners say
+
+- One practitioner reports that Japanese and Chinese characters encoded through tokenizer byte fallback can be missing from Cohere ASR v2 word-timestamp output, although they appear in the transcript. (2026-12-08) [Source](https://github.com/huggingface/transformers/issues/51851)
+
+### Additional evidence
+
+- 2026-12-07: The merged implementation names `CohereLabs/cohere-transcribe-2.0` as the supported product checkpoint. It adds a Conformer encoder, a Transformer decoder, long-audio chunking in the processor, and CTC plus word-boundary timestamp alignment. The pull request merged with 131 checks passing. [Source](https://github.com/huggingface/transformers/pull/51833)
+
+### Subsequent developments
+
+- 2026-12-08: A practitioner reported that `CohereAsrV2Processor.align_word_timestamps` can omit byte-fallback characters from Japanese and Chinese timestamp chunks. The report affects a development build and is still open. If you need word timestamps for these languages, validate the output before relying on it. [Source](https://github.com/huggingface/transformers/issues/51851)
+
+### Limits and open questions
+
+- The open timestamp-alignment report was filed against `5.28.0.dev0`. Whether it affects the released 5.27.0 package is not established by the available evidence.
+
+
+<!-- Retained base: 5953552d6f010c69e76c92d44ce0c533ebb2be06; article blob: 6ec381af95980081788ca2eef0ebaa1f92e0203a -->
