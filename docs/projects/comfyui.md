@@ -253,3 +253,34 @@ ComfyUI v0.46.2 frees memory correctly after a model unload, accepts empty or co
 
 
 <!-- Retained base: 920dbb58535f380ce6f504f4bf46e46819eaeaee; article blob: 4fad8c869d812b7ba0fcc24388a7905b84c6f44e -->
+
+<!-- live-update:1c6b759cbbe31192b0326e6640c638e483eedffd1f8dde011bb70d1b62f1cc84 -->
+## 2026-12-07 — ComfyUI v0.47.4 tagged
+
+ComfyUI tagged v0.47.4 at commit d7ccaa8 and published two release assets. The release page showed no feature notes when checked.
+
+### Usage and practices
+
+- Install Comfy Desktop, pick a local build or Comfy Cloud, and finish the setup for your platform. [Source](https://docs.comfy.org/installation/desktop/overview)
+- Open the canvas, add and connect nodes, pick models from the model library, then press Run to queue the graph. [Source](https://docs.comfy.org/interface/overview)
+- On a local installation, use Custom Nodes Manager to browse, install and manage third-party nodes when a workflow needs them. [Source](https://support.comfy.org/articles/9321608144-installing-custom-nodes)
+- Prefer Comfy Desktop for a new installation. Use a local build when you need local files and custom-node management, or Cloud when you need hosted GPU execution. [Source](https://docs.comfy.org/installation/desktop/overview)
+- Keep models in the documented model directories, or configure extra\_model\_paths.yaml to share a model store with another interface. [Source](https://github.com/Comfy-Org/ComfyUI/blob/master/README.md)
+- Take a manager snapshot before broad node updates. Restoring takes effect on the next ComfyUI startup, and it is incomplete for nodes not managed by Git. [Source](https://github.com/Comfy-Org/ComfyUI-Manager)
+- Treat restored custom-node folders as incomplete until their dependencies are restored. A practitioner reports that copied folders alone omit packages installed into the former Python environment. [Source](https://www.reddit.com/r/comfyui/comments/1yeizzy/fresh_comfyui_portable_install_question_about_old/)
+
+### What practitioners say
+
+- One practitioner reports that copying custom-node folders into a fresh portable installation is not enough, because node-specific Python dependencies do not transfer. They recommend restoring dependencies or using a saved snapshot. (2026-12-07) [Source](https://www.reddit.com/r/comfyui/comments/1yeizzy/fresh_comfyui_portable_install_question_about_old/)
+
+### Additional evidence
+
+- 2026-12-07: The v0.47.4 tag points to commit d7ccaa8, was tagged at 21:26, and lists two release assets. The public release page exposed no release-note details at the time checked. [Source](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4)
+
+### Limits and open questions
+
+- The v0.47.4 release page gives the tag, commit, time and assets, but showed no feature-level release notes when checked.
+- Only this release tag was reviewed, so it does not establish a feature-by-feature development history.
+
+
+<!-- Retained base: 5953552d6f010c69e76c92d44ce0c533ebb2be06; article blob: 506e26b07da15dfb857251154de386290dcbab83 -->
