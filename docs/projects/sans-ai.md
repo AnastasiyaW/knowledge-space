@@ -111,3 +111,38 @@ SANS AI turns selected text into document-specific glyph mappings. The text stay
 
 
 <!-- Retained base: defc9b9e85b8735cd6173eb4f656f17d04de6a95; article blob: e0138eb43a383ae759a92eef77b4182efcf9fa4c -->
+
+<!-- live-update:fe7785f807936c65bd3f4cf9b3490c76b4c10a934d15927727a06741a2079012 -->
+## 2026-12-04 — SANS AI releases a Chrome workflow to deter bulk text scraping
+
+SANS AI changes the character data behind readable text, so copied or scraped output comes out garbled. The Chrome listing and project page call it a deterrent for large-scale extraction. It does not stop screenshots or image-based text recognition.
+
+### Usage and practices
+
+- Install SANS AI from the Chrome Web Store. Pick social, web or document publishing, write as usual, select the text and choose Obscure with Sans AI from the right-click menu. [Source](https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj?hl=en)
+- For a website with an HTML or embed block, paste the generated output with the SANS AI font. For a PDF or Word file, drag in the document and download the converted PDF. [Source](https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj?hl=en)
+- Run it before first publication if the aim is to deter passive scraping. Changing a page later cannot remove copies already scraped, downloaded or archived. [Source](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai)
+- Before publishing protected text, check copying, search, translation and assistive-technology compatibility. The tool gives no protection against screenshots or image OCR. [Source](https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai)
+
+### What practitioners say
+
+- One practitioner argues that a document-specific substitution font can be decoded by mapping its glyphs. If so, wide use may add only a small processing cost for a scraper. This is an unverified community claim, not a product test. (2026-12-05) [Source](https://www.reddit.com/r/ArtificialInteligence/comments/1yd0doe/rmit_launches_sans_ai_a_new_machine_resistant/)
+- A technical blog reports accessibility and search trade-offs. It concludes that the approach may burden blind readers and offers limited resistance to determined scraping. Its code-analysis claims are not independently verified here. (2026-12-05) [Source](https://tokenstrom.com/posts/sans-ai-fact-check-the-anti-ai-font-mostly-locks-out-blind-readers/)
+
+### Additional evidence
+
+- 2026-12-04: The Chrome Web Store lists the current extension as version 4.5.8, updated on December 3. It gives separate workflows for plain-text social posts, HTML or embed-block websites, and PDF or Word input. It also calls the product a deterrent, not a guarantee. [Source](https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj?hl=en)
+- 2026-12-04: The Register tested Google Docs and found no right-click option. The extension offered a field for pasting text and converting it instead. This narrows the claimed interaction flow for that editor. [Source](https://www.theregister.com/ai-and-ml/2026/12/04/australian-university-and-ad-agency-create-a-font-ai-cant-read/5314475)
+
+### Subsequent developments
+
+- 2026-12-03: The Chrome Web Store recorded SANS AI version 4.5.8 as updated. The extension is offered by TBWA Melbourne. [Source](https://chromewebstore.google.com/detail/sans-ai/deppnpihfgjhhfenghjjnjojemlhlnaj?hl=en)
+
+### Limits and open questions
+
+- The first-party material does not publish a reproducible resistance test against current OCR or multimodal models.
+- Public sources do not say whether the December 3 update changed behavior from an earlier release.
+- The community claims about cheap decoding and accessibility impact need independent reproduction before anyone treats them as technical conclusions.
+
+
+<!-- Retained base: 581dc8d02c6de142142dbd9bb5f7eac8c008e5db; article blob: e30e49f6ac73bb89cdee8ff6e6147561c0945dd9 -->
