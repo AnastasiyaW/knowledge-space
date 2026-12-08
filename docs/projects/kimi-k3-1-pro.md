@@ -117,3 +117,43 @@ NVIDIA published Moonshot AI's Kimi K3.1 Pro in NVFP4 on Hugging Face. It is a m
 
 
 <!-- Retained base: 2ad0de93905b418f27c881816721b53a60120d4b; article blob: 72dc82c72af6f0840e851f11abbb72a883fe88df -->
+
+<!-- live-update:1fd0c306ccc7b8c91327066f9c7dc6bd87e103f95a268cc7fcd001690b0ba015 -->
+## 2026-12-07 — Kimi K3.1 Pro reported with a reduced-refusal API variant
+
+A third-party report describes a Kimi K3.1 Pro API variant meant to refuse less. The method of modification and the effect on performance are not independently disclosed.
+
+## 2026-12-07 — Kimi K3.1 Pro reported with a reduced-refusal API variant
+
+A third-party report describes a Kimi K3.1 Pro API variant meant to refuse less. The method of modification and the effect on performance are not independently disclosed.
+
+### Usage and practices
+
+- Use `kimi-k3.1-pro` through the official API, or serve the official weights with a supported engine such as vLLM or SGLang. [Source](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/README.md)
+- For multi-turn tool use, send the full previous assistant message back in the next request, with its reasoning content and tool calls. [Source](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/README.md)
+- With the reported third-party variant, check the returned model field on every request. The service reports that it falls back to a different model automatically when the variant is unavailable. [Source](https://habr.com/ru/articles/1116748/)
+- Set a generous output-token limit for reasoning tasks. The third-party report warns that a small maximum can be used up by thinking before any visible answer appears. [Source](https://habr.com/ru/articles/1116748/)
+- Compare benchmark results only with their stated effort, sampling, tool and harness settings. The official model card says its results use specified evaluation configurations. [Source](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/README.md)
+- Check the official Kimi K3.1 Pro License before a local deployment, modification or redistribution. [Source](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/blob/main/README.md)
+
+### Additional evidence
+
+- 2026-12-07: The reported variant is exposed as the third-party API model ID `kimi-k3.1-pro-uncensored`. The report says refusal behavior was altered in the weights. It does not disclose the method, the modified components or the scope of the intervention. [Source](https://habr.com/ru/articles/1116748/)
+- 2026-12-07: The reported variant is exposed as the third-party API model ID `kimi-k3.1-pro-uncensored`. The report says refusal behavior was altered in the weights. It does not disclose the method, the modified components or the scope of the intervention. [Source](https://habr.com/ru/articles/1116748/)
+
+### Subsequent developments
+
+- 2026-10-24: Kimi K3.1 Pro was announced as the first K3.1-series model, available across Kimi products and through the API. The full weights were scheduled for release by November 4. [Source](https://www.kimi.ai/blog/kimi-k3-1-pro?trk=public_profile__reactions-text)
+- 2026-11-26: The third-party reduced-refusal weights were reportedly updated after early agent-task failures. The report says completed tasks rose from one to three out of five on the same test set. [Source](https://habr.com/ru/articles/1116748/)
+
+### Superseded guidance (retained for history)
+
+- 2026-11-26: Early reduced-refusal derivative weights are not the current reported build. A later update is reported to have improved agent-task completion. [Source](https://habr.com/ru/articles/1116748/)
+
+### Limits and open questions
+
+- No first-party source was found for the reduced-refusal derivative, its exact artifact, its modification procedure or the claimed lead over other open-weight models.
+- The two reviewed entries point to the same report. They appear to describe one third-party variant, not two independently documented releases.
+
+
+<!-- Retained base: c04069ab5b917078ea74ea3732e8dca0f775ed1f; article blob: 5d9aba35bc3cfd851993dc90101d17201d3fc17e -->
