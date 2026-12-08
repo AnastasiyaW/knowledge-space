@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1600+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1601+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1106,6 +1106,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [MLSLabsRenderer-Lite](https://happyin.space/projects/mlslabsrenderer-lite/): MLSLabsRenderer-Lite is a free Unreal Engine 5 plugin for real-time rendering of 3D Gaussian Splatting and 4D Gaussian sequences on Win64.
 - [Modality Forcing — Depth Prediction](https://happyin.space/projects/modality-forcing/): Modality Forcing is a post-training recipe and released BF16 FluxRGBD checkpoint for people who need one model for text-to-RGB-D, image-to-relative-depth, or depth-to-image work.
 - [Model Carving](https://happyin.space/projects/model-carving/): Model Carving is research code and a pretraining method for researchers evaluating training-time architecture search in Transformers.
+- [Model Context Protocol](https://happyin.space/projects/model-context-protocol/): Model Context Protocol is an open protocol for developers who connect AI hosts to external tools, resources, prompts and services.
 - [Modly](https://happyin.space/projects/modly/): Modly is a local alternative to cloud image-to-3D tools such as Meshy for creators who run models on their own hardware.
 - [Moebius — Public availability](https://happyin.space/projects/moebius/): Moebius is an open image-inpainting framework for developers who supply an image and matching mask.
 - [Molmo 3](https://happyin.space/projects/molmo-3/): Molmo 3 is an open vision-language model family from Ai2 for visual grounding and 3D spatial perception, in 4B and 8B variants.
