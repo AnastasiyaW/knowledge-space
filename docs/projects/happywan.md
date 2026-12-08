@@ -1,0 +1,102 @@
+---
+title: "Happywan"
+category: "projects"
+date: 2026-12-07
+tags: ["happywan", "happywan-model-release", "project"]
+aliases: ["Happywan"]
+---
+
+# Happywan
+
+HappyWan is Alibaba's video-generation model for creators and developers, with text-to-video, editing and extension through an API.
+
+**Development line:** project:happywan · thread happywan-model-release  
+**Last event:** 2026-12-07 · 5 dated since 2026-12-07 · **Researched:** 2026-12-08 · confidence: medium
+
+## What it is
+
+HappyWan is an All-in-One video-generation model for creators and developers. It works as an API option for controlled short-form production, if its regional endpoint requirements fit the deployment.
+
+- Text-to-video
+- Image-to-video guided by first and last frames
+- Reference-guided generation
+- Editing and extension of existing clips
+- Input of text, images, video and audio
+- Audio generated together with the video
+
+Limit: up to 45 seconds, 1080P, 24 fps, and 70 reference inputs per request.
+
+## Development line
+
+- **2026-12-07 — Alibaba releases HappyWan video generation model.** Alibaba combined the Wan and HappyHorse teams to release HappyWan. It makes 1080p video with audio, takes up to 70 reference inputs and edits existing clips. It is available via API \(about $9 for 45 seconds at Full HD\) and on Higgsfield. The post reports blind-comparison wins over Seedance 2.5, Kling 4.0, and Wan 3.0. These are the author's claims.
+- **2026-12-07 — Alibaba merges Wan and HappyHorse teams into HappyWan video generator.** Alibaba combined the Wan and HappyHorse teams into HappyWan. It makes clips up to 45 seconds at 1080p with native audio, and supports multi-reference input, video editing and extension, and a first/last-frame mode. The post cites per-second pricing. It also cites a first-place ranking in 90k blind comparisons on Higgsfield Arena under the codename Black Falcon.
+- **2026-12-07 — Alibaba merges Wan and HappyHorse teams into HappyWan video generator.** Alibaba combined its Wan and HappyHorse teams into HappyWan. It makes clips up to 45 seconds at 1080p with native audio. It supports multi-reference input \(up to 70 references\), editing and scene extension, durations of 2-45 seconds and 7 aspect ratios. Pricing is listed at about $0.25 per second in 1080p and $0.13 per second in 720p. The model was earlier tested under the name Black Falcon on Higgsfield Arena, where it ranked first across 90 thousand blind comparisons.
+- **2026-12-07 — HappyWan \(Wan 4.0\) released with 45-second video and 70 media references.** Alibaba's HappyWan \(Wan 4.0\) was built from the merged Wan and HappyHorse teams. It is available with 45-second generation, up to 70 media references per generation, bidirectional video extension, native audio and output up to 1080p. Per-second pricing is unchanged from Wan 3.0.
+- **2026-12-07 — Alibaba merges Wan and HappyHorse into 45-second 1080p video generator.** Alibaba combined the Wan and HappyHorse teams into one video generation model. It makes videos up to 45 seconds at 1080p in one pass, with native audio, up to 70 reference inputs per request, clip editing and extension, and first/last-frame control. The post lists pricing of about $0.25 per second at 1080p and $0.13 at 720p. It says the model was tested under the codename Black Falcon in Higgsfield Arena, where it ranked first across 90 thousand blind comparisons.
+- **2026-12-07 — other reporting on this date.**
+  - The official API reference names two API models, \`happywan\` and \`happywan-prime\`. Prime is documented as faster, with the same capability as the standard model. The default output frame rate is 24 fps. (2026-12-07) — <https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference>
+  - Alibaba Cloud’s model-selection guide lists both HappyWan tiers for text-to-video, first-frame or first-and-last-frame generation, reference-to-video, video editing, and video extension. The maximum is 45 seconds, with 480P, 720P, or 1080P output. (2026-12-07) — <https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/video-generate-edit-model>
+  - The official API splits the 70 references into 50 images, 10 videos, and 10 audio clips. It treats edit and extension as separate task types, not as ordinary prompt generation. (2026-12-07) — <https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference>
+  - The documented API model name is \`happywan\`, not \`Wan 4.0\`. Alibaba Cloud lists \`wan3.0-video\` and \`wan3.0-video-prime\` separately, with a 30-second maximum. The available documentation therefore does not establish a formal version rename or replacement relationship. (2026-12-07) — <https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/video-generate-edit-model>
+  - The official API is asynchronous: callers create a task, then retrieve it. Result links and task IDs are kept for 24 hours, so download results promptly or move them to durable storage. (2026-12-07) — <https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference>
+  - The page reports an Arena reading of 933 votes. It says Alibaba and Higgsfield had not officially confirmed that Black Falcon was HappyWan. (2026-12-08) — <https://modelbrief.app/zh/happywan/>
+  - The page says “Wan 4.0” appears only in reseller wording, and Alibaba’s official pages use HappyWan. (2026-12-08) — <https://modelbrief.app/zh/happywan/>
+
+## What changed
+
+The \`happywan\` and \`happywan-prime\` API models now sit in Alibaba Cloud’s video-generation catalog next to the separately documented Wan 3.0 models, not under them. One model family covers generation, multimodal reference input, editing, and extension.
+
+## How to use this
+
+1. Choose \`happywan\` for the standard tier or \`happywan-prime\` for the faster tier. Then create a Model Studio workspace in the region where the model and endpoint will be used.
+  — <https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference>
+2. Set a Model Studio API key as \`DASHSCOPE\_API\_KEY\` and use that workspace’s regional \`maas.aliyuncs.com\` endpoint. A cross-region combination of model, endpoint and key fails.
+  — <https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference>
+3. Submit an asynchronous video-generation task with a prompt or media. Use \`auto\` for text or image generation, \`edit\` for editing, and \`extend\` only with a reference video.
+  — <https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference>
+4. Select the resolution, aspect ratio, duration, and audio setting. The documented maximum is 45 seconds. The reference cap is 50 images, 10 videos, and 10 audio clips.
+  — <https://help.aliyun.com/en/model-studio/happywan-video-generation-api-reference>
+5. Save the returned task ID and poll the task endpoint at a reasonable interval. Download the result before its 24-hour link window ends.
+  — <https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference>
+
+## Best practices
+
+- Treat generation as an asynchronous job. Save the task ID and poll, so you do not submit duplicate requests.
+  — <https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference>
+- Keep the model, endpoint URL, and API key in the same region. Cross-region combinations are documented to fail.
+  — <https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference>
+- Start with simple shots. Then add complex motion and more references, checking faces, lip sync, and text frame by frame. One practitioner reports instability with fast action and many references.
+  — <https://weibo.com/2/detail/5373790842520695>
+
+## What practitioners say
+
+- One practitioner reports that simple shots are a safer start than fast, complex action or heavily referenced scenes. They recommend checking faces, lip sync, and captions by hand before calling an output finished. (2026-12-08)
+  — <https://weibo.com/2/detail/5373790842520695>
+
+## Superseded by this
+
+- Nothing marked obsolete yet.
+
+## Still unknown
+
+- The reviewed material calls the release a merger of Wan and HappyHorse. The official product and API pages reviewed here do not document a formal corporate-team merger or a formal successor relationship to Wan 3.0.
+- No official source reviewed here backs the reported blind-comparison ranking, the benchmark wins, or the 90,000-comparison claim.
+- No reproducible independent report was found on prompt settings, latency or reliability. The single community observation is anecdotal.
+- The public HappyWan product page confirms a creation and editing interface. Its accessible text does not show the API’s full operational limits.
+
+## Sources
+
+| source | title | read |
+|---|---|---|
+| https://help.aliyun.com/en/model-studio/happywan-video-generation-api-reference | HappyWan - Video Generation API Reference | 2026-12-08 |
+| https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference | HappyWan视频生成API参考-大模型服务平台百炼\(Model Studio\)-阿里云帮助中心 | 2026-12-08 |
+| https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/video-generate-edit-model | 视频生成与编辑 - Alibaba Cloud Model Studio | 2026-12-08 |
+| https://www.happywan.cn/ | HappyWan - 万千想象，快乐发生 | 2026-12-08 |
+| https://weibo.com/2/detail/5373790842520695 | 阿里HappyWan视频生成模型实测分析 功能与短板解析 | 2026-12-08 |
+| https://modelbrief.app/zh/happywan/ | HappyWan 专题 | 2026-12-08 |
+
+## Agent brief {#agent-brief}
+
+- **Subject:** project:happywan, thread happywan-model-release, 5 dated events 2026-12-07 → 2026-12-07.
+- **Practical note:** see the usage and practice sections above, with their limits.
+- **Confidence:** medium. The dated supersedes above decide what is obsolete.
