@@ -88,3 +88,40 @@ The current release line packs five ready-to-run video inpainting workflows arou
 - **Subject:** project:comfyui-universal-inpaint, thread comfyui-development, 21 dated events 2023-11-24 → 2026-12-04.
 - **Practical note:** See the usage and practice sections above, with their limits.
 - **Confidence:** high. The dated supersedes above decide what is obsolete.
+
+<!-- live-update:e97268e4286eac4020f732d22b70396cb89082687e2d6a24007d8e817f296849 -->
+## 2026-12-04 — ComfyUI-Universal-Inpaint v0.3.0 adds five video workflows
+
+The release adds Clean Plate removal plus MiniMax H3 workflows for text-guided edits, reference-image replacement, anchor alignment, and two-stage replacement.
+
+## 2026-12-04 — ComfyUI-Universal-Inpaint v0.3.0 adds five video workflows
+
+The release packages five video inpainting workflows built on MiniMax H3 and MiniMax Remover. They use mask-restoration compositing and anchor-frame alignment.
+
+### Usage and practices
+
+- Clone the repository into ComfyUI/custom\_nodes. Then run the documented editor-profile setup command against the ComfyUI root. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/blob/main/README_EN.md)
+- Drop the matching bundled JSON workflow onto the ComfyUI canvas. Replace its video placeholder and, when the workflow needs one, its reference-image placeholder. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/blob/main/README_EN.md)
+- Create and inspect the tracked mask, then describe the masked edit you want. Optionally connect a foreground holdout mask, then queue the workflow. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/blob/main/README_EN.md)
+- Use Clean Plate for object removal. Keep the H3 workflows for text-led edits, reference-based replacement, anchored edits, or two-stage geometry changes. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/blob/main/README_EN.md)
+- Check the tracked-mask timeline before queueing. Use holdout\_mask when a foreground object crosses the edited area. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/blob/main/README_EN.md)
+- Plan H3 work around the documented 16 GB VRAM and 64 GB RAM recommendation, and clear VRAM between batches. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/blob/main/README_EN.md)
+
+### Additional evidence
+
+- 2026-12-04: The release names the five bundled workflow files. They are Clean Plate removal, text-guided H3 inpainting, reference-photo H3 replacement, SIFT-aligned anchor inpainting, and a two-stage clean-plate-plus-H3 replacement. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/releases/tag/v0.3.0)
+- 2026-12-04: The release also adds four frame and geometry helpers. It identifies the full showreel as a 68.5-second 1080p60 asset with eight examples. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/releases/tag/v0.3.0)
+
+### Subsequent developments
+
+- 2026-11-17: v0.1.0 public alpha introduced the video mask editor, SAM3 and optical-flow masking routes, five portable workflows, and Windows/Linux setup guidance. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/releases)
+- 2026-11-17: v0.1.1 revised the mask-editor layout. The explicit Calculate frame, inspect, and Track video sequence stayed. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/releases)
+- 2026-11-17: v0.1.2 fixed SAM3 undo and redo, so an unchanged source, seed frame, and object rectangle keep the approved seed. Completed tracking still needs recalculation before H3. [Source](https://github.com/jimmorisedu-boop/ComfyUI-Universal-Inpaint/releases)
+
+### Limits and open questions
+
+- No independent practitioner report about this exact custom-node pack qualified for inclusion.
+- The English README is a moving main-branch document. Its operating guidance is therefore not a release-pinned v0.3.0 manual.
+
+
+<!-- Retained base: 4c41904a0d1a1bd7167c8a94659f35de6843eadf; article blob: 5afe87456fcf82978600d46cbb931b2a2b2cb6f6 -->
