@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1607+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1608+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -925,6 +925,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Foveal ViT](https://happyin.space/projects/foveal-vit/): Foveal ViT is a foveated Vision Transformer for fine-grained image classification and selective high-resolution refinement.
 - [Frame Extractor](https://happyin.space/projects/frame-extractor/): Frame Extractor is a local GUI and CLI for turning video into a sequence of frames for SfM and Gaussian Splatting. - adapts frame density to camera motion; - supports a fixed interval, selected reg...
 - [FramePack Studio](https://happyin.space/projects/framepack-studio/): FramePack Studio is a local application built on FramePack for creators who need Original and F1 image-to-video generation and video extension without assembling a separate workflow.
+- [Freehand](https://happyin.space/projects/freehand/): Freehand is a local agent harness for developers, built on a roughly 200-word prompt and one Bash interface.
 - [Freepik — Seedance 2.0 integrations](https://happyin.space/projects/freepik-seedance/): Freepik, now Magnific, is a browser creative suite for creators who need Seedance alongside other video-model providers in one AI Video Generator. — Text, image, video, and audio references. — Came...
 - [FreeToken](https://happyin.space/projects/freetoken/): FreeToken is an open-source inference server for running large Mixture-of-Experts models on consumer PCs as an alternative to vLLM and SGLang.
 - [Frida](https://happyin.space/projects/frida/): FRIDA V2 is a model family for teams building semantic search and fixed-option document decisions.
