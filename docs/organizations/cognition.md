@@ -81,3 +81,40 @@ Cognition’s product now combines autonomous Devin sessions, persistent Devin B
 - **Subject:** organization:cognition, thread cognition-funding-and-valuation, 4 dated events 2026-05-27 → 2026-12-04.
 - **Practical note:** see the usage and practice sections above, including their limits.
 - **Confidence:** medium. The superseded items above say what is obsolete.
+
+<!-- live-update:5bd318bf45c5928ae77cc9e802996bb94189703e32d015c83bd0b8def205de56 -->
+## 2026-12-04 — Cognition announces over $3 billion financing at a $78 billion valuation
+
+Cognition says its financing exceeded $3 billion at a $78 billion valuation. It reports a revenue run-rate of over $1.4 billion. Daily merged Devin pull requests are up 95% since September.
+
+### Usage and practices
+
+- Connect and index the repository before you start a session. [Source](https://docs.devin.ai/get-started/first-run)
+- Use Ask mode to inspect the codebase and turn an unclear request into a scoped plan. Then send the plan to Agent mode. [Source](https://docs.devin.ai/get-started/first-run)
+- Select the repository and agent, give concrete context and acceptance criteria, then have Devin implement and test the change. [Source](https://docs.devin.ai/get-started/first-run)
+- Review Devin's pull request under the team's normal branch protections and CI before merging. [Source](https://docs.devin.ai/essential-guidelines/sdlc-integration)
+- Give explicit scope, decisions, relevant files or references, and measurable success criteria. Avoid open-ended requests that need product or architecture choices Devin has not been given. [Source](https://docs.devin.ai/essential-guidelines/instructing-devin-effectively)
+- Require tests, linting, type checks, or other defined validation before a pull request is opened. [Source](https://docs.devin.ai/essential-guidelines/instructing-devin-effectively)
+- Break larger projects into focused sessions that can each be verified. Keep branch protections and human PR review as the release gate. [Source](https://docs.devin.ai/essential-guidelines/sdlc-integration)
+
+### What practitioners say
+
+- One Windows CLI user reported unbounded memory growth in long-lived ACP sessions. Their temporary mitigation: restart the session and resume it. (2026-10-21) [Source](https://github.com/CognitionAI/devin-cli/issues/31)
+
+### Additional evidence
+
+- 2026-12-04: The official announcement says the financing exceeded $3 billion. It names Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir as leaders. It also says daily merged Devin pull requests rose 95% since September. [Source](https://cognition.com/blog/cognition-at-78b)
+- 2026-12-04: Cognition says it raised over $3 billion at a $78 billion valuation. Daily merged Devin PRs rose 95% since September, and revenue run-rate grew to over $1.4B. [Source](https://cognition.com/blog/cognition-at-78b)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-03: The $48 billion valuation Cognition stated in September 2026 is no longer its latest stated valuation. [Source](https://cognition.com/blog/cognition-at-78b)
+
+### Limits and open questions
+
+- The official announcement is dated 2026-12-03, while the live-event date kept here is 2026-12-04.
+- The financing, valuation, revenue, pull-request, and customer-impact figures are company statements. They were not independently audited.
+- No Simplified Chinese-language source met the access and attribution bar.
+
+
+<!-- Retained base: 4c41904a0d1a1bd7167c8a94659f35de6843eadf; article blob: 02029f7d88dda574bb1626e5ef22089a183a7515 -->
