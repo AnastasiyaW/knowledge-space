@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1612+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1613+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -940,6 +940,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Gemini 4 Argon](https://happyin.space/projects/gemini-4-argon/): Gemini 4 Argon is Google's multimodal MoE model for developers, companies and paid Gemini users. It works with text, images and audio, and runs multi-step research, programming, document analysis a...
 - [Gemini 4 Live](https://happyin.space/projects/gemini-4-live/): Gemini 4 Live and Gemini 4 Live Translate are Google's real-time voice and translation model family for developers and people using Gemini products.
 - [Gemini 4 Neon](https://happyin.space/projects/gemini-4-neon/): Gemini 4 Neon is Google's model for developers and teams doing coding, agents, and multimodal knowledge work.
+- [Gemini](https://happyin.space/projects/gemini-4/): Gemini is Google's model line; Gemini 4 comes in Argon, Carbon, Hydrogen and Neon variants for apps and agents.
 - [Gemini app](https://happyin.space/projects/gemini-app/): Gemini is Google's model line and app; on Mac it now runs desktop tasks in a background window for US subscribers.
 - [Gemini Intelligence for Android](https://happyin.space/projects/gemini-intelligence-android/): Gemini Intelligence for Android is a hardware- and region-limited Gemini platform for owners of compatible Android devices.
 - [Gemini (model family)](https://happyin.space/projects/gemini/): Gemini is Google's model family for chat, text, code, images, audio, video, and API integrations.
