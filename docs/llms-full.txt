@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1616+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1617+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1009,6 +1009,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [HunyuanVideo-I2V — Public project availability](https://happyin.space/projects/hunyuanvideo-i2v/): HunyuanVideo-I2V is Tencent’s 2025 local image-to-video stack for teams that need first-frame-guided generation rather than a hosted API.
 - [HY-MT3 translation model](https://happyin.space/projects/hy-mt3/): HY-MT3 is a multilingual translation model family for teams that need local inference or an API migration path.
 - [HY-WU — Tencent Hunyuan](https://happyin.space/projects/hy-wu/): HY-WU — a local research stack for teams with multi-GPU hardware that need image-to-image edits without training an edit-specific LoRA.
+- [Hy3D PolyGen](https://happyin.space/projects/hy3d-polygen/): Hy3D PolyGen 3.0 is a Tencent Hunyuan tool that turns an image or a high-poly model into an editable low-poly mesh for game artists.
 - [Hy3D](https://happyin.space/projects/hy3d/): Hy3D 3.6 is a Tencent Cloud API model for turning images into 3D assets for queued asset-generation pipelines.
 - [Hy4 Flash](https://happyin.space/projects/hy4-flash/): Hy4 Flash is Tencent's open-weights multimodal mixture-of-experts model for document processing, visual analysis and agent workflows.
 - [Hyper-SD](https://happyin.space/projects/hyper-sd/): Hyper-SD is a set of distilled LoRAs and one SDXL UNet for generating images in fewer steps instead of regular multi-step sampling. — N-step LoRA for SDXL, SD1.5, SD3 and FLUX.1-dev. — Unified LoRA...
