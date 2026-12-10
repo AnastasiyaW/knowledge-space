@@ -206,3 +206,44 @@ Google added Gemini 4 Neon to its model lineup.
 
 
 <!-- Retained base: d1ba02224df643e158ed1088f6b68943915278d1; article blob: a6e5e93872b609d72346438864058a1d853e77ac -->
+
+<!-- live-update:4090d72a29036fa20b22aa2cb735bd2365c952cab53caa92a2e8ff82d21787a5 -->
+## 2026-12-09 — Google expands Gemini agent access for businesses
+
+Google began a phased global rollout of the Gemini agent for organizations. It works with Workspace and adds preview minis for recurring work under supervision.
+
+## 2026-12-09 — Google expands Gemini agent access for businesses
+
+Google began a phased global rollout of the Gemini agent for organizations. It works with Workspace and adds preview minis for recurring work under supervision.
+
+### Usage and practices
+
+- Check that the Workspace edition is eligible. Plan for a gradual beta rollout by organization or group. [Source](https://knowledge.workspace.google.com/p/gemini-agent-beta)
+- Give the Gemini agent an outcome to reach across connected Workspace apps, not a list of manual steps. [Source](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)
+- Give each team mini a human owner. Share only the Drive folders, email threads and Chat spaces its role needs. [Source](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)
+- Set approval gates. Review the proposed changes before a sensitive action runs. [Source](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)
+- Apply least-privilege sharing to every mini. Team minis start with no access to private Workspace data. [Source](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)
+- Keep a human in charge of sensitive actions. Do not use beta agents for mission-critical workloads or sensitive repositories. [Source](https://knowledge.workspace.google.com/p/gemini-agent-beta)
+- During beta, agent prompts, memory, outputs and connector data sit outside Workspace DLP scanning. Use the documented Gemini DLP controls to limit Workspace resource types. [Source](https://knowledge.workspace.google.com/p/gemini-agent-beta)
+
+### What practitioners say
+
+- One Gemini Enterprise practitioner found the agent capabilities useful. The enterprise service was often slower and less reliable than regular Gemini for simple tasks. (2026-05-10) [Source](https://www.reddit.com/r/GeminiAI/comments/1rtna0m/google_enterprise_gemini_commercial/)
+- A Chinese HR technology association recommends four things: a human owner for each team mini, limited access, human approval for sensitive decisions, and a review of audit logs. (2026-12-09) [Source](https://www.nacshr.org/news/4618)
+
+### Additional evidence
+
+- 2026-12-09: The rollout is phased worldwide, on web and mobile. Eligible Workspace customers get access gradually. Personal and team minis are preview features, not generally available. [Source](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)
+- 2026-12-09: The agent is optimized for Gemini 4 Neon and routes work dynamically across Gemini 4 Argon and Gemini 4 Hydrogen. Administrators can opt in to Claude Opus 5.5 and Claude Sonnet 5.5. OpenAI models were announced for preview the following week. [Source](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)
+
+### Subsequent developments
+
+- 2026-12-10: Google introduced 20\+ validated partner plugins and support for 300\+ MCP connectors for Gemini agent Team and Enterprise plans. [Source](https://cloud.google.com/blog/topics/partners/introducing-partner-plugins)
+
+### Limits and open questions
+
+- The topic label covers Google AI broadly. The evidence here concerns only the Gemini agent for business and Workspace.
+- The two December 9 entries describe the same release and rest on the same public source. Nothing shows them to be separate events.
+
+
+<!-- Retained base: 32cd262c5713db8cb8204156f4fbb141fa496894; article blob: bc3fab8129be8be49f7bb1b9921a67db830849e9 -->
