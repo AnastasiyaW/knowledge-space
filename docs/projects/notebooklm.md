@@ -112,3 +112,32 @@ From 2025-07-30, practitioners should consider Video Overviews and Studio when s
 - **Subject:** `project:notebooklm`, thread `notebooklm-development`, 1 dated events 2025-07-30 → 2025-07-30.
 - **Practical note:** From 2025-07-30, practitioners should consider Video Overviews and Studio when selecting NotebookLM outputs and workspace workflows, subject to availability in their account.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:03956e4573a321233363d82ac8ebc8934249d0638c3916472cb57ec1e3e22095 -->
+## 2026-12-09 — NotebookLM introduces Comics generation
+
+NotebookLM now has a Comics Studio output, powered by Nano Banana 3. It turns notebook sources or ideas into illustrated stories and concept explainers. Style, language, format and length can be set, and the result can be revised.
+
+### Usage and practices
+
+- Create a notebook. Add the files, URLs, Drive material or copied text that should define the source set. [Source](https://support.google.com/gemininotebook/answer/16215270?hl=en-5)
+- Ask source-specific questions in Chat. Save useful answers as notes so they become part of the notebook context. [Source](https://support.google.com/gemininotebook/answer/16262519?hl=en-FO)
+- Open Studio, select Comic, customize the output and generate it. Use Revise to change a page. [Source](https://support.google.com/gemininotebook/answer/19048732?hl=en-PH)
+- Choose the source set on purpose. Drive files you cannot access are not used in chats or Studio output. Active Drive sources can resync from the original file. [Source](https://support.google.com/gemininotebook/answer/16215270?hl=en-5)
+- Check every generated comic before sharing it. Google warns that AI-generated comics can contain inaccuracies. [Source](https://support.google.com/gemininotebook/answer/19048732?hl=en-PH)
+
+### What practitioners say
+
+- One practitioner was concerned that answers seemed to include outside information, even though the workflow is grounded in sources. (2026-12-06) [Source](https://www.reddit.com/r/notebooklm/comments/1ycph7z/is_notebooklm_still_good/)
+
+### Additional evidence
+
+- 2026-12-09: Comics is powered by Nano Banana 3. It is available on the web, on Android and on iOS. Users pick visual style, language, format and length, then revise the generated comic. [Source](https://blog.google/innovation-and-ai/products/gemini-notebook/comic/)
+
+### Limits and open questions
+
+- Google's current public pages call the product Gemini Notebook, not NotebookLM. The pages we read do not document the change of name.
+- We found no qualified first-party source in Simplified Chinese.
+
+
+<!-- Retained base: d82830ec8b506165ee929160253e5aed3251ff36; article blob: a439ae0cf442a3333118a516111574e16e28c588 -->
