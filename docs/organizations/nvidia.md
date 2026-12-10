@@ -274,3 +274,36 @@ Jensen Huang said systems containing NVIDIA chips are being smuggled into China 
 - The cited quantum accuracy, speed and physical-qubit figures are NVIDIA claims for evaluated decoders and workloads, not general platform guarantees.
 
 <!-- Retained base: 23cd64c3c28f6e6e79991871a50f5ecfb801c169; article blob: 42fb7310c9b00cccbe197b83d6d479ffce9d301a -->
+
+<!-- live-update:bb488825b909707e6dfb2d0c7c842b3398d709635e249a94483b37d4dfa635d6 -->
+## 2026-12-04 — NVIDIA faces congressional export-control scrutiny after Huang testimony
+
+Public records identify a Senate export-controls hearing with NVIDIA CEO Jensen Huang. The committee later asked NVIDIA to preserve records on export-control oversight and counterparties.
+
+### Usage and practices
+
+- Pick the deployment setting for the workload: cloud, office, data center or edge. [Source](https://www.nvidia.com/en-us/)
+- Match the workload to the platform layer it needs: AI, simulation, digital twins, graphics or data-center computing. [Source](https://www.nvidia.com/en-us/)
+- Build and run the application on NVIDIA's full stack: chips, systems, software, libraries and models. [Source](https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/corporate-nvidia-in-brief.pdf#page=2)
+
+### Additional evidence
+
+- 2026-12-04: The testimony took place on December 3, not December 4. It was an open Senate Banking Committee hearing titled “Protecting America’s AI Advantage: Oversight of U.S. Export Controls”, with Jensen Huang listed as the NVIDIA witness. [Source](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=MSFd61514f)
+- 2026-12-04: Chinese-language reporting calls this Huang's first public congressional hearing. It says he acknowledged that computers containing NVIDIA chips had been smuggled or diverted to China, and blamed downstream supply-chain complexity. [Source](https://www.voachinese.com/a/five-takeaways-jensen-huang-senate-hearing-20261204/8231277.html)
+
+### Subsequent developments
+
+- 2026-12-03: The Senate Banking Committee held its open export-controls oversight hearing, with Huang as the listed witness. The committee later asked NVIDIA to preserve records on export controls, KYC, end-use checks, named counterparties and related oversight matters. [Source](https://www.banking.senate.gov/newsroom/majority/chairman-tim-scott-issues-record-preservation-letter-to-nvidia/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-03: The earlier event label dated Huang's Capitol Hill testimony to December 4, 2026. [Source](https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls?ftag=MSFd61514f)
+
+### Limits and open questions
+
+- The subject label names an AI and accelerated-computing platform. The dated event is about NVIDIA's corporate governance and export-control scrutiny. The evidence does not show these are the same knowledge-base subject, and this may be a company/platform conflation.
+- No public primary source checked so far shows a product change for practitioners on the platform on December 4, 2026.
+- The searches so far found no qualified practitioner account of using this platform.
+
+
+<!-- Retained base: 21a6464fe42c378c374e9c898f2a99dc051246b4; article blob: ef18433e28826d73997f89c6a445d20f6179cb67 -->
