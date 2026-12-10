@@ -240,3 +240,50 @@ Gemini Robotics ER 2 plans multi-step robot tasks. It tracks progress and recove
 - The subject combines distinct products: Managed Agents, general Flash models, a restricted cyber model, and robotics models. Their availability and operating assumptions are not interchangeable.
 
 <!-- Retained base: 4ed654b1b2077d990cd62c178eaaaa33977aa715; article blob: ef7f6dae0339f7e6e2d2948b037932df2afc569f -->
+
+<!-- live-update:79c75f51ac79e53eb35e098769bbf152fc0e9fd0f54b4cd12dc37843c8258f7f -->
+## 2026-12-09 — Google launches Nano Banana 3 in Gemini
+
+Google says Nano Banana 3 began rolling out in Gemini on December 8. It adds reusable custom styles, template-led creation, object-level edits and transparent-background output. Access is for users aged 18 or older, and limits vary by subscription.
+
+## 2026-12-09 — Google begins phased global rollout of Gemini agent
+
+Google began a phased global rollout of the Gemini agent for work on December 9. Google says the agent is available directly in Workspace and works with connected tools. Workspace customers get access gradually, and specialized minis remain in preview.
+
+### Usage and practices
+
+- Open Gemini's image experience and start from a template or a prompt. Use the gallery when you want a starting composition or style. [Source](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/)
+- Upload reference images, or save colors and fonts as a custom style. Then reuse that style for later image generation or editing. [Source](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/)
+- For work tasks, state the outcome you want in a supported Gemini agent surface. Review the proposed result, and approve sensitive actions before they are sent or applied. [Source](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)
+- In Google Chat, mention an authorized team mini for bounded work. In Google Docs, mention it in a comment to request suggested edits. [Source](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)
+- Treat image generation as an iterative edit workflow. Target one object at a time when the surrounding composition has to stay as it is. [Source](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/)
+- Use reference images and saved styles for repeatable visual work. Check the generated result before reusing it. [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+- Keep human approval on external communications and other sensitive actions. Give team minis least-privilege access. [Source](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)
+- Check SynthID and C2PA provenance information when the origin or edit history of an image matters. [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+
+### What practitioners say
+
+- One practitioner reported that a transparency request in an Antigravity workflow appeared to use a white-background image, followed by script-based background removal. The model badges were inconsistent. Check the delivered asset instead of trusting the feature label. (2026-12-09) [Source](https://www.reddit.com/r/google_antigravity/comments/1ygs7nd/nanobanana3_in_antigravity/)
+
+### Additional evidence
+
+- 2026-12-09: Google's dated announcement puts the Gemini app launch on 2026-12-08, not 2026-12-09. Nano Banana 3 adds custom styles, template-led creation, object-level edits and transparent-background output. Access is for Gemini users aged 18 or older, and limits vary by subscription. [Source](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/)
+- 2026-12-09: Google says the Gemini agent is optimized for Gemini 4 Neon and began a phased global rollout on 2026-12-09. Workspace customers receive it gradually, and existing organizations can request accelerated beta access. Minis were preview features, scheduled to roll out over the following 10 days. [Source](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)
+- 2026-12-09: Google says the Gemini agent is available directly in Google Workspace. It can be used across web, mobile, CLI, Workspace, Slack and other daily tools, and it works with connected systems. [Source](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)
+
+### Subsequent developments
+
+- 2026-10-08: Google introduced the Gemini agent as a universal agent for work. Users give it objectives instead of step-by-step instructions. It can use business context, skills and tools for multi-step research, analysis, code and media work. [Source](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-08: Treating Gemini's image tool as a prompt-only generator is obsolete. The redesigned Gemini experience adds saved styles and object-level editing. [Source](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/)
+- 2026-12-09: Treating the Gemini agent as confined to a single browser tab is obsolete. Google describes persistent cloud execution across supported surfaces. [Source](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)
+
+### Limits and open questions
+
+- The two launches are dated close together but cover different Gemini surfaces: consumer image creation and enterprise work automation. Their availability, plans and controls are not interchangeable.
+- Google's sources describe a staged rollout and varying limits. Account-level availability cannot be read from the announcements alone.
+- No Simplified Chinese first-party announcement for the Workspace-agent release has been found.
+
+<!-- Retained base: 41a5568daedc1bacbafa6b8aa306e80d03d87622; article blob: c8bac101a5d7073798272e831151d6c317575a47 -->
