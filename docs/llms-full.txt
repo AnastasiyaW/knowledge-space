@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1627+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1628+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1270,6 +1270,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Reve](https://happyin.space/projects/reve/): Reve is a direct alternative to Midjourney and Adobe Firefly for browser image generation and editing.
 - [Riemann hypothesis AI-assisted proof](https://happyin.space/projects/riemann-hypothesis-ai-assisted-proof/): Riemann hypothesis AI-assisted proof is a Lean formalization for mathematicians who need a machine-checkable theorem instead of a model answer.
 - [Riemann hypothesis proof claims](https://happyin.space/projects/riemann-hypothesis-proof-claims/): Riemann hypothesis proof claims: two concurrent claims on the Generalized Riemann Hypothesis, one AI-assisted with Claude, one written by a human.
+- [Claude](https://happyin.space/projects/riemann-hypothesis-proof-claude/): Claude is Anthropic's AI model line; this page tracks its 100K and 200K context releases and the Lean-checked Riemann hypothesis proof.
 - [RiGS — Repository reference](https://happyin.space/projects/rigs/): RiGS provides the codebase for Rigid-aware 4D Gaussian Splatting:
 - [Rollback world-model RL (GE-Sim 2.0)](https://happyin.space/projects/rollback-world-model-rl/): Rollback is a robotic reinforcement learning method from AgiBot Research.
 - [Cursor Router](https://happyin.space/projects/router/): Cursor Router routes each Agent request across Cursor’s changing model pool instead of making a developer choose a model per request. It offers Cost, Balance, and Intelligence modes for Teams and E...
