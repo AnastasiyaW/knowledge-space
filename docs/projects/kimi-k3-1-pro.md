@@ -157,3 +157,35 @@ A third-party report describes a Kimi K3.1 Pro API variant meant to refuse less.
 
 
 <!-- Retained base: c04069ab5b917078ea74ea3732e8dca0f775ed1f; article blob: 5d9aba35bc3cfd851993dc90101d17201d3fc17e -->
+
+<!-- live-update:9791add0803f2a87af2e8fd8b39504fee1545312a00249537d32d547d677554e -->
+## 2026-12-09 — AISI finds Kimi K3.1 Pro comparable to Claude Mythos 5 on three cyber ranges
+
+The UK AI Security Institute (AISI) found comparable results on its controlled cyber ranges. Kimi K3.1 Pro fully solved Doing Life in 3 of 10 runs, Mythos 5 in 2 of 10. Neither model completed the hardest range. AISI says the result does not show performance on real networks or exploit development.
+
+### Usage and practices
+
+- For the fastest start, use the hosted API. Create credentials in the Kimi API platform and select `kimi-k3.1-pro` or `kimi-k3.1-pro-highspeed`. [Source](https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart)
+- For self-managed inference, get the official model repository and serve it with a supported path such as vLLM or SGLang. Expose the OpenAI-compatible chat-completions endpoint only inside a secured environment. [Source](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- Send text, image or video input where supported. Then use the reasoning, streaming, vision and tool-calling options the task needs. [Source](https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart)
+
+### What practitioners say
+
+- One practitioner reported poor latency on NVIDIA's shared developer endpoint for coding-agent tasks. A reply suggests comparing time to first token against Moonshot's own API or another provider, and, where available, lowering the reasoning effort to speed up agent loops. (2026-12-10) [Source](https://www.reddit.com/r/LLMDevs/comments/1y9aq1d/kimi_k31_pro_via_nvidia_nim_is_painfully_slow_in/)
+
+### AISI's evaluation in detail
+
+- 2026-12-09: AISI's controlled evaluation gives the comparison. Kimi K3.1 Pro completed the 23-step Doing Life range in 3 of 10 attempts, and Claude Mythos 5 in 2 of 10. Kimi K3.1 Pro also completed Doing Life Advanced once; Mythos did not. Neither completed the harder Zero Energy range. AISI calls the models comparable only within the variation across 10–12 runs. It does not extend the result to exploit development or real production networks. [Source](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)
+
+### Release and open-weights dates
+
+- 2026-10-23: Moonshot released Kimi K3.1 Pro, a post-trained Kimi K3 variant, and Kimi K3.1 Pro Highspeed. Both are available through Kimi.ai, Kimi Work, Kimi Code and the API. [Source](https://www.kimi.ai/blog/kimi-k3-1-pro)
+- 2026-11-04: The Kimi K3.1 Pro open weights became available. The evaluated model family can now be downloaded for self-managed inference, subject to its license. [Source](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)
+
+### Limits and open questions
+
+- AISI tested specified simulated cyber ranges. It did not test general exploit development or real defended production networks.
+- The figures on this page come from AISI's own account of its evaluation.
+- No first-party Chinese-language release page has been verified.
+
+<!-- Retained base: 1faf6f24d991cc507fc7e97110e24a73bd198a29; article blob: 2fab260e6a23f47916843615bc66fdc423b06974 -->
