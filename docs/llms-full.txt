@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1620+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1621+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -902,6 +902,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [EVIE-Preview-4.5B](https://happyin.space/projects/evie-preview-4-5b/): EVIE-Preview-4.5B is an open 4.54B model for multilingual search over scans, tables, charts and documents. Capabilities: text queries against page images; MaxSim late-interaction retrieval; queries...
 - [EvoQuality](https://happyin.space/projects/evoquality/): EvoQuality is a no-reference image-quality VLM for researchers and image-pipeline teams.
 - [ExAvatar](https://happyin.space/projects/exavatar/): ExAvatar is a research pipeline for graphics and avatar practitioners who need body, hand, and facial-expression control from a single-person monocular phone video instead of X-Avatar’s 3D-scan/RGB...
+- [Expertflow](https://happyin.space/projects/expertflow/): ExpertFlow is an Apache-2.0 MoE inference project for running Qwen3.6-35B-A3B on constrained NVIDIA GPUs or Apple Silicon.
 - [F⁴Splat](https://happyin.space/projects/f4splat/): F⁴Splat is a 3DGS research framework for developers synthesizing novel views from sparse uncalibrated images. It is a code alternative to AnySplat for CUDA research, not a finished cloud service or...
 - [Fab](https://happyin.space/projects/fab/): FAB is a ViT-L student distilled from SAM 3D Body for real-time 3D human mesh recovery from monocular video.
 - [Fantastic HuggingFace Downloader](https://happyin.space/projects/fantastic-huggingface-downloader/): Fantastic HuggingFace Downloader is an open-source (MIT) desktop front end for the Hugging Face command line.
