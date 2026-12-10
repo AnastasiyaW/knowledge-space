@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1619+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1620+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1137,6 +1137,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Nano Banana Pro](https://happyin.space/projects/nano-banana-pro/): Nano Banana Pro is Google's Gemini 3 Pro Image model for creators and developers making complex visual assets.
 - [NanoVDR](https://happyin.space/projects/nanovdr/): NanoVDR is a visual-document retrieval system for teams searching PDF pages, reports, and page images. It acts as a query-side replacement rather than a standalone document indexer.
 - [NAVA](https://happyin.space/projects/nava/): NAVA is a local joint audio-video model for text-to-audio-video, first-frame image continuation, audio-only generation, and reference-timbre speech.
+- [NCM-based Russian TTS model](https://happyin.space/projects/ncm-russian-tts/): NCM-based Russian TTS model (Mat-TTS v2) is a Russian 24 kHz text-to-speech model for local synthesis and short-reference voice cloning.
 - [Nedo](https://happyin.space/projects/nedo/): NeDO is a 110K-parameter graph-network cloth solver for developers comparing learned solvers with VBD, Newton, or GIPC.
 - [Needle 3](https://happyin.space/projects/needle-automation-model/): Needle 3 is a foundation model from Cactus Compute for mobile, wearables, robots, smart home, automotive and microcontrollers.
 - [Nemotron 3 Super](https://happyin.space/projects/nemotron-3-super/): Nemotron 3 Super is NVIDIA's open hybrid Mamba-Transformer MoE model for teams building agentic systems, programming and long context. Capabilities: reasoning, tool calling, code, context up to 1 m...
