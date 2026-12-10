@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1636+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1637+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -878,6 +878,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Déjà View (DVLT)](https://happyin.space/projects/deja-view-dvlt/): Déjà View \(DVLT\) is a multi-view 3D reconstruction model from NVIDIA Research, ETH Zurich and the University of Toronto. It takes unposed RGB images and predicts metric 3D scene geometry and came...
 - [DEMON](https://happyin.space/projects/demon/): DEMON turns ACE-Step v1.5 into a live music generator and transformer on GPU. It is an audio counterpart to StreamDiffusion for performers, creative-tool developers, and researchers.
 - [Dettato](https://happyin.space/projects/dettato/): Dettato is an open-source multi-instrument audio-to-MIDI transcription pipeline for music producers and developers.
+- [Dexter-1 0.8B](https://happyin.space/projects/dexter-1-0-8b/): Dexter-1 0.8B is a mouse-only vision-language-action model for developers building computer-use agents.
 - [DICEPTION](https://happyin.space/projects/diception/): DICEPTION is an SD3-based diffusion model for practitioners who want one local model for visual-perception outputs.
 - [DiffGI](https://happyin.space/projects/diffgi/): DiffGI is a research method for image-to-3D of clothing and frame furniture with thin, open surfaces. — it replaces the binary occupancy map with a continuous 2D TSDF; — it recovers the mesh throug...
 - [DiffIR2VR-Zero](https://happyin.space/projects/diffir2vr-zero/): DiffIR2VR-Zero — research code that adapts pretrained image-restoration diffusion models to temporally consistent video restoration. — Blind denoising (`dn`) and super-resolution (`sr`). — Claimed ...
