@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1623+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1624+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -718,6 +718,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [TokenWave AI](https://happyin.space/organizations/tokenwave-ai/): TokenWave AI: ai-agent-evaluation — Ai Agent Evaluation is a coding-agent benchmark for teams assessing agents in simulated software organizations.
 - [Topaz Labs](https://happyin.space/organizations/topaz-labs/): Topaz Wonder 4 and Image HDR are image restoration and HDR models, an alternative to multi-pass Adobe Photoshop and Magnific AI workflows.
 - [Typesafe](https://happyin.space/organizations/typesafe/): Typesafe: typesafe-jev-valuation is an organization building Jev, a hosted decision model for software teams.
+- [UK AI Security Institute](https://happyin.space/organizations/uk-ai-security-institute/): UK AI Security Institute studies how AI persuades and influences people, for AI-safety practitioners assessing influence risk.
 - [Unitree](https://happyin.space/organizations/unitree/): Unitree builds hardware and software for hands-on work with the G1 humanoid, quadruped robots, and robotic arms.
 - [Vals AI](https://happyin.space/organizations/vals-ai/): Vals AI: vals-ai-benchmark is an automated evaluation suite for defense researchers and AI safety auditors. It checks whether frontier vision-language models can be repurposed for kinetic targeting.
 - [xAI — Grok model development](https://happyin.space/organizations/xai/): xAI makes Grok and provides an API for teams building chat, coding, and agent workflows.
