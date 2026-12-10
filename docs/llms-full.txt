@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1621+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1622+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -711,6 +711,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Spotta](https://happyin.space/organizations/spotta/): Spotta Bed Pod is a bed-mounted bed-bug trap with a camera and AI alerts, for hotel operators and pest control contractors.
 - [Stability AI](https://happyin.space/organizations/stability-ai/): We track Stability AI as a development line. We have not run present-state research yet, so this page carries only the dated events and the practical note.
 - [Suno — Product development and industry relationships](https://happyin.space/organizations/suno/): Suno is an AI music generator expanding into professional songwriting and music production. We have not run present-state research yet, so this page carries only the dated events and practical guid...
+- [Т-Банк](https://happyin.space/organizations/t-bank/): Т-Банк runs Vklad v pokolenie, a 200,000-ruble grant competition for Russian teachers.
 - [Tencent](https://happyin.space/organizations/tencent/): Tencent sells consumer platforms, cloud, marketing, payments and digital services to consumers and enterprises.
 - [Tesla](https://happyin.space/organizations/tesla/): Tesla self-driving neural visualization is a live spatial reconstruction for drivers in complex environments. It replaces the old wireframe rendering with a view generated from camera images.
 - [Thinking Machines](https://happyin.space/organizations/thinking-machines/): Inkling 2 Mini is an open-weights multimodal model from Thinking Machines Lab. It runs locally on a developer workstation and competes with Qwen2.5-Coder and Qwen3.8-27B.
