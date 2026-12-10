@@ -85,3 +85,29 @@ As of 2026-03-18, make no implementation or adoption change yet; first verify th
 - **Subject:** `project:laminar`, thread `laminar-development`, 0 dated events - → -.
 - **Practical note:** As of 2026-03-18, make no implementation or adoption change yet; first verify the linked Laminar announcement, repository state, and model reference.
 - **Confidence:** high. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:cfed20af61389d834740eda8599946698c3cdb9c17f2e09d6f44e76529927b48 -->
+## 2026-12-09 — Laminar releases code and a checkpoint for tissue embedding fields
+
+Laminar is a research-use encoder that produces per-transcript tissue embeddings. The preprint and the public repository describe reusing them for cell-, bin- and region-level analysis. The benchmark results are author-reported in a preprint.
+
+### Usage and practices
+
+- Install the laminar-bio package, load the pretrained Elihei/laminar-b model, and run model.embed on a supported transcript table or the included example dataset. [Source](https://github.com/gerstung-lab/laminar)
+- Query the resulting field by cell ID, bin, polygon or other region instead of rerunning the encoder. Use the CLI to write a field file and optional cell, bin or transcript-vector outputs. [Source](https://github.com/gerstung-lab/laminar)
+- On a CPU-only first run, use offsets=1 before processing a full window. The project documents lower runtime for that setting and recommends it when no GPU is available. [Source](https://github.com/gerstung-lab/laminar)
+- Keep Laminar in research workflows. The model weights carry a non-commercial license, and the outputs must not be used for diagnosis or treatment decisions. [Source](https://github.com/gerstung-lab/laminar)
+
+### Additional evidence
+
+- 2026-12-09: The first version of the preprint says Laminar was pretrained on 22.2 billion transcripts from 632 public imaging-based sections, representing 96.8 million cells. It evaluates a frozen encoder against 14 other methods across seven transfer tasks. [Source](https://arxiv.org/abs/2612.12003)
+- 2026-12-09: The implementation names the distributable package laminar-bio and the pretrained checkpoint Elihei/laminar-b. The code is Apache-2.0, and the weights are CC BY-NC 4.0, for non-commercial use. [Source](https://github.com/gerstung-lab/laminar)
+
+### Limits and open questions
+
+- The paper is a preprint submitted on 2026-12-07. Its comparative results are author-reported, not peer-reviewed or independently replicated.
+- No public practitioner discussion, issue report or independent benchmark specific to this Laminar release turned up in the results checked.
+- The Hugging Face page could not be opened, so its live model card was not inspected. The repository and the paper do identify the checkpoint.
+
+
+<!-- Retained base: 41a5568daedc1bacbafa6b8aa306e80d03d87622; article blob: 87df8cfb30772a3cd88dad581c5c4e9ea729e09d -->
