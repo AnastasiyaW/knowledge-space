@@ -81,3 +81,51 @@ The public release put the implementation under the MIT license and documented t
 - **Subject:** project:freehand, thread freehand-agent-harness-release, 3 dated events 2026-12-01 → 2026-12-07.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:76ff80bafb322c59329f69e2cd067efebfb01a86d4b73924283f31807d4f7de6 -->
+## 2026-12-09 — Microsoft releases FreeHand, a minimal open-source agent harness
+
+FreeHand is an MIT-licensed agent harness with one Bash tool. The model manages its own context. It runs in a terminal, a browser or a desktop app, and it has no built-in sandbox.
+
+## 2026-12-09 — FreeHand provides a minimal harness for frontier models
+
+FreeHand uses a short runtime description, one Bash interface and editable session context. Its documentation says conventional harnesses can suit weaker models better.
+
+## 2026-12-09 — FreeHand documents isolated execution for agent commands
+
+FreeHand runs commands with the user's permissions and has no built-in sandbox. The project advises containers or virtual machines for untrusted code.
+
+### Usage and practices
+
+- Install FreeHand on macOS or Linux, or use its CLI and web interface under WSL2. Sign in with ChatGPT, OpenAI, Anthropic or a compatible provider. [Source](https://github.com/microsoft/FreeHand)
+- Change into the project directory, then run `freehand` for an interactive terminal session, `freehand -c` to continue, `freehand -p` for headless work, or `freehand web` for the browser interface. [Source](https://github.com/microsoft/FreeHand)
+- Use the desktop preview only if its unsigned preview-build limits and platform support are acceptable. It shares sessions and settings with the terminal client. [Source](https://github.com/microsoft/FreeHand)
+- Use a frontier model. The project's own results say conventional harnesses can do better with weaker models. [Source](https://github.com/microsoft/FreeHand)
+- Run untrusted code in a container or virtual machine. FreeHand has no sandbox and no confirmation prompt, and its commands inherit your permissions. [Source](https://github.com/microsoft/FreeHand)
+- Treat repository instructions and skills as untrusted input, unless the working directory is trusted. [Source](https://github.com/microsoft/FreeHand)
+
+### What practitioners say
+
+- One practitioner building FreeHand mode for Pi found that transcript edits can disrupt prompt caching. Their extension leaves that feature out and uses Pi context-management plugins instead. (2026-12-06) [Source](https://www.reddit.com/r/PiCodingAgent/comments/1ydnipt/pifreehand_a_pi_extension_implementing_microsofts/)
+- Practitioners report that a Bash-only loop can work well for capable models. They recommend external isolation such as bubblewrap, because minimal tool exposure is not a security boundary. (2026-12-07) [Source](https://www.reddit.com/r/LocalLLaMA/comments/1ydlsv6/freehand_an_interesting_agent_harness_from/)
+
+### Additional evidence
+
+- 2026-12-09: The revised paper puts numbers on the comparison. Across 11 settings it reports a 5.1-point average lead over each model family's first-party harness, at 45% lower cost. It also reports that first-party harnesses win again with lower-tier models. [Source](https://arxiv.org/abs/2612.02442)
+- 2026-12-09: The project documentation names the three tested frontier model families as GPT-6-astra, Claude Opus 5.5 and Gemini 4 Carbon. It lists five benchmark domains. [Source](https://github.com/microsoft/FreeHand)
+- 2026-12-09: The v0.1.4 preview release fixes a web-interface token exposure caused by host-wide cookies. It recommends that web and desktop users upgrade. [Source](https://github.com/microsoft/FreeHand/releases/)
+
+### Subsequent developments
+
+- 2026-12-03: FreeHand v0.1.0 Preview was the first public release. It shipped the minimal runtime, ChatGPT, OpenAI and Anthropic-compatible providers, terminal and browser interfaces, and an unsigned desktop preview. [Source](https://github.com/microsoft/FreeHand/releases/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-09: The web interface stored its access token in a cookie shared across ports on the host. [Source](https://github.com/microsoft/FreeHand/releases/)
+
+### Limits and open questions
+
+- The vendor's benchmark and cost claims have not been independently reproduced here.
+- The current desktop application is still preview software. Native Windows desktop support is not documented as available.
+
+<!-- Retained base: a454e6cc7ef504a4d0272a9e244d8289a0efea7b; article blob: 2e9b6c752078ca1b4cbe35474d3e8c68de3abec8 -->
