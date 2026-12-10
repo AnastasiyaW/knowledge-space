@@ -65,3 +65,31 @@ The node now has universal audio\_N sockets, a preview-only save mode and output
 - **Subject:** project:agsoft-audio-concatenate-plus, thread agsoft-audio-concatenate-plus-releases, 1 dated event, 2026-12-04 → 2026-12-04.
 - **Practical note:** usage and practice are in the sections above, with their limits.
 - **Confidence:** medium. The dated entries under "Superseded by this" say what is obsolete.
+
+<!-- live-update:6767eff71ae0674b6b075f54aecdff9b4b7cd6b828ee7e39e41b00392da8612c -->
+## 2026-12-04 — AGSoft Audio Concatenate Plus adds universal audio inputs and preview saving
+
+The update adds up to 20 audio\_N inputs. Each one takes ComfyUI AUDIO, a file path, or VIDEO audio. It also adds direct or temporary preview saving and indexed output filenames.
+
+### Usage and practices
+
+- Install or update the comfyui-AGSoft custom-node pack through ComfyUI Manager, or clone the repository into ComfyUI/custom\_nodes. Then restart ComfyUI. [Source](https://github.com/Art-xmaster/comfyui-AGSoft)
+- Add AGSoft Audio Concatenate Plus from AGSoft/Audio. Connect two or more AUDIO, file-path, or VIDEO-audio inputs. [Source](https://telemoon.app/ru/channel/prompt_by_art/posts)
+- Choose concat or crossfade, the output format and the save mode, then run the workflow. Use preview when the render should stay temporary. [Source](https://telemoon.app/ru/channel/prompt_by_art/posts)
+- Use preview mode for intermediate renders, so experimental outputs do not pile up in the ComfyUI output directory. [Source](https://telemoon.app/ru/channel/prompt_by_art/posts)
+- Use direct mode only when the merged file is meant to stay as a workflow output. Automatic indexing stops nodes with the same name from overwriting each other. [Source](https://telemoon.app/ru/channel/prompt_by_art/posts)
+
+### Additional evidence
+
+- 2026-12-04: Each universal audio\_N socket accepts an AUDIO object, a file-path string, or VIDEO input. Audio from VIDEO is extracted automatically. The node also gets an AUDIO output and metadata: duration, timecode, file size, sample rate and channel count. Preview mode writes only to temporary storage, not to the output directory. [Source](https://telemoon.app/ru/channel/prompt_by_art/posts)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-04: The earlier 2–10 input-count interface is superseded by the announced universal audio\_N design with up to 20 inputs. [Source](https://telemoon.app/ru/channel/prompt_by_art/posts)
+
+### Limits and open questions
+
+- The public GitHub source we can see still documents a 2–10 input selector and does not expose save\_mode. So the announced 2026-12-04 implementation cannot be checked against a fresh public repository commit.
+
+
+<!-- Retained base: 21a6464fe42c378c374e9c898f2a99dc051246b4; article blob: bc99e9dbcff0d44499ba6d2d8cfe48c1d7ec243a -->
