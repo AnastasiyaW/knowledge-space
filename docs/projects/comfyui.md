@@ -310,3 +310,37 @@ ComfyUI v0.47.2 was tagged at commit 99f408e with two release assets. The releas
 
 
 <!-- Retained base: 581dc8d02c6de142142dbd9bb5f7eac8c008e5db; article blob: 5996435d2d1f0904b4adb4b5975da7621029c570 -->
+
+<!-- live-update:8fc470f745c5f1dff593188e373c745aea81d0c8a938aed571b26fdee65c5beb -->
+## 2026-12-09 — ComfyUI highlights Ideogram 4.6
+
+ComfyUI v0.48.0 lists Ideogram 4.6 among its highlights. The public release notes do not describe the separate template-post change set on their own.
+
+## 2026-12-09 — ComfyUI v0.48.0 adds sparse-attention support
+
+ComfyUI v0.48.0 adds the Model Sparse Attention node for Nvidia and AMD. The same release brings Ideogram 4.6, Fast PAN2, a 38-layer YuE 2 finetune, Direct3D-V3, frontend node-graph improvements, partner-node additions and fixes.
+
+### Usage and practices
+
+- Pick Desktop, a portable local install, Cloud or an API endpoint by where the workflow has to run: on local hardware, remotely, or inside an application. [Source](https://github.com/Comfy-Org/ComfyUI)
+- Open a maintained workflow template and get the listed model assets. Place them in the stated ComfyUI model directories and update ComfyUI before running the graph. [Source](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_ideogram_4_6_image_edit.json)
+- For Ideogram 4.6 text-to-image, download the workflow and open it in ComfyUI. Set the prompt, size, quality, prompt-rewrite option and seed before running it. [Source](https://comfy.org/zh-CN/hub/workflows/ideogram-4-6-text-to-image/)
+- Review custom nodes that have dependency requirements, and install them one at a time where possible. Users report version conflicts between node dependencies. [Source](https://github.com/Comfy-Org/ComfyUI/discussions/6019)
+- For the maintained Ideogram 4.6 image-edit workflow, update ComfyUI and prepare every listed model asset before running the graph. [Source](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_ideogram_4_6_image_edit.json)
+
+### What practitioners say
+
+- Users report that a large custom-node collection gets hard to maintain because node dependencies conflict. One suggestion is to isolate the nodes that carry dependencies, or to add them one at a time. (2024-12-11) [Source](https://github.com/Comfy-Org/ComfyUI/discussions/6019)
+
+### Additional evidence
+
+- 2026-12-09: v0.48.0 names the sparse-attention feature as the Model Sparse Attention node for Nvidia and AMD. Its highlights also name Ideogram 4.6, Fast PAN2, a 38-layer YuE 2 finetune, Direct3D-V3 and frontend node-graph improvements. [Source](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
+- 2026-12-09: The release lists the Model Sparse Attention node for Nvidia and AMD, Ideogram 4.6, Fast PAN2, a 38-layer YuE 2 finetune, Direct3D-V3, frontend node-graph improvements, partner-node changes and fixes. [Source](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
+- 2026-12-09: The release lists Ideogram 4.6, Fast PAN2, a 38-layer YuE 2 finetune, Direct3D-V3, frontend node-graph improvements, partner-node changes and fixes. [Source](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
+
+### Limits and open questions
+
+- The separate templates post has no public URL, so its exact wording and full template change set are not independently verified.
+- The release confirms Ideogram 4.6 as a v0.48.0 highlight. It does not establish what the separate templates post contains.
+
+<!-- Retained base: a454e6cc7ef504a4d0272a9e244d8289a0efea7b; article blob: 0bd79e549931ba022ade23bf50f406045d1b09f3 -->
