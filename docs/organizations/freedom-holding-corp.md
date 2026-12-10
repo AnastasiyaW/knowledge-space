@@ -67,3 +67,48 @@ Freedom Holding Corp. is now defending an SEC civil action over its overseas bro
 - **Subject:** organization:freedom-holding-corp, thread freedom-holding-sec-fraud-complaint, 4 dated events 2026-03-11 → 2026-12-04.
 - **Practical note:** see the usage and practice sections above, including their limits.
 - **Confidence:** high. The dated supersedes above decide what is obsolete.
+
+<!-- live-update:2ed7be8110defb1b888f2a5c610492261ba480e703eb9c27e23a8d846368f70d -->
+## 2026-12-04 — SEC files civil fraud complaint against Freedom Holding and Timur Turlov
+
+The SEC filed a civil complaint against Freedom Holding and CEO Timur Turlov. It alleges misleading disclosures and trades in U.S. securities that were never executed. A court has not decided any of this.
+
+## 2026-12-04 — SEC files civil fraud complaint against Freedom Holding and Timur Turlov
+
+The SEC alleges that Freedom Holding and Turlov misled investors about overseas brokerage operations and related liabilities. The case is pending in federal court.
+
+## 2026-12-04 — Freedom Holding disputes SEC allegations
+
+Freedom Holding says the SEC allegations lack merit and that no customer or investor was harmed. It says it will defend the case in court.
+
+### Usage and practices
+
+- Find the exact Freedom group entity that holds the account, and its regulator, before drawing conclusions from the SEC case. AFSA says Freedom Finance Global PLC is not a party to the SEC proceeding. [Source](https://afsa.aifc.kz/afsa-statement-on-the-sec-enforcement-action-against-freedom-holding-corp-2/)
+- Read the SEC complaint and the company response side by side, so the allegations stay apart from Freedom's stated defense. [Source](https://www.sec.gov/files/litigation/complaints/2026/comp-pr2026-121.pdf)
+- For accounts in the AIFC or the Kazakhstani regulated perimeter, follow AFSA updates on its ongoing review of custody and safeguarding. [Source](https://aifc.kz/news/afsa-statement-on-the-sec-enforcement-action-against-freedom-holding-corp/)
+- Do not treat a pending civil complaint, a regulator statement or a company denial as a final finding. For each claim, note the legal entity, the jurisdiction and the source date. [Source](https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud)
+- If securities sit with affiliated custodians in other jurisdictions, check that regulator's custody and client-asset information. The parent company's status alone is not enough. [Source](https://afsa.aifc.kz/afsa-statement-on-the-sec-enforcement-action-against-freedom-holding-corp-2/)
+
+### Additional evidence
+
+- 2026-12-04: The case is SEC v. Freedom Holding Corp. and Timur Turlov, No. 26-CV-10652 (S.D.N.Y.). The complaint says the IPO component ran from 2019 through 2022, while the alleged unexecuted exchange-traded-share activity continued. These are SEC allegations, not findings of fact. [Source](https://www.sec.gov/files/litigation/complaints/2026/comp-pr2026-121.pdf)
+- 2026-12-04: The SEC seeks a jury trial. It alleges that Freedom's overseas subsidiaries, not a U.S. brokerage operation, were central to the conduct. It alleges millions of IPO shares and billions of other U.S. shares were not executed. [Source](https://www.sec.gov/files/litigation/complaints/2026/comp-pr2026-121.pdf)
+- 2026-12-04: Freedom believes the dispute concerns, in part, margin transactions with market makers, including their collateralization and accounting. It says the positions were fully collateralized and its practices met the applicable requirements. This is the company's defense, not a court finding. [Source](https://ir.freedomholdingcorp.com/press-releases/detail/130/freedom-holding-corp-rejects-sec-allegations-and-will)
+- 2026-12-04: Freedom said the SEC claims lack merit and that no Freedom customer or investor was harmed by the alleged activities. [Source](https://intrinsicalpha.com/market-news/legal-regulatory/freedom-holding-rejects-sec-allegations-says-it-will-defend-in-court)
+- 2026-12-04: Freedom said the claims lack merit, no customer or investor was harmed, and it intended to defend its position in court. [Source](https://intrinsicalpha.com/market-news/legal-regulatory/freedom-holding-rejects-sec-allegations-says-it-will-defend-in-court)
+
+### Subsequent developments
+
+- 2026-06-04: Freedom disclosed that the SEC investigation and Wells-notice process was ongoing. It concerned specified non-U.S. brokerage activity and could end in a civil enforcement action, an administrative proceeding, a settlement or other relief. [Source](https://ir.freedomholdingcorp.com/press-releases/detail/100/clarification-on-recent-statements)
+- 2026-12-05: AFSA said it was assessing the SEC complaint and had verified client securities within the AIFC and Kazakhstani regulated perimeter. It was also working with foreign regulators on custody and safeguarding for certain foreign-issued securities held through affiliated group entities. [Source](https://aifc.kz/news/afsa-statement-on-the-sec-enforcement-action-against-freedom-holding-corp/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-04: The June 2026 description of the matter as an ongoing investigation with an unresolved Wells-notice process is out of date. The SEC filed a civil complaint on December 4, 2026. [Source](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26699)
+
+### Limits and open questions
+
+- The public material we reviewed does not show how the SEC action will end, what remedy follows, or whether and how any findings would apply to each separately regulated Freedom group entity.
+
+
+<!-- Retained base: 1d1ea3f37ceb7dc4b9f396f299685fafa438e866; article blob: 64443f9ee611d0cb8609bb3766f0641d3cb77146 -->
