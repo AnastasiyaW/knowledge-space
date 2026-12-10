@@ -125,3 +125,34 @@ Meta revised its updated commercial terms of service. The new text drops explici
 - The revised terms do not specify changes to crawler User-Agent tokens or how an opt-out is verified.
 
 <!-- Retained base: a28e9e097245f8e26e90b10b7aed72bddb3aad2d; article blob: fbda3c3ed8bbe3bd1904c4f43afcc740ac5c22a5 -->
+
+<!-- live-update:affabfcfb7d775cf6ac6ed07029d92b03aeade14dbe85f03cb800afc521ddbb3 -->
+## 2026-12-09 — Meta AI releases Universal Brain Model research package
+
+Meta AI released code and research checkpoints for one shared encoder across EEG, MEG, intracranial EEG, fMRI and fNIRS. The public release is for research decoding workflows, not clinical use.
+
+## 2026-12-09 — Meta AI releases five-modality brain-recording encoder
+
+The Universal Brain Model release includes public research checkpoints and evaluation tooling for five brain-recording modalities. The top-performing Large model in the benchmark material is not publicly available.
+
+### Usage and practices
+
+- Install Python 3.12 or later, then install the package. Its NeuroAI dependencies are required from the December 2026 release onward. [Source](https://huggingface.co/facebook/universal-brain-base)
+- Load the matching processor and encoder for eeg, meg, ieeg, fmri or fnirs. Preprocess a recording through the supplied processor, then extract token embeddings. [Source](https://github.com/facebookresearch/universal-brain)
+- Use frozen or fine-tuned encoder features for a downstream research decoder. Evaluate a selected checkpoint with the matching NeuralBench device suite. [Source](https://github.com/facebookresearch/neuroai/blob/main/neuralbench-repo/README.md)
+- Use the supplied processor, not ad hoc tensor preparation, so sampling, filtering, scaling, windowing and channel geometry match pretraining. [Source](https://huggingface.co/facebook/universal-brain-base)
+- Pin a Hugging Face revision when reproducibility matters. Report the NeuralBench suite and version with benchmark results. [Source](https://huggingface.co/facebook/universal-brain-base)
+- Validate on the target population, device and task. Do not use the released model for clinical diagnosis, patient monitoring or individual decisions, or to infer traits, mental states or health. [Source](https://huggingface.co/facebook/universal-brain-base)
+
+### Additional evidence
+
+- 2026-12-09: The package covers five modalities, not only EEG and fMRI: EEG, MEG, intracranial EEG, fMRI and fNIRS. Four downloadable v0.1 checkpoints were released, from xtiny through Base. [Source](https://runtimewire.com/article/meta-fair-releases-universal-brain-model-but-not-the-weights-it-evaluated)
+- 2026-12-09: The reported top benchmark results belong to the unreleased 308M-parameter Large model. The public checkpoints were trained on a subset of the pretraining studies. So the released weights cannot reproduce the headline Large-model results. [Source](https://runtimewire.com/article/meta-fair-releases-universal-brain-model-but-not-the-weights-it-evaluated)
+
+### Limits and open questions
+
+- No first-party page we checked gives a publication timestamp for each downloadable checkpoint.
+- The Base model card says updated checkpoints and Large are coming soon. It gives no release date.
+- We found no practitioner report from hands-on use. We did not count community discussion as operational evidence.
+
+<!-- Retained base: 41a5568daedc1bacbafa6b8aa306e80d03d87622; article blob: 36929507a32af0bcdd31703f6ac7418d8675d09d -->
