@@ -120,3 +120,44 @@ DeepSeek raised $15 billion shortly after US federal civilian agencies were orde
 
 
 <!-- Retained base: dfb3de9ab54eb4b0ebd0dce739bcda6b6bd59c78; article blob: 6e499cb91695b68997ab4c13f56183e07ab1c604 -->
+
+<!-- live-update:ae74954790863cbee331442decb9b36bb414ae5035d00931677b2b7fbcde7ab2 -->
+## 2026-12-04 — DeepSeek separates hosted access from open-weight release
+
+DeepSeek's systemic-risk policy assesses the hosted web/API service and the downloadable model weights separately. Approval of a hosted service does not approve a weight release.
+
+## 2026-12-04 — DeepSeek sets safety conditions for frontier open-weight releases
+
+DeepSeek says it assesses open-weight candidates without service safeguards. A frontier-tier release also needs a documented safety margin.
+
+### Usage and practices
+
+- Public-facing API app: enable DeepSeek safety checks before users reach the service. [Source](https://api-docs.deepseek.com/guides/safety/)
+- Handle safety refusals in the client. Remove answer text already displayed, where applicable, and show a refusal message. [Source](https://api-docs.deepseek.com/guides/safety/)
+- Do your own content moderation, applicable registration work and AI-generated-content labelling. DeepSeek's API safety check does not move those duties to DeepSeek. [Source](https://api-docs.deepseek.com/news/news261113/)
+- Before choosing local weights or hosted access, read the model's release material. The web/API decision and the open-weight decision are separate. [Source](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+- A hosted web/API launch is not evidence that the weights are approved for release. Evaluate the two delivery paths independently. [Source](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+- Keep a client-side refusal path in a public API product, because the provider cannot withdraw streamed text once it has been sent. [Source](https://api-docs.deepseek.com/guides/safety/)
+- When assessing an open-weight deployment, assess the model without hosted-service guardrails, because those controls do not come with downloaded weights. [Source](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+
+### What practitioners say
+
+- One LocalLLaMA discussion cautions that the policy is not a blanket ban on open weights. Commenters separate the frontier-tier safety-margin rule from the lower tier, where release can still go ahead with mitigations and approval. (2026-12-03) [Source](https://www.reddit.com/r/LocalLLaMA/comments/1ybrgp1/deepseek_releases_ai_systemic_risk_management/)
+
+### Additional evidence
+
+- 2026-12-04: The policy defines two channels, assessed separately: downloadable open weights under an open license, currently MIT, and the DeepSeek-hosted web/API service. The Channel B service decision comes first. It is not approval for Channel A weight release. [Source](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+- 2026-12-04: For every open-weight candidate, DeepSeek says it repeats capability and propensity evaluations with service-layer content-safety detection and filtering disabled. The areas are cyber-offense, chemical and biological risk, harmful manipulation, and loss of control. A frontier-tier model also needs an internally documented safety margin before open-weight release. [Source](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+
+### Subsequent developments
+
+- 2026-11-13: DeepSeek made app capabilities available through its API and said public-facing applications must enable safety checks. Developers remain responsible for content moderation, applicable model registration and AI-generated-content labelling. [Source](https://api-docs.deepseek.com/news/news261113/)
+
+### Limits and open questions
+
+- The policy PDF is dated December 2026, not a specific publication day.
+- The public material reviewed does not name a DeepSeek model whose weights were withheld under this policy.
+- The two 2026-12-04 entries describe the same policy publication and may be duplicates rather than separate developments.
+
+
+<!-- Retained base: 1d1ea3f37ceb7dc4b9f396f299685fafa438e866; article blob: 24d56eabb428d89ab40ed6408eb63d80c2442656 -->
