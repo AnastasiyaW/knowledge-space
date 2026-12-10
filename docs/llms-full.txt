@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1630+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1631+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -783,6 +783,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Baser](https://happyin.space/projects/baser/): Baser: BaseRSI is research code for teams testing vision-language-model improvement without gradient training.
 - [Basinkv](https://happyin.space/projects/basinkv/): BasinKV is an open-source KV-cache layer for operators running long-context local LLMs.
 - [Bernini — Model availability and ComfyUI integration](https://happyin.space/projects/bernini/): Bernini is a ByteDance video generation and editing framework for practitioners who need a local alternative to a renderer-only Wan workflow.
+- [BerryLM OS](https://happyin.space/projects/berrylm-os/): BerryLM OS is an open-weight hybrid mixture-of-experts language model. It is for people who run Russian and English text generation, reasoning, tool calling and agents on their own infrastructure.
 - [FLUX.1-Kontext-dev-onnx — FLUX.1 Kontext ONNX and editing](https://happyin.space/projects/black-forest-labs/): FLUX.1-Kontext-dev-onnx is the ONNX export of FLUX.1 Kontext [dev] for local runtimes.
 - [Bonsai Image 4B — Bonsai Image development](https://happyin.space/projects/bonsai-image/): Bonsai Image 4B is a family of text-to-image diffusion models for local use: Binary 1-bit for minimum size, Ternary for the best quality; the WebGPU variant remains experimental. Limit: the ternary...
 - [Boogu-Image](https://happyin.space/projects/boogu-image/): Boogu-Image is a research family of open checkpoints for teams that need a local analogue of the Qwen-Image and ComfyUI combination. — Base: text-to-image, dense Chinese and English typography, fin...
