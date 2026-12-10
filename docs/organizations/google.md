@@ -247,3 +247,56 @@ Google began a phased global rollout of the Gemini agent for organizations. It w
 
 
 <!-- Retained base: 32cd262c5713db8cb8204156f4fbb141fa496894; article blob: bc3fab8129be8be49f7bb1b9921a67db830849e9 -->
+
+<!-- live-update:a9ab007d1cf2658e45bb55918f29eb8b85e93509665b17f5b2fcd281a7e238f8 -->
+## 2026-12-04 — Chrome plans P-256 CA-chain warning from March 2027
+
+Chrome will show a full-page warning on affected visits from March 15, 2027. Affected sites are those whose certificate chain includes an ECDSA P-256 certificate-authority key. They need a replacement chain before that date.
+
+## 2026-12-04 — Google Cloud documents open-model distillation fine-tuning
+
+Google Cloud's current documentation lists GLM 5.2 MaaS as the distillation teacher and eight Qwen 3 and Gemma 3 models as students. Jobs run through the GenAI SDK. The resulting artifacts can be exported.
+
+## 2026-12-04 — Chrome plans to stop trusting ECDSA P-256 CA keys
+
+Chrome says that from March 15, 2027 it intends to stop trusting Certification Authority keys that use ECDSA P-256. A site whose certificates chain to an affected CA needs a new certificate to stay trusted by default.
+
+### Usage and practices
+
+- For open-model distillation, create a billed Google Cloud project and enable the Gemini platform and Cloud Storage APIs. [Source](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/open-model-tuning)
+- Install `google-genai` and initialize a GenAI client for the chosen project and region. Put JSONL training data in Cloud Storage. Submit a `DISTILLATION` tuning job with GLM 5.2 MaaS as teacher and a supported Qwen 3 or Gemma 3 student. [Source](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/open-model-tuning)
+- Deploy the generated model artifacts to a Gemini platform endpoint, or export them from Cloud Storage to another deployment target. [Source](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/open-model-tuning)
+- For a Chrome-facing HTTPS site, check every certificate in the served chain for an ECDSA P-256 CA key. If there is one, obtain and install a replacement chain before the stated deadline. [Source](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+- Use distillation when the teacher is clearly better than the student on the target task. Google says gains are smaller when the student is already close to the teacher, or when the task is short retrieval. [Source](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/open-model-tuning)
+- Use a held-out validation dataset with prompts and ground-truth completions. Prompt-only data is fine for training, because the teacher supplies the completions. [Source](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/open-model-tuning)
+- Launch tuning through the global endpoint unless a fixed regional scope is required. It picks a region with capacity and bills one job. [Source](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/open-model-tuning)
+- Treat the Chrome change as a certificate-chain task. Coordinate with the CA or hosting provider, and replace an affected chain before Chrome starts showing interstitials. [Source](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+
+### What practitioners say
+
+- Practitioners discussing the early service said its original documentation was removed quickly. They questioned the narrow choice of student models. This is old discussion, not evidence of the current supported-model list. (2026-08-10) [Source](https://www.reddit.com/r/LocalLLaMA/comments/1v911as/gemini_distillation_service/)
+
+### Additional evidence
+
+- 2026-12-04: The affected keys are ECDSA P-256 certificate-authority keys in a site's certificate chain. This is not a blanket block on every server certificate that uses P-256. Chrome says it will show a full-page interstitial after March 15, 2027. Operators should obtain a chain from a CA without such a key. [Source](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+- 2026-12-04: Current Google Cloud documentation calls this distillation fine-tuning for open models. The only listed teacher is `zai-org/glm-5.2-maas`. The supported students are Qwen 3 4B, 8B, 14B and 32B, and Gemma 3 1B, 4B, 12B and 27B IT. Distillation jobs use the GenAI SDK and may use prompt-only training data. Validation needs prompts and ground-truth completions. [Source](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/open-model-tuning)
+- 2026-12-04: The policy covers certificate-authority keys in the chain, not all P-256 use. Google also recommends moving server keys away from ECDSA P-256 and adopting X25519MLKEM768 hybrid key agreement. Post-quantum authentication depends on Merkle Tree Certificates. [Source](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+- 2026-12-04: Chrome says its announced March 15, 2027 trust change applies to Certification Authority keys that use ECDSA P-256. [Source](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+
+### Subsequent developments
+
+- 2026-05-08: Google Cloud release notes list Gemini Distillation Service as Early Access. So the service existed before the later open-model documentation. [Source](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-09: The earlier standalone Gemini Distillation Service framing is no longer the current documentation path. The live Google Cloud page describes supervised and distillation fine-tuning for open models. [Source](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning/open-model-tuning)
+- 2026-12-03: Reading the Chrome policy as a ban on all P-256 certificates is obsolete. The announced trust change covers only certificate-authority P-256 keys in the certificate chain. [Source](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+
+### Limits and open questions
+
+- Google AI Development combines a Google Cloud model-tuning topic with a Chrome certificate-policy topic. They are not one operational product.
+- The cited current training overview describes distillation in general. It does not show a December 4 launch of a product named Gemini Distillation Service.
+- No primary public source was found for the associated Sebastian Raschka article as evidence of a Google release.
+
+
+<!-- Retained base: 21a6464fe42c378c374e9c898f2a99dc051246b4; article blob: 606274224d552ea691e7757f3f25690b44c33789 -->
