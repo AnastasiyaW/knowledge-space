@@ -100,3 +100,43 @@ The \`happywan\` and \`happywan-prime\` API models now sit in Alibaba Cloud’s 
 - **Subject:** project:happywan, thread happywan-model-release, 5 dated events 2026-12-07 → 2026-12-07.
 - **Practical note:** see the usage and practice sections above, with their limits.
 - **Confidence:** medium. The dated supersedes above decide what is obsolete.
+
+<!-- live-update:a94a1f2f5df05617a376709923b3fe274ca872b9f75a72061759adbadfad2919 -->
+## 2026-12-09 — HappyWan enters Alibaba Cloud Model Studio for 45-second video jobs
+
+Alibaba Cloud documentation describes HappyWan as a hosted video-generation model. It handles text, image and reference-driven video, with output up to 45 seconds.
+
+## 2026-12-09 — HappyWan adds multimodal references to Alibaba's video API
+
+Alibaba says HappyWan takes up to 70 image, video or audio references. It generates clips up to 45 seconds through its Model Studio service.
+
+### Usage and practices
+
+- Choose HappyWan in Model Studio. Keep the model, endpoint and API key in the same region. [Source](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)
+- Submit an asynchronous video-generation request with a prompt, optional media references, a resolution, aspect ratio, duration and audio setting. [Source](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)
+- Save the returned task ID. Query the regional task endpoint until the status is SUCCEEDED or FAILED. [Source](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)
+- Download or transfer the video promptly, because the returned video URL and task ID are valid for 24 hours. [Source](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)
+- Use a matching regional model, endpoint and API key. Cross-region calls fail. [Source](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)
+- Poll about every 15 seconds, not in a tight loop. Video jobs take minutes, and the default task-query limit is 20 RPS. [Source](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)
+- Check reference-media limits before you submit: at most 50 images, 10 videos and 10 audio files. Reference video and audio totals are each capped at 45 seconds. [Source](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference)
+
+### What practitioners say
+
+- One practitioner reports that the model is good value. The downsides they flag are slower generation and a visible fifth-frame stutter. (2026-12-10) [Source](https://www.reddit.com/r/accelerate/comments/1yhb6g8/happywan_previously_known_as_blackfalcon_is/)
+
+### Additional evidence
+
+- 2026-12-09: Alibaba Cloud documentation names the standard model `happywan`. It supports text-to-video, first-frame, last-frame, first-and-last-frame, reference-to-video and video extension, at 480P, 720P and 1080P output. [Source](https://help.aliyun.com/en/model-studio/happywan)
+- 2026-12-09: Alibaba's release material says HappyWan accepts up to 70 image, video or audio reference inputs. It says the model is built on the Wan and HappyHorse video-model lines. [Source](https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855)
+
+### Subsequent developments
+
+- 2026-12-08: Alibaba Cloud publicly unveiled HappyWan. It positioned the model for short-form drama, advertising, e-commerce and social-media video workflows. [Source](https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855)
+
+### Limits and open questions
+
+- Alibaba's public documentation supports the API capabilities and limits. It does not independently establish the comparison claims about competing models, and it does not prove generation quality.
+- No official weight download, repository or open-weight release was found in the sources reviewed.
+- One practitioner observation is too little to settle a general verdict on reliability or quality.
+
+<!-- Retained base: 11bb776b797398c9931ab11220b15ab469471330; article blob: 6917c7e8b9c0de7b224b35acd89244fcaa04e361 -->
