@@ -187,3 +187,46 @@ Suno says creators will be able to opt into private, read-only Liner Notes. For 
 - Suno's product development and its industry relationships are both in play here. The evidence connects them through provenance and monetization policy, but does not document a formal joint industry standard.
 
 <!-- Retained base: c04069ab5b917078ea74ea3732e8dca0f775ed1f; article blob: fef1ae004adb1506b1f340a6a5a931c6e788d6e1 -->
+
+<!-- live-update:deae8d9fbaa5ec3cfaa434048c944eaf034f28208a122c4441854fdb87355e83 -->
+## 2026-12-10 — Suno plans optional evidence of human creative effort
+
+Suno plans private Liner Notes and an optional human-authored badge for songs with a minimum verifiable level of human creativity. The threshold and the rollout date are not published.
+
+## 2026-12-10 — Suno plans labels for human contribution to AI music
+
+Suno plans disclosures that creators control, showing the human work behind a song: private Liner Notes and a human-authored badge. They are still planned, not documented as generally available.
+
+### Usage and practices
+
+- Open Suno Create, pick Custom mode and enter original lyrics or other detailed inputs for the song. [Source](https://help.suno.com/en/articles/2415873)
+- Keep records of original lyrics and creative decisions. Suno states that creators retain rights to original lyrics they enter into the service. [Source](https://help.suno.com/en/articles/2415873)
+- Do not tell a distributor or listener that planned Liner Notes or a human-authored badge will establish eligibility. Suno describes them as optional creator disclosures and has not published the verification threshold. [Source](https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem)
+- Keep claims about human authorship apart from claims about the production tool. Keep evidence for creative work done outside the platform. [Source](https://www.reddit.com/r/SunoAI/comments/1ygk4z6/who_has_the_right_to_determine_what_constitutes/)
+
+### What practitioners say
+
+- One practitioner argues that inputs visible to the platform cannot reliably capture creative work done outside Suno. So a human-creativity badge needs transparent criteria that can be contested. (2026-12-10) [Source](https://www.reddit.com/r/SunoAI/comments/1ygk4z6/who_has_the_right_to_determine_what_constitutes/)
+
+### Additional evidence
+
+- 2026-12-10: Suno's primary announcement says the planned Liner Notes are private, read-only links. Creators may opt in and share them. The planned human-authored badge requires a minimum verifiable level of human creativity. No threshold or launch date is published. [Source](https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem)
+- 2026-12-10: A Chinese-language report adds that Suno described the features as planned for the coming weeks. It says they are meant to show human effort, not to prove that a track contains no AI. [Source](https://www.ithome.com/1/038/579.htm)
+
+### Subsequent developments
+
+- 2026-08-06: Suno announced audio watermarking and fingerprinting for tracks made on its platform. It also announced download limits and updated rules meant to limit misuse and copycat content. [Source](https://techcrunch.com/2026/08/06/amid-legal-battles-suno-says-it-will-start-watermarking-songs/)
+- 2026-12-07: Suno announced planned Liner Notes and an optional human-authored badge, both controlled by the creator, as ways to show verifiable human effort behind a song. [Source](https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-07: The August 2026 position, that disclosure should be left to artists and platforms, has been replaced by Suno's announced plan for its own optional disclosure tools. [Source](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/?type=AI)
+
+### Limits and open questions
+
+- No published threshold defines the minimum verifiable human creativity required for the planned badge.
+- No public launch date and no evidence of general availability for Liner Notes or the badge was found.
+- The two 2026-12-10 items appear to relay the same product announcement. They do not describe separate development steps.
+- The subject title includes industry relationships, but the evidence mainly concerns attribution features and industry-facing disclosure plans.
+
+<!-- Retained base: b14d87f22e32c547b6f9c0e7d6f968a1a65fcf40; article blob: 82c7f0f11d0746f77ddfa223e98bae851b4421f2 -->
