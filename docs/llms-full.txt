@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1648+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1649+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -821,6 +821,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Cocktailasr 1](https://happyin.space/projects/cocktailasr-1/): Xiaomi-CocktailASR-1 is a target-speaker speech recognition model from Xiaomi for transcribing one speaker from mixed audio.
 - [CoCo](https://happyin.space/projects/coco/): CoCo is a research workflow that turns text prompts into executable Python and Matplotlib scene code. It renders a draft in a sandbox, checks the layout against the prompt, and refines the draft in...
 - [Code2Skill: code2skill](https://happyin.space/projects/code2skill/): Code2Skill is a research implementation for developers building coding agents.
+- [Codex CLI](https://happyin.space/projects/codex-cli/): Codex CLI is OpenAI's terminal coding agent for developers. It runs coding tasks and manages sessions and feature flags. It now also has an interface for ChatGPT Dots, still under development.
 - [North](https://happyin.space/projects/cohere-north/): Cohere North Mini Code is a text sparse-MoE model for engineers who need a local alternative to small agentic code models.
 - [Cohere Transcribe](https://happyin.space/projects/cohere-transcribe-2/): Cohere Transcribe 2 is an open-weight speech-to-text family in 2B and 450M Nano sizes, for transcription, word timing and language detection.
 - [Cohere Transcribe](https://happyin.space/projects/cohere-transcribe/): Cohere Transcribe is an Apache-2.0 Conformer encoder-decoder ASR model for audio-to-text workflows.
