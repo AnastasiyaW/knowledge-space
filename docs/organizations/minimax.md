@@ -161,3 +161,35 @@ MiniMax's public research repository reports practical key recovery through eigh
 
 
 <!-- Retained base: 581dc8d02c6de142142dbd9bb5f7eac8c008e5db; article blob: ad093823e2d43f0b92fb803f0541c4c4bd752074 -->
+
+<!-- live-update:841d8e59a70d29c2ba177a118f3cacb2c546b0e8494745516fac013b95bd440a -->
+## 2026-12-10 — MiniMax open-sources MFlashKV for accelerator-driven KV cache I/O
+
+MFlashKV is an MIT-licensed library that lets CUDA and Ascend accelerators read and write 4 KiB NVMe blocks for language-model KV-cache workloads. It is a low-level serving component, not a complete model runtime.
+
+### Usage and practices
+
+- Pick a supported path first. CUDA needs Linux x86-64, a Hopper-or-newer GPU and the documented CUDA and RDMA dependencies. Ascend needs the documented 950 AIV stack. [Source](https://github.com/MiniMax-AI/MFlashKV)
+- Build the matching initiator and SSD target with the repository Makefile. Then configure the target controller and endpoint files. [Source](https://github.com/MiniMax-AI/MFlashKV)
+- Integrate the shared descriptor API and the CUDA or Ascend API into an application. The application owns payload memory and submits batched reads or writes on native streams. [Source](https://github.com/MiniMax-AI/MFlashKV)
+- Use a dedicated offline SSD for write tests, because the target module takes exclusive control of the NVMe controller and raw-block writes can damage filesystem metadata. [Source](https://github.com/MiniMax-AI/MFlashKV)
+- Before takeover, unmount filesystems, disable swap and stop I/O for every namespace on the selected controller. After a read-only run, stop the target, unload the module and rebind the native NVMe driver. [Source](https://github.com/MiniMax-AI/MFlashKV)
+- Keep endpoint files in a fresh private directory, because they contain access keys. Verify the controller identity and the 4 KiB page size before loading the target. [Source](https://github.com/MiniMax-AI/MFlashKV)
+
+### What practitioners say
+
+- One local-LLM practitioner reports that the published CUDA path does not suit a Windows laptop. They treat the release mainly as a design reference for early selective cache fetching. (2026-12-11) [Source](https://www.reddit.com/r/LLMLocal/comments/1yhib7d/minimax_opensourced_the_ssd_cache_engine_behind_m4/)
+
+### Additional evidence
+
+- 2026-12-10: MiniMax names MFlashKV as an M4 infrastructure component. It says the open implementation supports Ascend 950 AIV local-NVMe transfers through UDMA, as well as the NVIDIA path. [Source](https://www.minimax.cn/blog/mflashkv-open)
+- 2026-12-10: The accompanying paper describes MFlashKV as a model-storage co-design for the 3T-parameter-class MiniMax-M4. A trained two-layer lookahead selects KV blocks, and each miss maps to one 4 KiB SSD read. [Source](https://arxiv.org/abs/2612.09588)
+- 2026-12-10: The MiniMax-AI repository lists an MIT license. It documents accelerator-kernel reads and writes of 4 KiB NVMe blocks through NVIDIA CUDA and Ascend 950 AIV paths. [Source](https://github.com/MiniMax-AI/MFlashKV)
+
+### Limits and open questions
+
+- The public repository documents a transport library and examples. It does not establish a complete third-party serving integration.
+- The published performance results come from MiniMax's M4 evaluation. We found no independent reproduction, so they should not be read as a general deployment result.
+
+
+<!-- Retained base: 5e2dddb08627e0ececbdd351de9403a02657f385; article blob: a0f868131ceb09d9296ca09f50a9684202afc16b -->
