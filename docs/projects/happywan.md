@@ -140,3 +140,47 @@ Alibaba says HappyWan takes up to 70 image, video or audio references. It genera
 - One practitioner observation is too little to settle a general verdict on reliability or quality.
 
 <!-- Retained base: 11bb776b797398c9931ab11220b15ab469471330; article blob: 6917c7e8b9c0de7b224b35acd89244fcaa04e361 -->
+
+<!-- live-update:30f5ed99bbf335eba723c4ef4822be144893c12cfd36112da7702979a3c4b53b -->
+## 2026-12-10 — HappyWan launches with multimodal reference video generation
+
+HappyWan is a managed video model that takes text, image, video and audio inputs. It covers reference-to-video, editing and extension.
+
+## 2026-12-10 — HappyWan adds timestamp-based video editing
+
+HappyWan can edit at chosen timestamps. It also generates video up to 45 seconds and accepts multimodal references.
+
+### Usage and practices
+
+- Pick `happywan` for text-to-video, image-to-video, reference-to-video, editing or extension. Pick `happywan-prime` for the same capabilities with faster completion. [Source](https://docs.qwencloud.com/developer-guides/getting-started/video-models)
+- Send a prompt or a media array, set `reference_task_type`, then set resolution, ratio, duration and audio. Use `reference` for reference-to-video, `edit` for editing and `extend` for extension. [Source](https://docs.qwencloud.com/token-plan/best-practices/video-generation)
+- Reference-to-video takes at most 50 images, 10 videos and 10 audio clips. In the prompt, call the assets Image, Video and Audio. [Source](https://docs.qwencloud.com/token-plan/best-practices/video-generation)
+- The task is asynchronous: submit it, poll its task ID, and download the video right after `SUCCEEDED`. Returned video URLs expire. [Source](https://docs.qwencloud.com/token-plan/best-practices/video-generation)
+- Start the prompt with the subject, setting and action. Then say what each reference should preserve, change or ignore. [Source](https://help.aliyun.com/zh/model-studio/happywan-video-generation-prompt-guide)
+- Name references by number in the prompt and describe the exact element to inherit. This matters most for multi-subject or partial-reference work. [Source](https://help.aliyun.com/zh/model-studio/happywan-video-generation-prompt-guide)
+- Use contiguous timestamp ranges for story beats. Keep 0.1-second timing for critical transitions. Do not put more action or dialogue in a segment than its duration can carry. [Source](https://help.aliyun.com/zh/model-studio/happywan-video-generation-prompt-guide)
+
+### What practitioners say
+
+- One practitioner reported cleaner motion consistency than Seedance in comparable shots. They valued the 45-second ceiling but were unsure about complex prompts. (2026-12-11) [Source](https://www.reddit.com/r/aivideos/comments/1yg0lqj/created_in_2_hours_with_happywan/)
+
+### Additional evidence
+
+- 2026-12-10: Release coverage says HappyWan is built from Wan and HappyHorse resources. It lists availability on the HappyWan site, Qwen AI Platform, QwenWork, Qwen App, LibTV and Flova. [Source](https://www.ithome.com/1/038/316.htm)
+- 2026-12-10: The same coverage adds timestamp-based editing. A creator can target one shot or action and leave the rest of the material unchanged. [Source](https://www.ithome.com/1/038/316.htm)
+
+### Subsequent developments
+
+- 2026-12-08: HappyWan became publicly available through the listed HappyWan and Qwen channels. The report from that time gives a domestic API starting price of CNY 0.3 per second. [Source](https://www.ithome.com/1/038/316.htm)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-10: The earlier 20-reference input limit is replaced by a stated limit of 70 references for HappyWan. [Source](https://x.com/HappyWanAI/status/2129968179116113926)
+
+### Limits and open questions
+
+- No model card, weights release or independent benchmark method was found. Treat the preference percentages in the release post as vendor-reported until the arena protocol and samples are available independently.
+- The two 2026-12-10 entries point to the same public post. They look like one launch announcement covered twice.
+
+
+<!-- Retained base: b14d87f22e32c547b6f9c0e7d6f968a1a65fcf40; article blob: dc7fb70b33a7407037aef44006a315b276d3394e -->
