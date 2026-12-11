@@ -275,3 +275,56 @@ CodecOPSD adds reference-token pruning and a companion LoRA workflow for MiniMax
 - The public evidence does not establish that the converted community artifact and the upstream HikariDawn checkpoint are byte-identical.
 
 <!-- Retained base: 10e83d62d6634640186c27a278638897546b1250; article blob: 57d1d694ec01203b72ca5d75c61c200e20969f8a -->
+
+<!-- live-update:f1a7b50e8354743ec54313b3c79470e43cdc6724aee8d9119eb2005dfb3d3467 -->
+## 2026-09-06 — MiniMax H3 update pending public verification
+
+A reported LoRA and pipeline update came with no public details. It could not be independently tied to a specific MiniMax H3 release.
+
+## 2026-09-06 — MiniMax H3 update pending public verification
+
+A reported LoRA and pipeline update came with no public details. It could not be independently tied to a specific MiniMax H3 release.
+
+## 2026-09-06 — MiniMax H3 community workflow components documented
+
+Third-party pages describe a panoramic LoRA, flow-aligned regeneration, continuity tooling and a general ComfyUI prompt builder. None of them is documented as an official MiniMax release.
+
+## 2026-09-06 — MiniMax H3 community RefMod guide documented
+
+A community guide covers installing a ComfyUI custom node and placing RefMod files. It gives no independently verified training-time or generation-performance results.
+
+### Usage and practices
+
+- Choose FL2VA for text or optional first/last-frame generation. Choose Ref2VA when the job needs image, video or audio references. [Source](https://github.com/MiniMax-AI/MiniMax-H3)
+- Download only the checkpoint family the chosen runtime needs. Then deploy it with a supported framework: SGLang, vLLM, diffusers or ComfyUI. [Source](https://github.com/MiniMax-AI/MiniMax-H3)
+- Start with the official reproducible 768p T2VA, FL2VA or Ref2VA cases. Change prompts, references or community extensions only after that. [Source](https://huggingface.co/MiniMaxAI/MiniMax-H3)
+- For panoramic experiments, use the community LoRA only with its documented FL2VA baseline. Package the resulting 21:9 frame as equirectangular media when the player requires it. [Source](https://huggingface.co/shamanic/minimax-h3-equi360-lora)
+- Use the checkpoint for the task, FL2VA or Ref2VA, and do not download both families without need. [Source](https://github.com/MiniMax-AI/MiniMax-H3)
+- Use H3-Context-IR or follow the prompt guidance before generation. The official release calls Context-IR important for complex multimodal inputs. [Source](https://www.minimax.cn/news/minimax-h3-open-source)
+- Validate a stock workflow before adding acceleration or repair components. Community reports describe motion stutter that depends on the model variant and the camera movement. [Source](https://www.reddit.com/r/comfyui/comments/1ydyncd/the_minimax_stutter_issue_and_some_fixes/)
+
+### What practitioners say
+
+- One ComfyUI practitioner reports stutter during certain combined camera and subject motions. They found a workaround for FL2VA and had not found an equivalent fix for Ref2VA. (2026-12-06) [Source](https://www.reddit.com/r/comfyui/comments/1ydyncd/the_minimax_stutter_issue_and_some_fixes/)
+
+### Additional evidence
+
+- 2026-09-06: The equirectangular LoRA page specifies H3 FL2VA, LoRA strength 1.0, 21:9 at 768P for five seconds, and prompt expansion disabled. So the reported 360-degree support is a tested community configuration, not a general H3 capability. [Source](https://huggingface.co/shamanic/minimax-h3-equi360-lora)
+- 2026-09-06: The flow-aligned repository describes a progressive handoff from low to high resolution, plus trajectory-guided refinement. It is a third-party ComfyUI implementation, not an official MiniMax release. [Source](https://github.com/xmarre/MiniMax-H3-Flow-Aligned-Regenerate)
+- 2026-09-06: The continuity repository describes a resumable chain. Each segment replays the previous segment's last frame and uses AddGuide. It also offers a repair node that pins both ends. [Source](https://github.com/loopforge0/ComfyUI-H3-Continuous)
+- 2026-09-06: The cited prompt-builder repository describes a general ComfyUI cinematic prompt and reference-loader node, designed around several image workflows. It does not itself establish MiniMax H3-specific support. [Source](https://github.com/yedp123/ComfyUI-Cinematic-Prompt)
+- 2026-09-06: The RefMod guide names ComfyUI-MiniMaxH3Mod as the custom-node system it requires. It places RefMod weights in models/refmods and gives individual files as about 1.1 to 1.6 MB. The guide presents all this as a community research project. [Source](https://huggingface.co/datasets/malcolmrey/various/blob/main/h3-center/docs/MINIMAX_H3_REFMODS_INSTALLATION_AND_USAGE_GUIDE.md)
+
+### Subsequent developments
+
+- 2026-08-03: MiniMax announced the open release of MiniMax H3. It has FL2VA and Ref2VA base variants, 4-to-15-second audio-video output, and a separate H3-Regenerate-2K path. [Source](https://www.minimax.cn/news/minimax-h3-open-source)
+
+### Limits and open questions
+
+- Two of the 2026-09-06 entries have no public URLs. They cannot be independently tied to a specific release or repository.
+- The cited community repositories and model pages show no reliable publication date that matches the 2026-09-06 event date.
+- The Civitai and lightx2v URLs were not used, because their public pages could not be independently verified.
+- The community RefMod guide is not an official MiniMax compatibility or performance benchmark.
+
+
+<!-- Retained base: 442441d94424b22245b8f961408b7655357b1520; article blob: 28e67508ddcfc34403324d635ba36242587593c2 -->
