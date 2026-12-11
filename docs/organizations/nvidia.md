@@ -307,3 +307,35 @@ Public records identify a Senate export-controls hearing with NVIDIA CEO Jensen 
 
 
 <!-- Retained base: 21a6464fe42c378c374e9c898f2a99dc051246b4; article blob: ef18433e28826d73997f89c6a445d20f6179cb67 -->
+
+<!-- live-update:997f7d15b1124e81cb891e40992fd6251415f52fa987c3d9b30428cb5ff77ec2 -->
+## 2022-03-28 — EG3D demonstrated NVIDIA research on 3D-aware image generation
+
+The video covered EG3D, a research model that learns 3D-aware image synthesis and geometry from collections of 2D photographs. It did not show an instant, released workflow for rebuilding a specific model from a few photos.
+
+### Usage and practices
+
+- Pick a pretrained EG3D checkpoint for FFHQ, AFHQ or ShapeNet Cars. It is not a general-purpose photo-to-mesh service. [Source](https://catalog.ngc.nvidia.com/orgs/nvidia/research/models/eg3d/-/version-history)
+- Load a checkpoint in the included visualizer. Sweep latent codes to change the scene identity, and move the camera to inspect the generated views. [Source](https://github.com/NVlabs/eg3d/blob/main/docs/visualizer_guide.md)
+- For custom training, prepare 2D images with camera metadata. Then run the documented training configuration for your domain. [Source](https://github.com/NVlabs/eg3d)
+- Give custom data camera intrinsics and extrinsics. A raw folder works directly, but the docs say it may be suboptimal. [Source](https://github.com/NVlabs/eg3d)
+- Use an intermediate truncation value if you can accept a modest loss of diversity for more consistent quality. [Source](https://github.com/NVlabs/eg3d/blob/main/docs/visualizer_guide.md)
+- Raise depth samples only if less flicker is worth slower, slightly blurrier rendering. [Source](https://github.com/NVlabs/eg3d/blob/main/docs/visualizer_guide.md)
+
+### Additional evidence
+
+- 2022-03-28: The linked video names the work as EG3D, short for Efficient Geometry-aware 3D Generative Adversarial Networks. It covers generative 3D-aware synthesis trained from collections of 2D photographs, with StyleGAN-like latent-space interpolation and editing. It does not establish instant reconstruction of a particular object from several photographs. [Source](https://arxiv.org/abs/2112.07945)
+
+### Subsequent developments
+
+- 2021-12-15: The EG3D preprint described real-time, multi-view-consistent 3D-aware image synthesis and high-quality geometry from collections of 2D photographs. It uses a tri-plane representation. [Source](https://arxiv.org/abs/2112.07945)
+- 2022-06-07: NVIDIA made pretrained EG3D models for FFHQ, AFHQ and ShapeNet Cars available through NGC. [Source](https://catalog.ngc.nvidia.com/orgs/nvidia/research/models/eg3d/-/version-history)
+
+### Limits and open questions
+
+- The organization-level name is broader than the identified EG3D research project.
+- The event was labelled as multi-photo reconstruction. The identified EG3D paper describes category-level 3D-aware generation trained from 2D image collections. No public source established that the video demonstrated a released reconstruction workflow.
+- No current maintenance, support or production-readiness commitment for the EG3D repository was established.
+
+
+<!-- Retained base: c3f5d71e0bcf56b04b3cdc8a46a1a97db0b27449; article blob: 83b676305e955718c1b6cac12f9460cf02e122ec -->
