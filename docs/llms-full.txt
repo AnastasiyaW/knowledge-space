@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1645+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1646+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -778,6 +778,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [AvatarArtist](https://happyin.space/projects/avatarartist/): AvatarArtist is an open-domain portrait-to-4D-avatar pipeline for creators and researchers who need motion-driven output.
 - [Awesome Harness Engineering](https://happyin.space/projects/awesome-harness-engineering/): Awesome Harness Engineering is a curated GitHub list for engineers of agent systems, not a runtime or a model. Capabilities: navigation by loop, planning, context, tools, MCP, permissions, memory, ...
 - [AWS Quick](https://happyin.space/projects/aws-quick/): AWS Quick is an AI workspace for teams that need research, data analysis, automation, and connected business tools.
+- [Banana3 25D Parallax](https://happyin.space/projects/banana3-25d-parallax/): Banana3 25D Parallax is an open-source Antigravity skill that turns a still image into a short 2.5D parallax video.
 - [Base44 — Superagent](https://happyin.space/projects/base44/): Base44 is a managed backend and application builder with autonomous background agents.
 - [Baser I](https://happyin.space/projects/baser-i/): BaseRSI is a research implementation for visual-language-model practitioners.
 - [Baser](https://happyin.space/projects/baser/): Baser: BaseRSI is research code for teams testing vision-language-model improvement without gradient training.
