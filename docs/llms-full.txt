@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1653+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1654+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -892,6 +892,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [DIRECT (pose-controllable object insertion)](https://happyin.space/projects/direct/): DIRECT is a pose-controllable object-insertion system for compositors placing a reference object into a background.
 - [DisCO](https://happyin.space/projects/disco/): DisCO covers three task-specific research implementations for image practitioners rather than one deployable tool.
 - [DLSS 4.5 — Graphics technology](https://happyin.space/projects/dlss/): DLSS 4.5 is the version of NVIDIA's AI upscaling and frame generation suite named in NVIDIA's March 2026 GeForce RTX announcement for GDC 2026.
+- [Dlss5 Visual Enhancer](https://happyin.space/projects/dlss5-visual-enhancer/): Dlss5 Visual Enhancer is a Windows app for upscaling, HDR conversion and frame generation of images and video, for creators with an RTX GPU.
 - [DMX](https://happyin.space/projects/dmx/): DMX is a Python package for teams distributing safetensors models: lossless `.dmx` archives, base-relative `.dmxd` deltas, round-trip verification, and embedded lineage metadata. Limit: every PyPI ...
 - [Doodles Stoodio — Public web presence](https://happyin.space/projects/doodles-stoodio/): Doodles Stoodio is the user portal for the Doodles ecosystem. It connects avatar customization, wearable browsing, item collecting, and community activities.
 - [dots.mocr](https://happyin.space/projects/dots-mocr/): dots.mocr is a 3B VLM for teams that need to extract from PDFs and images not only text but also layout, tables, formulas and graphics; a competitor to PaddleOCR-VL and DeepSeek-OCR. Capabilities: ...
