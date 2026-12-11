@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1650+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1651+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -856,6 +856,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [ComfyUI Video Tiler](https://happyin.space/projects/comfyui-video-tiler/): ComfyUI Video Tiler splits an IMAGE video batch into overlapping tiles, processes them through an upscale workflow, and merges them back without a visible grid. It targets LTX 2.3 and MiniMax H3 wo...
 - [ComfyUI](https://happyin.space/projects/comfyui/): ComfyUI is a node-graph interface and generation engine for images, video, 3D and audio. It runs locally (Desktop on Windows or macOS ARM, portable on Windows, or manual install) or as the managed ...
 - [Compile By Training](https://happyin.space/projects/compile-by-training/): Compile by Training is an open-source (MIT) compiler from the Program-as-Weights (PAW) project for building reusable .paw programs from text.
+- [Completion gate для локальных моделей](https://happyin.space/projects/completion-gate-local-models/): Completion gate для локальных моделей is an evaluation step for AnalystCraft Coworker that checks a finished artifact exists before quality scoring.
 - [ControlNet for SDXL — SDXL ControlNet model releases](https://happyin.space/projects/controlnet-sdxl/): ControlNet for SDXL is a set of ControlNet checkpoints trained on Stable Diffusion XL base 1.0 for canny edge, depth and OpenPose pose conditioning.
 - [ControlNet](https://happyin.space/projects/controlnet/): ControlNet is a spatial-conditioning adapter for diffusion models. We use it when a prompt must follow a reference image rather than only text.
 - [ControlVideo](https://happyin.space/projects/controlvideo/): ControlVideo generates a new SD 1.5 video conditioned on a source video and a text prompt.
