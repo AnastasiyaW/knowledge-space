@@ -184,3 +184,34 @@ HappyWan can edit at chosen timestamps. It also generates video up to 45 seconds
 
 
 <!-- Retained base: b14d87f22e32c547b6f9c0e7d6f968a1a65fcf40; article blob: dc7fb70b33a7407037aef44006a315b276d3394e -->
+
+<!-- live-update:027a7f174ec8c68c6a95c17729e4e046308096554c4aa4465d05a0d46fd78300 -->
+## 2026-12-11 — Alibaba Cloud documents HappyWan video model
+
+HappyWan is an all-in-one video model from Alibaba Cloud. It covers generation, reference-led creation, editing of a selected range, and extension, with output up to 45 seconds at 1080P. Official documentation does not establish the Wan 4.0 label or the reported arena percentages.
+
+### Usage and practices
+
+- Choose `happywan` for the standard model. Choose a Prime variant when you need it to finish faster. [Source](https://docs.qwencloud.com/api-reference/video-generation/happywan-video/create-task)
+- Submit an asynchronous request with at least a prompt or media. Refer to uploaded reference assets as `Image 1`, `Video 1` and `Audio 1`. [Source](https://docs.qwencloud.com/api-reference/video-generation/happywan-video/create-task)
+- Set the task type: `auto` for text or image generation, `reference` for reference-led work, `edit` with adaptive ratio and duration `-1`, or `extend` with video input. Then select 480P, 720P, or 1080P and a duration from 2 to 45 seconds. [Source](https://docs.qwencloud.com/api-reference/video-generation/happywan-video/create-task)
+- Write the prompt as subject, scene, and action. When you use assets, say what each one should retain, change, or ignore. [Source](https://docs.qwencloud.com/developer-guides/accuracy-tuning/happywan-prompt-guide)
+- For multi-shot work, describe the shots in order. Give timing, camera, sound, and continuity of positions, facing, props, and lighting. [Source](https://docs.qwencloud.com/developer-guides/accuracy-tuning/happywan-prompt-guide)
+- Use only the references you need. Name the exact person, object, or visual property to take from each asset, so the instructions do not conflict. [Source](https://docs.qwencloud.com/developer-guides/accuracy-tuning/happywan-prompt-guide)
+
+### What practitioners say
+
+- One practitioner reports a keep rate of roughly one in three for clips over 20 seconds. They recommend checking that a downstream pipeline has not converted the native 24 fps output to 30 fps before judging motion quality. (2026-12-10) [Source](https://www.reddit.com/r/SoraAi/comments/1yghd35/happy_wan_wan_40_does_45s_takes_now_which_means/)
+
+### Additional evidence
+
+- 2026-12-11: Alibaba Cloud's launch material describes HappyWan as a unified video model. It lists 45-second single-pass generation, up to 70 multimodal references, targeted editing, and multilingual audio support. It does not substantiate a fourth-generation Wan designation or the reported blind-arena percentages. [Source](https://www.youtube.com/watch?v=-WJvhER4bxs)
+- 2026-12-11: The deployable standard model identifier is `happywan`. The API also lists `happywan-prime` and `happywan-prime-us` as faster variants with the same capabilities. API documentation limits reference input to 50 images, 10 videos, and 10 audio clips. [Source](https://docs.qwencloud.com/api-reference/video-generation/happywan-video/create-task)
+
+### Limits and open questions
+
+- The official material reviewed calls the model HappyWan and `happywan`. It does not call it the fourth generation of Wan or Wan 4.0.
+- The official material reviewed does not support the reported 81% and 59% blind-arena preferences.
+- Official pricing is per input/output second and resolution. The reviewed sources do not support a universal $9 per-generation price.
+
+<!-- Retained base: 5bc5ed3d3dd86883d5a60d2217c5b8f4874052f2; article blob: 107e4a986989093d402580cd3465a305d58b57c8 -->
