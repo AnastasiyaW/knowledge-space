@@ -354,3 +354,33 @@ A third-party prototype used an unnamed Claude model to pick constrained Ryze Te
 
 
 <!-- Retained base: defc9b9e85b8735cd6173eb4f656f17d04de6a95; article blob: cbd4a5824e20ce617c203383abb27ddaf54eeea3 -->
+
+<!-- live-update:52eaf3f6497990b59b1e1d1df5207ca59dd6a918efc0074e8867bf50645917bc -->
+## 2026-09-06 — Claude agents produce a Lean-checked FLT formalization
+
+Anthropic reported that a multi-agent harness built on Claude Code formalized the existing proof of Fermat's Last Theorem in Lean. The research artifact is released, and anyone can build and check it. It is not a general product release.
+
+### Usage and practices
+
+- Read the repository scope and proof route first. It is a research artifact, not a maintained project open to contributions. [Source](https://github.com/anthropics/fermats-last-theorem)
+- To check it independently, clone it on Linux or macOS with elan and network access, then run the pinned Lean build. [Source](https://github.com/anthropics/fermats-last-theorem)
+- After the build, run the repository's comparator and nanoda checks. They validate the statement and the exported environment. [Source](https://github.com/anthropics/fermats-last-theorem)
+- Treat the Lean statement and the checker results as authoritative. Names and generated summaries are not proof semantics. [Source](https://github.com/anthropics/fermats-last-theorem)
+- Limit Lean parallelism to the available memory before building, because the published resource estimates are large. [Source](https://github.com/anthropics/fermats-last-theorem)
+- For ordinary Claude agent work, give task context, structured examples and explicit output requirements. [Source](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- For long agent tasks, persist structured state, use Git checkpoints and provide verification tools. Do not rely on unreviewed output. [Source](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+
+### What practitioners say
+
+- One GitHub practitioner reported a deterministic `lake build` failure on both ARM and Intel systems (2026-09-21). So validate the published environment instead of assuming the repository builds everywhere. [Source](https://github.com/anthropics/fermats-last-theorem/issues/10)
+
+### Additional evidence
+
+- 2026-09-06: Anthropic says the run used dozens of agents, Prove2Me and a Claude Code-based multi-agent harness. The model was a general-purpose internal research model, roughly comparable to Claude Fable 5.1, not a named public release. It reports about 6 billion output tokens, 13 million Lean lines, 30,300 proved theorems and 29,500 theorems in the final proof. Lean checked the result, and a comparator confirmed that its theorem statement matches Mathlib's FLT statement. [Source](https://www.anthropic.com/research/formalizing-fermats-last-theorem?lid=1u7OLMtGA1fCu2uJ)
+
+### Limits and open questions
+
+- Anthropic did not disclose the exact internal research-model version. It said only that the model is roughly comparable to Claude Fable 5.1.
+- It is unclear whether this artifact belongs with general Claude product development or is a separate formal-verification research subject.
+
+<!-- Retained base: 83d521d6f01021a32da7c520bb65a0bbbc24d1b1; article blob: a7e86cfa3d62493d7367b796f50bb5a0532343fc -->
