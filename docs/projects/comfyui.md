@@ -344,3 +344,40 @@ ComfyUI v0.48.0 adds the Model Sparse Attention node for Nvidia and AMD. The sam
 - The release confirms Ideogram 4.6 as a v0.48.0 highlight. It does not establish what the separate templates post contains.
 
 <!-- Retained base: a454e6cc7ef504a4d0272a9e244d8289a0efea7b; article blob: 0bd79e549931ba022ade23bf50f406045d1b09f3 -->
+
+<!-- live-update:f4011314facd671c435d4cc5c8c74c7b9344df9e63f0cfdbb5310ff51d80fe83 -->
+## 2026-12-10 — ComfyUI v0.48.1 released
+
+ComfyUI v0.48.1 backports a temporary workaround for Ideogram crashes on Turing GPUs. It also corrects the SeedAudio 1.5 retry path.
+
+## 2026-12-10 — ComfyUI v0.48.2 released
+
+ComfyUI v0.48.2 bumps the bundled workflow-template package from version 0.11.131 to 0.11.132.
+
+### Usage and practices
+
+- Install Comfy Desktop, choose a local build or Comfy Cloud, and open ComfyUI. [Source](https://docs.comfy.org/installation/desktop)
+- Put a checkpoint in ComfyUI's checkpoints folder. Create or load a workflow, connect its nodes, enter prompts and run it. [Source](https://docs.comfy.org/get_started/first_generation)
+- Place model files in the configured checkpoints folder. If ComfyUI is already running, refresh the model folders after adding a file. [Source](https://docs.comfy.org/get_started/first_generation)
+- Start with a small text-to-image workflow you can inspect, then add model-specific or custom nodes. [Source](https://docs.comfy.org/get_started/first_generation)
+
+### What practitioners say
+
+- One practitioner reported a one-to-two-minute delay before queued jobs began. Generation speed after startup stayed normal, and rolling back ComfyUI did not fix that instance. (2026-12-11) [Source](https://www.reddit.com/r/comfyui/comments/1yi2spp/comfyui_suddenly_takes_12_minutes_to_start_the/)
+
+### Additional evidence
+
+- 2026-12-10: v0.48.1 followed a backport of three commits, including the temporary workaround for Ideogram crashes on Turing GPUs. The release tag itself only changes the package version from 0.48.0 to 0.48.1. [Source](https://github.com/Comfy-Org/ComfyUI/pull/18350)
+- 2026-12-10: v0.48.2 changes the packaged workflow-template dependency from version 0.11.131 to 0.11.132. Its release-tag commit otherwise only updates ComfyUI's version metadata. [Source](https://github.com/Comfy-Org/ComfyUI/commit/9e2d899)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-10: v0.48.2 replaces v0.48.1 as the current patch release. [Source](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2)
+
+### Limits and open questions
+
+- The public release pages have no standalone release notes in prose. The v0.48.1 scope is reconstructed from its linked backport, and the v0.48.2 scope from the parent of the tagged release commit.
+- No qualified Simplified Chinese source added independent, date-specific technical detail for either exact release.
+
+
+<!-- Retained base: d34b80366b5745a870a4d16a2f93fdbf43ddef03; article blob: 2abd96901804922bacba6ff35cb7832edd5aa8b6 -->
