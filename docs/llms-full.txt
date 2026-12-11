@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1639+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1640+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1142,6 +1142,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [MTVCrafter](https://happyin.space/projects/mtvcrafter/): MTVCrafter is a local human-image animation pipeline for GPU users who supply a reference image and a driving video with recoverable SMPL motion.
 - [Mulacover](https://happyin.space/projects/mulacover/): MuLaCover is an open-source cover and remix model for audio engineers and AI music developers who need an alternative to Suno.
 - [MuScriptor — Public project availability](https://happyin.space/projects/muscriptor/): MuScriptor is an open-weight music transcription model from Mirelo and Kyutai. It turns multi-instrument recordings into MIDI note events.
+- [Muse](https://happyin.space/projects/muse-ember-1-1/): Muse is a Meta project; Muse Ember 1.1 is its model for repeated coding and agent tasks, succeeding Muse Ember 1.0.
 - [Muse](https://happyin.space/projects/muse/): Muse is a model family from Meta Superintelligence Labs. Muse Image generates and edits images, while Muse Video remains a preview.
 - [MUSIKA](https://happyin.space/projects/musika/): MUSIKA is an open TensorFlow GAN pipeline for generating arbitrary-length waveform music in a trained domain with tempo and note-density controls instead of text prompts.
 - [MVTrack4Gen](https://happyin.space/projects/mvtrack4gen/): MVTrack4Gen trains camera-conditioned diffusion models through multi-view point tracking for novel-view video generation. It targets ReCamMaster and ReDirector without 3D reconstruction at inference.
