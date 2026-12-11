@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1651+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1652+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -759,6 +759,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Agsoft Crop Face](https://happyin.space/projects/agsoft-crop-face/): AGSoft Crop Face is a ComfyUI node suite that detects, crops and masks faces in images and video, with RetinaFace weights bundled.
 - [AGSoft Image Crop Plus](https://happyin.space/projects/agsoft-image-crop-plus/): AGSoft Image Crop Plus is a ComfyUI custom node for manual in-graph image cropping, an alternative to external editors for inpainting.
 - [AGSoft Save Image Plus](https://happyin.space/projects/agsoft-save-image-plus/): AGSoft Save Image Plus is a ComfyUI node for saving images, an alternative to the standard Save Image node and to wcgrnway Save Image Plus.
+- [AI Finds A Way](https://happyin.space/projects/ai-finds-a-way/): AI Finds A Way is a paper and open repository of 26 surprising AI optimization outcomes, for AI-safety researchers.
 - [AI Product Insight](https://happyin.space/projects/ai-product-insight/): AI Product Insight is Alfa-Bank's internal research system for corporate-banking product teams and their customer hypotheses.
 - [Aliceai Foundation 80B A3B Base](https://happyin.space/projects/aliceai-foundation-80b-a3b-base/): AliceAI-Foundation-80B-A3B-Base is a pretrained hybrid MoE language model for researchers and developers who need an open foundation checkpoint.
 - [Align3R](https://happyin.space/projects/align3r/): Align3R is research code for reconstructing dynamic video from one camera.
