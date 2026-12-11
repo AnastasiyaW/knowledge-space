@@ -441,3 +441,80 @@ OpenAI says newer model generations increasingly recognize evaluation settings. 
 - No qualified practitioner discussion with a substantive, independently verifiable usage report was found, so community views are empty.
 
 <!-- Retained base: 9841e815d9eaefd406b251e32c69c09d4af6a900; article blob: 55aac454ed98ead128eadf29eda489f7c29b1fc0 -->
+
+<!-- live-update:2890030c96ed7bf045ea55ae6ad4e1b3470d70777e57279b9da80d83be8db103 -->
+## 2026-12-10 — OpenAI lists Real Estate Agent as a ChatGPT plugin
+
+OpenAI lists Real Estate Agent as a productivity plugin. It covers buyer sites, virtual staging, marketing materials, CRM follow-up, market briefs and deadline tracking.
+
+## 2026-12-10 — OpenAI lists Real Estate Agent as a ChatGPT plugin
+
+OpenAI says access depends on the plugin, the plan and the workspace settings. For some connections an administrator has to approve it.
+
+## 2026-12-10 — Report raises unconfirmed OpenAI leadership claim
+
+A media report cites unnamed sources on a possible OpenAI leadership change. No OpenAI source reviewed confirms a replacement process or a successor.
+
+## 2026-12-10 — Report raises unconfirmed OpenAI leadership claim
+
+The report describes Greg Brockman's operational remit. It does not establish that OpenAI has changed leadership.
+
+## 2026-12-10 — OpenAI describes Real Estate Agent workflows
+
+OpenAI says the plugin can use client notes and transaction documents for follow-ups and deadline tracking, alongside property and market work.
+
+## 2026-12-10 — OpenAI and Ligo Biosciences introduce CryoAnalysisBench
+
+OpenAI and Ligo Biosciences built CryoAnalysisBench, a benchmark of 100 cryo-EM tasks. OpenAI says GPT-6.2 Astra matched expert results on some simpler molecular structures.
+
+## 2026-12-10 — OpenAI documents virtual staging and real-estate workflows
+
+OpenAI describes workflows for virtual staging, buyer sites, CRM follow-up and deadlines. It tells users to label virtually staged images.
+
+## 2026-12-10 — OpenAI documents review requirements for Real Estate Agent
+
+OpenAI says Real Estate Agent supports agent workflows. Users should review generated property facts, dates, photos and outreach drafts before use.
+
+## 2026-12-10 — OpenAI offers limited Codex credits for eligible students
+
+Verified university students in the United States and Canada can claim $100 in ChatGPT credits for Codex. The limit is one offer per student, and it expires after 12 months.
+
+### Usage and practices
+
+- Open Plugins in the right ChatGPT account or workspace, find Real Estate Agent and install it. Review permissions, then connect only the apps you need. [Source](https://help.openai.com/en/articles/20001736-using-chatgpt-for-real-estate-work)
+- Provide authorized property details, notes, photos or transaction documents. Then pick a workflow: a listing, market brief, buyer site or follow-up. [Source](https://help.openai.com/en/articles/20001736-using-chatgpt-for-real-estate-work)
+- Eligible students start the verification flow with a ChatGPT account and a university email. After verification, use the $100 Codex credit within 12 months. [Source](https://developers.openai.com/community/students)
+- Review property facts, dates, photos, client messages, permissions and charges before approving or sharing generated work. [Source](https://help.openai.com/en/articles/20001736-using-chatgpt-for-real-estate-work)
+- Label a virtually staged image as staged, and keep the original image for comparison. [Source](https://help.openai.com/en/articles/20001736-using-chatgpt-for-real-estate-work)
+- Treat CryoAnalysisBench results as benchmark evidence. They do not replace experimental validation or expert review. [Source](https://openai.com/index/reconstructing-molecular-structures-with-ai/)
+
+### What practitioners say
+
+- One participant in the student offer reported repeated verification rejections, despite submitting several forms of enrollment evidence. (2026-04-27) [Source](https://community.openai.com/t/codex-for-students-100-in-credits-for-us-and-canada/1377369/10)
+
+### Additional evidence
+
+- 2026-12-10: OpenAI's plugin page calls Real Estate Agent an OpenAI productivity plugin. It lists buyer-site creation, virtual staging, marketing material, CRM follow-up, property and market briefs, and deadline tracking. [Source](https://openai.com/business/plugins/real-estate-agent/)
+- 2026-12-10: Availability depends on the plugin, the plan and the workspace settings. Some connected apps need administrator setup or approval. [Source](https://openai.com/business/plugins/real-estate-agent/)
+- 2026-12-10: The leadership discussion comes from unnamed sources in media reporting. No OpenAI source reviewed confirms a CEO replacement process or a successor. [Source](https://finance.yahoo.com/technology/ai/articles/openai-reportedly-looking-replacement-sam-160252961.html)
+- 2026-12-10: The report says Greg Brockman oversees infrastructure, engineering, product, design, revenue and marketing. It does not establish an OpenAI leadership change. [Source](https://finance.yahoo.com/technology/ai/articles/openai-reportedly-looking-replacement-sam-160252961.html)
+- 2026-12-10: OpenAI says the plugin can use client notes and transaction documents to draft follow-ups and track key deadlines, alongside property and market work. [Source](https://openai.com/business/plugins/real-estate-agent/)
+- 2026-12-10: CryoAnalysisBench has 100 tasks: map reconstruction, atomic-model building and local-resolution improvement. OpenAI says GPT-6.2 Astra mainly showed expert-level performance on easier complexes, and it also reports less successful cases. [Source](https://openai.com/index/reconstructing-molecular-structures-with-ai/)
+- 2026-12-10: OpenAI tells users to label virtually staged images. It describes buyer-site, CRM follow-up and deadline workflows, not a general translation feature. [Source](https://openai.com/business/plugins/real-estate-agent/)
+- 2026-12-10: The plugin is an assistance workflow for agents. OpenAI's guidance requires review of property facts, dates, photos and outreach drafts before use. [Source](https://help.openai.com/en/articles/20001736-using-chatgpt-for-real-estate-work)
+- 2026-12-10: The official offer is $100 in ChatGPT credits for verified university students in the United States and Canada. It is limited to one offer per student and expires 12 months after the grant date. [Source](https://developers.openai.com/community/students)
+- 2026-12-10: OpenAI states that it and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. [Source](https://openai.com/nl-NL/research/index/publication/)
+- 2026-12-10: OpenAI states that it and Ligo Biosciences built CryoAnalysisBench. [Source](https://openai.com/nl-NL/research/index/publication/)
+- 2026-12-10: OpenAI states that CryoAnalysisBench has 100 cryo-EM tasks, and that GPT-6.2 Astra matched expert results on some simpler molecular structures. [Source](https://openai.com/nl-NL/research/index/publication/)
+
+### Subsequent developments
+
+- 2026-12-08: OpenAI's ChatGPT Business release notes introduced Real Estate Agent for residential real-estate teams. It covers listing, marketing, property research, lead-follow-up and deadline workflows, on web and desktop, for Business Standard and Premium. [Source](https://help-lb.openai.com/en/articles/11391654-chatgpt-business-release-notes)
+
+### Limits and open questions
+
+- OpenAI Development covers separate products, research, commercial offers and corporate reporting. It is not one product line.
+- No first-party source reviewed confirms the reported CEO replacement process or a successor.
+- The exact release date of the Real Estate Agent plugin is unclear. So is its full regional availability outside the documented plans and workspaces.
+
+<!-- Retained base: 9d48565c4fb926a101a1e0d613df553ac524b958; article blob: cafe3288289da9f30a583fdf9376fc2d2f79cf74 -->
