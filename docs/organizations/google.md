@@ -300,3 +300,49 @@ Chrome says that from March 15, 2027 it intends to stop trusting Certification A
 
 
 <!-- Retained base: 21a6464fe42c378c374e9c898f2a99dc051246b4; article blob: 606274224d552ea691e7757f3f25690b44c33789 -->
+
+<!-- live-update:79c18b10c70f7a4269b04d21d7903d686da04c8d4a52ca05962e36234e03b04f -->
+## 2026-09-06 — Google expands Lyria 3.5 across Gemini and developer surfaces
+
+Lyria 3.5 is available in the Gemini app and the Gemini API. Google also names Google AI Studio, Google Vids and Flow Music as places to use it.
+
+## 2026-09-06 — Flow access reports point to account-region checks
+
+Users say that changing the VPN alone does not restore access. Google’s current Flow availability page does not list Russia as a supported country.
+
+### Usage and practices
+
+- Pick the surface for the job. Use Google AI Studio to prototype Gemini API prompts and export validated settings to code. Use Flow for video and image creation. [Source](https://services.google.com/fh/files/misc/startup_technical_guide_genmedia_zhtw.pdf#page=8)
+- For Lyria 3.5, describe the genre and choose vocal or instrumental output. Use the Gemini app for interactive work, and the Gemini API or AI Studio for developer workflows. [Source](https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini/)
+- Before starting a Flow project, check that the account holder is at least 18 and that the country is on Google Flow’s supported-country list. [Source](https://support.google.com/flow/answer/16353544?hl=en-0-3)
+- Write Flow prompts in English when quality matters, because Google says results can vary with prompt language and complexity. [Source](https://support.google.com/flow/answer/16353544?hl=en-0-3)
+- Prototype and validate prompt settings in Google AI Studio, then export them with the official SDK to Python, Node.js or Go. [Source](https://services.google.com/fh/files/misc/startup_technical_guide_genmedia_zhtw.pdf#page=8)
+- For Lyria prompts, give the musical structure, voice, lyrics, tempo and duration. A generic genre label is not enough. [Source](https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5/)
+
+### What practitioners say
+
+- One API user reported that some original-song Lyria 3.5 requests returned a prohibited-content block and no audio, while other controlled requests succeeded. (2026-09-28) [Source](https://discuss.ai.google.dev/t/lyria-3-5-returns-unexplained-prohibited-content-for-original-fictional-songs/185516)
+- Flow users reported that changing VPN servers, browsers, DNS or devices did not restore access. Some blamed the account’s country association. (2026-09-06) [Source](https://www.reddit.com/r/GoogleFlow/comments/1w6zgzf/flow_ai_is_not_working_even_with_vpn_why_is_that/)
+
+### Additional evidence
+
+- 2026-09-06: Google’s September 4 announcement names the released model as Lyria 3.5. It says the model is available through the Gemini API, Google AI Studio, Google Vids, the Gemini app and Google Flow Music. That is broader than a claim of AI Studio-only availability. [Source](https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini/)
+- 2026-09-06: Contemporary user reports describe Flow refusing access despite a VPN, and point to the Google-account country association as a factor. They do not show a general fix that opens Flow to Russian accounts without a VPN. [Source](https://support.google.com/accounts/thread/463897425/%D0%BD%D0%B5-%D0%BC%D0%BE%D0%B3%D1%83-%D0%B7%D0%B0%D0%B9%D1%82%D0%B8-%D0%B2-%D0%B3%D1%83%D0%B3%D0%BB-flow?hl=ru)
+
+### Subsequent developments
+
+- 2026-07-29: Google launched Lyria 3.5 in Google Flow Music. It adds better musicality, lyrics and vocals, plus controls for tempo and duration. [Source](https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5/)
+- 2026-09-04: Google made Lyria 3.5 available through the Gemini app and the Gemini API. Access is also named for Google AI Studio, Google Vids and Flow Music. [Source](https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini/)
+
+### Superseded guidance (retained for history)
+
+- 2026-09-04: Lyria 3.5 was available only in Google Flow Music. [Source](https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini/)
+
+### Limits and open questions
+
+- The supplied YouTube URLs could not be opened through the searches run. The Flow fix and technical steps they claim are unverified.
+- The items reviewed cover two separate product lines, Lyria and Flow, under the broad Google AI Development organization. They are not one product release.
+- The current official Flow help page lists Russia neither among supported countries nor as a supported-country exception. It gives no dated explanation for the September access reports.
+
+
+<!-- Retained base: b08f277106bde7911152a72a200cf5a16ab24a04; article blob: 89ae1277040bc7b7c58989cfc93762a1fb01b1e1 -->
