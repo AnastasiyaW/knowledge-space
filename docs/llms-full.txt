@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1647+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1648+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -708,6 +708,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Sber](https://happyin.space/organizations/sber/): Sber ai-native-people is Sber's research track on human-AI symbiosis, agentic systems and sociomorphic AI for engineering teams.
 - [Semantica AI](https://happyin.space/organizations/semantica-ai/): Semantica AI is a GEO platform that tracks brand mentions in ChatGPT, Perplexity, Claude and Gemini for marketing teams.
 - [Shortical](https://happyin.space/organizations/shortical/): Shortical License Your Face is a portal where people submit their likeness for AI-made mobile micro-dramas.
+- [Skoltech AI Center](https://happyin.space/organizations/skoltech-ai-center/): Skoltech AI Center QK-score research reads multiple-choice answers from query-key alignment in attention heads, for MCQA evaluation.
 - [Spotta](https://happyin.space/organizations/spotta/): Spotta Bed Pod is a bed-mounted bed-bug trap with a camera and AI alerts, for hotel operators and pest control contractors.
 - [Stability AI](https://happyin.space/organizations/stability-ai/): We track Stability AI as a development line. We have not run present-state research yet, so this page carries only the dated events and the practical note.
 - [Suno — Product development and industry relationships](https://happyin.space/organizations/suno/): Suno is an AI music generator expanding into professional songwriting and music production. We have not run present-state research yet, so this page carries only the dated events and practical guid...
