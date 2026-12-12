@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1659+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1660+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -964,6 +964,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Gemini](https://happyin.space/projects/gemini-4/): Gemini is Google's model line; Gemini 4 comes in Argon, Carbon, Hydrogen and Neon variants for apps and agents.
 - [Gemini app](https://happyin.space/projects/gemini-app/): Gemini is Google's model line and app; on Mac it now runs desktop tasks in a background window for US subscribers.
 - [Gemini Intelligence for Android](https://happyin.space/projects/gemini-intelligence-android/): Gemini Intelligence for Android is a hardware- and region-limited Gemini platform for owners of compatible Android devices.
+- [Gemini](https://happyin.space/projects/gemini-transcribe/): Gemini Transcribe is a Gemini speech-to-text model line for developers and enterprises building recorded-audio workflows, captions, and voice agents.
 - [Gemini (model family)](https://happyin.space/projects/gemini/): Gemini is Google's model family for chat, text, code, images, audio, video, and API integrations.
 - [GeneX](https://happyin.space/projects/genex/): GeneX is a research pipeline for embodied-AI and world-model prototyping. It creates a 360° panorama from one image, generates forward panoramic video, rotates the view, and exports exploration cli...
 - [Genie 4](https://happyin.space/projects/genie-4/): Genie 4 is a Google DeepMind world model for game developers and roboticists: real-time simulation, not pre-rendered video like Sora or Runway Gen-3.
