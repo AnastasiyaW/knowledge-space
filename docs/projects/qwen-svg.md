@@ -83,3 +83,40 @@ Qwen-SVG defines CodeImage, CodeVideo, CodeLanguage and CodeAudio as one code-ba
 - **Subject:** project:qwen-svg, thread qwen-model-and-capability-releases, 6 dated events 2026-03-03 → 2026-12-10.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** high. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:30a9046aa1cd3d620e549f8f13517a541a320fcf902850348c6a367eb58d78b8 -->
+## 2026-12-11 — Qwen-SVG technical report defines multimodal output as code
+
+Qwen-SVG treats image, video, multilingual text and audio generation as one code-generation problem. Its CodeAudio representation is reconstructed by JavaScript.
+
+## 2026-12-11 — Qwen-SVG project publishes examples and a technical report
+
+Qwen-SVG documents nine multimodal generation tasks and provides example SVG sources. The public repository does not yet provide a runnable model package.
+
+## 2026-12-11 — Qwen-SVG shows editable visual, text, motion, and audio documents
+
+Qwen-SVG writes visual elements, animation, text and audio as SVG-oriented code. That is why the published examples can be rendered and edited. Public model access is not available in the reviewed materials.
+
+### Usage and practices
+
+- Download one of the example SVG sources from the project README and open it in a browser to render it. [Source](https://github.com/QwenLM/Qwen-SVG/blob/main/README.md)
+- For an audiovisual example, click the rendered scene if the browser blocks audio autoplay. [Source](https://github.com/QwenLM/Qwen-SVG/blob/main/README.md)
+- Edit the text, paths, gradients, transforms or animation keyframes as ordinary source code. Reload the file in the browser to see the result. [Source](https://github.com/QwenLM/Qwen-SVG/blob/main/README.md)
+
+### Additional evidence
+
+- 2026-12-11: The technical report names executable code as the shared representation. It lists CodeLanguage, CodeImage, CodeVideo and MDCT-based CodeAudio. A JavaScript renderer rebuilds the audio from code parameters. [Source](https://arxiv.org/abs/2612.15631)
+- 2026-12-11: The public release includes example SVG sources that open in a browser, among them an audiovisual scene. The repository tree seen today holds the report and README files, not a runnable model package. [Source](https://github.com/QwenLM/Qwen-SVG)
+- 2026-12-11: The available first-party material supports calling Qwen-SVG a research and sample-source release. It is not a generally available generative service. The README itself calls SVG's expressive limits an initial exploration. [Source](https://github.com/QwenLM/Qwen-SVG/blob/main/README.md)
+
+### Subsequent developments
+
+- 2026-12-09: The Qwen-SVG technical report was submitted to arXiv. It defines unified vision-language-audio generation as a code-generation problem across nine tasks. [Source](https://arxiv.org/abs/2612.15631)
+
+### Limits and open questions
+
+- The first-party materials examined show no public model weights, inference code, API documentation, license, parameter count, training-data description or independently reproducible benchmark result.
+- The public materials show and describe Qwen-SVG outputs. They give too little implementation detail to say how anyone could run the model itself.
+
+
+<!-- Retained base: 775dda41cbbfb76554c5f70aa53691fbee0adb00; article blob: 2d2bda8b6d9831dde4868f06192c312e6cced6ab -->
