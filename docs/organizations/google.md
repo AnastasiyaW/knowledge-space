@@ -346,3 +346,39 @@ Users say that changing the VPN alone does not restore access. Google’s curren
 
 
 <!-- Retained base: b08f277106bde7911152a72a200cf5a16ab24a04; article blob: 89ae1277040bc7b7c58989cfc93762a1fb01b1e1 -->
+
+<!-- live-update:ba33e9b5252d491c5d341529b1863c92b74fe6a82a8885bd91a1b8e9f897d304 -->
+## 2022-08-31 — Google Colab updated paid-service terms
+
+Google's historical terms archive records a new Colab paid-services terms version from 30 August 2022. We keep it as a Colab policy change, not a change to all Google AI products.
+
+### Usage and practices
+
+- Open Google AI Studio and create or copy a Gemini API key for a project. [Source](https://ai.google.dev/gemini-api/docs/get-started?%3Bauthuser=51&lang=node)
+- Install the Google Gen AI SDK or use REST, set the API key as an environment variable, and make a first Gemini API request. [Source](https://ai.google.dev/gemini-api/docs/get-started?%3Bauthuser=51&lang=node)
+- For notebook work, create or upload a Jupyter notebook in Colab and run the code in the hosted virtual machine. Select a runtime only when needed. [Source](https://research.google.com/colaboratory/faq.html?hl=zh_cn)
+- Keep the Gemini API key in an environment variable, not in application source code. [Source](https://ai.google.dev/gemini-api/docs/get-started?%3Bauthuser=51&lang=node)
+- Use an accelerator only when the workload needs it, and close Colab after work to reduce quota pressure. [Source](https://research.google.com/colaboratory/faq.html?hl=zh_cn)
+- Colab runtimes and hardware availability vary. When you need guaranteed resources, use a managed or dedicated option. [Source](https://research.google.com/colaboratory/faq.html?hl=zh_cn)
+
+### Additional evidence
+
+- 2022-08-31: Google's terms archive shows Colab Paid Services Additional Terms V3 active from 2022-08-30 until 2023-05-10. That independently fixes the applicable paid-terms version around the announcement. It does not establish the exact 29 September subscription-condition wording. [Source](https://research.google.com/colaboratory/previous_tos.html)
+
+### Subsequent developments
+
+- 2022-09-30: Google Colab launched pay-as-you-go, which gives access to premium GPUs without a subscription. [Source](https://colab.research.google.com/notebooks/relnotes.ipynb)
+- 2023-12-13: Google made Gemini Pro available through the Gemini API and Google AI Studio. It described Vertex AI as the managed Google Cloud route for the same models. [Source](https://developers.googleblog.com/its-time-for-developers-and-enterprises-to-build-with-gemini-pro/)
+- 2025-05-23: Google added Gemini 2.5 Flash Preview, thought summaries and thinking-budget controls to the Gemini API. [Source](https://developers.googleblog.com/en/gemini-api-io-updates/)
+
+### Superseded guidance (retained for history)
+
+- 2022-08-30: Colab Paid Services Additional Terms V2 stopped being the applicable paid-terms version when V3 became active. [Source](https://research.google.com/colaboratory/previous_tos.html)
+
+### Limits and open questions
+
+- The only dated event here concerns Colab paid-service terms. The subject label covers a much broader Google AI developer portfolio.
+- No publicly retrievable contemporaneous source independently established the label's exact statement that subscription conditions changed from 29 September 2022 while the free tier was unchanged.
+
+
+<!-- Retained base: 91e85c4421386dd8e8a0909dbab18985d402f30a; article blob: 4621d28108547af69c7748453c51be522f833f39 -->
