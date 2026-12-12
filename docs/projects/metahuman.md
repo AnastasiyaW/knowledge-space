@@ -83,3 +83,41 @@ From 2022-06-10, we can evaluate MetaHuman's custom-head import workflow for dig
 - **Subject:** `project:metahuman`, thread `metahuman-development-and-applications`, 1 dated events 2022-06-10 → 2022-06-10.
 - **Practical note:** From 2022-06-10, we can evaluate MetaHuman's custom-head import workflow when planning digital-human creation, rather than treating it as limited to its default character presets.
 - **Confidence:** high. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:2bd66fd0cf834e0a95afe46a89e881047249e4f3138a704352dbe962264cdab4 -->
+## 2022-06-10 — MetaHuman adds Mesh to MetaHuman for custom facial meshes
+
+MetaHuman added an Unreal Engine plugin workflow. It fits MetaHuman topology to a scanned, sculpted, or modeled facial mesh and produces a rigged character for further editing.
+
+### Usage and practices
+
+- Install Unreal Engine with MetaHuman Creator Core Data, create a project, and enable the MetaHuman Creator plugin. [Source](https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-creator)
+- Create a MetaHuman Character asset in the Content Browser. Open it in MetaHuman Creator to edit face, body, hair, clothing, and materials. [Source](https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-creator)
+- For a custom likeness, enable MetaHuman Animator and MetaHuman Animator Depth Processing. Create a MetaHuman Identity from mesh or footage, then use it to create a character. [Source](https://dev.epicgames.com/documentation/metahuman/mesh-to-metahuman?application_version=5.8)
+- Assemble the character through the Unreal Engine Cine pipeline. This creates its character Blueprint, and the character can then be placed in a level. [Source](https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-creator)
+- Start Mesh to MetaHuman from a genuinely neutral pose. Before solving, check that lips are sealed, eyelids do not intersect, and the face is relaxed and as symmetrical as possible. [Source](https://dev.epicgames.com/documentation/en-us/metahuman/neutral-pose)
+- Inspect and correct the highest-detail LOD first. The tool then propagates changes to lower LODs, unless a lower LOD needs a deliberate exception. [Source](https://dev.epicgames.com/documentation/en-us/metahuman/neutral-pose)
+
+### What practitioners say
+
+- One forum practitioner reported losing preview idle animation after placing a MetaHuman in a level. The discussion treats preview animations as separate from an exported character and suggests a dedicated animation asset for testing. (2025-12-24) [Source](https://forums.unrealengine.com/t/quick-tutorial-how-to-use-the-new-metahuman-creator-plugin-in-ue-5-6/2509268)
+
+### Additional evidence
+
+- 2022-06-10: Mesh to MetaHuman was the first major feature of the MetaHuman Plugin for Unreal Engine. It used UE5 landmark tracking to fit MetaHuman topology to a textured scan, sculpt, or modeled facial mesh. It then sent the template mesh to the cloud for best-fit matching and rigging. [Source](https://www.metahuman.com/news/new-release-brings-mesh-to-metahuman-to-unreal-engine-and-much-more?lang=en-US)
+- 2022-06-10: The release also made MetaHumans compatible with UE5 character-rigging, animation, and physics features. The custom-mesh result could still be refined in MetaHuman Creator. [Source](https://www.metahuman.com/news/new-release-brings-mesh-to-metahuman-to-unreal-engine-and-much-more?lang=zh-CN)
+
+### Subsequent developments
+
+- 2025-06-03: Unreal Engine 5.6 embedded MetaHuman Creator in the editor. It added parametric body creation and automatically resizing Outfit assets, and expanded real-time performance capture to webcams, supported phones, and audio. [Source](https://www.unrealengine.com/news/unreal-engine-5-6-is-now-available)
+- 2026-11-05: Epic scheduled the MetaHuman Creator web application to close. Continued authoring moves to MetaHuman Creator in Unreal Engine 5.6 or later. [Source](https://forums.unrealengine.com/t/metahuman-creator-web-application-is-being-discontinued/2695297)
+
+### Superseded guidance (retained for history)
+
+- 2026-11-05: The web-first MetaHuman Creator workflow is obsolete for continued authoring. Existing characters must be migrated to MetaHuman Creator in Unreal Engine 5.6 or later. [Source](https://forums.unrealengine.com/t/metahuman-creator-web-application-is-being-discontinued/2695297)
+
+### Limits and open questions
+
+- The first-party discontinuation announcement schedules the web application's closure. No separate post-shutdown confirmation page was found. Current Unreal Engine documentation nevertheless describes in-engine MetaHuman Creator as the active workflow.
+
+<!-- Retained base: c5dc32ef4bc3e9400cac75745c7118c5a0230f5e; article blob: b26b0d51546e0ab29c056f5f4060f6ea663605d3 -->
