@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1660+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1661+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -651,6 +651,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Cerebras](https://happyin.space/organizations/cerebras/): Cerebras is an AI-infrastructure provider for developers and data-center operators running generative-model inference.
 - [Civitai — Civitai platform, business, and access evolution](https://happyin.space/organizations/civitai/): Civitai is the platform of Civit AI, Inc. for authors and users of image AI, where people search, publish and generate with user models and media. In role it is a model catalog alongside Hugging Fa...
 - [Cognition](https://happyin.space/organizations/cognition/): Cognition makes Devin, an AI coding agent for software teams. Its funding rounds and valuations are tracked below.
+- [Cosmopolitan](https://happyin.space/organizations/cosmopolitan/): Cosmopolitan is a 2022 magazine cover made with DALL-E 2, a workflow example for editorial teams weighing AI image generation.
 - [Cryptography Incident Review Group (CIRG)](https://happyin.space/organizations/cryptography-incident-review-group/): Cryptography Incident Review Group (CIRG) is an advisory group for researchers and security teams handling possible cryptanalytic advances.
 - [Cursor — Product development](https://happyin.space/organizations/cursor/): Cursor is an agent-based development environment for developers who need an assistant inside the repository, not a separate chat. - Agent searches code and the web, reads and edits files, runs comm...
 - [D-ID — Public product surfaces](https://happyin.space/organizations/d-id/): D-ID is a platform for teams that need either a generated presenter video or a live visual agent on a website. — Creates talking-avatar videos from image, text, or audio, plus video translation. — ...
