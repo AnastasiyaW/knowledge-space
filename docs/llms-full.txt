@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1656+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1657+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -1422,6 +1422,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [Wan2GP Desktop Launcher](https://happyin.space/projects/wan2gp-desktop/): Wan2GP Desktop Launcher is a retired Electron wrapper that installed, updated and started Wan2GP on Windows. It had:
 - [WavTTS](https://happyin.space/projects/wavtts/): WavTTS is an open-source zero-shot text-to-speech system that conditions on a short reference recording and its transcript. Abilities: direct raw-waveform generation; CLI and script inference; 16 k...
 - [Wddq](https://happyin.space/projects/wddq/): WDDQ is a Minecraft video world model for researchers who simulate gameplay from a start frame and an action sequence.
+- [Wearact](https://happyin.space/projects/wearact/): WearAct is a Wan2.2-5B video virtual try-on model for developers who need to change the outfit in a source video.
 - [WeatherNext 3](https://happyin.space/projects/weathernext-3/): WeatherNext 3 is Google's global ensemble weather forecast service for researchers, developers and weather-dependent businesses.
 - [Weight-Space Programming](https://happyin.space/projects/weight-space-programming/): Weight-Space Programming is a POSTECH Efficient Learning Lab framework for building model weights without backpropagation or training loops.
 - [Wepocketmodel](https://happyin.space/projects/wepocketmodel/): WePocketModel is an on-device multimodal model family from Tencent WeChat AI. It runs locally on edge CPUs and mobile hardware, as an alternative to cloud APIs like OpenAI GPT-4o-mini.
