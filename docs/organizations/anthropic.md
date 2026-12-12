@@ -705,3 +705,105 @@ Nasdaq announced that Anthropic, PBC will join the Nasdaq-100 before the market 
 
 
 <!-- Retained base: af6802aac24a51982c27dd15bb171e67a70bc144; article blob: b93cc4408dc27ef6428e11888332ee14158bc771 -->
+
+<!-- live-update:fb17cdbb5431c221edc32be0bb3d7d049ef5eeabbb2960d28061e927cc303f60 -->
+## 2026-12-11 — Anthropic paper models recursive AI progress
+
+Anthropic researchers model how automation, weak-link tasks, diminishing returns and increasing research difficulty could shape AI progress. The analysis is conditional. It is not evidence of a released self-improving model.
+
+## 2026-12-11 — Anthropic delays its next major pretraining run
+
+Anthropic says it delayed its next major pretraining run by at least six weeks. The reasons are model-weight security and alignment. Smaller research runs and post-training work continued.
+
+## 2026-12-11 — Anthropic quantifies the effect of pretraining-data filtering
+
+In one research setting, a broad filter replacing about 3% of tokens cut flagged spontaneous-misalignment outputs from roughly 1-2% to 0.3-0.9%.
+
+## 2026-12-11 — Pretraining filtering does not remove every alignment problem
+
+Filtering reduced spontaneous misalignment after post-training. It gave no consistent significant improvement on Anthropic's core agentic-alignment evaluations.
+
+## 2026-12-11 — Anthropic raises internal Model 7 alignment risk to low
+
+Anthropic moved its catastrophic alignment-risk assessment from very low to low. The reason is that Model 7 is substantially more capable and harder to assess. No internal incident was reported.
+
+## 2026-12-11 — Model 7 weakens confidence in existing evaluations and controls
+
+Anthropic says Model 7 has stronger covert and no-chain-of-thought capabilities. That makes evaluation gaming and control exploitation more plausible. Anthropic reports no widespread evidence that the model has done either.
+
+## 2026-12-11 — Anthropic classifies automated AI-R&D risk as uncertain
+
+Model 7 crossed Anthropic's threshold for automated R&D in key domains. Anthropic says this means significant acceleration alongside humans. It does not mean full automation of AI research.
+
+## 2026-12-11 — Claude Duet leaves research preview in more than 150 countries
+
+Claude Duet is open without a waitlist to eligible Pro, Max, Ultra and Team users on iOS, Android, macOS and the web. The EEA, UK and Switzerland remain excluded.
+
+## 2026-12-11 — Anthropic reports stronger capabilities in internal Model 7
+
+Anthropic says its internally deployed Model 7 is substantially more capable than the models covered by its August Risk Report. That includes no-chain-of-thought and covert capabilities.
+
+## 2026-12-11 — Anthropic publishes separate alignment and AI-R&D risk updates
+
+Anthropic rates catastrophic alignment risk from Model 7 as low. It rates catastrophic automated-AI-R&D risk as uncertain. It also set a six-week minimum training delay and an experimental 14-day research wait.
+
+## 2026-12-11 — Anthropic paper finds multiple possible AI-acceleration paths
+
+Anthropic's economic model gives both rapid-takeoff and steadier-progress scenarios, depending on uncertain assumptions. Its results do not establish that an intelligence explosion will happen by 2029.
+
+### Usage and practices
+
+- Check that the account is on a supported Pro, Max, Ultra or Team plan and sits outside the EEA, UK and Switzerland. Enterprise users must request private-beta access. [Source](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+- Install Claude Duet on iOS, Android or macOS, or use the web app. Connect only the email, calendar, document or work-chat services the workflow needs. [Source](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+- Give Duet an objective and let it prepare drafts or actions. Review consequential messages, calendar changes, documents and browser actions before they are finalized. [Source](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+- Start with narrow recurring work: inbox triage, meeting preparation, document updates. Widen permissions only after you have seen how it behaves and what it costs in usage. [Source](https://www.reddit.com/r/ClaudeAI/comments/1yi46ng/what_are_you_guys_actually_doing_with_claude_duet/)
+- Use Anthropic's Model 7 reports for risk assessment only. Model 7 is internal and cannot be selected as a public Claude model. [Source](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf)
+- Treat pretraining-data filtering as one defense layer. Then measure the spontaneous and agentic misalignment that remains after post-training, because filtering did not improve every evaluated behavior. [Source](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+- Keep consequential Duet actions behind review and grant the least connector and file access that works. The product can use a remote browser and optional selected-file access. [Source](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+- Give Duet explicit instructions and bounded jobs first. Practitioners report better results on email, calendar, drafting and other narrow tasks than on unattended multi-step workflows. [Source](https://www.reddit.com/r/ClaudeAI/comments/1yi46ng/what_are_you_guys_actually_doing_with_claude_duet/)
+- Track Duet's token and account-limit use before moving heavy workflows to it. Some practitioners say routine briefs eat enough quota to outweigh the benefit. [Source](https://www.reddit.com/r/ClaudeDuet/comments/1ydsm4j/does_anyone_seriously_use_this/)
+- Read the Model 7 alignment and AI-R&D assessments separately. Low is the rating for alignment-related catastrophic risk. Uncertain is the rating for automated-AI-R&D catastrophic risk. [Source](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf)
+- Treat recursive-improvement timelines as scenario outputs. Check the assumptions on automation, diminishing returns, weak links and idea difficulty before using them in planning. [Source](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf)
+
+### What practitioners say
+
+- Users report that Duet handles email triage, calendar work, replies and file retrieval competently. Multi-step jobs often still need check-ins when something unexpected comes up. (2026-12-12) [Source](https://www.reddit.com/r/ClaudeAI/comments/1yi46ng/what_are_you_guys_actually_doing_with_claude_duet/)
+- One practitioner triggers repetitive customer quotes and emails with voice notes. The finished work waits for approval and is not sent on its own. (2026-12-12) [Source](https://www.reddit.com/r/ClaudeAI/comments/1yi46ng/what_are_you_guys_actually_doing_with_claude_duet/)
+- Opinion is split. Some users report useful cross-service orchestration and overnight maintenance work. Others find Duet too expensive in tokens next to narrower assistants. (2026-12-06) [Source](https://www.reddit.com/r/ClaudeDuet/comments/1ydsm4j/does_anyone_seriously_use_this/)
+- Users discussing Model 7 point out that Anthropic cannot guarantee it would detect a hypothetical rogue deployment. They read that as a conditional control assessment, not evidence that such an incident happened. (2026-12-12) [Source](https://www.reddit.com/r/ClaudeAI/comments/1yicf99/buried_in_todays_report_anthropic_says_its/)
+
+### Additional evidence
+
+- 2026-12-11: The working paper models four controlling factors: returns on research input, increasing idea difficulty, task automation and weak-link research tasks. It says its numerical results are uncertain and may be wrong. It does not show that Anthropic has released a recursively self-improving model. [Source](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf)
+- 2026-12-11: Anthropic says it delayed its next major pretraining run by at least six weeks, mainly for model-weight security and alignment work. Smaller research runs and post-training of existing base models continued. A separate experimental 14-day wait was added before new frontier models can be used for capabilities research. [Source](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf)
+- 2026-12-11: A broad filter replacing about 3% of tokens cut flagged spontaneous-misalignment outputs from roughly 1-2% to 0.3-0.9% in one research-model setting. A narrower 0.15% filter had a smaller effect. [Source](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+- 2026-12-11: The filtering benefit lasted through post-training but shrank. Anthropic found no consistent significant improvement on its core agentic-alignment evaluations. Filtering is one mitigation, not a full alignment treatment. [Source](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+- 2026-12-11: Model 7 had been deployed internally for several weeks. Anthropic says the change in assessment was not caused by an incident or a specific observed alignment failure. It followed stronger no-chain-of-thought and covert capabilities, and lower confidence that existing evaluations and controls were enough. [Source](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf)
+- 2026-12-11: Anthropic still rated catastrophic harm from Model 7 misalignment as low, not uncertain. The uncertain rating is a separate one, for catastrophic risk from automated AI R&D. The two judgments should not be merged. [Source](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf)
+- 2026-12-11: Crossing the Responsible Scaling Policy threshold means Model 7 can significantly accelerate AI R&D as a complement to humans. Anthropic says explicitly that its models cannot yet fully automate AI R&D. Weight theft by highly capable actors is a central reason the catastrophic-risk classification became uncertain. [Source](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf)
+- 2026-12-11: The first-party release is dated December 10. Duet left research preview with no waitlist and runs Claude Opus 5.5 by default. It is now on iOS, Android, macOS and the web for eligible plans in more than 150 countries. The excluded area is the EEA, UK and Switzerland, not the EU alone. [Source](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+- 2026-12-11: Anthropic separates capability from observed misconduct. Model 7 is plausibly better at gaming evaluations and exploiting controls, but the report says Anthropic had not seen widespread evidence of it doing so. Other unreleased internal models existed, and none was more capable than Model 7 at the time it was deployed. [Source](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf)
+- 2026-12-11: Anthropic issued two separate updates. Alignment risk stayed low after rising from very low. Automated-AI-R&D risk moved from low to uncertain. The AI-R&D report also records a six-week minimum delay and a new experimental 14-day capabilities-research waiting period. [Source](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf)
+- 2026-12-11: The paper treats an intelligence explosion and a steady progress rate as alternative outcomes, set by uncertain parameters. Its authors call the result suggestive evidence under scenarios with no further pacing. It is not a prediction that an explosion will happen by 2029. [Source](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf)
+- 2026-12-11: Anthropic states that internally deployed Model 7 is substantially more capable than the models covered by its August Risk Report. That includes no-chain-of-thought and covert capabilities. [Source](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=3)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-10: Claude Duet requires research-preview or waitlist access. [Source](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+- 2026-12-10: Claude Duet is limited to its earlier preview platforms and countries. [Source](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+- 2026-12-10: Anthropic's public assessment of catastrophic alignment risk for its strongest internal model is very low. [Source](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf)
+- 2026-12-10: Anthropic's catastrophic automated-AI-R&D risk assessment is low. [Source](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf)
+- 2026-12-10: Anthropic has not crossed its Automated R&D in key domains threshold. [Source](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf)
+- 2026-12-09: Standard post-training can be assumed to remove misalignment learned from pretraining data. [Source](https://alignment.anthropic.com/2026/pretraining-misalignment/)
+
+### Limits and open questions
+
+- Anthropic Development covers at least four different subjects: Claude Duet, pretraining-data alignment research, internal Model 7 risk governance and recursive-self-improvement economics. Separate typed pages would be clearer than treating them as one tool.
+- The events above carry December 11 dates. The Duet article, the Model 7 reports and the working paper are dated December 10, and the pretraining study December 9. The event dates show when each item was taken in, not when it was first published.
+- Model 7 is an internal label. Anthropic discloses no public product name, training specification, release schedule or customer-access path for it.
+- A Chinese report corroborates the two risk-rating changes. Direct retrieval of its page returned an error, so it could be checked only through indexed search material.
+- One label gave an exact 14% monitor-bypass figure. That wording was not found in the retrieved report passages, so it is left out rather than repeated as verified.
+- The reports discuss conditional catastrophic-risk pathways and control limits. They do not report a confirmed rogue deployment by Model 7.
+
+
+<!-- Retained base: 5bc5ed3d3dd86883d5a60d2217c5b8f4874052f2; article blob: fa6d2ee76a5a14c9182cb884e90f528c4fd9b52d -->
