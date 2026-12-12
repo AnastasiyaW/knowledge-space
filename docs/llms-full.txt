@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1661+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1662+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -770,6 +770,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [ARDY — Public availability](https://happyin.space/projects/ardy/): ARDY is an autoregressive diffusion system for real-time humanoid motion across Core and Unitree G1 rigs.
 - [Arena.ai — Agent Mode](https://happyin.space/projects/arena-ai/): Arena.ai Agent Mode is a browser workspace for multi-step tasks rather than isolated chat responses.
 - [Ash](https://happyin.space/projects/ash/): Ash is a pair of compact vision-language-action checkpoints for DROID/Franka robots and LIBERO simulation.
+- [Astra 6.3](https://happyin.space/projects/astra-6-3/): Astra 6.3 is OpenAI's reasoning model for coding, design, research, audio and video, in the API, ChatGPT and Codex.
 - [Topaz Labs Astra — Astra development](https://happyin.space/projects/astra/): Topaz Labs Astra is a cloud tool for AI video creators and restoration.
 - [Atlas Viewfinder](https://happyin.space/projects/atlas-viewfinder/): Atlas Viewfinder is a workflow on the Atlas world model that turns photos or generated images into explorable 3D scenes.
 - [Attention Routing Kernels \(Ark\)](https://happyin.space/projects/attention-routing-kernels-ark/): Attention Routing Kernels \(Ark\) is a research language-model architecture for model developers, aimed at long-context decoding and retrieval.
