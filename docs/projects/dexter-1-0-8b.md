@@ -93,3 +93,58 @@ Public sources confirm the initial open-weight release and its mouse-focused pla
 - **Subject:** project:dexter-1-0-8b, thread dexter-1-0-8b-release, 13 dated events 2026-12-10 → 2026-12-10.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:539baa5b86e8a40d26570bdca2e88f092f2c945e17ef7cc8ea2baa321ffc2db3 -->
+## 2026-12-11 — Dexter-1 0.8B open computer-use model released
+
+Dexter-1 0.8B is an open-weight model under Apache-2.0 that controls the mouse by sight, for GUI and browser agents.
+
+## 2026-12-11 — Dexter-1 0.8B computer-control model released
+
+Dexter-1 0.8B is the mouse-action executor for a planner model. It ships with weights, a server, a client and MCP integrations.
+
+## 2026-12-11 — Dexter-1 0.8B visual mouse-control model released
+
+Dexter-1 0.8B reads screen frames, a cursor crop and recent mouse state. From these it predicts mouse actions for computer-use workflows.
+
+## 2026-12-11 — Dexter-1 0.8B open mouse-control model released
+
+Dexter-1 0.8B comes with a local server and client for mouse actions. It also has integrations for supported agent clients.
+
+## 2026-12-11 — Dexter-1 0.8B computer-use model released
+
+Dexter-1 0.8B is a compact open model. It moves the cursor, clicks, drags and scrolls from visual input.
+
+### Usage and practices
+
+- Install the Dexter plugin for the supported agent client. Restart the client if its instructions say so. [Source](https://github.com/Steelman-Labs/dexter)
+- Start the prediction server with the repository's CUDA command on a 4090-class GPU. Then point the client at its WebSocket endpoint. [Source](https://github.com/Steelman-Labs/dexter)
+- Have the planner send short mouse-level instructions. The client streams current frames and mouse states. [Source](https://github.com/Steelman-Labs/dexter)
+- Use a planner LLM for task decomposition and recovery. Dexter-1 is meant to be the mouse manipulator, not the complete agent. [Source](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B)
+- Run live work on a 4090-class GPU. Apple-silicon MLX serving is a slow evaluation path only: latency is 700 ms or greater, and gestures can fail. [Source](https://github.com/Steelman-Labs/dexter)
+- When a remote client connects, expose the CUDA server through a TCP port. An HTTP endpoint alone is not enough. [Source](https://github.com/Steelman-Labs/dexter)
+
+### What practitioners say
+
+- Reddit participants asked why there is no typing. A project representative said keyboard input is left to the planner in this release and is on the roadmap. (2026-12-11) [Source](https://www.reddit.com/r/LocalLLaMA/comments/1yhs3vv/dexter1_08b_open_source_vla_model_for_faster/)
+- One practitioner argued for splitting fast pixel-level mouse control from high-level planning. That way a large VLM is not needed for every cursor movement. (2026-12-10) [Source](https://www.reddit.com/r/LocalLLaMA/comments/1yhs3vv/dexter1_08b_open_source_vla_model_for_faster/)
+
+### Additional evidence
+
+- 2026-12-11: The release is an Apache-2.0 0.8B model derived from Hcompany/Holo-3.1-0.8B. Its weights came out on 2026-12-10. [Source](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B)
+- 2026-12-11: The reported 92.1% HardBench result used the Steelman Labs harness with gpt-6.2-sol as planner. The stated token cost leaves out Dexter GPU time. [Source](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B)
+- 2026-12-11: The action loop takes the newest frame, a frame from 200 ms earlier, a cursor-centered crop, two seconds of mouse state and four learned tokens. It classifies status and predicts position and gesture type. [Source](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B)
+- 2026-12-11: The repository has integrations for Claude Code, Codex and Pi. Its local Apple-silicon path is described as a trial path, with latency of 700 ms or greater and degraded gesture quality. [Source](https://github.com/Steelman-Labs/dexter)
+- 2026-12-11: The release supports mouse operations only: move, hold, left and right click, double click, drag-and-drop and scrolling. It needs a client that streams frames and mouse states to a prediction server. [Source](https://github.com/Steelman-Labs/dexter)
+
+### Subsequent developments
+
+- 2026-12-10: The Dexter-1 0.8B weights were released publicly under Apache-2.0, based on Hcompany/Holo-3.1-0.8B. [Source](https://huggingface.co/SteelmanLabs/Dexter-1-0.8B)
+
+### Limits and open questions
+
+- No independent reproduction of the benchmarks was found. The HardBench and ComponentBench numbers are vendor-reported, from a harness that combines a planner with Dexter.
+- The public documentation describes no keyboard typing in this release. Workflows that need text entry need another input mechanism.
+
+
+<!-- Retained base: 5bc5ed3d3dd86883d5a60d2217c5b8f4874052f2; article blob: b3b6acd822ba5102956b3efe691da75e0dc89819 -->
