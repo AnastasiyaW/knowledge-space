@@ -339,3 +339,45 @@ The video covered EG3D, a research model that learns 3D-aware image synthesis an
 
 
 <!-- Retained base: c3f5d71e0bcf56b04b3cdc8a46a1a97db0b27449; article blob: 83b676305e955718c1b6cac12f9460cf02e122ec -->
+
+<!-- live-update:b24cc262247e69c6c30cdbea4a5c065050e0a258d52a3d867697635d6d1b80d0 -->
+## 2026-12-11 — NVIDIA regional-cloud leasing plan has undefined public scope
+
+NVIDIA is reported to be moving toward leasing integrated AI systems to regional cloud providers. There is no published launch date and no full definition of a provider. Reporting says leasing may be optional for some operators.
+
+## 2026-12-11 — NVIDIA proposes retained-ownership model for regional cloud systems
+
+NVIDIA said it plans to supply regional cloud providers with integrated systems that it keeps owning for their useful life. The plan combines inspections, GPU location checks, end-user disclosure and required licensing.
+
+### Usage and practices
+
+- Check whether the provider and the deployment fall inside the regional-cloud framework before planning a Vera Rubin deployment. [Source](https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf#page=2)
+- Use the supplied integrated system under an arrangement where NVIDIA keeps ownership through the system's useful life. [Source](https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf#page=2)
+- Keep verified GPU identity and location records through Fleet Intelligence, and allow periodic physical inspection. [Source](https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf#page=2)
+- Disclose end users and get any required U.S. Department of Commerce licenses before giving access. [Source](https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf#page=2)
+- Keep hardware inventory, site location, end-user and license evidence consistent, so each access decision can be audited. [Source](https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf#page=2)
+- For non-US neocloud operations, run Fleet Intelligence and keep evidence that suits BIS identity and location audits. Post-shipment verification at customer sites continues. [Source](https://nvidianews.nvidia.com/_gallery/download_pdf/6b0d81c23d63320f9dc6e391/#page=1)
+- Check remote access separately from physical shipment, especially when serving covered D:5 entities. [Source](https://www.bis.gov/media/documents/faq-12.1.2026.pdf#page=1)
+
+### Additional evidence
+
+- 2026-12-11: The reported plan did not define "regional cloud provider", set a launch date, or establish that leasing is mandatory for every provider. The apparent focus is overseas neocloud operators, and leasing may be optional for some providers. [Source](https://m.cnbeta.com.tw/view/1590396.htm)
+- 2026-12-11: The prepared statement says NVIDIA would supply complete integrated computer systems and keep ownership for their useful life. It also lists periodic physical inspections, Fleet Intelligence to verify GPU identity and location, end-user disclosure, and any needed Commerce licenses. Vera Rubin is already in volume production and would go to regional providers only through this proposed framework. [Source](https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf#page=2)
+
+### Subsequent developments
+
+- 2026-11-19: The BIS Remote Access Rule took effect. It extends controls to certain remote access to advanced computing capabilities. Qualifying data centers that serve D:5 entities above the stated compute threshold need authorization or must fall within an exception. [Source](https://www.bis.gov/media/documents/faq-12.1.2026.pdf#page=1)
+- 2026-11-30: NVIDIA expanded its export-control program. Non-US neocloud providers must use Fleet Intelligence for BIS audit identity and location verification. NVIDIA said it would keep verifying sites after shipment. [Source](https://nvidianews.nvidia.com/_gallery/download_pdf/6b0d81c23d63320f9dc6e391/#page=1)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-10: For Vera Rubin supplied to regional cloud providers, the earlier assumption that the provider buys and owns the system no longer holds. NVIDIA's stated retained-ownership framework replaces it. [Source](https://punchbowl.news/wp-content/uploads/2026.12.10-Statement-of-Jensen-Huang.pdf#page=2)
+
+### Limits and open questions
+
+- The public materials do not define the full set of regional cloud providers, the final contract terms, pricing or the launch schedule. They also do not say whether every affected provider must lease rather than buy.
+- This is a NVIDIA regional-cloud delivery and export-compliance program, not a separately named product.
+- The B300 order-redirection figure was not independently verified from a primary public source.
+
+
+<!-- Retained base: 44445408b63541495b144555fa79189b6523509f; article blob: b681e95e44782c06db2b9fdf7a9b9ed8e733dcf1 -->
