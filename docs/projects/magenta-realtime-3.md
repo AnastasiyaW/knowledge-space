@@ -92,3 +92,53 @@ It emits 40 ms stereo 48 kHz frames. It fits interactive accompaniment. It has n
 - **Subject:** project:magenta-realtime-3, thread magenta-realtime, 6 dated events 2026-12-08 → 2026-12-09.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** high. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:16209e374ba0647597d94885d9b4dd45c775239184f3ba5a6a5234c9539e544a -->
+## 2026-12-11 — Google releases Magenta RealTime 3 for local live accompaniment
+
+Magenta RealTime 3 is a 2.3B open-weights audio-to-audio model. It follows incoming performance audio, with controls for role and style. Google describes a 320 ms prediction window for synchronization.
+
+## 2026-12-11 — Community Windows workflow appears for Magenta RealTime 3
+
+A community Hugging Face package presents a Windows workflow. Upstream documentation supports NVIDIA hardware for offline Python inference. Official real-time streaming support remains limited to selected Apple Silicon Pro or Max systems.
+
+## 2026-12-11 — Magenta RealTime 3 opens local audio-to-audio accompaniment
+
+Magenta RealTime 3 generates synchronized accompaniment locally, from live or recorded audio. It combines SpectroStream, MusicCoCa, and a 2.3B encoder-decoder model.
+
+### Usage and practices
+
+- On Apple Silicon, install the upstream package with its MLX extra. Then initialize the shared MusicCoCa and SpectroStream resources. [Source](https://github.com/magenta/magenta-realtime)
+- Download the MRT3 audio-to-audio checkpoint and provide an input audio file. Then choose a style prompt and a target role, such as bass. [Source](https://github.com/magenta/magenta-realtime)
+- For live accompaniment, use the Hello A2A example application or the Python live audio-to-audio example. Check first that the machine meets the real-time hardware requirement. [Source](https://github.com/magenta/magenta-realtime)
+- Start from the model card's suggested sampling values: temperature 1.0, top-k 30, style guidance 1.4, input-audio guidance 0.6, and role guidance 3.6. Change one control at a time while listening. [Source](https://huggingface.co/google/magenta-realtime-3)
+- The role is an accompaniment assignment, not a request for a complete song. Use bass, drums, other, or their documented combinations alongside your own input. [Source](https://huggingface.co/google/magenta-realtime-3)
+- Check real-time eligibility before planning a live setup. The maintained compatibility table limits MRT3 streaming to selected Apple Silicon Pro or Max systems. NVIDIA is documented for offline Python inference. [Source](https://github.com/magenta/magenta-realtime)
+
+### What practitioners say
+
+- One Reddit contributor reports that an audio.cpp CUDA implementation used less peak VRAM than official JAX CUDA in the tests they showed. This is community benchmarking, not an upstream compatibility guarantee. (2026-12-12) [Source](https://www.reddit.com/r/StableDiffusion/comments/1ygxcjj/new_music_model_googlemagentarealtime3_hugging/)
+
+### Additional evidence
+
+- 2026-12-11: The official release names the model MRT3, a 2.3B full-duplex audio-to-audio model. It predicts 320 ms ahead to cover processing and I/O delay. [Source](https://magenta.tensorflow.org/magenta-realtime-3)
+- 2026-12-11: The upstream repository separates real-time streaming from offline inference. Real-time streaming for MRT3 needs supported Apple Silicon Pro or Max hardware. The Python library can run offline inference on an NVIDIA GPU. The Windows package is therefore a community workflow, not official real-time platform support. [Source](https://github.com/magenta/magenta-realtime)
+- 2026-12-11: The model card confirms two licenses: Apache 2.0 for code and CC BY 4.0 for weights. It also names the three components: SpectroStream, MusicCoCa, and a 2.3B encoder-decoder model. [Source](https://huggingface.co/google/magenta-realtime-3)
+
+### Subsequent developments
+
+- 2026-12-08: Google Magenta introduced MRT3 as an open-weights local model for live accompaniment from incoming audio. Style and role can be steered live. [Source](https://magenta.tensorflow.org/magenta-realtime-3)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-08: The advice that MRT3 runs only on Apple hardware is obsolete for offline use. The upstream repository documents offline Python inference on NVIDIA GPUs. Apple Silicon requirements stay for real-time streaming. [Source](https://github.com/magenta/magenta-realtime)
+- 2026-12-08: The view that the Magenta RealTime line is controlled only by MIDI, text, or audio prompts is obsolete for MRT3. Live audio is now the control stream for accompaniment. [Source](https://magenta.tensorflow.org/magenta-realtime-3)
+
+### Limits and open questions
+
+- We could not run the community Windows package ourselves. Its claimed live-performance behavior and minimum VRAM requirement are not treated as official compatibility.
+- Google has not yet published MRT3 evaluation metrics or the promised technical report. Claims about music quality against other models are unverified.
+- The public documentation supports offline NVIDIA inference. It does not establish official Windows real-time streaming support.
+
+
+<!-- Retained base: 775dda41cbbfb76554c5f70aa53691fbee0adb00; article blob: c81be8fd1dc190cae5d7040d2fe33ca6f294a7f6 -->
