@@ -518,3 +518,40 @@ Verified university students in the United States and Canada can claim $100 in C
 - The exact release date of the Real Estate Agent plugin is unclear. So is its full regional availability outside the documented plans and workspaces.
 
 <!-- Retained base: 9d48565c4fb926a101a1e0d613df553ac524b958; article blob: cafe3288289da9f30a583fdf9376fc2d2f79cf74 -->
+
+<!-- live-update:485c3e57a4db48b6bf2f76f82d5df145f0100f561270509d2860d567c90f517a -->
+## 2022-04-07 — OpenAI introduced DALL-E 2 in a limited preview
+
+OpenAI presented DALL-E 2, a text-to-image system with four times the resolution of DALL-E. It opened a limited preview for trusted users.
+
+### Usage and practices
+
+- Use the Image API for a single generation or edit. Use the Responses API when the product needs conversational or multi-step image work. [Source](https://developers.openai.com/api/docs/guides/image-generation)
+- Set a current GPT-Image model explicitly. Choose output quality, size, format and compression for the workload. [Source](https://developers.openai.com/api/docs/guides/image-generation)
+- Send a stable safety\_identifier with each end-user image request, so the user stays private. Hash an account identifier instead of sending it as is. [Source](https://developers.openai.com/api/docs/guides/image-generation)
+- Match complexity to the task. Lower settings suit focused edits. Higher settings can help dense layouts, but they can add latency and unwanted changes. [Source](https://developers.openai.com/api/docs/guides/image-generation)
+
+### What practitioners say
+
+- One commenter liked how simply the API fit into a product. They noted that the early public beta had generation, edit and variation endpoints, and no fine-tuning. (2022-11-03) [Source](https://news.ycombinator.com/item?id=33454063)
+
+### Additional evidence
+
+- 2022-04-07: OpenAI's material from that time describes DALL-E 2 as a text-to-image system with four times the resolution of DALL-E. It was first previewed to a limited group of trusted users. It documents no available public API at that point. [Source](https://openai.com/index/dall-e-2/)
+
+### Subsequent developments
+
+- 2022-11-03: OpenAI listed the DALL-E API as available in public beta. That turned the limited-preview product into something developers could integrate. [Source](https://openai.com/index/dall-e-2/)
+
+### Superseded guidance (retained for history)
+
+- 2022-11-03: The 2022 expectation of future API access is obsolete, because DALL-E entered public API beta. [Source](https://openai.com/index/dall-e-2/)
+- 2026-12-12: DALL-E 2 is no longer current API guidance. It has been deprecated and removed from the API. [Source](https://developers.openai.com/api/docs/models/dall-e-2)
+
+### Limits and open questions
+
+- OpenAI Development names an organizational umbrella, not a single product. The evidence here covers only the DALL-E and image API line.
+- The event is dated 2022-04-07. OpenAI's own DALL-E 2 announcement from the time is dated 2022-04-06.
+
+
+<!-- Retained base: 683039ab7031807a33c9655e9bcecc9efaae36d3; article blob: eabcf0f79e408193ef1aaa122c5a274e28da4977 -->
