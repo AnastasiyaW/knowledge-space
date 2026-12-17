@@ -116,3 +116,41 @@ Choose interaction features by release date: use visual, audio, and spoken inter
 - **Subject:** `project:chatgpt`, thread `chatgpt-product-development`, 5 dated events 2023-08-04 → 2025-07-30.
 - **Practical note:** Choose interaction features by release date: use visual, audio, and spoken interaction from 2023-09-25, DALL·E image editing from 2024-04-02, phone access from 2024-12-21, and Study Mode from 2025-07-30.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:f586feba8d6a4a07fd96f2125da36b53cb4485fec102fccd185b4443287eed3c -->
+## 2023-03-23 — ChatGPT starts a limited plugin alpha
+
+ChatGPT began a waitlisted alpha for browsing, Code Interpreter and third-party plugins. Early integrations included Wolfram and Speak.
+
+### Usage and practices
+
+- Open a ChatGPT Project and create one for an ongoing workstream. [Source](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+- Add related chats, files and project instructions. The workstream then has focused context. [Source](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+- For connected workflows, open Plugins. Check a plugin's included apps and requirements, install it, then finish any required account authorization. [Source](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+- Use an installed plugin by mentioning it, selecting it in the composer, or letting ChatGPT use it when it is relevant. [Source](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+- Keep chats, files and instructions for one recurring task in a Project. Do not mix in unrelated workstreams. [Source](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+- Review included apps and setup requirements before you install a plugin. Installation can start an authorization flow. [Source](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+- Test a plugin's actions and check the results before you share it with others. [Source](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+- Use project-only memory when a shared project should not draw on members' context outside that project. [Source](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)
+
+### What practitioners say
+
+- Early practitioners asked how ChatGPT would choose between conflicting plugin sources and services. They treated source selection and trust as an open workflow issue. (2023-03-23) [Source](https://community.openai.com/t/chatgpt-plugins-are-here/115731)
+
+### Additional evidence
+
+- 2023-03-23: The initial release was an alpha for a small group of waitlisted users and developers. It first prioritized a limited number of developers and ChatGPT Plus users. It also included OpenAI-hosted browsing and Code Interpreter plugins. [Source](https://openai.com/blog/chatgpt-plugins)
+- 2023-03-23: The launch grouped three experimental capabilities. They were browsing, Code Interpreter (with Python and file upload/download handling), and third-party plugins. [Source](https://help.openai.com/zh-hans-cn/articles/6825453-chatgpt-release-notes)
+- 2023-03-23: OpenAI's March 23, 2023 announcement says ChatGPT began a waitlisted alpha for plugins. It prioritized developers and ChatGPT Plus users. The alpha included OpenAI's web-browsing and Code Interpreter plugins, alongside third-party plugins such as Wolfram and Speak. [Source](https://openai.com/blog/chatgpt-plugins)
+
+### Subsequent developments
+
+- 2023-11-06: OpenAI introduced GPTs. These are custom versions of ChatGPT that combine instructions, extra knowledge and selected skills. A GPT Store was planned for later that month. [Source](https://openai.com/index/introducing-gpts/)
+
+### Limits and open questions
+
+- The 2023 ChatGPT plugin alpha and the current product feature named Plugins are historically distinct product surfaces. They share a name.
+- Current availability, plugin catalogs, plan limits and workspace permissions vary by account, role, region, device and organization settings.
+
+
+<!-- Retained base: 61d51531c08699957ab81c1fe17c9503b2814c80; article blob: 610a2dfccce0168241a6980e46127cf08f2aad50 -->
