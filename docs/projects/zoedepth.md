@@ -71,3 +71,41 @@ From 2023-03-01, practitioners could evaluate ZoeDepth through its repository, C
 - **Subject:** `project:zoedepth`, thread `zoedepth-public-release`, 1 dated events 2023-03-01 → 2023-03-01.
 - **Practical note:** From 2023-03-01, practitioners could evaluate ZoeDepth through its repository, Colab notebook, or hosted Hugging Face demos before integrating it into their own workflow.
 - **Confidence:** high. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:dd5df74ecd75b240a5b299cc02c77b25a4287d57973d3dae99cb08bc616e8258 -->
+## 2023-03-01 — ZoeDepth public project resources released
+
+ZoeDepth became publicly available as source code, a Colab notebook and hosted demos. The release family covers pretrained metric-depth models for indoor, outdoor and mixed-domain scenes.
+
+### Usage and practices
+
+- Load ZoeD\_N, ZoeD\_K or ZoeD\_NK with Torch Hub. Pass an RGB PIL image to infer\_pil. Save the raw 16-bit depth output when another tool needs the depth values. [Source](https://github.com/isl-org/ZoeDepth)
+- For the packaged checkpoint, load Intel/zoedepth-nyu-kitti through the Transformers depth-estimation pipeline. Run it on an image. [Source](https://huggingface.co/Intel/zoedepth-nyu-kitti)
+- Run sanity\_hub.py and sanity.py after setting up the environment. sanity.py writes a side-by-side prediction you can inspect. [Source](https://github.com/isl-org/ZoeDepth)
+- If the Intel checkpoint fits the task, use the high-level Transformers pipeline. Do not reproduce the preprocessing and model loading by hand. [Source](https://huggingface.co/Intel/zoedepth-nyu-kitti)
+- If you need source-level fixes, keep a fork. Intel has ended maintenance of the original repository. [Source](https://github.com/isl-org/ZoeDepth)
+
+### What practitioners say
+
+- One GitHub user reported a ModuleNotFoundError when running sanity\_hub.py. That suggests environment and import-path checks can be needed before the sample validation passes. (2023-03-22) [Source](https://github.com/isl-org/ZoeDepth/discussions/13)
+
+### Additional evidence
+
+- 2023-03-01: The public resources match the v1.0 model family: ZoeD-M12-N, ZoeD-M12-K and ZoeD-M12-NK. All three list a BEiT-L-384 backbone. The release reported NYU relative error of 0.075 for N and 0.077 for NK. These are benchmark results, not a guarantee for arbitrary images. [Source](https://github.com/isl-org/ZoeDepth/releases)
+
+### Subsequent developments
+
+- 2024-07-08: Hugging Face Transformers added ZoeDepth. It provides standard Pipeline and AutoModel inference paths for the Intel checkpoint. [Source](https://huggingface.co/docs/transformers/model_doc/zoedepth)
+- 2025-05-05: Intel archived the original ZoeDepth repository. Intel states that it will no longer maintain, patch or release updates for it. [Source](https://github.com/isl-org/ZoeDepth)
+
+### Superseded guidance (retained for history)
+
+- 2025-05-05: The original Intel GitHub repository should be treated as an actively maintained implementation. [Source](https://github.com/isl-org/ZoeDepth)
+
+### Limits and open questions
+
+- The reviewed 2023-03-01 links establish public availability. They do not state the exact v1.0 publication timestamp.
+- The archived source repository cannot give current compatibility or maintenance guarantees.
+
+
+<!-- Retained base: 1523c64d8c629a1fd1e5e1c4f0362cc2e7bc0a70; article blob: 813c7df7ed67911a3d352f7876ac28d9b864a8ad -->
