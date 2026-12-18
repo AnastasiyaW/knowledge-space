@@ -84,3 +84,29 @@ No practitioner workflow change is proposed as of 2025-06-25: the dated link alo
 - **Subject:** `project:astra`, thread `astra-development`, 0 dated events - → -.
 - **Practical note:** No practitioner workflow change is proposed as of 2025-06-25: the dated link alone establishes no verified product-development fact.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:293bb74ff73ab748c1645a1f9c361f514d19d94231848ffd56ae19ab2b08d246 -->
+## 2026-12-12 — OpenAI Astra 6.3 adds native audio-video understanding and Persistent Mode
+
+OpenAI API documentation covers native audio-and-frame video understanding through the video_read tool, with configurable fps, modalities, compression and crop. It also covers an experimental Persistent Mode with a 24-hour runtime deadline. This is Astra 6.3 (OpenAI GPT-6.3 Astra), not Topaz Labs Astra.
+
+## 2026-12-12 — Astra 6.3 (OpenAI GPT-6.3 Astra) native audio-video understanding and 24-hour Persistent Mode
+
+Astra 6.3 (OpenAI GPT-6.3 Astra) is a multimodal reasoning and coding model. It is distinct from Topaz Labs Astra video upscaling. The OpenAI API Docs cover native joint audio-and-video understanding through the video_read tool. They also cover experimental Persistent Mode across Codex and the API, with a 24-hour continuous deadline.
+
+## 2026-12-12 — Astra 6.3 interactive 3D residential tour test (unverified)
+
+An entry describes a test of Astra 6.3 building an interactive 3D tour for a residential complex. No verified source confirms the output. Nothing verified connects it to Topaz Labs Astra rather than OpenAI Astra 6.3.
+
+### Usage and practices
+
+- Call the video_read API tool for native audio-and-frame video understanding. Set fps, modalities, compression and crop as needed. [Source](https://developers.openai.com/api/docs/guides/tools-video-understanding)
+- Turn on experimental Persistent Mode in the OpenAI API for autonomous multi-step reasoning or coding tasks. The maximum runtime deadline is 24 hours. [Source](https://developers.openai.com/api/docs/guides/persistent-reasoning)
+
+### Limits and open questions
+
+- Subject collision: the entry labels this subject as Topaz Labs Astra (astra-release). Every event in the release describes Astra 6.3. English and Chinese search results identified it as OpenAI GPT-6.3 Astra, a multimodal LLM with native audio-video understanding, video_read, and Codex/API Persistent Mode. Topaz Labs Astra / Astra 2 is an unrelated video super-resolution platform. It upscales AI-generated and standard footage to 4K/8K.
+- Redirect links, no page paths: English and Chinese web searches returned grounding redirects (vertexaisearch.cloud.google.com/grounding-api-redirect/...) for openai.com, chatgpt.com, topazlabs.com, mindstudio.ai, openai-hub.com, youtube.com, uied.cn, sohu.com, and aliyun.com. The redirects did not show exact page paths, and direct page reading was not allowed. Exact announcement URLs, publication dates, pricing, and Topaz Labs Astra documentation URLs remain unverified and uncited.
+- Unverified guide internals and unconfirmed tests: direct page fetching was not allowed. The exact API request and response schemas inside the two cited developers.openai.com guides remain unverified. So do the exact release timestamps, the improved website design generation claims, and the interactive 3D residential complex tour test.
+
+<!-- Retained base: 61618aae34b1674024089d11144c5fdb9c7da936; article blob: e4c599fc71b260935a7e57ed494876ea5e1cdafe -->
