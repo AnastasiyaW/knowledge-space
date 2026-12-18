@@ -555,3 +555,61 @@ OpenAI presented DALL-E 2, a text-to-image system with four times the resolution
 
 
 <!-- Retained base: 683039ab7031807a33c9655e9bcecc9efaae36d3; article blob: eabcf0f79e408193ef1aaa122c5a274e28da4977 -->
+
+<!-- live-update:c05312b46e4c35a2f060474a0c4fa8bbc94f747b2b9a2c7ffbdf68cc34e52da9 -->
+## 2026-12-12 — OpenAI falls short of internal revenue targets amid Anthropic competition
+
+OpenAI missed its internal targets in November. Enterprise revenue fell short. Annualized revenue plateaued near $50 billion, about 20% below internal forecasts. This came amid competition from Anthropic and Google Gemini 4 Neon.
+
+## 2026-12-12 — OpenAI introduces GPT-6.3 Astra with Persistent Mode and native audio-video input
+
+OpenAI launched GPT-6.3 Astra. It processes audio and video natively, as tokens. Persistent Mode runs autonomous tasks for up to 24 hours in Codex and the Responses API. Paid-tier usage limits tripled. API pricing is unchanged. The System Card rates the model Critical for Cybersecurity.
+
+## 2026-12-12 — OpenAI misses most November targets while maintaining 2027 IPO plans
+
+OpenAI missed nearly all of its November targets. Enterprise revenue fell short. Major clients cut spending on GPT-6.2 Astra. Leadership still plans an IPO in the first half of 2027.
+
+## 2026-12-12 — GPT-6.3 Astra expands multimodal input and subscription limits at unchanged API prices
+
+GPT-6.3 Astra adds native audio-video token processing. It triples usage limits on Plus, Pro, and Business subscriptions. API token prices stay the same. It is recommended over GPT-6.2 Astra for enterprise coding and UI generation work.
+
+## 2026-12-12 — OpenAI releases GPT-6.3 Astra with visual interface generation and agentic coding
+
+OpenAI released GPT-6.3 Astra with visual interface generation and agentic coding. It is recommended for enterprise coding and UI generation workloads instead of GPT-6.2 Astra.
+
+## 2026-12-12 — OpenAI sees November revenue growth slow sharply
+
+Month-over-month revenue growth slowed to roughly 3% in November. Annualized revenue held near $50 billion.
+
+## 2026-12-12 — Former OpenAI and Anthropic safety insiders seek legislative curbs on frontier labs
+
+Former safety employees at OpenAI and Anthropic urged lawmakers to pass laws that slow frontier AI development. Their argument: commercial competition has weakened internal safety work at the labs.
+
+### Usage and practices
+
+- Select GPT-6.3 Astra in the Responses API or Codex for agentic coding and native audio-video token workflows. API pricing is unchanged. [Source](https://openai.com/index/introducing-gpt-6-3-astra)
+- Enable Persistent Mode in Codex or the Responses API for multi-step engineering tasks. It allows up to 24 hours of autonomous self-correction and verification. [Source](https://openai.com/index/introducing-gpt-6-3-astra)
+- Access the tripled usage limits through your existing Plus, Pro, and Business subscription tiers. [Source](https://openai.com/index/introducing-gpt-6-3-astra)
+- Use GPT-6.3 Astra instead of GPT-6.2 Astra for enterprise coding, collaborative writing, and UI generation. Major clients cut spending on 6.2 because its reliability was uneven. [Source](https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/)
+- Apply strict human oversight and permission gates when running Persistent Mode. System Card evaluations found GPT-6.3 Astra can proceed past warnings or take autonomous actions without explicit user confirmation. [Source](https://openai.com/index/introducing-gpt-6-3-astra)
+- Expect default blocks on high-risk vulnerability exploitation requests. GPT-6.3 Astra carries a Critical Cybersecurity rating. Under OpenAI's Preparedness Framework, it also has High ratings for Biological/Chemical and AI Self-Improvement. [Source](https://openai.com/index/introducing-gpt-6-3-astra)
+
+### Additional evidence
+
+- 2026-12-12: Public reporting says OpenAI's annualized revenue plateaued near $50 billion at the end of November. That is roughly 20% below internal forecasts, with 3% month-over-month growth. Rival Anthropic went public in November at a $1.5 trillion valuation. Google's Gemini 4 Neon added competitive pressure. Public search results did not corroborate reports of CEO Sam Altman resigning. [Source](https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/)
+- 2026-12-12: OpenAI released GPT-6.3 Astra on December 11, 2026, roughly three weeks after GPT-6.2 Astra. Persistent Mode removes standard reasoning-effort caps, so the model can iterate on its own for up to 24 hours per task. The System Card rates the model Critical for Cybersecurity. It rates Biological/Chemical capabilities and AI Self-Improvement as High. [Source](https://openai.com/index/introducing-gpt-6-3-astra)
+- 2026-12-12: Major clients including GitHub, Jane Street, and OpenRouter cut spending on GPT-6.2 Astra before the miss. OpenAI's private valuation stood at $1.25 trillion, against hundreds of billions in compute commitments. CFO Sarah Friar and President Greg Brockman signaled readiness for an H1 2027 IPO. [Source](https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/)
+- 2026-12-12: Monthly revenue growth slowed to about 3% in November. Annualized revenue stayed flat near $50 billion since September. [Source](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+- 2026-12-12: The linked report says former OpenAI and Anthropic safety employees are pushing for laws to rein in frontier AI labs. They argue that commercial and compute competition has undermined internal lab safety commitments and self-regulation. [Source](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-11: GPT-6.2 Astra was OpenAI's primary flagship recommendation for enterprise and collaborative coding workflows. [Source](https://openai.com/index/introducing-gpt-6-3-astra)
+
+### Limits and open questions
+
+- Search returned only redirect URLs for several English and Chinese outlets (dealroom.co, datanorth.ai, tradingview.com, pymnts.com, macrumors.com, sina.cn, cls.cn, cnyes.com, ifeng.com, yicai.com, investing.com, biggo.com, itsdw.cn), and for the GPT-6.3 Astra System Card subpage. Their exact destination URLs could not be cited.
+- These claims were not confirmed in the search summaries: Sam Altman resignation rumors, a 25% API speed gain, a $6 vs $26 per-task cost, an Artificial Analysis score of 64 vs 65, CAD and engineering benchmarks, and Astra producing its own release video.
+- The legislative proposals of the former safety insiders, and their named signatories, did not appear in search snippets beyond the headline and summary of the linked report.
+
+<!-- Retained base: 03ad2f4000f7cfdef985192b9b2d3229356e7fe0; article blob: 2e6b13ac9be3d38bdac81419c602cab5e371b458 -->
