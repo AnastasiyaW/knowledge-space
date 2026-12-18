@@ -382,3 +382,51 @@ Google's historical terms archive records a new Colab paid-services terms versio
 
 
 <!-- Retained base: 91e85c4421386dd8e8a0909dbab18985d402f30a; article blob: 4621d28108547af69c7748453c51be522f833f39 -->
+
+<!-- live-update:a01877eed4bdbb19d403f13ff3c6a7dc315d98cb6bc402a0dbe6eb343be1524a -->
+## 2026-12-11 — Gemini Transcribe 1 and Gemini Transcribe Live 1 speech models from Google
+
+Google released Gemini Transcribe 1 for batch recordings up to eight hours. It labels speakers on short audio. Gemini Transcribe Live 1 is for real-time calls. Both are available through Google AI Studio and the API, at about $0.19 per recorded hour and $0.38 per live hour, according to Google.
+
+## 2026-12-11 — Gemini Transcribe 1 and Transcribe Live 1 launch with custom vocabularies
+
+Google launched Gemini Transcribe 1 for recordings up to eight hours. It supports custom vocabularies and speaker attribution on short recordings. Gemini Transcribe Live 1 transcribes calls in real time. Pricing runs through Google AI Studio and the API: roughly $0.19 per batch hour and $0.38 per live hour.
+
+## 2026-12-11 — Gemini smart glasses go on retail sale from $395
+
+Google began retail sales of Gemini smart glasses built with Samsung. The frames come from Warby Parker and Gentle Monster and start at $395. The glasses have a 12 MP camera, open-ear audio, live translation in 70+ languages, and Google Maps directions. At launch they are limited to US and South Korean Google accounts. Some features need a Pixel or Galaxy phone.
+
+## 2026-12-11 — Gemini smart glasses with nine-hour battery go on retail sale
+
+Google put Samsung-made Gemini smart glasses on retail sale. The frames are from Warby Parker and Gentle Monster, from $395. The glasses offer a 12 MP camera, live translation in 70+ languages, and Google Maps guidance. Battery life is roughly nine hours. At first, only US and South Korean Google accounts can use them. Some features depend on a Pixel or Galaxy phone.
+
+## 2026-12-11 — Gemini smart glasses retail sales open with Gmail, Calendar, and Keep
+
+Google opened retail availability for Gemini smart glasses. The frames are from Warby Parker and Gentle Monster, starting at $395. The glasses support live translation, Google Maps directions, video capture, and integration with Gmail, Calendar, and Keep. Initially, only US and South Korean accounts can use them.
+
+## 2026-12-11 — Gemini smart glasses reach retail with translation and Maps
+
+Google began selling Gemini smart glasses built with Samsung. Warby Parker and Gentle Monster frame them, from $395. They do live translation, Google Maps directions, video capture, and Gmail, Calendar, and Keep tasks. Initial access is limited to US and South Korean accounts.
+
+### Usage and practices
+
+- Pick Gemini Transcribe 1 for batch recordings up to eight hours, or Gemini Transcribe Live 1 for real-time call streaming. Use them in Google AI Studio or through the Gemini API. [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+- Pass custom vocabularies for domain terms. Keep audio within the short-recording threshold if you need speaker labels. [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+- Pair the Samsung-built Warby Parker or Gentle Monster glasses with a compatible phone. Sign in with a US or South Korean Google account. Use a Pixel or Galaxy phone for features limited to those devices. [Source](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/)
+- Use hands-free Gemini voice actions or frame touch controls. They cover live translation in 70+ languages, Google Maps navigation, 12 MP photo and video capture, and Gmail, Calendar, and Keep tasks. [Source](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/)
+- Use Gemini Transcribe 1 at roughly $0.19 per hour for pre-recorded audio up to eight hours. Reserve Gemini Transcribe Live 1 at roughly $0.38 per hour for interactive calls or streaming agents that need low latency. [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+- Confirm Google account region (US or South Korea) and phone compatibility (Pixel or Galaxy for restricted features) before you buy or deploy the glasses. [Source](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/)
+
+### Additional evidence
+
+- 2026-12-11: Search-indexed Google Blog summaries give the retail shelf date as December 10, 2026. They add open-ear speakers, a multi-microphone array, touch-sensitive frame controls, media playback controls, and hands-free daily tasks such as shopping lists, calendar queries, and email actions. [Source](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/)
+- 2026-12-11: Search-indexed Google Blog coverage confirms the December 10, 2026 retail launch. It also confirms ultra-wide 12 MP camera photo and HD video capture, open-ear speakers, touch temple controls, and integration with shopping lists, calendar, and email. [Source](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/)
+
+### Limits and open questions
+
+- Two separate subjects sit under the Google AI Development organization label: developer speech-to-text API models (Gemini Transcribe 1 and Gemini Transcribe Live 1) and consumer eyewear hardware (Samsung-built Gemini smart glasses with Warby Parker and Gentle Monster).
+- Web search summaries returned opaque vertexaisearch.cloud.google.com grounding-redirect links, with no direct page paths, for deepmind.google, google.com, emergent.sh, alloypress.com, dymesty.com, gentlemonster.com, warbyparker.com, cnn.com, seekingalpha.com, youtube.com, and agentlocker.ai. So the secondary claims attributed to those sites cannot be cited to exact, verifiable URLs. These claims are: 93-language coverage, 1,000-term custom vocabulary limits, 8-speaker / 15-minute diarization caps, word-level timestamps, YouTube auto-caption integration, $449-$489 Gentle Monster pricing, display-free hardware design, 3K/2K video specs, November pre-orders, and Gemini 4 Live latency updates.
+- Neither search returned the secondary URL https://shareai.space/blog/2026/gemini-pereehal-v-ochki-google-nachala-prodazhi-modeley-s-ka. Its slug looks truncated. Its contents were not relied on or cited.
+- No verifiable community threads (Reddit, Hacker News, GitHub, Discord, or developer blogs) with direct, non-redirect URLs came back with practitioner reviews. No verifiable Simplified Chinese primary or independent zh-CN source URLs with direct paths came back either.
+
+<!-- Retained base: c0680d24d75ad7b4dccb8755b39451fedbd6e502; article blob: be8aefc7124f992309c9886ea7585c13e3359361 -->
