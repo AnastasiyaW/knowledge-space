@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1673+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1675+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -882,6 +882,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [DDColor](https://happyin.space/projects/ddcolor/): DDColor is a PyTorch model from ICCV 2023 for automatic photo colorization.
 - [DeepSeek Harness](https://happyin.space/projects/deepseek-harness/): DeepSeek Harness is an open-source agent runtime and benchmarking framework on the Cordis plugin architecture, for running and evaluating language models.
 - [DeepSeek V4.1 Flash 1017](https://happyin.space/projects/deepseek-v4-1-flash-1017/): DeepSeek-V4.1-Flash-1017 is an open-weight mixture-of-experts model built for agentic coding and terminal work. It is an alternative to closed commercial flagships for autonomous developer workflow...
+- [DeepSeek V4.1 Flash 1214](https://happyin.space/projects/deepseek-v4-1-flash-1214/): DeepSeek V4.1 Flash 1214 is an open-weights Sparse-Attention Mixture-of-Experts model from DeepSeek for coding agents, computer use and research math.
 - [DeepSeek V4.1 Flash](https://happyin.space/projects/deepseek-v4-1-flash/): DeepSeek V4.1 Flash is a 552B-parameter MoE model for coding, agent tasks and image-text inputs. It is for developers who call it through an API or run the open weights themselves. It understands i...
 - [DeerFlow 2.0 — Agent Platforms](https://happyin.space/projects/deerflow/): DeerFlow 2.0 — an open-source runtime for teams that need an agent harness rather than a research-only framework.
 - [Déjà View (DVLT)](https://happyin.space/projects/deja-view-dvlt/): Déjà View \(DVLT\) is a multi-view 3D reconstruction model from NVIDIA Research, ETH Zurich and the University of Toronto. It takes unposed RGB images and predicts metric 3D scene geometry and came...
@@ -1110,6 +1111,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [LTX-2.3 IC-LoRA Ingredients — LTX-2.3](https://happyin.space/projects/ltx-2-3-ic-lora-ingredients/): LTX-2.3 IC-LoRA Ingredients is an IC-LoRA for practitioners of LTX-2.3-22B: it takes a composite reference sheet as a static video and generates a new clip from a text action. Capabilities: consist...
 - [LTX-2.3 inpaint LoRA](https://happyin.space/projects/ltx-2-3-inpaint-lora/): LTX-2.3 inpaint LoRA is a set of community LoRAs for video masking in Lightricks/LTX-2.3: text-only inpaint, inpaint with a reference, and a choice of checkpoint by prompt following or by mask use....
 - [LTX-2.5 — LTX Video](https://happyin.space/projects/ltx-2-5/): LTX-2.5 is Lightricks' 22B audio-video model family for local ComfyUI and Python setups or hosted generation.
+- [LTX AlphaGen](https://happyin.space/projects/ltx-alphagen/): LTX AlphaGen is a video-matting tool for Foundry Nuke, built on LTX-2.5. It is for compositors who replace manual rotoscoping or green-screen keying.
 - [LTX-2.3-Foley-LoRA — LTX Video](https://happyin.space/projects/ltx-foley-lora/): LTX-2.3-Foley-LoRA is a 400-step video-to-audio LoRA for LTX-2.3 base or distilled models. It takes a silent video and an action prompt to generate synchronised, non-speech Foley. It is not a gener...
 - [LTX-2.3](https://happyin.space/projects/ltx-video/): LTX-2.3 is a 22B DiT-based audio-video foundation model for teams generating synchronized video and audio locally, in ComfyUI, or through the LTX API.
 - [LTX2.3 Audio Reactive LoRA — LTX Video Models](https://happyin.space/projects/ltx2-3-audio-reactive-lora/): LTX2.3 Audio Reactive LoRA is a LoRA adapter in the fal repository for Lightricks/LTX-2.3, not a standalone base model, built for music visualizer creators.
