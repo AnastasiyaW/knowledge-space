@@ -129,3 +129,47 @@ FreeHand runs commands with the user's permissions and has no built-in sandbox. 
 - The current desktop application is still preview software. Native Windows desktop support is not documented as available.
 
 <!-- Retained base: a454e6cc7ef504a4d0272a9e244d8289a0efea7b; article blob: 2e9b6c752078ca1b4cbe35474d3e8c68de3abec8 -->
+
+<!-- live-update:5742c684a577841c22bc6cc789dc10ca601f3127d47437af15537236581ebf19 -->
+## 2026-12-12 — Freehand open-source minimal agent harness for frontier models
+
+Freehand is an open-source minimal agent harness for frontier models. It comes from Microsoft Research, Xi'an Jiaotong University, Zhejiang University, and Fudan University. The paper is "Freehand: The Bitter Lesson Comes to Agent Harnesses."
+
+What it gives the model:
+
+- A system prompt of roughly 200 words, with no behavioral workflow.
+- A single bash tool.
+- Context the model manages itself, with no automated compaction.
+- A per-turn meter for context size, tokens, cost, and elapsed time.
+
+The benchmark covers 11 comparison settings in 5 domains and 3 frontier model families. Freehand was compared with Codex, Claude Code, Gemini CLI, OpenCode, Pi, and DeepSeek Harness. Runtime was 17% to 62% shorter. Cost was 49% lower.
+
+## 2026-12-12 — Freehand minimal bash-only harness benchmarked against baseline harnesses
+
+Microsoft Research, Xi'an Jiaotong University, Zhejiang University, and Fudan University published Freehand. The paper is "Freehand: The Bitter Lesson Comes to Agent Harnesses."
+
+Freehand gives frontier models a prompt of roughly 200 words, a single bash tool, self-managed context, and per-turn telemetry for context size, tokens, cost, and elapsed time.
+
+The evaluation covers 5 domains and 3 frontier model families. Freehand was tested against OpenCode, Pi, and DeepSeek Harness, as well as native harnesses. Execution was 17% to 62% faster. Cost dropped 49%.
+
+### Usage and practices
+
+- Use Freehand with frontier models, not weaker ones. Weaker models lean on the structured workflows, specialized tools, and memory-compaction guardrails of native harnesses. [Source](https://arxiv.org/abs/2612.02442)
+- Give capable models a minimal setup: a prompt of about 200 words, one general-purpose bash tool, self-managed context, and per-turn telemetry (context size, tokens, cost, elapsed time). Skip hardcoded workflows, fixed timeouts, and automatic context truncation. [Source](https://github.com/microsoft/FreeHand)
+
+### Additional evidence
+
+- 2026-12-12: The paper title is "Freehand: The Bitter Lesson Comes to Agent Harnesses." The institutions are Microsoft Research, Xi'an Jiaotong University, Zhejiang University, and Fudan University. The harness has a roughly 200-word system prompt with no behavioral workflow, a single bash tool, model-managed context without automated compaction, and a per-turn meter for context size, tokens, cost, and elapsed time. [Source](https://github.com/microsoft/FreeHand)
+- 2026-12-12: The benchmark covers 5 domains and 3 frontier model families. OpenCode, Pi, and DeepSeek Harness join Codex, Claude Code, and Gemini CLI as baselines. Runtime is 17% to 62% shorter and cost is 49% lower. Initial summaries said ~45%. [Source](https://arxiv.org/abs/2612.02442)
+- 2026-12-12: Same paper title. The three Chinese universities are named alongside Microsoft Research. The interface is a prompt of about 200 words, a single bash tool, self-managed memory, and per-turn metering of context size, tokens, cost, and elapsed time. [Source](https://github.com/microsoft/FreeHand)
+- 2026-12-12: The evaluation spans 5 domains and 3 frontier model families. It includes OpenCode, Pi, and DeepSeek Harness alongside native harnesses. It reports 17% to 62% faster execution and 49% cost reduction, against ~45% in initial summaries. [Source](https://arxiv.org/abs/2612.02442)
+
+### Limits and open questions
+
+Installation steps, CLI flags, supported model APIs, and README instructions are not verified. Direct page fetching was not allowed, and the search summaries did not show command syntax.
+
+Per-domain task lists and individual model scores could not be checked against the full arXiv paper. Neither could the reason for the gap between the ~45% cost-reduction figure in initial summaries and the 49% figure in the Chinese-language search summary.
+
+Some page URLs on dair.ai, huggingface.co, microsoft.com, github.io, and youtube.com were hidden behind grounding redirects, so they are not verified. No verifiable Simplified Chinese primary source was found. No independent community discussion (GitHub issues, forums, Reddit, Hacker News, or blogs) was found either.
+
+<!-- Retained base: 03ad2f4000f7cfdef985192b9b2d3229356e7fe0; article blob: 1e7704fd7964c94ee8df3ae97f5ae7fb6c24cbee -->
