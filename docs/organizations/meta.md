@@ -156,3 +156,43 @@ The Universal Brain Model release includes public research checkpoints and evalu
 - We found no practitioner report from hands-on use. We did not count community discussion as operational evidence.
 
 <!-- Retained base: 41a5568daedc1bacbafa6b8aa306e80d03d87622; article blob: 36929507a32af0bcdd31703f6ac7418d8675d09d -->
+
+<!-- live-update:7bcdd1af28230b26591c443a94105e50324c803a475149e188f2c8903c1943c5 -->
+## 2026-12-17 — Meta launches Muse Video 2 and Muse Image 2 on Meta Model API and Muse Code
+
+Meta AI released Muse Video 2 and Muse Image 2 on the Meta Model API and Muse Code. Muse Video 2 is also available via fal.ai.
+
+- Video: 4 to 30 second 720p clips with native audio
+- Video: last-frame extensions and natural-language video-to-video editing
+- Image: up to 4.6 megapixels
+- Pricing: Muse Video 2 at $0.08 per second, for both generated and input video
+- Pricing: Muse Image 2 at $0.01 per successfully generated image
+
+## 2026-12-17 — Meta releases Muse Video 2 and Muse Image 2 generative media models
+
+Meta AI introduced Muse Video 2 for video generation and editing with synchronized audio, at 720p. It also introduced Muse Image 2 for high-resolution image generation and editing. Both are available through the Meta Model API and Muse Code.
+
+## 2026-12-17 — Meta to introduce monthly employee AI token budgets
+
+Meta's upcoming monthly employee AI token budgets are aimed at reining in internal AI compute costs.
+
+### Usage and practices
+
+- Access Muse Video 2 and Muse Image 2 through the Meta Model API or Muse Code. You can also run Muse Video 2 via fal.ai. [Source](https://research.meta.ai/blog/muse-video2-and-image2)
+- Follow the Muse Video 2 developer guide to set up 4 to 30 second 720p generation with synchronized audio, last-frame extension, or natural-language video-to-video editing. [Source](https://dev.meta.ai/docs/skills/muse-video-2-guide.md)
+- Estimate API spend at $0.08 per second for Muse Video 2, counting both generated and input video. Estimate Muse Image 2 at $0.01 per successfully generated image. [Source](https://research.meta.ai/blog/muse-video2-and-image2)
+- When budgeting Muse Video 2 editing or extension calls on the Meta Model API, count both output seconds and input or reference video seconds. Each second costs $0.08. [Source](https://research.meta.ai/blog/muse-video2-and-image2)
+
+### Additional evidence
+
+- 2026-12-17: Muse Video 2 bills $0.08 per second for generated and input or reference video (up to $2.40 for a 30-second clip). It supports last-frame video extension and natural-language video-to-video editing. Muse Image 2 bills a flat $0.01 per successfully generated image. [Source](https://research.meta.ai/blog/muse-video2-and-image2)
+- 2026-12-17: Reuters reported, via The Information on 2026-12-16, that the upcoming monthly employee AI token budgets are aimed at reining in internal AI compute costs. [Source](https://www.reuters.com/technology/meta-bringing-ai-token-budgets-january-rein-costs-information-reports-2026-12-16/)
+
+### Limits and open questions
+
+- These are two separate subjects filed under Meta AI. One is public generative media releases (Muse Video 2 and Muse Image 2 on Meta Model API, Muse Code, and fal.ai). The other is internal Meta HR and compute governance (monthly AI token budgets for employees).
+- Exact page URLs for third-party search results (venturebeat.com, newsquawk.com, neuraltrust.ai, felloai.com, explainx.ai, llmgateway.io, toolcolumn.com, stheadline.com, 163.com, 1point3acres.com, ifeng.com, and cmoney.tw) were hidden behind search grounding redirects. They could not be verified or cited. So the details that appear only in those summaries are unverified: consumer Muse token tiers, Arena leaderboard rankings, executive memo signatories, five employee quota categories, 50% rollover cap, and community discussions.
+- Exact monthly token quota amounts per employee category have not been publicly disclosed.
+
+
+<!-- Retained base: 283011ff9f9241069593e9f31d0d48dd28db68d5; article blob: a19c73a022ef7ffb6c5a35eca1b95c5129df4b29 -->
