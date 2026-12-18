@@ -99,3 +99,32 @@ As of 2025-07-31, practitioners should check Ideogram's current Character workfl
 - **Subject:** `project:ideogram`, thread `model-and-product-releases`, 3 dated events 2024-03-01 → 2025-07-31.
 - **Practical note:** As of 2025-07-31, practitioners should check Ideogram's current Character workflow when evaluating its image-generation options; the supplied dated links establish version milestones and a Character product area, but not implementation details.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:1e9548b7ff96a8a4f40310e6213fa0c25d3373bd93c2b4dc44d441ab51ff2882 -->
+## 2026-12-11 — Ideogram 4.6 LoRA training: caption dropout and CFG optimization
+
+Following the release of the distilled Ideogram 4.6 Dev weights, Ideogram's CEO and Head of ML recommended caption dropout and CFG optimization for LoRA training on the 4.6 architecture.
+
+### Usage and practices
+
+- Check the Ideogram v2 API documentation index at developer.ideogram.ai/v2/llms.txt. Append .md to a documentation page URL to get its Markdown specification. [Source](https://developer.ideogram.ai/v2/llms.txt)
+- Send HTTP POST requests to the v2 REST endpoint, POST /v2/\{content\}/\{action\}/\{model\}, to run hosted image generation and targeted editing models. [Source](https://developer.ideogram.ai/v2/llms.txt)
+- When you train LoRAs on the distilled Ideogram 4.6 Dev architecture, use caption dropout and CFG optimization. Ideogram leadership advised both. [Source](https://www.reddit.com/r/StableDiffusion/comments/1yhoehw/ideogram_46_dev_ama_with_ideogram_ceo_and_head_of/)
+
+### Additional evidence
+
+- 2026-12-11: Ideogram's CEO and Head of ML co-hosted this Q&A after the distilled Ideogram 4.6 Dev weights were released. They recommended caption dropout and CFG optimization for LoRA training on the 4.6 architecture. [Source](https://www.reddit.com/r/StableDiffusion/comments/1yhoehw/ideogram_46_dev_ama_with_ideogram_ceo_and_head_of/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-11: Hard model-level content blocking in Ideogram models was removed. It was replaced by dataset preparation and post-training NSFW filtering, along with licensing restrictions. [Source](https://www.reddit.com/r/StableDiffusion/comments/1yhoehw/ideogram_46_dev_ama_with_ideogram_ceo_and_head_of/)
+
+### Limits and open questions
+
+- Exact release dates and primary announcement URLs for Ideogram 4.6, Ideogram 4.6 Dev and earlier Ideogram versions could not be verified. Search returned only grounding redirect links, with no exact page paths.
+- Exact page URLs could not be cited directly for the individual developer.ideogram.ai v2 endpoint docs, the ideogram-ai/Ideogram-4.6-dev weights repository, the ideogram-oss GitHub repository, or the full Ideogram 4.6 Non-Commercial license text. Resolving the grounding redirects would be needed first.
+- No Simplified Chinese primary or community pages with resolvable exact URLs were found for the zh-CN research lane.
+- Release timelines are still unspecified for future generative 3D models, third-party model integrations, and any undistilled model release.
+
+
+<!-- Retained base: c0680d24d75ad7b4dccb8755b39451fedbd6e502; article blob: 2a21c3acd491de8be7bb2e7fd31d47491d56ec53 -->
