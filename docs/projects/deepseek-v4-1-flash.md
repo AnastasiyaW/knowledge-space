@@ -74,3 +74,34 @@ The `deepseek-flash` API name now points to the V4.1-Flash-1017 checkpoint. It r
 - **Subject:** project:deepseek-v4-1-flash, thread deepseek-v4-1-flash, 3 dated events 2026-09-10 → 2026-10-18.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** high. The dated supersedes above decide what is obsolete.
+
+<!-- live-update:be3c94dadbd05ffafa6d3d10fe6c4f7f575018c61a52850efa6a357a892d4bad -->
+## 2026-12-17 — DeepSeek-V4.1-Flash-1214 replaces the 1017 checkpoint under deepseek-v4.1-flash
+
+DeepSeek-V4.1-Flash-1214 is a multimodal Mixture-of-Experts reasoning backbone. It takes text and image input and returns text. Its context window is 1M tokens. It is an automatic drop-in replacement for the deepseek-v4.1-flash API model string, taking over from the prior V4.1-Flash-1017 checkpoint. Native parallel tool calling cuts wall-clock completion time and tool-call round-trips. Output lengths stay comparable.
+
+### Usage and practices
+
+- Call the deepseek-v4.1-flash model ID on the DeepSeek API, which routes to the 1214 checkpoint. Or point Anthropic SDK clients at DeepSeek's Anthropic-compatible endpoint. Turn on parallel tool calls for multi-step agent loops. [Source](https://api-docs.deepseek.com/news/news261214/)
+- Download the MIT-licensed weights from the deepseek-ai/DeepSeek-V4.1-Flash-1214 Hugging Face repository for local or self-hosted inference. [Source](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- Enable parallel tool calling so the model dispatches independent sub-tasks in one turn. That cuts tool-call round-trips and wall-clock latency. Output length does not inflate. [Source](https://api-docs.deepseek.com/news/news261214/)
+- Pair the model with an explicit agent framework for long-horizon coding or background computer-use tasks. For batch runs, use off-peak API hours to get the half-price rate. [Source](https://api-docs.deepseek.com/news/news261214/)
+
+### Additional evidence
+
+- 2026-12-17: Confirms the exact model name DeepSeek-V4.1-Flash-1214. It is multimodal, with text and image in and text out. It is a Mixture-of-Experts reasoning backbone with a 1M-token context window. It is an automatic drop-in replacement for the deepseek-v4.1-flash API model string over the prior V4.1-Flash-1017 checkpoint. [Source](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- 2026-12-17: Parallel tool calling cuts end-to-end wall-clock completion time and tool-call round-trips. Output lengths stay comparable. It also notes coding-agent gains on benchmarks such as DeepSWE v1.1. [Source](https://api-docs.deepseek.com/news/news261214/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-14: Targeting V4.1-Flash-1017 or earlier checkpoints as the default behind the deepseek-v4.1-flash API string is obsolete. [Source](https://api-docs.deepseek.com/news/news261214/)
+- 2026-12-14: Assuming V4.1 Flash needs sequential single-tool loops, rather than native parallel tool calls, is obsolete. [Source](https://api-docs.deepseek.com/news/news261214/)
+
+### Limits and open questions
+
+- English and Simplified Chinese summaries mention third-party routers, local runners and evaluations: OrcaRouter, LM Studio, ModelScope, CommandCode, Fireworks AI, OpenRouter, Requesty, Ollama and MindStudio. They also mention an earlier V4.1 Flash release and an intermediate 1017 checkpoint. The searches returned only grounding redirect URLs, not citable page URLs. So those pages and earlier release dates could not be independently verified or cited.
+- No exact community discussion URLs (Reddit, Hacker News, GitHub issues or forums) came back. Practitioner verdicts are unverified.
+- Total parameter count and active MoE parameter count are unknown. The vendor-reported Terminal Bench 4.1, Tsinghua research math and DeepSWE v1.1 scores are not independently verified. They could not be inspected directly without fetching the model card and release page.
+
+
+<!-- Retained base: 283011ff9f9241069593e9f31d0d48dd28db68d5; article blob: 636c413f076509d331645590bf49dcc4a4f91b78 -->
