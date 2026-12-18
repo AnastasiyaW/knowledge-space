@@ -87,3 +87,41 @@ Gemini Decision 2 succeeds the first-generation Gemini Decision model. The resea
 - **Subject:** project:gemini-decision-2, thread gemini-development, 12 dated events from 2024-02-16 to 2026-12-16.
 - **Practical note:** See the sourced usage and practice sections above, including their limits.
 - **Confidence:** medium. Dated entries above decide what is obsolete.
+
+<!-- live-update:cd9b94e2ee4774d3a2661eccbb2bbcc1d0c460d19b51f6f2a01c390fceef888f -->
+## 2026-12-17 — Google introduces Gemini Decision 2 with five input modalities
+
+Google introduced Gemini Decision 2 (gemini-decision-2), a non-generative decision and classification model for the Gemini Decisions API. It takes native text, image, audio, video and PDF inputs across a 256,000-token context window.
+
+It returns calibrated probabilities and produces zero output tokens. End-to-end latency is 120 to 170 ms. The price is $0.10 per million input tokens, with free output.
+
+## 2026-12-17 — Google releases Gemini Decision 2 for the Decisions API
+
+Google released Gemini Decision 2 (gemini-decision-2) in preview across Google AI Studio and Google Cloud, through the google-genai SDK. In a single prefill pass of up to 256K tokens, the model evaluates noul, choice (up to 255 options) and score rubric questions. Latency is 120 to 170 ms. The price is $0.10 per million input tokens, with no output token fees.
+
+### Usage and practices
+
+- Enable access in Google AI Studio or Google Cloud. Install the google-genai SDK. [Source](https://aistudio.google.com/docs/decisions-api)
+- Target gemini-decision-2. Supply shared context of text, images, audio, video or PDFs, up to 256,000 tokens, in a single prefill pass. [Source](https://aistudio.google.com/docs/decisions-api)
+- Attach one or more typed questions: noul (yes/no), choice (2 to 255 options), or score (ordered rubric). Use the calibrated probabilities directly. Output is zero tokens. [Source](https://aistudio.google.com/docs/decisions-api)
+- Batch related decision questions, up to 1,000 per request, against one shared multimodal input. This spreads the cost of the prefill pass. [Source](https://aistudio.google.com/docs/decisions-api)
+- Use gemini-decision-2 instead of generative chat models for backend routing, classification and pre-action agent safety gates. This avoids JSON parsing failures and token-streaming latency. [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+- Match the question type to the task. Use noul for 0-to-1 binary probabilities, choice for 2 to 255 mutually exclusive labels, and score for ordered rubrics that need spread-aware confidence. [Source](https://aistudio.google.com/docs/decisions-api)
+
+### Additional evidence
+
+- 2026-12-17: Gives the exact model identifier gemini-decision-2. Covers zero-output-token single-prefill execution and the three question types: noul, choice (up to 255 options), and score with spread-aware confidence. Supports up to 1,000 questions per shared-input request. Preview integration runs through the google-genai SDK in Google AI Studio and Google Cloud. [Source](https://aistudio.google.com/docs/decisions-api)
+- 2026-12-17: Adds benchmark positioning on the Artificial Analysis Decision Index, with a score of 79 reported. Batches up to 1,000 questions against a shared multimodal prefill. Preview availability in Google AI Studio and Google Cloud. Pricing matches Gemini Decision 1 at $0.10 per million input tokens. [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-17: Using Gemini Decision 1 as the default model on the Decisions API. Gemini Decision 2 offers second-generation multimodal decision performance at the same $0.10 per million input tokens. [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+
+### Limits and open questions
+
+- Exact page URLs behind search grounding redirects on reddit.com, marktechpost.com, datacamp.com, openrouter.ai, producthunt.com and youtube.com could not be resolved without fetching URLs. Community discussions and third-party coverage therefore could not be verified or cited.
+- The Chinese search results gave no verifiable Simplified Chinese primary or secondary page URL. The zh-CN lane is a gap.
+- The exact release date and prior modality limits of Gemini Decision 1 were not established from the inspected pages. What is known: it launched before Gemini Decision 2, at the same $0.10 per million input tokens.
+- Still unknown: Artificial Analysis Decision Index peer comparisons, independent third-party latency benchmarks, and the general availability timeline beyond preview in Google AI Studio and Google Cloud.
+
+<!-- Retained base: 950f4df344530c9bcdc9dbb8c2ca9110277c3b25; article blob: fe6b1fd89c3c867cb394e61054d1e5f5bad9d2e8 -->
