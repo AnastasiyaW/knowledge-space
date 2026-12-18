@@ -430,3 +430,66 @@ Google began selling Gemini smart glasses built with Samsung. Warby Parker and G
 - No verifiable community threads (Reddit, Hacker News, GitHub, Discord, or developer blogs) with direct, non-redirect URLs came back with practitioner reviews. No verifiable Simplified Chinese primary or independent zh-CN source URLs with direct paths came back either.
 
 <!-- Retained base: c0680d24d75ad7b4dccb8755b39451fedbd6e502; article blob: be8aefc7124f992309c9886ea7585c13e3359361 -->
+
+<!-- live-update:5a0b647b0cf17f651ad9ac009a3816e805f36343478dda6455b1f76b21f45595 -->
+## 2026-12-10 — Google opens AI Ultra pilot to seven third-party coding agents
+
+Google launched a 30-day pilot, running through 9 January 2027. Personal Google AI Ultra subscribers can sign in with their Google Account, with no API keys, in seven third-party coding agents: OpenCode, OpenClaw, Hermes Agent, Amp, Pi, omp, and fx. Four models are available under a separate bonus monthly quota. That quota does not touch Gemini, Antigravity, or AI Studio limits. Image generation, Search grounding, and server-side Deep Research are not supported. Requests under free Gemini API terms may be stored and used for training.
+
+## 2026-12-10 — Google AI Ultra coding-agent pilot omits image generation, Search grounding, and Deep Research
+
+Personal Google AI Ultra subscribers got Google Account access to four models in OpenCode, OpenClaw, Hermes Agent, Amp, Pi, omp, and fx. The models run under a separate bonus monthly quota. The pilot is a 30-day experiment that ends 9 January 2027. Image generation, Search grounding, and server-side Deep Research are excluded. Requests under free Gemini API terms may be stored and used for training.
+
+## 2026-12-10 — Google AI Ultra third-party agent authorization runs as a 30-day trial
+
+Google turned on account authorization for personal Google AI Ultra in seven external coding agents: OpenCode, OpenClaw, Hermes Agent, Amp, Pi, omp, and fx. Four models get a separate monthly allowance until 9 January 2027. Image generation, Search grounding, and server-side Deep Research are not supported. Free Gemini API data-retention terms apply to the pilot.
+
+## 2026-12-10 — Google connects AI Ultra subscriptions to external coding harnesses without API keys
+
+Google made personal Google AI Ultra subscriptions connectable through Google Account login. There is no per-token API billing. The seven third-party coding harnesses are OpenCode, OpenClaw, Hermes Agent, Amp, Pi, omp, and fx. They run under a separate bonus monthly quota until 9 January 2027. Four models are available. Image generation, Search grounding, and server-side Deep Research are not supported.
+
+## 2026-12-10 — Google tests account-based AI Ultra quotas in third-party coding harnesses
+
+In a 30-day experiment ending 9 January 2027, personal Google AI Ultra subscribers can sign in with a Google Account in seven third-party coding harnesses: OpenCode, OpenClaw, Hermes Agent, Amp, Pi, omp, and fx. Four models are covered, under an isolated monthly quota. Image generation, Search grounding, and server-side Deep Research are left out. Free Gemini API storage and training terms apply.
+
+## 2026-12-10 — Google expands Gemini agent to all companies and opens Antigravity Ultra pilot
+
+Google opened its enterprise Gemini agent to companies of any size. It offers team agents and administrator-enabled models. Google also launched an official Antigravity/third-party pilot. It lets personal @gmail.com Google AI Ultra subscribers use seven third-party coding agents through direct Google Account sign-in, until 9 January 2027. Under the third-party pilot, requests subject to free Gemini API terms may be stored and used for training.
+
+## 2026-12-10 — Google engineer Jeff Klingner resigns over AI weapons stance and development pace
+
+After 14 years at Google, engineer Jeff Klingner resigned publicly. He cited Google's break from its earlier stance against building AI weapons. He also warned that focusing Gemini research on AI-assisted coding and recursive self-improvement is speeding up AI development at a reckless pace.
+
+### Usage and practices
+
+- Check that you hold an eligible personal @gmail.com Google AI Ultra subscription, not a Workspace, corporate, or lower-tier plan. [Source](https://www.testingcatalog.com/google-brings-ai-ultra-plans-to-third-party-coding-agents/)
+- Open one of the seven supported third-party coding agents: OpenCode, OpenClaw, Hermes Agent, Amp, Pi, omp, or fx. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+- In the agent's model-provider settings, choose Google Account sign-in instead of a Gemini API key. Then pick one of the four supported models from the separate bonus monthly quota. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+- For corporate deployments, have an administrator enable models and set up team agents under the company-wide Gemini agent rollout. [Source](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)
+- Keep confidential or proprietary corporate codebases out of the personal Google AI Ultra pilot. Requests under free Gemini API terms may be stored and used for model training. [Source](https://www.testingcatalog.com/google-brings-ai-ultra-plans-to-third-party-coding-agents/)
+- Do not rely on the third-party pilot for image generation, Search grounding, or server-side Deep Research. The experiment does not support them. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+- For organizational work, use the company-wide Gemini agent rollout with administrator-enabled models and team agents. Do not use personal @gmail.com consumer Ultra pilot logins for it. [Source](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)
+
+### Additional evidence
+
+- 2026-12-10: TestingCatalog reporting narrows eligibility to personal @gmail.com Google AI Ultra accounts. It also notes that requests routed under the pilot's free Gemini API terms may be stored and used for training. [Source](https://www.testingcatalog.com/google-brings-ai-ultra-plans-to-third-party-coding-agents/)
+- 2026-12-10: Google's developer announcement gives the exact pilot window, from 9 December through 9 January 2027. It names all seven agents: OpenCode, OpenClaw, Hermes Agent, Amp, Pi, omp, and fx. It states four supported models. It says the bonus monthly quota is isolated from Gemini, Antigravity, and AI Studio limits. It excludes image generation, Search grounding, and server-side Deep Research. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+- 2026-12-10: Google's developer post lists the seven supported coding harnesses (OpenCode, OpenClaw, Hermes Agent, Amp, Pi, omp, and fx) and the four-model scope. It gives the 9 December to 9 January 2027 pilot window. It names the unsupported capabilities: image generation, Search grounding, and server-side Deep Research. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+- 2026-12-10: Google's dedicated coding-agent announcement says the Antigravity/third-party pilot covers seven tools (OpenCode, OpenClaw, Hermes Agent, Amp, Pi, omp, and fx). It has four models and a separate bonus monthly quota. That quota leaves existing Gemini, Antigravity, and AI Studio quotas untouched. Image generation, Search grounding, and server-side Deep Research are omitted. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+- 2026-12-10: Google's announcement states that the AI Ultra third-party coding-agent pilot is a fixed 30-day pilot running through January 9, 2027. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+- 2026-12-10: TechCrunch reports that senior Google engineer Jeff Klingner resigned after a 14-year tenure. He cited the reckless pace of AI development and self-improving AI systems. [Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
+- 2026-12-10: TechCrunch coverage adds that Jeff Klingner warned Gemini research resources are heavily concentrated on AI-assisted coding and recursive self-improvement (RSI). He argued that self-improving AI systems risk outpacing safe human control. [Source](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-09: Per-token Gemini API keys were previously required to run Google models inside OpenCode, OpenClaw, Hermes Agent, Amp, Pi, omp, and fx. Direct consumer AI Ultra subscription sign-in was not an option. [Source](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+- 2026-12-10: Access to Google's enterprise Gemini agent was previously restricted. It was not open to companies of any size with team agents and administrator-enabled models. [Source](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)
+
+### Limits and open questions
+
+- Two separate subjects are grouped under the Google AI Development umbrella. One is developer and enterprise product rollouts: the Google AI Ultra third-party coding-agent pilot and the company-wide Gemini agent expansion. The other is an internal AI governance dispute: senior engineer Jeff Klingner's public resignation over military AI contracts and the pace of recursive self-improvement.
+- Both web searches returned vertexaisearch.cloud.google.com grounding redirect URLs for secondary and documentation sites: aibase.com, google.com support pages, datastudios.org, fomoera.com, openclaw.ai, youtube.com, militaryai.ai, whyileftgoogle.ai, and ettoday.net. Exact page paths were not visible, and direct URL inspection was not permitted. So those pages cannot be cited in sources. Search-summary details attributed to them could not be verified against primary pages. These details are the four named models (Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 3.5 Flash-Lite), the family-member, Workspace, Education, Pro, and Plus exclusions, the EEA/UK/Switzerland data-terms carve-out, and the exact background dates for Google's 2018 weapons pledge, 2025 AI principles change, and 2026 Pentagon contracts.
+- The exact monthly token or request allowance of the separate bonus quota is unknown. So is whether Google will extend the pilot beyond its one-month window.
+- No exact URLs were found for practitioner discussions on Reddit, Hacker News, or GitHub issues. No Simplified Chinese primary reporting was found either. The zh-CN search returned mostly English-language domains and a Traditional Chinese domain (ettoday.net) behind grounding redirects.
+
+<!-- Retained base: 4297ede5cf65442bb3f3311dafa96bdd4fa8a7a5; article blob: a3d8db719b3637accd282c6dc7a631598d491bc9 -->
