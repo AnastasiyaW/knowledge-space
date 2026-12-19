@@ -75,3 +75,43 @@ Late 2024: Netflix says it had a first working GlowNet version. Since then, roun
 - **Subject:** project:glownet, thread glownet-netflix-hdr-pipeline, 2 dated events 2026-12-04 → 2026-12-04.
 - **Practical note:** the usage and practice sections above carry the sources and their limits.
 - **Confidence:** high. The dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:cebbdc5c5e760a20bece79103473bee5925b77e570608932fea41e39592a3d86 -->
+## 2026-12-04 — Netflix's GlowNet remains a pilot for a small set of productions
+
+GlowNet is still a pilot for a small set of Netflix productions. Broader internal availability is planned through the Video Enhancement and Upscaler Tool in Netflix Media Production Suite. Netflix does not describe it as a public model release.
+
+## 2026-12-04 — Netflix GlowNet Structure engine preserves shallow depth of field
+
+The Structure engine in Netflix's GlowNet keeps the intended shallow depth of field and motion blur. It targets restoration failures: ghosting, banding, flicker, text scrambling and color shifts.
+
+### Usage and practices
+
+- If your production has Netflix Media Production Suite access, send low-fidelity SDR source elements in before compositing and final color. Do not apply it to a finished grade. [Source](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
+- Bring the scene-referred ACES2065-1 material into the existing ACES compositing, VFX, grading and delivery workflow. [Source](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
+- Compare source and output on real production material. Check whether the recovered material reduces rework and behaves better under the intended grade. [Source](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
+- Use it before expensive creative work. Downstream artists can then use the restored latitude, and baked-in artifacts are less likely to be amplified. [Source](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
+- Keep a human reviewer on any shot that could become final pixels. The scene engine estimates plausible lighting and color. It does not recover unrecorded photons. [Source](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
+- Judge restoration under grading changes: highlight and shadow behavior, artifacts and exposure adjustment. Do not treat a sharper 4K still as enough evidence. [Source](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
+
+### What practitioners say
+
+- Some Hacker News practitioners report that the published stills seem to invent detail or alter lighting. They would keep the original next to any enhanced version. They would use restored output cautiously for preservation-sensitive work. (2026-12-01) [Source](https://news.ycombinator.com/item?id=50704184)
+
+### Additional evidence
+
+- 2026-12-04: The technical description narrows the release scope. GlowNet remains a pilot for a small set of Netflix productions. Broader internal availability is planned through the Video Enhancement and Upscaler Tool in Netflix Media Production Suite. It is not described as a public model release. [Source](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
+- 2026-12-04: The technical description says the Structure engine preserves intended shallow depth of field and motion blur. It targets restoration failures such as ghosting, banding, flicker, text scrambling and color shifts. [Source](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
+
+### Subsequent developments
+
+- 2025-11-15: Netflix ran a blind professional-colorist evaluation at EnergaCAMERIMAGE 2025. It compared GlowNet with conventional reconstruction methods and commercial HDR models in DaVinci Resolve. [Source](https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da)
+
+### Limits and open questions
+
+- Netflix has not published model weights, an API, a standalone application, parameter count, training recipe, throughput, VRAM requirements, supported input specifications or an external-access path.
+- The public article does not state the exact calendar day of the EnergaCAMERIMAGE 2025 evaluation.
+- The two reviewed event references describe one same-day announcement. They do not describe distinct product changes.
+
+
+<!-- Retained base: 907cb6dd48069a5486f64862ab3341525664d57e; article blob: f80bf41149dcedb99f3f1389763578d9ce16aa5e -->
