@@ -48,6 +48,20 @@
   {{ super() }}
 {% endblock %}
 
+{# The home page was titled "Home - Happyin Knowledge Space". `seo_title` in front matter is the
+   whole title. A title longer than 60 characters with the site name goes without the site
+   name, so the cut in search results does not fall on the topic. #}
+{% block htmltitle %}
+  {% if page and page.meta and page.meta.seo_title %}
+    <title>{{ page.meta.seo_title | e }}</title>
+  {% elif page and page.title and not page.is_homepage %}
+    {% set name = (page.meta.title if page.meta and page.meta.title else page.title) | string | striptags %}
+    <title>{{ name | e }}{% if (name ~ " - " ~ config.site_name) | length <= 60 %} - {{ config.site_name }}{% endif %}</title>
+  {% else %}
+    <title>{{ config.site_name }}</title>
+  {% endif %}
+{% endblock %}
+
 {% block extrahead %}
   {{ super() }}
   {% set ga4_measurement_id = config.extra.ga4_measurement_id | default('', true) %}
@@ -657,7 +671,7 @@
     "description": {{ page.meta.description | tojson }},
     "url": "{{ page.canonical_url }}",
     "image": {{ og_img | tojson }},
-    {% if page.meta.date %}"datePublished": "{{ page.meta.date }}",{% endif %}
+    {% if page.meta.published %}"datePublished": "{{ page.meta.published }}",{% endif %}
     {% if page.meta.updated %}"dateModified": "{{ page.meta.updated }}",{% endif %}
     "author": [
       {

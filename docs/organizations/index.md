@@ -22,5 +22,5 @@ honest unknowns, and a freshness check that re-reads the sources on a schedule.
 
 ## Pages
 
-Pages are listed here as they are merged. Leadership pages that predate this section live in their
+Every page in this section, A to Z. Leadership pages that predate this section live in their
 topic domain, for example Google DeepMind under LLM and AI agents.

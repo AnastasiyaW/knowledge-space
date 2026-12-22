@@ -124,7 +124,9 @@ hooks:
   - hooks/link_checker.py
   - hooks/description.py
   - hooks/git_dates.py
+  - hooks/single_h1.py
   - hooks/related_topics.py
+  - hooks/topic_hub.py
   - hooks/wikilinks.py
   - hooks/copy_extras.py
   - hooks/public_check.py
