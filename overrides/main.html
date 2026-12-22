@@ -50,6 +50,8 @@
 
 {% block extrahead %}
   {{ super() }}
+  {# Set by hooks/index_policy.py, which is switched off by default. #}
+  {% if page and page.meta and page.meta.noindex %}<meta name="robots" content="noindex, follow">{% endif %}
   {% set ga4_measurement_id = config.extra.ga4_measurement_id | default('', true) %}
   {% set ads_client = ads.client() | trim %}
   {% include "partials/consent-bootstrap.html" %}

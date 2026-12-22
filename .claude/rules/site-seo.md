@@ -44,6 +44,11 @@ python -m mkdocs build --strict
 - **llms.txt is the short index, llms-full.txt the listing.** `hooks/generate_llms_txt.py` writes both: llms.txt links each domain hub, the language sites and llms-full.txt (every article with its description, the file `freshness_check.py` counts). The single 360 KB llms.txt was split on 2026-11-21 (SEO audit).
 - **No `hreflang`.** The `llms-*.txt` files are not translations of a page. llms.txt is advertised by the `Link` header in `_headers` and by one `<link rel="alternate" type="text/plain">`.
 
+## Which project pages search engines are offered (`hooks/index_policy.py`)
+- Switched off. `extra.index_policy.enabled: true` puts `noindex, follow` on project pages below the
+  threshold and drops them from the sitemap (`overrides/sitemap.xml`). Only the maintainer switches it.
+- The threshold is in the hook with its measurement; `tests/test_index_policy.py` covers both states.
+
 ## Page weight
 - **three.js** is loaded by `docs/javascripts/graph.js`, and only when `#knowledge-graph`
   exists (the home page). Do not put it back into `extra_javascript`: that cost every
