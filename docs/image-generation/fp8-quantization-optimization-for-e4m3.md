@@ -1,5 +1,5 @@
 ---
-title: FP8 E4M3: Measured Quantization Contract
+title: "FP8 E4M3: Measured Quantization Contract"
 description: "FP8 E4M3 quantization is a release- and backend-specific numerical contract; bind the tensor format, scaling recipe, supported operations and hardware, calibration or amax evidence, serialization/runtime path, and quality/latency/memory measurements, and never substitute clipping or another format silently."
 category: optimization
 tags: [fp8, e4m3, quantization, transformer-engine, inference, measurement]

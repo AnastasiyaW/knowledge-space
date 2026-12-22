@@ -1,5 +1,5 @@
 ---
-title: LoRA Auxiliary Losses: Experiment and Evaluation Contract
+title: "LoRA Auxiliary Losses: Experiment and Evaluation Contract"
 description: "LoRA auxiliary losses are experiment-specific objectives, not a portable recipe; bind the base model, adapter format, data rights, loss implementation, weighting search range, validation split, and task/preservation evaluation, and treat identity or mask losses as sensitive controls rather than proof of likeness."
 category: techniques
 tags: [lora, training, loss, evaluation, adapters, identity, masks, evidence]

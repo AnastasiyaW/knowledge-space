@@ -4,6 +4,15 @@ Append-only log of changes. Updated on every ingest/edit/delete.
 
 ---
 
+## 2026-12-22
+
+- **Fix**: 41 pages had front matter that is not valid YAML (an unquoted colon in the title). They were
+  published without title, description and tags, with the front matter printed as text. The article
+  validator now reports it as an error.
+- **Update**: nine articles answer the question in the first paragraph, with facts re-read in their
+  sources: Kafka Streams state stores, FFmpeg encoding, FLUX.2 [klein] character LoRA, in-context
+  segmentation, anatomy correction, tool use patterns, agent evaluation, LaMa, RunPod worker crashes.
+
 ## 2026-09-23
 
 - **SEO**: fixes from the site audit.

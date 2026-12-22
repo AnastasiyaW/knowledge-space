@@ -1,5 +1,5 @@
 ---
-title: Temporal Tiling: Research Boundary and Evaluation Plan
+title: "Temporal Tiling: Research Boundary and Evaluation Plan"
 description: "Temporal tiling is a model-specific research experiment for cross-tile consistency, not a direct reuse of video memory; bind the tile plan and runtime state, compare against an overlap baseline, and validate seams, composition, and cost on held-out images."
 category: techniques
 tags: [tiling, image-generation, research, global-context, evaluation]

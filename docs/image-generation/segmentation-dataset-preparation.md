@@ -1,5 +1,5 @@
 ---
-title: Segmentation Dataset Preparation: Lineage and Supervision Contract
+title: "Segmentation Dataset Preparation: Lineage and Supervision Contract"
 description: "Segmentation dataset preparation is a lineage and supervision contract: bind source/rights, annotation policy and mask semantics, group-disjoint splits, augmentation and interpolation behavior, class coverage, and release metrics, and fail closed on leakage, unreviewed labels, or incompatible targets."
 category: techniques
 tags: [segmentation, dataset, annotations, masks, augmentation, splits, provenance, evaluation]

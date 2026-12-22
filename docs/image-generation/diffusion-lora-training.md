@@ -1,5 +1,5 @@
 ---
-title: Diffusion LoRA Training: Evidence and Compatibility Contract
+title: "Diffusion LoRA Training: Evidence and Compatibility Contract"
 description: "Diffusion LoRA training is a version-bound adapter experiment; bind the exact base checkpoint, architecture, runtime, adapter format, authorized data, and evaluation split, and select rank, schedule, targets, and optimizer only from measured held-out behavior rather than copied recipes."
 category: techniques
 tags: [lora, fine-tuning, diffusion, adapters, provenance, evaluation, training]

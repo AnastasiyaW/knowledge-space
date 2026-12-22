@@ -1,14 +1,27 @@
 ---
-title: "LaMa: Resolution-Robust Large-Mask Inpainting"
-description: "LaMa is a Fourier-convolution inpainting model for large masks and resolution generalization; use it with a compatible checkpoint and test texture continuity separately from semantic object restoration."
+title: "LaMa Inpainting: Run big-lama, Mask Names, Limits"
+description: "LaMa removes objects and fills large holes with Fourier convolutions. How to run the big-lama checkpoint, how to name the masks, what it does at 2K, and when to use another tool."
 category: models
 tags: [inpainting, ffc, fourier, large-mask, samsung, feed-forward, resolution-robust]
 aliases: ["Large Mask Inpainting", "Big-LaMa"]
 ---
 
-# LaMa: Resolution-Robust Large-Mask Inpainting
+# LaMa Inpainting: Run big-lama, Mask Names, Limits
 
-**Scope checked: 2026-09-04.** LaMa is a feed-forward inpainting method built for large missing regions and high-resolution images. The original work combines Fast Fourier Convolutions (FFC), a high-receptive-field perceptual loss, and large training masks. Its strong texture and structure completion behavior makes it a useful baseline, but it is not a deterministic object-reconstruction system.
+**Scope checked: 2026-12-22.** LaMa is a feed-forward inpainting method built for large missing regions and high-resolution images. The original work combines Fast Fourier Convolutions (FFC), a high-receptive-field perceptual loss, and large training masks. Its strong texture and structure completion behavior makes it a useful baseline, but it is not a deterministic object-reconstruction system.
+
+## Run big-lama
+
+```bash
+# from the repository root, with TORCH_HOME and PYTHONPATH set to it
+python3 bin/predict.py model.path=$(pwd)/big-lama indir=$(pwd)/LaMa_test_images outdir=$(pwd)/output
+# add refine=True for the refinement pass
+```
+
+- **Checkpoint:** `big-lama`, trained on Places2, from the `smartywu/big-lama` page on Hugging Face. The older Yandex Disk links no longer work; the full set `lama-models.zip` is on Google Drive.
+- **Masks:** put them next to the images and name them `image1_mask001.png` for `image1.png`.
+- **Other extensions:** set `image_suffix` in `configs/prediction/default.yaml`.
+- **Resolution:** trained on 256x256; the authors report that it generalizes to about 2K.
 
 ## Why Fourier Convolutions Matter
 
