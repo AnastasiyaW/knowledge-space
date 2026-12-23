@@ -133,6 +133,8 @@ hooks:
   - hooks/og_image.py
   - hooks/description.py
   - hooks/git_dates.py
+  - hooks/single_h1.py
+  - hooks/topic_hub.py
   - hooks/wikilinks.py
   - hooks/levels.py
   - hooks/faq_schema.py
