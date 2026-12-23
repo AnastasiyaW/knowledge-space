@@ -1,5 +1,5 @@
 ---
-title: Color Management: Versioned Transform Contract
+title: "Color Management: Versioned Transform Contract"
 description: "Color management is a versioned chain of input interpretation, working space, creative transforms, display or view transform, and output encoding; camera or container labels and generic gamma rules are insufficient without the exact profile, transform version, metadata policy, and validation display."
 category: reference
 tags: [color-management, color-space, transfer-function, icc, ocio, aces, output-transform]

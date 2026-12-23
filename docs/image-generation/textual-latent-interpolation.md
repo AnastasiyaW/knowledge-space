@@ -1,5 +1,5 @@
 ---
-title: Textual Latent Interpolation: Model-Bounded Control
+title: "Textual Latent Interpolation: Model-Bounded Control"
 description: "Textual latent interpolation is a model-specific conditioning experiment: preserve non-target inputs, bind it to an exact encoder and adapter, sweep the requested range, and prove controllability and preservation instead of assuming semantic linearity."
 category: techniques
 tags: [interpolation, text-embeddings, continuous-control, expression-editing, evaluation]

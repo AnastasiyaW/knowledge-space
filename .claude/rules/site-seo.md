@@ -49,6 +49,17 @@ python -m mkdocs build --strict
   threshold and drops them from the sitemap (`overrides/sitemap.xml`). Only the maintainer switches it.
 - The threshold is in the hook with its measurement; `tests/test_index_policy.py` covers both states.
 
+## Titles, dates and the topic hubs (`tests/test_index_signals.py`)
+- **Title:** `seo_title` in front matter is the whole `<title>`; the site name is dropped when the
+  title with it is longer than 60 characters (`htmltitle` block in `overrides/main.html`).
+- **Dates:** `hooks/git_dates.py` sets `published` (schema.org) and `revision_date` (printed under the
+  text). Front matter `date` on projects/ and organizations/ pages is the day of the news event, so
+  it never becomes `datePublished` there.
+- **Hubs:** `hooks/topic_hub.py` lists every page of projects/ and organizations/ in the hub's text and
+  shows only 10 neighbours on each side in the sidebar. Without it every project page repeated 788
+  sidebar links. The two parts belong together: do not keep the short sidebar without the list.
+- **One H1:** `hooks/single_h1.py` turns later `# ` sections into H2.
+
 ## Page weight
 - **three.js** is loaded by `docs/javascripts/graph.js`, and only when `#knowledge-graph`
   exists (the home page). Do not put it back into `extra_javascript`: that cost every

@@ -1,5 +1,5 @@
 ---
-title: Paired Restoration Training: Evidence and Conditioning Contract
+title: "Paired Restoration Training: Evidence and Conditioning Contract"
 description: "Paired restoration training learns a declared degraded-to-target mapping; it needs source-aligned and rights-cleared pairs, a model-compatible conditioning path, holdouts separated by source, and evaluation that distinguishes measured recovery from plausible invention."
 category: techniques
 tags: [image-to-image, paired-data, restoration, conditioning, provenance, evaluation]

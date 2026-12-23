@@ -1,5 +1,5 @@
 ---
-title: FLUX.2 [klein] Architecture: Release-Bound Interface
+title: "FLUX.2 [klein] Architecture: Release-Bound Interface"
 description: "FLUX.2 [klein] architecture claims must be tied to the named official release and artifact; the public family supports text-to-image and reference editing, but internal block layouts, encoder wiring, quantization, and adapter compatibility are not safe to infer across variants or runtimes."
 category: reference
 tags: [flux, klein, architecture, model-contract, adapters, inference, provenance]

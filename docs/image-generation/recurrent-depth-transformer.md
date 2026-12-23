@@ -1,5 +1,5 @@
 ---
-title: Recurrent-Depth Transformer: Runtime Evidence Contract
+title: "Recurrent-Depth Transformer: Runtime Evidence Contract"
 description: "Recurrent-depth transformers reuse a version-specific shared block across iterations; bind the published architecture, checkpoint and runtime, recurrence budget, cache and termination behavior, and measured quality/cost, and do not infer latent reasoning, early exit, stability, or deployability from the family name."
 category: techniques
 tags: [recurrent-depth, transformers, recurrence, inference, evaluation, runtime, evidence]
