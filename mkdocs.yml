@@ -67,6 +67,10 @@ extra:
     slot_article_top: !ENV [HAPPYIN_ADSENSE_SLOT_ARTICLE_TOP, ""]  # after an article's first section
     slot_article_end: !ENV [HAPPYIN_ADSENSE_SLOT_ARTICLE_END, ""]  # after the article text
     slot_sidebar: !ENV [HAPPYIN_ADSENSE_SLOT_SIDEBAR, ""]          # desktop table-of-contents column
+  # hooks/index_policy.py: true = thin project pages get noindex and leave the sitemap.
+  # The maintainer's decision; the build log prints how many pages it would hold back.
+  index_policy:
+    enabled: false
   content_language: en
   shared_asset_url: https://happyin.space/
   alternate:
@@ -124,7 +128,10 @@ hooks:
   - hooks/link_checker.py
   - hooks/description.py
   - hooks/git_dates.py
+  - hooks/index_policy.py
+  - hooks/single_h1.py
   - hooks/related_topics.py
+  - hooks/topic_hub.py
   - hooks/wikilinks.py
   - hooks/markdown_twin.py
   - hooks/copy_extras.py

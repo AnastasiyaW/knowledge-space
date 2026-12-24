@@ -1,5 +1,5 @@
 ---
-title: Style Reference UX: Authority, Strength, and Provenance
+title: "Style Reference UX: Authority, Strength, and Provenance"
 description: Style-reference UX must separate temporary influence from saved training, style from content/structure, and local data from third-party processing, while making strength and provenance visible to the user.
 category: systems
 tags: [style-reference, ux, provenance, privacy, lora, content-reference, strength-control]

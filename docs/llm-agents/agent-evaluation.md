@@ -1,12 +1,14 @@
 ---
-title: "Agent Evaluation and Evidence"
-description: "Evaluate agent behavior with versioned task fixtures, deterministic validators, controlled side-effect checks, and reproducible evidence rather than a single benchmark score."
+title: "AI Agent Evaluation: Test Sets, Validators, Evidence"
+description: "How to evaluate an AI agent: fixed tasks, deterministic checks before model judges, control of side effects, and a record another person can re-run. With SWE-bench commands."
 tags: [llm-agents, evaluation, testing, benchmarks, evidence, swe-bench]
 ---
 
-# Agent Evaluation and Evidence
+# AI Agent Evaluation: Test Sets, Validators, Evidence
 
-**Scope checked: 2026-09-06.** An agent run combines a model with instructions, tools, state, data, permissions, and an execution environment. A benchmark result can be useful evidence about one defined harness; it does not prove that a production integration is safe, current, or suitable for a different task.
+To evaluate an agent, run it on a fixed set of tasks in a controlled environment, check the outcome with deterministic tests first and a human or model judge second, and record which tools it used and what it changed. Keep enough of each run for another person to repeat it.
+
+**Scope checked: 2026-12-22.** An agent run combines a model with instructions, tools, state, data, permissions, and an execution environment. A benchmark result can be useful evidence about one defined harness; it does not prove that a production integration is safe, current, or suitable for a different task.
 
 ## Define the Evaluation Object
 
@@ -130,12 +132,28 @@ Do not compensate for premature stopping with compulsory extra review rounds. Re
 - **Installation-as-execution:** matching installed hashes is presented as proof that a live request exercised the changed behavior.
 - **Review self-feed:** a passed review triggers another generic review without a changed risk, leaving the accepted delivery unfinished.
 
+## Run a Public Benchmark: SWE-bench
+
+```bash
+# sanity check: the reference patches must pass in your environment
+swebench eval verified --gold
+
+# your agent's patches, 16 workers
+swebench eval verified -p preds.jsonl --run-id my-agent -j 16
+```
+
+- Pass exactly one of `--gold` and `-p`; `-i` selects single instances; `-t` is the limit per instance, 1,800 seconds by default.
+- Logs go to `logs/evaluation/<run_id>/`, the summary to `results.json` in the same folder.
+- A second run with the same run ID skips every instance that already has a `report.json`. After a change in the agent use a new run ID, or you read the old result.
+
+Commands from the [CLI reference](https://www.swebench.com/SWE-bench/reference/cli/), read on 2026-12-22.
+
 ## Limitations
 
 These conventions organize evidence; they do not prove that an acceptance criterion is sufficient or that an automated judge is correct. Visual quality, domain validity, and infrequent failures can require different measurements. A bounded observation cannot establish universal absence of failures. Keep untested conditions explicit rather than turning either uncertainty or a local green check into a claim about the whole product.
 
 ## References
 
-- [OpenAI Evals documentation](https://platform.openai.com/docs/guides/evals) — current concepts for evaluation definitions, runs, and graders.
+- [OpenAI evals guide](https://developers.openai.com/api/docs/guides/evals) — the hosted Evals API and dashboard shut down on 2026-11-30; the guide now describes the same work in Promptfoo: cases in `tests`, grading criteria as `assert` entries.
 - [SWE-bench repository](https://github.com/SWE-bench/SWE-bench) and [CLI reference](https://www.swebench.com/SWE-bench/reference/cli/) — benchmark and run-artifact behavior.
 - [NIST AI RMF: Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) — risk framing for generative-AI evaluation.

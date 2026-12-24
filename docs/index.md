@@ -1,5 +1,6 @@
 ---
 title: Home
+seo_title: "Happyin Knowledge Space: source-checked notes for engineers"
 hide:
   - navigation
   - toc

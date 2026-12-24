@@ -1,12 +1,24 @@
 ---
-title: "Tool Use Patterns (September 2026)"
+title: "LLM Tool Use Patterns: Schemas, Permissions, Errors"
+description: "How tool use works in LLM agents and how to design it safely: the call loop, a tool manifest, result envelopes, permissions, retries and what to do after a timed-out write."
 category: patterns
 tags: [llm-agents, tool-use, function-calling, mcp, authorization, observability]
 ---
 
-# Tool Use Patterns (September 2026)
+# LLM Tool Use Patterns: Schemas, Permissions, Errors
 
-Reviewed 2026-09-03. A tool is an application capability exposed to a model through a schema. Design it as an API with authorization, validation, timeouts, audit records, and explicit failure semantics—not as an extra paragraph in a prompt.
+Tool use, also called function calling, is a loop: the application describes its tools, the model answers with a structured call, the application checks and runs it, and the result goes back to the model. The model only asks; your code decides whether the call happens.
+
+In the Claude API the loop for a tool that runs in your application looks like this:
+
+1. Send the request with `tools`, each with a name, a description and an `input_schema`.
+2. Claude answers with `stop_reason: "tool_use"` and one or more `tool_use` blocks.
+3. Validate the arguments, check permission and run the operation.
+4. Send a `tool_result` block with the same `tool_use_id`; Claude continues with it.
+
+Server tools such as web search run on the provider's side and return their result in the same response. `strict: true` in a tool definition makes calls follow the schema; it does not replace your permission check. [Tool use overview](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview), read on 2026-12-22.
+
+Reviewed 2026-12-22. A tool is an application capability exposed to a model through a schema. Design it as an API with authorization, validation, timeouts, audit records, and explicit failure semantics—not as an extra paragraph in a prompt.
 
 ## Tool Manifest
 

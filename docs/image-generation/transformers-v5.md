@@ -1,5 +1,5 @@
 ---
-title: Transformers v5: Version-Bound Migration
+title: "Transformers v5: Version-Bound Migration"
 description: "Transformers v5 moves checkpoint conversion into the loader, but every integration must be pinned to an installed release, runtime contract, checkpoint, and adapter test; current main-branch APIs are not universal compatibility."
 category: infrastructure
 tags: [huggingface, transformers, weight-converter, migration, checkpoint-loading, compatibility]

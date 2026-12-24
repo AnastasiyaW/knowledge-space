@@ -1,5 +1,5 @@
 ---
-title: Defect and Small-Object Detection: Evidence Contract
+title: "Defect and Small-Object Detection: Evidence Contract"
 description: "Defect and small-object detection produces reviewable candidates, not automatic quality truth; bind the model, capture protocol, annotation or normal-reference policy, slicing or merge mapping, thresholds, and source-disjoint evaluation before any inspection or workflow decision."
 category: reference
 tags: [defect-detection, anomaly-detection, small-objects, inspection, provenance, evaluation, tiling]

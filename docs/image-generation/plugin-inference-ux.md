@@ -1,5 +1,5 @@
 ---
-title: ML Plugin Inference UX: Host-State Contract
+title: "ML Plugin Inference UX: Host-State Contract"
 description: "ML plugin inference UX is an explicit host-and-job-state contract: pin the host API, document snapshot and model versions, cancellation and progress behavior, cache and invalidation keys, preview provenance, non-destructive commit, and measured latency rather than promising universal responsiveness."
 category: techniques
 tags: [plugin, inference, ux, caching, progress, cancellation, non-destructive, evidence]
