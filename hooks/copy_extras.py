@@ -38,6 +38,7 @@ def on_post_build(config, **kwargs):
         "llms-de.txt",
         "llms-fr.txt",
         "_headers",
+        "_routes.json",
     ]
 
     copied = 0
