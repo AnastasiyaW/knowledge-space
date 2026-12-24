@@ -1,5 +1,5 @@
 ---
-title: Grayscale Overlay Prediction: Paired Retouching Contract
+title: "Grayscale Overlay Prediction: Paired Retouching Contract"
 description: "Grayscale overlay prediction is a paired, pixel-aligned retouching task; preserve the blend contract and no-op baseline, bind every source/target pair and mask, and evaluate the composited image plus the map before releasing an automated adjustment."
 category: reference
 tags: [image-restoration, retouching, regression, paired-data, evaluation, provenance]

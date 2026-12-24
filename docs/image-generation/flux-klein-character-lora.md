@@ -1,12 +1,26 @@
 ---
-title: FLUX.2 [klein] Identity LoRA: Consent and Evaluation Contract
-description: "An identity LoRA is a sensitive, version-bound adapter trained only from authorized images under a defined purpose; bind consent, base checkpoint and adapter format, data and deletion policy, and source-disjoint likeness and preservation review, and never treat a generated identity match as verified identity."
+title: "FLUX.2 [klein] Character LoRA: Training Settings and Consent"
+description: "Character LoRA on FLUX.2 [klein]: the published starting settings (steps, learning rate, resolution, VRAM), which checkpoint to train, and the consent and likeness checks a real person needs."
 category: techniques
 tags: [lora, identity, consent, provenance, flux, klein, evaluation, privacy]
 aliases: ["Klein Character LoRA", "Klein Identity LoRA", "Klein Person LoRA"]
 ---
 
-# FLUX.2 [klein] Identity LoRA: Consent and Evaluation Contract
+# FLUX.2 [klein] Character LoRA: Training Settings and Consent
+
+Train a character LoRA on a **Base** checkpoint of FLUX.2 [klein], not on the distilled one. The vendor's guide starts at 1,500-3,000 steps with a learning rate of 8e-5 to 1e-4, at 512 px for quick iterations and 1024 px or higher for the final run. If the character is a real person, get their permission first.
+
+| Setting | Starting point in the BFL guide |
+|---|---|
+| Checkpoint | klein 4B Base (Apache 2.0) for quick iterations, klein 9B Base (FLUX Non-Commercial) for quality |
+| Steps | 1,500-3,000 for a character, 1,500-2,500 for a style |
+| Learning rate | 8e-5 to 1e-4 for a LoRA |
+| Resolution | 512 px first, 1024 px or higher for the final training |
+| Captions | descriptive, everything except the concept you teach, with the same trigger word every time |
+| GPU and RAM | 4B: 12 GB VRAM, 32 GB RAM; 9B: 22 GB VRAM, 64 GB RAM |
+| Trainers | AI-Toolkit, Diffusers |
+
+Source: the [klein training guide](https://docs.bfl.ai/flux_2/flux2_klein_training), read on 2026-12-22. It gives no number of images and no rank, so measure those on your own holdout set.
 
 An identity or character LoRA is not an ordinary style preset. It is a
 sensitive adapter that can make a person appear in new contexts. Train or use

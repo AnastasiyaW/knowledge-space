@@ -1,12 +1,18 @@
 ---
-title: Diffusion LoRA Training: Evidence and Compatibility Contract
-description: "Diffusion LoRA training is a version-bound adapter experiment; bind the exact base checkpoint, architecture, runtime, adapter format, authorized data, and evaluation split, and select rank, schedule, targets, and optimizer only from measured held-out behavior rather than copied recipes."
+title: "LoRA Training for Diffusion Models: Dataset and Settings"
+description: "How to set up LoRA training for a diffusion model: what to pin before the first run, how to split the dataset, and how to choose rank, learning rate and steps by measuring held-out results."
 category: techniques
 tags: [lora, fine-tuning, diffusion, adapters, provenance, evaluation, training]
 aliases: ["LoRA Training Pipeline", "Diffusion Fine-Tuning"]
 ---
 
-# Diffusion LoRA Training: Evidence and Compatibility Contract
+# LoRA Training for Diffusion Models: Dataset and Settings
+
+No rank, learning rate or number of steps fits every diffusion model. Pin the exact base
+checkpoint and trainer, start from the settings in that trainer's or model's documentation,
+keep part of the dataset out of training, and change one setting at a time while you compare
+results on the held-out part. For published starting values on one model family, see
+[[flux-klein-character-lora]].
 
 A LoRA is not a portable style file or a recipe defined by a number of images,
 rank, learning rate, or steps. It is an adapter trained against a specific

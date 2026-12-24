@@ -1,5 +1,5 @@
 ---
-title: Face Edit LoRA: Paired Local Corrections
+title: "Face Edit LoRA: Paired Local Corrections"
 description: A face edit LoRA is a paired, consent-aware local-edit training task; bind the adapter to its exact base model and validate the requested correction separately from identity preservation.
 category: workflows
 tags: [lora, image-editing, paired-data, face, consent, evaluation, privacy]

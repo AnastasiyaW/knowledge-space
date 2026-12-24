@@ -6,6 +6,13 @@ Append-only log of changes. Updated on every ingest/edit/delete.
 
 ## 2026-12-22
 
+- **Fix**: 41 pages had front matter that is not valid YAML (an unquoted colon in the title). They were
+  published without title, description and tags, with the front matter printed as text. The article
+  validator now reports it as an error.
+- **Update**: nine articles answer the question in the first paragraph, with facts re-read in their
+  sources: Kafka Streams state stores, FFmpeg encoding, FLUX.2 [klein] character LoRA, in-context
+  segmentation, anatomy correction, tool use patterns, agent evaluation, LaMa, RunPod worker crashes.
+
 - **SEO**: the projects and organizations hubs list all their pages, and those pages no longer repeat
   the list in the sidebar; the page date is the date of the page, not of the news event, and readers
   see it; one H1 per page; the home page has a real title.
