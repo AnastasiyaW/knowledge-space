@@ -4,6 +4,12 @@ Append-only log of changes. Updated on every ingest/edit/delete.
 
 ---
 
+## 2026-12-22
+
+- **SEO**: the projects and organizations hubs list all their pages, and those pages no longer repeat
+  the list in the sidebar; the page date is the date of the page, not of the news event, and readers
+  see it; one H1 per page; the home page has a real title.
+
 ## 2026-09-23
 
 - **SEO**: fixes from the site audit.
