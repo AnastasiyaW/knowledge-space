@@ -1,5 +1,5 @@
 ---
-title: Face Detection and Filtering: Candidate Review Pipeline
+title: "Face Detection and Filtering: Candidate Review Pipeline"
 description: Face filtering is a provenance-preserving candidate-selection pipeline; detector boxes and landmarks support review, but they do not establish identity, consent, image realism, or training suitability.
 category: workflows
 tags: [face-detection, dataset-curation, provenance, quality-control, privacy, review]

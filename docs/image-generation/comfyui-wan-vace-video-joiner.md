@@ -1,5 +1,5 @@
 ---
-title: ComfyUI Wan VACE Video Joiner: Release-Bound Workflow Contract
+title: "ComfyUI Wan VACE Video Joiner: Release-Bound Workflow Contract"
 description: "A ComfyUI Wan VACE video join is a release-bound community workflow, not a generic transition node; pin its workflow revision, ComfyUI/custom-node/model dependencies, input frame/timestamp/color contracts, generated bridge and loop policy, intermediate artifacts, and visual/audio review before publishing a joined clip."
 category: workflows
 tags: [comfyui, wan-vace, video, transitions, provenance, review]

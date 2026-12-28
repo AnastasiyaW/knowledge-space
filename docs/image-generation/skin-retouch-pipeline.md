@@ -1,5 +1,5 @@
 ---
-title: Skin Retouching: Consent-Aware Correction Workflow
+title: "Skin Retouching: Consent-Aware Correction Workflow"
 description: Skin retouching is a consent-aware, scope-limited correction workflow; preserve identity, texture, and protected traits, keep every mask and edit auditable, and require review of all changed skin.
 category: workflows
 tags: [skin-retouch, inpainting, consent, privacy, masks, texture-preservation, quality-control]

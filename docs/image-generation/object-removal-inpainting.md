@@ -1,6 +1,6 @@
 ---
-title: Object Removal and Inpainting: Controlled Edit Contract
-description: Object removal is a constrained edit: bind the source asset, permitted object, mask, model contract, and protected regions, then validate scene continuity and factual preservation before release.
+title: "Object Removal and Inpainting: Controlled Edit Contract"
+description: "Object removal is a constrained edit: bind the source asset, permitted object, mask, model contract, and protected regions, then validate scene continuity and factual preservation before release."
 category: techniques
 tags: [inpainting, object-removal, erasure, masks, source-preservation, quality-control]
 aliases: ["Object Removal and Inpainting Models", "Image Erasure"]

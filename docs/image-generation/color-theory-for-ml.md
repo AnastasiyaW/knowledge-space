@@ -1,5 +1,5 @@
 ---
-title: Color for ML: Task and Evidence Contract
+title: "Color for ML: Task and Evidence Contract"
 description: "Color guidance for ML is a task-specific representation and evidence contract: name the source encoding, illuminant or viewing assumptions, target transform, palette intent, and human-review purpose; artistic harmony, spectral labels, and psychological associations are hypotheses, not universal labels or model controls."
 category: reference
 tags: [color, machine-learning, colorimetry, palette, data-provenance, evaluation, color-management]

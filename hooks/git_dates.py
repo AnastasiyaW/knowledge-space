@@ -12,6 +12,8 @@ clone would date every page by the last commit only, so it stops the build inste
 import subprocess
 from pathlib import Path
 
+TOPIC_DIRS = ("projects/", "organizations/")
+
 # repo-relative POSIX path -> (first commit date, last commit date), YYYY-MM-DD
 _DATES: dict[str, tuple[str, str]] = {}
 _ROOT: list[Path] = []
@@ -54,4 +56,11 @@ def on_page_markdown(markdown, page, config, files, **kwargs):
         page.update_date = modified
         page.meta.setdefault("date", created)
         page.meta.setdefault("updated", modified)
+        # On topic pages front matter `date` is the day of the news event, sometimes years before
+        # the page existed; schema.org datePublished has to be the day of the page.
+        on_topic = page.file.src_uri.startswith(TOPIC_DIRS)
+        page.meta["published"] = created if on_topic else page.meta["date"]
+        # Material prints revision_date under the text: readers see the date the markup states.
+        if page.file.src_uri != "index.md":
+            page.meta["revision_date"] = page.meta["updated"]
     return markdown

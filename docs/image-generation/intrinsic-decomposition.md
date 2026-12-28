@@ -1,5 +1,5 @@
 ---
-title: Intrinsic Decomposition: Assumption and Review Contract
+title: "Intrinsic Decomposition: Assumption and Review Contract"
 description: "Intrinsic decomposition is an ambiguity-bound estimate of reflectance and illumination, not ground truth; bind the image-formation assumptions, model and version, color domain, residual policy, source evidence, and task-specific review before using its albedo or shading outputs for editing or relighting."
 category: techniques
 tags: [intrinsic-decomposition, albedo, illumination, reflectance, shading, relighting, evidence]

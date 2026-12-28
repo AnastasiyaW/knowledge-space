@@ -1,5 +1,5 @@
 ---
-title: Tile Position Encoding: Spatial-Contract Guidance
+title: "Tile Position Encoding: Spatial-Contract Guidance"
 description: "Tile position encoding is a model-specific spatial contract, not a universal channel recipe; bind the full-image coordinate frame, crop/overlap and padding policy, encoding family and injection point, model release and training distribution, and seam/geometry evaluation before treating tiled outputs as globally coherent."
 category: techniques
 tags: [tiling, position-encoding, diffusion, spatial-consistency, evaluation]

@@ -8,6 +8,8 @@ import re
 import sys
 from pathlib import Path
 
+import yaml  # a dependency of MkDocs
+
 # Forbidden patterns (course names, instructor names, platform names)
 FORBIDDEN_PATTERNS = [
     r'\b(Udemy|Coursera|Stepik|OTUS|Geekbrains|Skillbox|ProfileSchool|LiveClasses)\b',
@@ -123,6 +125,15 @@ def validate_article(path: Path, content: str) -> list[str]:
     warnings = []
     lines = content.split("\n")
     rel = path.as_posix()
+
+    # Check: front matter parses. MkDocs ignores broken YAML silently: the page loses its title,
+    # description and tags and prints the front matter as text (41 pages, 2026-12-22).
+    if content.startswith("---"):
+        try:
+            yaml.safe_load(content.split("---", 2)[1])
+        except yaml.YAMLError as exc:
+            warnings.append(f"  ERROR: {rel} - front matter is not valid YAML, quote values with ': ' "
+                            f"({getattr(exc, 'problem', exc)})")
 
     # Check: has H1 title
     has_h1 = any(line.startswith("# ") and not line.startswith("##") for line in lines)

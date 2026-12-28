@@ -1,14 +1,16 @@
 ---
-title: "Anatomy Correction in Diffusion Models"
-description: "Anatomy correction is a diagnose-mask-condition-inpaint workflow; use geometry-aware research methods and model-matched editing tools, then visually verify every edited hand or limb against the source."
+title: "Fix Hands and Anatomy in AI Images: Inpainting Workflow"
+description: "How to fix malformed hands, fingers and limbs in AI images: mask a small area, add a hand mesh or depth map, inpaint with a matching model, then check fingers and joints by eye."
 category: workflows
 tags: [anatomy, hands, inpainting, diffusion, image-editing, quality-control, comfyui]
 aliases: ["Hand correction", "Diffusion anatomy repair"]
 ---
 
-# Anatomy Correction in Diffusion Models
+# Fix Hands and Anatomy in AI Images: Inpainting Workflow
 
-**Scope checked: 2026-09-04.** Anatomy correction is a local image-editing workflow for malformed hands, fingers, faces, or limbs. It is not a universal sampler preset and no detector, LoRA, or inpainting model can certify a generated anatomy as correct by itself.
+To fix a malformed hand, mask only the damaged area, give the model a correct hand shape (a mesh, a depth map or a reference), and repaint that area with an inpainting model of the same family. Then count the fingers and check the joints yourself.
+
+**Scope checked: 2026-12-22.** Anatomy correction is a local image-editing workflow for malformed hands, fingers, faces, or limbs. It is not a universal sampler preset and no detector, LoRA, or inpainting model can certify a generated anatomy as correct by itself.
 
 ## The Correction Loop
 
@@ -21,7 +23,14 @@ aliases: ["Hand correction", "Diffusion anatomy repair"]
 
 ## Structure-Aware Research Directions
 
-HandRefiner and HandCraft are useful references for the principle behind a robust local repair: derive a hand structure, turn it into conditioning such as depth or masks, and use diffusion-based inpainting to integrate the corrected region. Their reported results apply to their declared research setups; they do not establish a drop-in compatible node for every current diffusion model.
+HandRefiner and HandCraft show the principle behind a robust local repair: derive a hand structure, turn it into conditioning, and repaint only that region.
+
+| Method | Hand structure | How it repairs | Training |
+|---|---|---|---|
+| [HandRefiner](https://arxiv.org/abs/2311.17957) | hand mesh reconstruction with the correct finger count and shape | conditional inpainting through ControlNet; the rest of the image is unchanged | can use synthetic hand data |
+| [HandCraft](https://arxiv.org/abs/2411.04332) | masks and depth maps from a parametric hand model | conditioning for a diffusion-based editor | works with pretrained models, no fine-tuning |
+
+HandCraft also publishes MalHand, datasets of generated images with malformed hands for training and testing detectors. Their reported results apply to their declared research setups; they do not establish a drop-in compatible node for every current diffusion model.
 
 The practical implication is simple: a geometry signal can make an edit more constrained, but it must be checked for alignment with the original image before it is used as conditioning.
 

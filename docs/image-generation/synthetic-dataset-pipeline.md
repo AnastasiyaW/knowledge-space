@@ -1,5 +1,5 @@
 ---
-title: Synthetic Detection Data: Evidence and Review Pipeline
+title: "Synthetic Detection Data: Evidence and Review Pipeline"
 description: Synthetic detection data is a labeled candidate corpus, not automatic ground truth; preserve generator and source provenance, review annotations, prevent split leakage, and validate on real held-out data.
 category: pipelines
 tags: [synthetic-data, object-detection, annotations, provenance, review, dataset-quality, validation]

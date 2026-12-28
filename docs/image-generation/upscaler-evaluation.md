@@ -1,5 +1,5 @@
 ---
-title: Image Upscaler Evaluation: Fidelity-First Protocol
+title: "Image Upscaler Evaluation: Fidelity-First Protocol"
 description: "Choose an upscaler by measured fidelity on the actual source class, not benchmark labels or a universal default; preserve source/output provenance, evaluate artifacts and factual detail, and keep generative outputs out of factual training targets."
 category: tools
 tags: [upscaling, super-resolution, image-restoration, evaluation, data-provenance, fidelity]

@@ -1,5 +1,5 @@
 ---
-title: INSID3 with DINOv3: Candidate-Mask Contract
+title: "INSID3 with DINOv3: Candidate-Mask Contract"
 description: "INSID3 with DINOv3 transfers a supplied reference mask through a named frozen-backbone release as a candidate segmentation, not ground truth; bind the repository and model revisions, license and access, reference/mask provenance, preprocessing and resolution, positional-bias configuration, uncertainty policy, and source-disjoint review before use."
 category: reference
 tags: [segmentation, insid3, dinov3, candidate-masks, provenance, review]

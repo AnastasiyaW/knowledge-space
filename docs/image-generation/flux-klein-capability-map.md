@@ -1,5 +1,5 @@
 ---
-title: FLUX.2 [klein] Capability Map: Attested Operation Contract
+title: "FLUX.2 [klein] Capability Map: Attested Operation Contract"
 description: "A FLUX.2 [klein] capability is usable only when the exact variant, checkpoint, license, runtime or provider endpoint, input contract, and output review are attested at execution time; family-level generation and editing support does not authorize every adapter, service, commercial use, or editing result."
 category: reference
 tags: [flux, klein, capabilities, operations, licensing, adapters, provenance]

@@ -1,6 +1,6 @@
 ---
 title: FLUX.2 [klein] Jewelry Imagery Workflow
-description: Jewelry imagery is a source-controlled product workflow: preserve the approved asset, material and geometry evidence, color pipeline, and rights boundary, then release only after visual and factual QA.
+description: "Jewelry imagery is a source-controlled product workflow: preserve the approved asset, material and geometry evidence, color pipeline, and rights boundary, then release only after visual and factual QA."
 category: workflows
 tags: [flux, flux2, klein, jewelry, product-photography, compositing, color-management, quality-control]
 aliases: ["FLUX Klein Jewelry Photography", "Jewelry Product Imagery"]

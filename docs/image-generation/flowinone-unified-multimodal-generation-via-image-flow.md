@@ -1,5 +1,5 @@
 ---
-title: FlowInOne: Release-Bound Research Contract
+title: "FlowInOne: Release-Bound Research Contract"
 description: "FlowInOne is a research release for visual-prompt image-in/image-out flow matching; bind the exact paper, checkpoint, code/runtime, license, task and input rendering contract, and source-disjoint task/preservation evaluation, and do not generalize paper benchmarks into production capability or commercial-use claims."
 category: reference
 tags: [flow-matching, multimodal, visual-prompts, image-to-image, evaluation]

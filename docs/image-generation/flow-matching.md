@@ -1,5 +1,5 @@
 ---
-title: Flow Matching: Conditional Vector-Field Training
+title: "Flow Matching: Conditional Vector-Field Training"
 description: Flow matching trains a continuous vector field along a chosen probability path; scheduler, path, and inference settings are checkpoint-specific rather than universal diffusion defaults.
 category: architectures
 tags: [flow-matching, conditional-flow-matching, scheduler, sampling, continuous-normalizing-flow, ode]

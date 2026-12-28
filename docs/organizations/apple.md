@@ -1,5 +1,5 @@
 ---
-title: Apple — Apple AI: research releases to product capabilities
+title: "Apple — Apple AI: research releases to product capabilities"
 category: organizations
 tags: [apple, apple-ai-research-to-product, apple_gaudi, apple_intelligence, open_source_release, organization]
 aliases: ["Apple"]

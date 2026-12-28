@@ -190,3 +190,32 @@ Bill Gates proposed seven AI policy actions for Congress. They cover workforce p
 
 
 <!-- Retained base: ee066b8f18764621b487e9175453e56423a07a3f; article blob: d802aeecb5c06791e7e0764a8a669f1f794d65fa -->
+
+<!-- live-update:98837402935a1edcc1279f6b7cc3b4d38c14b5bc0a2135bb9290f46fdb18abd8 -->
+## 2026-12-10 — Microsoft onboards Anthropic as subprocessor for Claude in Microsoft 365 Copilot
+
+Microsoft onboarded Anthropic as a subprocessor across Copilot Chat, Copilot Cowork, Copilot Code, and Copilot in Microsoft 365 apps. Prompts and responses remain covered by Enterprise Data Protection. They are not used to train foundation models. Microsoft Purview sensitivity labels and Data Loss Prevention policies check them pre-flight. Admins can turn Claude off or limit it to specific security groups.
+
+### Usage and practices
+
+- In the Microsoft 365 admin center, set the Anthropic subprocessor and the 'models hosted within the EU' setting for your EU or EFTA tenant. You can enable Claude for all users, scope it to specific security groups, or disable it. [Source](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)
+- Check the flex routing configuration. If inference must not fall back to the US, Canada, or Australia, disable peak-load routing. [Source](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)
+- Configure Microsoft Purview sensitivity labels and Data Loss Prevention policies. Then the pre-flight governance checks apply before data reaches Claude models in Copilot Chat, Copilot Cowork (billed via Copilot Credits), Copilot Code, or Microsoft 365 apps. [Source](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)
+- Scope Claude access to specific security groups in the Microsoft 365 admin center. Do not rely on tenant-wide defaults when you need stricter compliance or a staged rollout. [Source](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)
+- If organizational policy prohibits cross-region inference, review the 'models hosted within the EU' and flex routing settings. Disable peak-load routing to the US, Canada, or Australia. Keep Microsoft Purview sensitivity labels and Data Loss Prevention policies active. [Source](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)
+
+### Additional evidence
+
+- 2026-12-10: Microsoft onboarded Anthropic as a Microsoft subprocessor across Copilot experiences. These include Copilot Chat, Copilot Cowork, Copilot Code, and Copilot in Microsoft 365 apps. Prompts and responses remain covered by Microsoft's Data Protection Addendum (DPA) and Product Terms under Enterprise Data Protection. They are not used to train foundation models. Microsoft Purview sensitivity labels and Data Loss Prevention policies check them pre-flight. Admins can disable Claude or scope it to specific security groups. [Source](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-09: Before this change, EU and EFTA tenants using Anthropic Claude models in Microsoft 365 Copilot had prompts processed on infrastructure outside the EU Data Boundary. That was primarily in the US, while data remained at rest in the EU. [Source](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor)
+
+### Limits and open questions
+
+- Additional Microsoft pages and third-party reports (schneider.im, aign.global, datastudios.org, erik365.blog, stellium.consulting) showed up only as grounding redirect URLs. Their exact destination paths and publication dates could not be resolved without reading external URLs. As a result, these secondary claims could not be independently cited to verifiable URLs: automatic default enablement for undecided EU/EFTA tenants, retirement of a legacy 'Microsoft 365 Apps Only' option, Copilot Studio coverage, and separate handling of Fable-class models.
+- The exact ms.date metadata on [the connect-to-ai-subprocessor page](https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor) could not be read directly. The 2026-12-09 source date comes from the Microsoft search summary for the EU Data Boundary change.
+- No verifiable Simplified-Chinese source URLs were returned. The zh-CN lane is recorded as a gap.
+
+<!-- Retained base: 5b0164c0b7f26cd9464187fb1783fd6930e319a2; article blob: 8a489565fe36d4b68b2bc5696ab8a1d460264ea4 -->

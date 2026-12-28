@@ -1,5 +1,5 @@
 ---
-title: Frequency Decomposition Editing: Transform and Fidelity Contract
+title: "Frequency Decomposition Editing: Transform and Fidelity Contract"
 description: "Frequency decomposition is a declared transform, not a semantic edit map; record color domain, transform or filter, boundary and reconstruction policy, edit masks, and output review, and distinguish mathematically reconstructed signal from generated or visually plausible detail."
 category: techniques
 tags: [frequency, wavelets, laplacian, filtering, reconstruction, retouching, fidelity]

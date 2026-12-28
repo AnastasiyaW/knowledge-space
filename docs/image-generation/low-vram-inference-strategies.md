@@ -1,5 +1,5 @@
 ---
-title: Low-VRAM Inference: Measured Runtime Contract
+title: "Low-VRAM Inference: Measured Runtime Contract"
 description: "Low-VRAM inference is a measured runtime configuration, not a hardware-tier promise; pin the model and backend, select only documented quantization, offload, or tiling paths, and record peak memory, latency, output fidelity, and failure behavior on the actual device."
 category: techniques
 tags: [memory, offloading, quantization, tiling, onnx, inference, evaluation]

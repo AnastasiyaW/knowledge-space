@@ -3,7 +3,7 @@ site_name: Happyin Knowledge Space
 # and "across <N> domains" with the real counts; "21 more domains" was outside its reach and
 # had gone stale.
 site_description: >-
-  Comprehensive technical knowledge base with 1684+ curated articles
+  Comprehensive technical knowledge base with 1687+ curated articles
   across 28 domains: Kafka, Python, SQL, DevOps, Security and more.
   Built for software engineers and LLM agents.
 site_url: https://happyin.space/
@@ -67,6 +67,10 @@ extra:
     slot_article_top: !ENV [HAPPYIN_ADSENSE_SLOT_ARTICLE_TOP, ""]  # after an article's first section
     slot_article_end: !ENV [HAPPYIN_ADSENSE_SLOT_ARTICLE_END, ""]  # after the article text
     slot_sidebar: !ENV [HAPPYIN_ADSENSE_SLOT_SIDEBAR, ""]          # desktop table-of-contents column
+  # hooks/index_policy.py: true = thin project pages get noindex and leave the sitemap.
+  # The maintainer's decision; the build log prints how many pages it would hold back.
+  index_policy:
+    enabled: false
   content_language: en
   shared_asset_url: https://happyin.space/
   alternate:
@@ -124,8 +128,12 @@ hooks:
   - hooks/link_checker.py
   - hooks/description.py
   - hooks/git_dates.py
+  - hooks/index_policy.py
+  - hooks/single_h1.py
   - hooks/related_topics.py
+  - hooks/topic_hub.py
   - hooks/wikilinks.py
+  - hooks/markdown_twin.py
   - hooks/copy_extras.py
   - hooks/public_check.py
   - hooks/levels.py
@@ -168,4 +176,4 @@ plugins:
   - redirects:
       redirect_maps: {}
 
-# nav: auto-generated from docs/ structure (1684 articles across 28 domains)
+# nav: auto-generated from docs/ structure (1687 articles across 28 domains)
