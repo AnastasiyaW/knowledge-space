@@ -13,7 +13,7 @@ aliases: ["Bonsai Image 4B"]
 
 ## What it is
 
-Bonsai Image 4B: семейство text-to-image diffusion-моделей для локального запуска; Binary 1-bit — для минимального размера, Ternary — для лучшего качества; WebGPU-вариант остаётся экспериментальным. Предел: ternary-трансформер занимает 1,21 GB, а полный Apple Silicon payload — 3,88 GB. Вердикт: для локальной генерации следует начинать с ternary low-bit pack, а не с FP16-версии.
+Bonsai Image 4B is a family of text-to-image diffusion models for local use: Binary 1-bit for minimum size, Ternary for the best quality; the WebGPU variant remains experimental. Limit: the ternary transformer takes 1.21 GB, and the full Apple Silicon payload is 3.88 GB. Verdict: for local generation, start with the ternary low-bit pack, not the FP16 version.
 
 ## Development line
 
@@ -21,38 +21,37 @@ Bonsai Image 4B: семейство text-to-image diffusion-моделей дл�
 
 ## What changed
 
-2026-05-26 — PrismML выпустила Bonsai Image 4B в двух вариантах: Binary 1-bit и Ternary. 2026-05-29 — ссылки на коллекцию весов и WebGPU-демо отражали доступность модели; первичный релиз уточняет базу FLUX.2 Klein 4B, размер 0,93 GB для Binary и 1,21 GB для Ternary diffusion transformer, а также локальные Apple Silicon и CUDA пути. 2026-06-01 — в коллекции появились платформенные low-bit packs и FP16 unpacked варианты; FP16 предназначен для совместимости с обычным Diffusers, не для экономии памяти или ускорения.
+2026-05-26 — PrismML released Bonsai Image 4B in two variants: Binary 1-bit and Ternary. 2026-05-29 — the links to the weights collection and the WebGPU demo reflected the model's availability; the primary release specifies the FLUX.2 Klein 4B base, a size of 0.93 GB for Binary and 1.21 GB for the Ternary diffusion transformer, and local Apple Silicon and CUDA paths. 2026-06-01 — the collection gained platform low-bit packs and unpacked FP16 variants; FP16 is meant for compatibility with regular Diffusers, not for saving memory or speeding up.
 
 ## How to use this
 
 From 2026-05-29, practitioners can use the linked Hugging Face collection and WebGPU Space as starting points for locating and evaluating Bonsai Image 4B; they should not infer release status, capabilities, or usage guidance from these links alone.
 
-1. Клонируйте Bonsai Image Demo и выполните setup для своей платформы: MLX на macOS либо gemlite/HQQ на Linux или Windows.
+1. Clone Bonsai Image Demo and run the setup for your platform: MLX on macOS, or gemlite/HQQ on Linux or Windows.
   — <https://github.com/PrismML-Eng/Bonsai-image-demo>
-2. Загрузите Ternary-вариант по умолчанию; выберите Binary, если важнее минимальный размер, чем качество.
+2. Load the Ternary variant by default; choose Binary if minimum size matters more than quality.
   — <https://github.com/PrismML-Eng/Bonsai-image-demo>
-3. Запустите studio через scripts/serve или отправляйте запросы в уже запущенный backend через send_request, чтобы не оплачивать cold start на каждом изображении.
+3. Run the studio through scripts/serve, or send requests to an already running backend through send_request, so that you do not pay the cold start on every image.
   — <https://github.com/PrismML-Eng/Bonsai-image-demo>
-4. Для экспериментального браузерного запуска откройте WebGPU-демо, загрузите Ternary model, укажите prompt и параметры; страница запрашивает Hugging Face access token.
+4. For an experimental browser run, open the WebGPU demo, load the Ternary model, and set the prompt and parameters; the page asks for a Hugging Face access token.
   — <https://huggingface.co/spaces/webml-community/bonsai-image-webgpu>
 
 ## Best practices
 
-- Используйте Ternary как стандартный вариант: официальный demo рекомендует его за лучшее качество при умеренном росте размера.
+- Use Ternary as the default variant: the official demo recommends it for better quality at a moderate increase in size.
   — <https://github.com/PrismML-Eng/Bonsai-image-demo>
-- Не выбирайте unpacked FP16 safetensors ради локальной эффективности: они нужны как fallback для stock Diffusers и не сохраняют преимущества low-bit pack.
+- Do not choose unpacked FP16 safetensors for local efficiency: they are meant as a fallback for stock Diffusers and do not keep the advantages of the low-bit pack.
   — <https://huggingface.co/prism-ml/bonsai-image-ternary-4B-unpacked>
-- Для браузерного демо рассматривайте совместимость как непроверенную вне Apple M4 Max и M5 Max; Chrome/Edge предлагает unsafe WebGPU flag только для производительности.
+- For the browser demo, treat compatibility as unverified outside Apple M4 Max and M5 Max; Chrome/Edge offers an unsafe WebGPU flag only for performance.
   — <https://webml-community-bonsai-image-webgpu.static.hf.space/index.html>
 
 ## Superseded by this
 
-- 2026-06-01 — рекомендация использовать unpacked FP16 как основной путь устарела: официальные карточки рекомендуют optimized MLX или gemlite low-bit packs.
+- 2026-06-01 — the recommendation to use unpacked FP16 as the main path is outdated: the official cards recommend optimized MLX or gemlite low-bit packs.
 
 ## Still unknown
 
-- Первичный релиз датирован 2026-05-26, тогда как зафиксированный шаг — 2026-05-29; точная дата создания коллекции и WebGPU Space в просмотренных источниках не подтверждена.
-- Требуемые поля event_findings и new_events отсутствуют в предоставленной выходной схеме; относящееся к событию уточнение и более ранний релиз отражены в what_changed.
+- The primary release is dated 2026-05-26, while the recorded step is 2026-05-29; the exact creation date of the collection and the WebGPU Space is not confirmed in the sources reviewed.
 
 ## Sources
 

@@ -55,8 +55,10 @@ From 2026-03-27, practitioners should treat RealRestorer as a project with linke
 
 - The available evidence does not establish that 2026-03-27 introduced a separate technical release rather than documenting the 2026-03-26 release.
 - The paper’s top-open-source benchmark result has not been independently replicated in the sources reviewed.
-- event_findings:[{"event_date":"2026-03-27","finding":"Correction: the official repository dates the releases of RealRestorer weights, the degradation pipeline, and RealIR-Bench to 2026-03-26, one day before this dated record.","source_url":"https://github.com/yfyang007/RealRestorer","source_date":"2026-03-26"},{"event_date":"2026-03-27","finding":"The exact released model is RealRestorer/RealRestorer: a 12B BF16 model fine-tuned from stepfun-ai/Step1X-Edit; its model card distinguishes Apache-2.0-intended code from non-commercial academic-research model and benchmark assets.","source_url":"https://huggingface.co/RealRestorer/RealRestorer","source_date":"2026-03-26"}]
-- new_events:[{"date":"2026-03-26","finding":"The paper, weights, synthetic degradation pipeline, and RealIR-Bench launch were documented. The benchmark contains 464 real degraded images across nine common degradation types.","source_url":"https://arxiv.org/abs/2603.25502","source_date":"2026-03-26"},{"date":"2026-03-29","finding":"The official repository announced release of a Hugging Face demo for RealRestorer.","source_url":"https://github.com/yfyang007/RealRestorer","source_date":"2026-03-29"}]
+- 2026-03-27 — Correction: the official repository dates the releases of RealRestorer weights, the degradation pipeline, and RealIR-Bench to 2026-03-26, one day before this dated record ([source](https://github.com/yfyang007/RealRestorer)).
+- 2026-03-27 — The exact released model is RealRestorer/RealRestorer: a 12B BF16 model fine-tuned from stepfun-ai/Step1X-Edit; its model card distinguishes Apache-2.0-intended code from non-commercial academic-research model and benchmark assets ([source](https://huggingface.co/RealRestorer/RealRestorer)).
+- 2026-03-26 — The paper, weights, synthetic degradation pipeline, and RealIR-Bench launch were documented. The benchmark contains 464 real degraded images across nine common degradation types ([source](https://arxiv.org/abs/2603.25502)).
+- 2026-03-29 — The official repository announced release of a Hugging Face demo for RealRestorer ([source](https://github.com/yfyang007/RealRestorer)).
 
 ## Sources
 

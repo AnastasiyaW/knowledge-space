@@ -1,5 +1,5 @@
 ---
-title: LoRA Fine-Tuning for Editing Models: Compatibility Contract
+title: "LoRA Fine-Tuning for Editing Models: Compatibility Contract"
 description: "An editing LoRA is compatible only with its exact base checkpoint, architecture, runtime, and adapter format; train from authorized paired evidence, sweep capacity and schedule on held-out edits, and prove both requested change and preservation before release."
 category: techniques
 tags: [lora, fine-tuning, image-editing, adapters, compatibility, provenance, evaluation]

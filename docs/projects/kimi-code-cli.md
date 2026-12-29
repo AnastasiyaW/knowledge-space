@@ -62,13 +62,11 @@ Permission modes and version checks are operating controls, not setup details.
 - Kimi Code CLI guidance to disable experimental micro-compaction through `/experiments` is obsolete: v0.23.0 removed the feature and its toggle.
 - obsolete_since
 - 2026-07-06
-- source_url
 - https://www.kimi.com/code/docs/en/kimi-code-cli/release-notes/changelog.html
 - claim
 - The `kimi server` command tree is deprecated; use foreground `kimi web` and stop it with Ctrl+C.
 - obsolete_since
 - 2026-07-20
-- source_url
 - https://www.kimi.com/code/docs/en/kimi-code-cli/release-notes/changelog.html
 
 ## Still unknown

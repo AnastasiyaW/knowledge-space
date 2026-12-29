@@ -1,5 +1,5 @@
 ---
-title: SANA-Based Restoration: Research Proposal
+title: "SANA-Based Restoration: Research Proposal"
 description: A SANA-based restorer is a research proposal, not an implemented pipeline; it requires model-compatible conditioning, paired-data baselines, fidelity evaluation, and separate high-resolution tests before deployment.
 category: architectures
 tags: [sana, restoration, research-proposal, paired-training, conditioning, evaluation, high-resolution]

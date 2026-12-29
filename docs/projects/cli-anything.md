@@ -72,7 +72,6 @@ As of 2026-03-11, practitioners should treat CLI-Anything as a project requiring
 ## Still unknown
 
 - The official project log confirms the 2026-03-11 event, but lacks an immutable repository snapshot from the publication moment. Early counts from the secondary source serve only as event context.
-- The output schema does not support event_findings and new_events fields; what_changed stores their contents.
 
 ## Sources
 

@@ -62,7 +62,6 @@ Treat the linked ComfyUI_StarNodes repository as a project source to inspect as 
 - :{
 - claim
 - obsolete_since
-- source_url
 - claim
 
 ## Still unknown

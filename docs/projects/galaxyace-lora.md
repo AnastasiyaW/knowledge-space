@@ -13,7 +13,7 @@ aliases: ["GalaxyAce LoRA"]
 
 ## What it is
 
-GalaxyAce LoRA — это отдельные style-LoRA для автора фото и видео, которому нужна съёмка с признаками недорогой Android-камеры начала 2010-х. — цветопередача, экспозиция и мягкость объектива; — для LTX-вариантов — шум сенсора, компрессия и ручная дрожь; — для H3 — тот же визуальный эффект на видео с нативным аудио. Один файл привязан к своей базовой модели: LTX-2/2.3, Z-Image-Turbo, Krea 2 и MiniMax H3 не используют взаимозаменяемые веса. Вывод: это адаптер под конкретный workflow, а не универсальный фильтр для любого checkpoint.
+GalaxyAce LoRA is a set of separate style LoRAs for a photo and video author who needs footage with the look of an inexpensive Android camera from the early 2010s. — colour rendering, exposure and lens softness; — for the LTX variants, sensor noise, compression and handheld shake; — for H3, the same visual effect on video with native audio. Each file is tied to its own base model: LTX-2/2.3, Z-Image-Turbo, Krea 2 and MiniMax H3 do not use interchangeable weights. Verdict: this is an adapter for a specific workflow, not a universal filter for any checkpoint.
 
 ## Development line
 
@@ -21,44 +21,44 @@ GalaxyAce LoRA — это отдельные style-LoRA для автора фо
 
 ## What changed
 
-GalaxyAce LoRA — линия перешла от LTX-2.3 к отдельным вариантам для Krea 2 и MiniMax H3. 2026-03-30 — ссылка на версию 2808759 фиксирует вариант LTXV 2.3; публичное обновление описывает силу 1.0, отсутствие trigger word и подключение после checkpoint внутри ComfyUI T2V/I2V subgraph. 2026-06-25 (найдено сегодня, обновление автора) — добавлен отдельный вариант для Krea 2 Raw и Turbo; сила стала зависеть от близости промпта к повседневным сценам из обучения. 2026-07-06 — корневая страница модели указана без version ID; новый вес или настройку на эту дату установить нельзя. 2026-08-05 (найдено сегодня, обновление автора) — добавлен MiniMax H3-вариант 3201619 для видео с нативным звуком и другой формой промпта. По состоянию на 2026-09-04 доступная карточка названа MiniMax H3, но её содержимое требует входа.
+GalaxyAce LoRA — the line moved from LTX-2.3 to separate variants for Krea 2 and MiniMax H3. 2026-03-30 — the link to version 2808759 fixes the LTXV 2.3 variant; the public update describes strength 1.0, no trigger word, and attaching the LoRA after the checkpoint inside the ComfyUI T2V/I2V subgraph. 2026-06-25 (found today, author update) — a separate variant for Krea 2 Raw and Turbo was added; strength now depends on how close the prompt is to the everyday scenes from the training data. 2026-07-06 — the root model page is listed without a version ID; a new weight or setting cannot be established for this date. 2026-08-05 (found today, author update) — the MiniMax H3 variant 3201619 was added for video with native sound and a different prompt form. As of 2026-09-04 the available card is named MiniMax H3, but its content requires sign-in.
 
 ## How to use this
 
 As of 2026-03-30, practitioners can retain Civitai model 2200329, version 2808759 as the dated provenance reference for GalaxyAce LoRA, but should not infer its training method, contents, compatibility, or later updates from this line alone.
 
-1. Откройте карточку, войдите в Civitai и выберите именно MiniMax H3-вариант; не загружайте LTX- или Krea-вес в H3 workflow.
+1. Open the card, sign in to Civitai and select the MiniMax H3 variant specifically; do not load an LTX or Krea weight into an H3 workflow.
   — <https://civitai.red/models/2200329/galaxyace-lora>
-2. Разверните MiniMax H3 Base по официальной инструкции и начните с рекомендованного ComfyUI T2V или R2V template.
+2. Install MiniMax H3 Base following the official instructions and start from the recommended ComfyUI T2V or R2V template.
   — <https://github.com/MiniMax-AI/MiniMax-H3>
-3. Подключите H3-совместимый GalaxyAce LoRA в LoRA-слот H3 workflow; в зеркале текущей версии указаны стартовые значения strength 1.0, guidance_scale 1, 768p/24 fps, число кадров 17n+5 и размеры, кратные 32.
+3. Attach the H3-compatible GalaxyAce LoRA to the LoRA slot of the H3 workflow; the mirror of the current version lists starting values: strength 1.0, guidance_scale 1, 768p/24 fps, frame count 17n+5 and sizes that are multiples of 32.
   — <https://fastsdmodel.com/models/2200329?lang=zh>
-4. Пишите связный промпт в порядке «сцена → биты с таймкодами → поведение камеры → аудио → без текста и логотипов».
+4. Write a coherent prompt in this order: "scene → timecoded beats → camera behaviour → audio → no text or logos".
   — <https://www.reddit.com/r/comfyui/comments/1vgkbej/sora_2_vibes_on_minimax_h3_galaxyace_lora_update/>
 
 ## Best practices
 
-- Для MiniMax H3 описывайте нужный звук явно и не используйте tag tails или весовые скобки как в CLIP-пайплайнах; структура и положительные формулировки работают надёжнее.
+- For MiniMax H3, describe the desired sound explicitly, and do not use tag tails or weight brackets as in CLIP pipelines; structure and positive wording work more reliably.
   — <https://fastsdmodel.com/models/2200329?lang=zh>
-- Не смешивайте с эффектом дешёвой камеры слова вроде cinematic, anamorphic, depth of field, iPhone и именованные colour grades: они противоречат фиксированному маленькому объективу и автоэкспозиции.
+- Do not mix the cheap-camera effect with words such as cinematic, anamorphic, depth of field, iPhone and named colour grades: they conflict with a fixed small lens and auto exposure.
   — <https://www.reddit.com/r/comfyui/comments/1vgkbej/sora_2_vibes_on_minimax_h3_galaxyace_lora_update/>
-- Только для Krea 2-варианта: начинайте с 1.0 на бытовых сценах, используйте 1.25–1.45 как Realism Detailer и 1.7–2.0 для полного эффекта либо необычного сюжета; это не параметры H3.
+- Only for the Krea 2 variant: start at 1.0 on everyday scenes, use 1.25–1.45 as a Realism Detailer and 1.7–2.0 for the full effect or an unusual plot; these are not H3 parameters.
   — <https://www.reddit.com/r/comfyui/comments/1ufksvg/galaxyace_lora_update_now_supports_krea_2/>
-- Если в H3 речь теряет синхрон, зеркальная инструкция советует сначала снизить силу LoRA до 0.7, а не переписывать промпт; отрицательный промпт там не является рабочим способом исключения.
+- If speech loses sync in H3, the mirror instruction advises first lowering the LoRA strength to 0.7 rather than rewriting the prompt; a negative prompt is not a working way to exclude content there.
   — <https://fastsdmodel.com/models/2200329?lang=zh>
 
 ## Superseded by this
 
-- 2026-03-30 — инструкция LTX-2.3 подключать LoRA после checkpoint не является универсальной инструкцией после появления H3-варианта; она остаётся применима только к LTXV 2.3-весу.
-- 2026-06-25 — шкала силы Krea 2 от 1.0 до 2.0 устарела как общая рекомендация для GalaxyAce LoRA: она относится только к Krea-2 Raw/Turbo.
-- 2026-07-06 — корневая ссылка без version ID не может считаться указанием на актуальный вес; позже опубликован H3-вариант 3201619.
+- 2026-03-30 — the LTX-2.3 instruction to attach the LoRA after the checkpoint is not a universal instruction after the H3 variant appeared; it remains applicable only to the LTXV 2.3 weight.
+- 2026-06-25 — the Krea 2 strength scale from 1.0 to 2.0 is outdated as a general recommendation for GalaxyAce LoRA: it applies only to Krea-2 Raw/Turbo.
+- 2026-07-06 — the root link without a version ID cannot be considered a pointer to the current weight; the H3 variant 3201619 was published later.
 
 ## Still unknown
 
-- Прямая карточка Civitai требует входа: список файлов, SHA-256, лицензия, авторский аккаунт и доступность прежних версий не подтверждены.
-- Параметры H3 из Fast SD Model взяты из стороннего зеркала и не сверены с загружаемым файлом на Civitai.
-- Две датированные ссылки имеют один model ID 2200329, поэтому признаков двух разных предметов нет; LTX, Krea и H3 выглядят как разные base-specific версии одной серии.
-- Существует одноимённый Hugging Face-репозиторий, но его происхождение не связано проверяемым источником с Civitai-моделью; он исключён из инструкций.
+- The direct Civitai card requires sign-in: the file list, SHA-256, license, author account and availability of earlier versions are not confirmed.
+- The H3 parameters from Fast SD Model were taken from a third-party mirror and have not been checked against the file downloadable from Civitai.
+- The two dated links share one model ID, 2200329, so there are no signs of two different items; LTX, Krea and H3 look like different base-specific versions of one series.
+- A Hugging Face repository with the same name exists, but its origin is not linked to the Civitai model by a verifiable source; it is excluded from the instructions.
 
 ## Sources
 

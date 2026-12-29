@@ -13,7 +13,7 @@ aliases: ["img2threejs"]
 
 ## What it is
 
-img2threejs — Apache-2.0 skill для Claude Code, Codex и OpenCode: из одного изображения он строит TypeScript-фабрику `THREE.Group`, а не GLB или извлечённую сетку. — разбирает объект на компоненты, материалы, сокеты и коллайдеры; — генерирует модель проходами и сравнивает рендер с референсом; — для персонажей умеет строить риг и проверять анимацию. Ограничение: один кадр не показывает скрытые стороны; для точного подобия проект прямо помечает неуверенные области и запрашивает дополнительные виды. Вердикт: подходит, когда нужен читаемый и анимируемый Three.js-код; не заменяет фотограмметрию и ручное моделирование для невидимой геометрии.
+img2threejs is an Apache-2.0 skill for Claude Code, Codex and OpenCode: from a single image it builds a TypeScript `THREE.Group` factory, not a GLB or an extracted mesh. — it breaks the object into components, materials, sockets and colliders; — it generates the model in passes and compares the render with the reference; — for characters it can build a rig and check the animation. Limitation: one image does not show hidden sides; for exact resemblance the project explicitly marks uncertain areas and asks for additional views. Verdict: suitable when readable, animatable Three.js code is needed; it does not replace photogrammetry or manual modelling for invisible geometry.
 
 ## Development line
 
@@ -21,46 +21,54 @@ img2threejs — Apache-2.0 skill для Claude Code, Codex и OpenCode: из о�
 
 ## What changed
 
-2026-07-15 — v1.0 выпустил исходный объектный pipeline: staged sculpt, side-by-side review и runtime-иерархию; v1.1 добавил обязательный inventory мелких деталей и strict-quality gate. 2026-07-21 — v1.2 вывел гуманоидных персонажей и гибридные объекты в отдельный маршрут с пропорциями и диагностикой. 2026-07-22 — v1.3 добавил детерминированный review harness Divine Eye, проверки геометрии и reference-grounded материалы. 2026-07-24 — проект был представлен как Python-инструмент для процедурной, готовой к анимации реконструкции Three.js по одному референсу. 2026-07-25 — v1.4.0 добавил специализированный CS2 weapon pipeline с provenance, семействами геометрии и review gates. 2026-07-26 — v1.4.1 ужесточил CS2-проверки: coverage компонентов, контракт Glock-18 и доказательства реальной геометрии вместо убедительной текстуры. 2026-07-30 — v1.4.3 закрепил 1.4.x как принятую release line; публикация релиза стала возможна только из утверждённого annotated tag. 2026-08-12 — v1.5.0 заменил beta-линию: добавил валидируемый риг, skinning, hair pipeline, проверку левости/правости и per-feature review gates. 2026-08-22 — v1.5.1 добавил GLB-reference route: GLB служит измерительным инструментом, а итог всё ещё остаётся TypeScript-кодом. 2026-08-25 — v1.5.2 добавил измеряемые animation/rigging gates; отсутствие данных теперь означает `unevaluated`, а не PASS.
+2026-07-15 — v1.0 released the initial object pipeline: staged sculpt, side-by-side review and runtime hierarchy; v1.1 added a mandatory inventory of small details and a strict-quality gate. 2026-07-21 — v1.2 moved humanoid characters and hybrid objects into a separate route with proportions and diagnostics. 2026-07-22 — v1.3 added the deterministic Divine Eye review harness, geometry checks and reference-grounded materials. 2026-07-24 — the project was presented as a Python tool for procedural, animation-ready reconstruction of Three.js from one reference. 2026-07-25 — v1.4.0 added a specialised CS2 weapon pipeline with provenance, geometry families and review gates. 2026-07-26 — v1.4.1 tightened the CS2 checks: component coverage, the Glock-18 contract, and evidence of real geometry instead of convincing texture. 2026-07-30 — v1.4.3 fixed 1.4.x as the accepted release line; publishing a release became possible only from an approved annotated tag. 2026-08-12 — v1.5.0 replaced the beta line: added a validatable rig, skinning, a hair pipeline, a left/right handedness check, and per-feature review gates. 2026-08-22 — v1.5.1 added a GLB-reference route: the GLB serves as a measuring tool, while the result is still TypeScript code. 2026-08-25 — v1.5.2 added measurable animation/rigging gates; missing data now means `unevaluated`, not PASS.
 
 ## How to use this
 
 As of 2026-07-24, practitioners can use the linked GitHub repository as the project's public source reference, while verifying its current functionality and version status directly before relying on it.
 
-1. Клонируйте репозиторий в каталог skills; ядру нужны Python 3.10+ и стандартная библиотека.
+1. Clone the repository into the skills directory; the core needs Python 3.10+ and the standard library.
   — <https://github.com/img2threejs/img2threejs>
-2. Передайте агенту изображение и вызовите `/img2threejs`; pipeline сам классифицирует субъект и создаст assessment/spec.
+2. Give the agent an image and call `/img2threejs`; the pipeline classifies the subject itself and creates the assessment/spec.
   — <https://github.com/img2threejs/img2threejs>
-3. Запустите strict-quality validation и генерируйте TypeScript factory только после прохождения gate.
+3. Run strict-quality validation and generate the TypeScript factory only after the gate is passed.
   — <https://github.com/img2threejs/img2threejs>
-4. Для долгой работы и персонажа создайте state index, затем возобновляйте следующий разрешённый проход через `forge/next.py`.
+4. For long work and a character, create a state index, then resume the next permitted pass via `forge/next.py`.
   — <https://github.com/img2threejs/img2threejs>
-5. Если есть GLB персонажа, используйте отдельный GLB-reference маршрут; без него оставайтесь на image-driven core pipeline.
+5. If there is a GLB of the character, use the separate GLB-reference route; without it, stay on the image-driven core pipeline.
   — <https://github.com/img2threejs/img2threejs/releases/tag/v1.5.1>
 
 ## Best practices
 
-- Начинайте с изолированного hard-surface объекта с читаемым силуэтом; скрытые поверхности не выдавайте за измеренные.
+- Start with an isolated hard-surface object with a readable silhouette; do not present hidden surfaces as measured.
   — <https://github.com/img2threejs/img2threejs>
-- Сначала перечислите identity-defining details и привяжите каждый к компоненту или материалу; не обходите `--strict-quality`.
+- First list the identity-defining details and bind each one to a component or material; do not bypass `--strict-quality`.
   — <https://github.com/img2threejs/img2threejs>
-- Проверяйте каждый проход по одной comparison sheet «референс рядом с рендером» и не переходите дальше без PASS.
+- Check each pass with one comparison sheet "reference next to render", and do not move on without PASS.
   — <https://github.com/img2threejs/img2threejs>
-- Для персонажей не считайте существующий `AnimationClip` работающей анимацией: прогоняйте rig/animation gates и трактуйте `unevaluated` как незавершённую проверку.
+- For characters, do not treat an existing `AnimationClip` as working animation: run the rig/animation gates and treat `unevaluated` as an unfinished check.
   — <https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md>
 
 ## Superseded by this
 
-- 2026-07-30: автоматическая публикация после merge PR устарела; релиз требует approved annotated version tag.
-- 2026-08-12: `1.4.4-beta.1`, `1.4.4-beta.2` и `v1.5-beta` заменены стабильным v1.5.0; 1.4.4 не публиковался как stable.
-- 2026-08-25: правило «клип без travel/rise можно повторять» заменено измерением возврата позы и положения таза; непроверенный loop больше не должен неявно считаться `false`.
+- 2026-07-30: automatic publishing after a PR merge is obsolete; a release requires an approved annotated version tag.
+- 2026-08-12: `1.4.4-beta.1`, `1.4.4-beta.2` and `v1.5-beta` were replaced by the stable v1.5.0; 1.4.4 was not published as stable.
+- 2026-08-25: the rule "a clip without travel/rise can be repeated" was replaced by measuring pose return and pelvis position; an unverified loop must no longer be implicitly treated as `false`.
 
 ## Still unknown
 
-- Репозиторий, на который указывала исходная ссылка, сейчас перенаправляет из `hoainho/img2threejs` в `img2threejs/img2threejs`; дата и причина переноса не установлены.
-- Текущий changelog содержит раздел Unreleased после v1.5.2; он не является опубликованным релизом и не должен считаться доступной стабильной версией.
-- event_findings:[{"event_date":"2026-07-24","source_date":"2026-07-24","finding":"На ту же дату независимый каталог уточняет практическую рамку: это Python-инструмент, который строит процедурную, готовую к анимации Three.js-модель по референсу; это не отдельный mesh/image-to-3D сервис.","source_url":"https://buttondown.com/surfaced/archive/surfaced-friday-july-24-2026/"}]
-- new_events:[{"date":"2026-07-15","finding":"v1.0 и v1.1: объектный staged pipeline и обязательная инвентаризация мелких деталей со strict-quality gate.","source_url":"https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md"},{"date":"2026-07-21","finding":"v1.2: отдельный маршрут для гуманоидных персонажей и гибридных субъектов.","source_url":"https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md"},{"date":"2026-07-22","finding":"v1.3: Divine Eye и детерминированные проверки геометрии, материалов и входных данных.","source_url":"https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md"},{"date":"2026-07-25","finding":"v1.4.0: CS2 weapon pipeline с provenance и family-specific reconstruction.","source_url":"https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md"},{"date":"2026-07-26","finding":"v1.4.1: component-coverage gate и Glock-18 contract.","source_url":"https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md"},{"date":"2026-07-30","finding":"v1.4.3: принятая release line 1.4.x и выпуск только из утверждённого annotated tag.","source_url":"https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md"},{"date":"2026-08-12","finding":"v1.5.0: валидируемый риг, skinning, hair subsystem и review gates для персонажей.","source_url":"https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md"},{"date":"2026-08-22","finding":"v1.5.1: GLB-reference route с измерением параметров и кодовым итогом.","source_url":"https://github.com/img2threejs/img2threejs/releases/tag/v1.5.1"},{"date":"2026-08-25","finding":"v1.5.2: исполнимые animation/rigging gates, где непроверенный вход не может стать PASS.","source_url":"https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md"}]
+- The repository the original link pointed to currently redirects from `hoainho/img2threejs` to `img2threejs/img2threejs`; the date and reason for the move are not established.
+- The current changelog contains an Unreleased section after v1.5.2; it is not a published release and should not be considered an available stable version.
+- 2026-07-24 — On the same date an independent catalogue clarifies the practical frame: this is a Python tool that builds a procedural, animation-ready Three.js model from a reference; it is not a separate mesh/image-to-3D service ([source](https://buttondown.com/surfaced/archive/surfaced-friday-july-24-2026/)).
+- 2026-07-15 — v1.0 and v1.1: staged object pipeline and mandatory inventory of small details with a strict-quality gate ([source](https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md)).
+- 2026-07-21 — v1.2: separate route for humanoid characters and hybrid subjects ([source](https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md)).
+- 2026-07-22 — v1.3: Divine Eye and deterministic checks of geometry, materials and inputs ([source](https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md)).
+- 2026-07-25 — v1.4.0: CS2 weapon pipeline with provenance and family-specific reconstruction ([source](https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md)).
+- 2026-07-26 — v1.4.1: component-coverage gate and Glock-18 contract ([source](https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md)).
+- 2026-07-30 — v1.4.3: accepted 1.4.x release line and release only from an approved annotated tag ([source](https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md)).
+- 2026-08-12 — v1.5.0: validatable rig, skinning, hair subsystem and review gates for characters ([source](https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md)).
+- 2026-08-22 — v1.5.1: GLB-reference route with parameter measurement and a code result ([source](https://github.com/img2threejs/img2threejs/releases/tag/v1.5.1)).
+- 2026-08-25 — v1.5.2: executable animation/rigging gates, where unverified input cannot become PASS ([source](https://github.com/img2threejs/img2threejs/blob/main/CHANGELOG.md)).
 
 ## Sources
 

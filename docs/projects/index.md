@@ -24,4 +24,4 @@ research pass fills it in and dates its supersedes.
 
 ## Pages
 
-Pages are listed here as they are merged; the first candidate is Vidu, in review.
+Every page in this section, A to Z.

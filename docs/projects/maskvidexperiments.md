@@ -13,46 +13,46 @@ aliases: ["MaskVidExperiments"]
 
 ## What it is
 
-MaskVidExperiments — набор узлов ComfyUI для тех, у кого уже есть покадровая маска объекта и нужно инпейнтить или стилизовать его в видео без дрожащего crop. — Subject Crop/Uncrop строит стабильный crop для всего клипа и вклеивает обработанный объект обратно с растушёвкой. — Mask Cleanup чистит краткие шумные области маски; Mask To Latent Space переводит видеомаску в геометрию VAE; есть отдельные узлы для аудиолатента и мягкого Differential Diffusion. Лимит: заявлены ComfyUI >=0.15.0 и GPLv3; это не сегментатор и не видеомодель. Вердикт: берите для локального масочного редактирования уже размеченного видео, а не как замену маскам, модели или проверенному production workflow.
+MaskVidExperiments is a set of ComfyUI nodes for those who already have a per-frame object mask and need to inpaint or stylize the object in a video without a jittering crop. — Subject Crop/Uncrop builds a stable crop for the whole clip and pastes the processed object back with feathering. — Mask Cleanup removes short noisy areas of the mask; Mask To Latent Space converts a video mask into VAE geometry; there are separate nodes for audio latents and soft Differential Diffusion. Limit: ComfyUI >=0.15.0 and GPLv3 are declared; this is not a segmenter and not a video model. Verdict: use it for local mask editing of a video that is already annotated, not as a replacement for masks, models or a verified production workflow.
 
 ## Development line
 
-- **2026-08-23 — MaskVidExperiments GitHub repository was publicly referenced.** Датированная ссылка указывает на уже существовавший проект v0.2.0; в просмотренной истории main нет commit на эту дату.
+- **2026-08-23 — MaskVidExperiments GitHub repository was publicly referenced.** The dated link points to an already existing project, v0.2.0; there is no commit on that date in the reviewed main history.
 
 ## What changed
 
-2026-07-28: initial commit помечен как Initial release. 2026-07-29: добавлен MVEx Differential Diffusion (Soft) для мягких краёв маски по шагам денойза. 2026-08-04: маски начали группироваться по точным границам VAE-латентов; добавлен узел, который переносит латентную маску обратно на пиксельные кадры. 2026-08-08: сопоставление с циклом VAE-чанков и GPU-редукция с CPU fallback сделали перевод маски ближе к геометрии видеомодели. 2026-08-10: добавлены Frame Range Mask и узлы Audio Mask To Latent/Debug. 2026-08-13: crop_scale=0 стал режимом full-frame passthrough для сравнения с crop-пайплайном. 2026-08-14: закреплён минимум ComfyUI 0.15.0 и добавлена автоматическая публикация в Registry при version bump. 2026-08-15: латентные маски выровнены по сетке токенов 2x2 MiniMax H3. 2026-08-17: метаданные проекта повышены с 0.1.0 до 0.2.0; отрицательное upscale_megapixels разрешило downscale. 2026-08-23: датированная ссылка указывает на уже существовавший проект v0.2.0; в просмотренной истории main нет commit на эту дату.
+2026-07-28: the initial commit is labelled Initial release. 2026-07-29: MVEx Differential Diffusion (Soft) was added for soft mask edges across denoising steps. 2026-08-04: masks began to be grouped by exact VAE latent boundaries; a node was added that moves the latent mask back onto pixel frames. 2026-08-08: matching to the VAE chunk cycle and GPU reduction with CPU fallback brought mask conversion closer to the video model's geometry. 2026-08-10: Frame Range Mask and Audio Mask To Latent/Debug nodes were added. 2026-08-13: crop_scale=0 became a full-frame passthrough mode for comparison with the crop pipeline. 2026-08-14: the minimum ComfyUI 0.15.0 was fixed, and automatic publication to the Registry on version bump was added. 2026-08-15: latent masks were aligned to the 2x2 token grid of MiniMax H3. 2026-08-17: project metadata was raised from 0.1.0 to 0.2.0; a negative upscale_megapixels allowed downscaling. 2026-08-23: the dated link points to an already existing project, v0.2.0; there is no commit on that date in the reviewed main history.
 
 ## How to use this
 
 As of 2026-08-23, practitioners can use the linked MaskVidExperiments GitHub repository as a dated project source, while treating its contents and version state as unreviewed until separately verified.
 
-1. Склонируйте репозиторий в ComfyUI/custom_nodes и перезапустите ComfyUI; документация заявляет минимум v0.15.0 и отсутствие отдельных зависимостей сверх ComfyUI.
+1. Clone the repository into ComfyUI/custom_nodes and restart ComfyUI; the documentation states a minimum of v0.15.0 and no separate dependencies beyond ComfyUI.
   — <https://github.com/drozbay/MaskVidExperiments/blob/d98cc899c1fac718acf81cde1735bf57281097cf/README.md>
-2. Подайте кадры и готовую маску в Mask Cleanup при кратком шуме, затем в Subject Crop; пропустите crop через свой sampler или inpaint workflow и верните его через Subject Uncrop вместе с исходными кадрами, bboxes и crop-масками.
+2. Feed the frames and the ready mask into Mask Cleanup if there is short noise, then into Subject Crop; pass the crop through your own sampler or inpaint workflow and return it via Subject Uncrop together with the original frames, bboxes and crop masks.
   — <https://github.com/drozbay/MaskVidExperiments/blob/d98cc899c1fac718acf81cde1735bf57281097cf/README.md>
-3. Для видеомаски подключите Mask To Latent Space к VAE, оставьте compression=auto, если VAE подключён, и передайте результат в Set Latent Noise Mask; manual используйте только когда геометрия VAE известна.
+3. For a video mask, connect Mask To Latent Space to the VAE, leave compression=auto if the VAE is connected, and pass the result to Set Latent Noise Mask; use manual only when the VAE geometry is known.
   — <https://github.com/drozbay/MaskVidExperiments/blob/d98cc899c1fac718acf81cde1735bf57281097cf/README.md>
 
 ## Best practices
 
-- Для минимального движения crop выбирайте tracked; combined подходит для одного неподвижного окна, zoomed — когда важна постоянная доля объекта. Смотрите debug, а pixel-exact вставка сохраняется только без изменения размера crop.
+- For minimal crop movement, choose tracked; combined suits a single stationary window, and zoomed suits cases where a constant share of the object matters. Check debug, and note that pixel-exact insertion is preserved only when the crop is not resized.
   — <https://github.com/drozbay/MaskVidExperiments/blob/d98cc899c1fac718acf81cde1735bf57281097cf/README.md>
-- Не подавайте пиксельную видеомаску напрямую в Set Latent Noise Mask: используйте Mask To Latent Space, чтобы не размывать маску trilinear-resize между кадрами.
+- Do not feed a pixel video mask directly into Set Latent Noise Mask: use Mask To Latent Space so the mask is not blurred by trilinear resize between frames.
   — <https://github.com/drozbay/MaskVidExperiments/blob/d98cc899c1fac718acf81cde1735bf57281097cf/README.md>
-- Ставьте crop_scale=0, чтобы за два bypass сравнить crop-пайплайн с полным кадром до принятия решения по конкретному клипу.
+- Set crop_scale=0 to compare the crop pipeline with the full frame using two bypasses before deciding on a specific clip.
   — <https://github.com/drozbay/MaskVidExperiments/blob/d98cc899c1fac718acf81cde1735bf57281097cf/README.md>
 
 ## Superseded by this
 
-- 2026-08-17: метаданные проекта 0.1.0 сменены на 0.2.0 (commit d98cc89).
+- 2026-08-17: project metadata 0.1.0 was changed to 0.2.0 (commit d98cc89).
 
 ## Still unknown
 
-- Отдельный поиск по Simplified Chinese не дал доступного первичного или implementation-источника; китайская доказательная линия остаётся непокрытой.
-- У upstream нет опубликованного benchmark по VRAM, скорости, длинным клипам или качеству временной стабильности; граф не запускался в собственной среде.
-- Подтверждены минимум ComfyUI 0.15.0 и поддержка геометрии названных VAE в документации, но нет полной матрицы протестированных версий ComfyUI, видеомоделей и железа.
-- Перед production-применением нужен закреплённый commit и отдельная проверка лицензионной совместимости GPLv3.
+- A separate search in Simplified Chinese did not produce an accessible primary or implementation source; the Chinese evidence line remains uncovered.
+- Upstream has no published benchmark for VRAM, speed, long clips or temporal stability quality; the graph was not run in our own environment.
+- The minimum ComfyUI 0.15.0 and the support for the named VAE geometries are confirmed in the documentation, but there is no full matrix of tested ComfyUI versions, video models and hardware.
+- Before production use, a pinned commit and a separate check of GPLv3 license compatibility are needed.
 
 ## Sources
 

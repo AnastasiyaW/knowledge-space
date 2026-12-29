@@ -1,5 +1,5 @@
 ---
-title: PixelSmile: Release-Bound Expression Editing
+title: "PixelSmile: Release-Bound Expression Editing"
 description: "PixelSmile is a release-bound facial-expression editing project; pin its published human preview, base model, patched runtime, consented source image, and expression review rather than treating benchmark numbers or adapters as general guarantees."
 category: models
 tags: [facial-expression, image-editing, lora, qwen-image-edit, provenance, consent, evaluation]

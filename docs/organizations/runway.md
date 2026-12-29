@@ -156,3 +156,44 @@ As of 2025-07-18, do not change production workflows from this timeline alone. U
 - **Subject:** `organization:runway`, thread `runway-video-ai-development`, 3 dated events 2023-03-20 → 2024-09-19.
 - **Practical note:** As of 2025-07-18, practitioners should not change production workflows from this timeline alone. Use it to locate the Gen-2, longer-duration video, and Lionsgate-partnership milestones, then verify current first-party Runway documentation before relying on any capability, availability, or partnership implication.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:9c612f7aef82b9b7216a481f71a0d42708168343999a2206cb57795124524118 -->
+## 2026-09-06 — Runway presents Solaris research model for generated interfaces
+
+Solaris generates interactive 720p interfaces frame by frame. It uses an adapted Gen-4.5 video model and language-model reasoning to respond to user input.
+
+## 2026-09-06 — Runway presents Solaris research model for generated interfaces
+
+Runway calls Solaris an Interface World Model. It keeps language-model reasoning separate from real-time visual rendering. The published comparison is an internal user study.
+
+## 2026-09-06 — Runway presents Solaris as an early-access research system
+
+Solaris is a research Interface World Model for real-time generated interfaces. Access is requested through a form. Runway is working with partners toward a public launch.
+
+### Usage and practices
+
+- Request early access through the form on the official research page. Public documentation gives no general sign-up, API or pricing path. [Source](https://runway.com/news/research/introducing-solaris)
+- In an approved research prototype, start from a visual state, such as a brand environment or a product scene. Then describe in text what clicks, drags and other interactions should mean. [Source](https://runway.com/news/research/introducing-solaris)
+- Try it first on ambient motion, direct manipulation and scene transitions. Leave text-heavy and operational interfaces for later. [Source](https://runway.com/news/research/introducing-solaris)
+- Ground demos in real product imagery and reference material. Where factual trust matters, add richer verified context. [Source](https://runway.com/news/research/introducing-solaris)
+- For text-heavy views, use hybrid rendering if a short pause is acceptable. Fully real-time legible text is still unresolved. [Source](https://runway.com/news/research/introducing-solaris)
+- Do not treat the generated interface as a replacement for accessibility APIs or for integration with the wider software stack. [Source](https://runway.com/news/research/introducing-solaris)
+
+### Additional evidence
+
+- 2026-09-06: Runway's page describes Solaris as a 720p research system built on an adapted Gen-4.5 video model, following GWM-1. Clicks, drags and typing act as conditioning signals for later frames. [Source](https://runway.com/news/research/introducing-solaris)
+- 2026-09-06: The published comparison uses 30 interaction examples and nearly 7,500 pairwise judgments. The coded-interface result got 24% for instruction following and 21% for natural behavior, alongside the Solaris preference figures. [Source](https://runway.com/news/research/introducing-solaris)
+- 2026-09-06: Runway presents Solaris as a research release with an early-access request form, while it works with partners toward a public launch. That does not establish a general public release. [Source](https://runway.com/news/research/introducing-solaris)
+
+### Subsequent developments
+
+- 2026-10-19: Runway Labs introduced Project Continuum, a research application that explores operating-system interactions through real-time video interfaces. It names Interface World Models such as Solaris as its underlying direction. [Source](https://labs.runway.com/blog/continuum)
+
+### Limits and open questions
+
+- No public source found confirms a general Solaris release, public pricing, or a public API/SDK.
+- The event date is 2026-09-06, but the main Solaris announcement is dated 2026-08-31. The 2026-09-06 entries therefore look like later notes on an earlier announcement.
+- The reported preference results come from Runway's own user study. They are not an independent benchmark.
+
+
+<!-- Retained base: 22eea5ecf630a90f17f08475e975176a1fe990b4; article blob: 4c5118892f293c60118572431a50accc19051188 -->

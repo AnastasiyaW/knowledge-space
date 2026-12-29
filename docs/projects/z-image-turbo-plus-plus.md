@@ -13,7 +13,7 @@ aliases: ["Z-Image Turbo++"]
 
 ## What it is
 
-Z-Image Turbo++ — исследовательская text-to-image модель для команд, проверяющих двухшаговую генерацию вместо восьмишагового Z-Image Turbo. — Distribution-Aligned Adversarial Learning: использует изображения учителя как GAN-таргет. — Step-Decoupled Parameterization: разделяет параметры двух денойзинговых шагов. — End-to-End Training with Iterative Regularization: передаёт финальную оценку качества в первый шаг. 2 шага вместо 8 у учителя; отдельный готовый checkpoint не подтверждён в изученных первичных источниках. Вердикт: это ориентир для воспроизведения исследования, а для рабочего запуска сегодня подтверждён только Z-Image-Turbo.
+Z-Image Turbo++ is a research text-to-image model for teams that want to check two-step generation instead of the eight-step Z-Image Turbo. — Distribution-Aligned Adversarial Learning: uses the teacher's images as the GAN target. — Step-Decoupled Parameterization: separates the parameters of the two denoising steps. — End-to-End Training with Iterative Regularization: passes the final quality evaluation into the first step. 2 steps instead of the teacher's 8; a separate ready-made checkpoint is not confirmed in the primary sources reviewed. Verdict: this is a reference for reproducing the research; for a working run today, only Z-Image-Turbo is confirmed.
 
 ## Development line
 
@@ -21,36 +21,36 @@ Z-Image Turbo++ — исследовательская text-to-image модел�
 
 ## What changed
 
-2026-06-17 — Z-Image Turbo++ описан как двухшаговая дистилляция от восьмишагового Z-Image Turbo; отличие — число шагов, а не подтверждённый отдельный релиз весов.
+2026-06-17 — Z-Image Turbo++ is described as a two-step distillation from the eight-step Z-Image Turbo; the difference is the number of steps, not a confirmed separate weight release.
 
 ## How to use this
 
 From 2026-06-17, practitioners should treat the linked Hugging Face Papers record as a research reference to investigate, not as evidence of unverified technical claims or a product release.
 
-1. Для исследовательского воспроизведения реализовать два независимых денойзинговых шага, обучая их на изображениях восьмишагового учителя и сохраняя вспомогательный loss первого шага.
+1. For research reproduction, implement two independent denoising steps, training them on images from the eight-step teacher and keeping an auxiliary loss for the first step.
   — <https://arxiv.org/abs/2606.12575>
-2. Для практической генерации не маркировать запуск как Turbo++: использовать отдельно опубликованный восьмишаговый Tongyi-MAI/Z-Image-Turbo.
+2. For practical generation, do not label the run as Turbo++: use the separately published eight-step Tongyi-MAI/Z-Image-Turbo.
   — <https://huggingface.co/Tongyi-MAI/Z-Image-Turbo>
-3. Для Z-Image-Turbo загрузить ZImagePipeline в bfloat16 на CUDA, задать num_inference_steps=9, что даёт 8 DiT-проходов, и guidance_scale=0.0.
+3. For Z-Image-Turbo, load ZImagePipeline in bfloat16 on CUDA, set num_inference_steps=9, which gives 8 DiT passes, and guidance_scale=0.0.
   — <https://huggingface.co/Tongyi-MAI/Z-Image-Turbo>
 
 ## Best practices
 
-- Разделять результаты Turbo++ и Z-Image-Turbo в экспериментах: статья определяет Turbo++ как 2-step, а официальная карточка Turbo — как 8-step.
+- Keep Turbo++ and Z-Image-Turbo results separate in experiments: the paper defines Turbo++ as 2-step, while the official Turbo card defines it as 8-step.
   — <https://arxiv.org/abs/2606.12575>
-- Для опубликованного Turbo не повышать guidance_scale: карточка модели задаёт 0.0.
+- For the published Turbo, do not raise guidance_scale: the model card sets it to 0.0.
   — <https://huggingface.co/Tongyi-MAI/Z-Image-Turbo>
-- Использовать bfloat16 на поддерживаемом GPU; CPU offload включать только при дефиците памяти, принимая более медленный запуск.
+- Use bfloat16 on a supported GPU; enable CPU offload only when memory is short, accepting a slower run.
   — <https://huggingface.co/Tongyi-MAI/Z-Image-Turbo>
 
 ## Superseded by this
 
-- 2026-06-10 — исследовательское ограничение линии Z-Image только диапазоном 4–8 шагов: работа демонстрирует двухшаговую дистилляцию.
+- 2026-06-10 — the research constraint that limited the Z-Image line to the 4–8 step range is outdated: this work demonstrates two-step distillation.
 
 ## Still unknown
 
-- Отдельные официальные веса, код, model card или совместимый runtime для Turbo++ не подтверждены среди изученных первичных источников; отсутствие на проверенных страницах не доказывает, что их не существует.
-- В аннотации Turbo++ нет численных таблиц качества или скорости; для решения о внедрении нужен воспроизводимый бенчмарк с теми же промптами и железом.
+- Separate official weights, code, model card or a compatible runtime for Turbo++ are not confirmed among the primary sources reviewed; absence from the pages checked does not prove that they do not exist.
+- The Turbo++ abstract has no numerical quality or speed tables; a decision on adoption needs a reproducible benchmark with the same prompts and hardware.
 
 ## Sources
 

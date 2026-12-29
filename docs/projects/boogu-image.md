@@ -13,62 +13,62 @@ aliases: ["Boogu-Image"]
 
 ## What it is
 
-Boogu-Image — исследовательское семейство открытых checkpoint’ов для команд, которым нужен локальный аналог связки Qwen-Image и ComfyUI. — Base: text-to-image, плотная китайская и английская типографика, дообучение. — Turbo: text-to-image за 3–4 шага, в первую очередь фотореализм. — Edit и Edit-Turbo: редактирование по текстовой инструкции. Мера: основные варианты имеют 10B параметров; Base/Edit заявлены для 1K, 1.5K и 2K, Turbo — для 1K. Вердикт: подходит для исследовательской и локальной интеграции, но не как готовый платный API или production-сервис без собственных защит и валидации.
+Boogu-Image is a research family of open checkpoints for teams that need a local analogue of the Qwen-Image and ComfyUI combination. — Base: text-to-image, dense Chinese and English typography, fine-tuning. — Turbo: text-to-image in 3–4 steps, primarily photorealism. — Edit and Edit-Turbo: editing by text instruction. Scale: the main variants have 10B parameters; Base/Edit are declared for 1K, 1.5K and 2K, Turbo for 1K. Verdict: suitable for research and local integration, but not as a ready-made paid API or a production service without your own safeguards and validation.
 
 ## Development line
 
-- **2026-06-18 — Boogu-Image public project resources were linked.** Отдельного официального релиза на эту дату не найдено; публичные точки входа уже вели к семейству 0.1, коду, весам и демо.
+- **2026-06-18 — Boogu-Image public project resources were linked.** No separate official release was found for this date; the public entry points already led to the 0.1 family, code, weights and demo.
 
 ## What changed
 
-2026-06-16: вышли Boogu-Image-0.1-Base, -Edit и четырёхшаговый -Turbo. 2026-06-17: появился ComfyUI-Boogu; позднее этот путь стал legacy после нативной поддержки в ComfyUI. 2026-06-18: отдельного официального релиза на эту дату не найдено; публичные точки входа уже вели к семейству 0.1, коду, весам и демо. 2026-06-25: Turbo получил hotfix-20260625 для артефактов разных соотношений сторон и фоновых артефактов без новых функций. 2026-06-30: вышел четырёхшаговый image-to-image вариант Edit-Turbo. 2026-07-08: Edit-Turbo получил hotfix для деградации качества и слабого удаления объектов; рекомендован revision 1K. 2026-07-16: опубликован технический отчёт Boogu-Image-0.1. 2026-07-22: добавлен путь online serving через vLLM-Omni. 2026-07-23: в ветке npu появился начальный backend для NPU.
+2026-06-16: Boogu-Image-0.1-Base, -Edit and the four-step -Turbo were released. 2026-06-17: ComfyUI-Boogu appeared; later this path became legacy after native support in ComfyUI. 2026-06-18: no separate official release was found for this date; the public entry points already led to the 0.1 family, code, weights and demo. 2026-06-25: Turbo received hotfix-20260625 for artifacts across different aspect ratios and background artifacts, without new features. 2026-06-30: the four-step image-to-image variant Edit-Turbo was released. 2026-07-08: Edit-Turbo received a hotfix for quality degradation and weak object removal; revision 1K is recommended. 2026-07-16: the technical report Boogu-Image-0.1 was published. 2026-07-22: an online serving path via vLLM-Omni was added. 2026-07-23: an initial NPU backend appeared in the npu branch.
 
 ## How to use this
 
 As of 2026-06-18, practitioners should use the linked project site, repository, Hugging Face organization, demos, and gallery as the initial entry points for evaluating Boogu-Image.
 
-1. Выбрать Base для плотного текста, controllability и 2K; Turbo — для быстрых фотореалистичных T2I; Edit или Edit-Turbo — для редактирования изображения по инструкции.
+1. Choose Base for dense text, controllability and 2K; Turbo for fast photorealistic T2I; Edit or Edit-Turbo for editing an image by instruction.
   — <https://raw.githubusercontent.com/Boogu-Project/Boogu-Image/main/README.md>
-2. Создать чистое окружение Python 3.10 с совместимыми PyTorch/CUDA, установить зависимости проекта и скачать нужный checkpoint в локальный каталог models/ через Hugging Face CLI.
+2. Create a clean Python 3.10 environment with compatible PyTorch/CUDA, install the project dependencies, and download the needed checkpoint into the local models/ directory via the Hugging Face CLI.
   — <https://raw.githubusercontent.com/Boogu-Project/Boogu-Image/main/README.md>
-3. Для локального T2I задать одинаковый device в переменной окружения и аргументе CLI, затем запустить inference.py с путём к Base или Turbo, инструкцией и output_image_path.
+3. For local T2I, set the same device in the environment variable and the CLI argument, then run inference.py with the path to Base or Turbo, an instruction and output_image_path.
   — <https://raw.githubusercontent.com/Boogu-Project/Boogu-Image/main/INFERENCE_GUIDE.md>
-4. Для редактирования использовать Edit-совместимый checkpoint и передать входное изображение вместе с текстовой инструкцией; для переносимого workflow считать один референс текущим безопасным пределом.
+4. For editing, use an Edit-compatible checkpoint and pass the input image together with the text instruction; for a portable workflow, treat one reference as the current safe limit.
   — <https://raw.githubusercontent.com/vllm-project/vllm-omni/main/recipes/Boogu/Boogu-Image.md>
-5. В ComfyUI обновить основную установку, скачать repackaged-файлы Comfy-Org и собрать workflow из стандартных Load Diffusion Model, Load CLIP с type boogu, Load VAE и TextEncodeBooguEdit для editing.
+5. In ComfyUI, update the main installation, download the repackaged Comfy-Org files, and assemble a workflow from the standard Load Diffusion Model, Load CLIP with type boogu, Load VAE and TextEncodeBooguEdit nodes for editing.
   — <https://raw.githubusercontent.com/boogu-project/ComfyUI-Boogu/main/README.md>
-6. Для API-сервинга запустить vLLM-Omni с --omni на Base или Edit и проверить ответ фиксированным seed; документированный старт для Base — одна A100/H100 с 40GB+ VRAM.
+6. For API serving, run vLLM-Omni with --omni on Base or Edit and check the response with a fixed seed; the documented start for Base is one A100/H100 with 40GB+ VRAM.
   — <https://raw.githubusercontent.com/vllm-project/vllm-omni/main/recipes/Boogu/Boogu-Image.md>
 
 ## Best practices
 
-- Не ставить legacy ComfyUI-Boogu без специальной причины: текущая инструкция рекомендует нативные узлы ComfyUI и repackaged-модели.
+- Do not install the legacy ComfyUI-Boogu without a special reason: the current instructions recommend native ComfyUI nodes and repackaged models.
   — <https://raw.githubusercontent.com/boogu-project/ComfyUI-Boogu/main/README.md>
-- Для плотной двуязычной типографики начинать с Base на 2K; для фотореалистичного T2I по умолчанию выбирать Turbo.
+- For dense bilingual typography, start with Base at 2K; for photorealistic T2I, choose Turbo by default.
   — <https://raw.githubusercontent.com/Boogu-Project/Boogu-Image/main/README.md>
-- Для Edit-Turbo использовать hotfix-1k-20260708, а не исходный checkpoint: авторы называют 1K более стабильным.
+- For Edit-Turbo, use hotfix-1k-20260708 rather than the original checkpoint: the authors call 1K more stable.
   — <https://raw.githubusercontent.com/Boogu-Project/Boogu-Image/main/README.md>
-- Начинать с default pipeline: prompt-tuning помечен как необязательный исследовательский путь и менее устойчивый, чем обычный запуск.
+- Start with the default pipeline: prompt tuning is marked as an optional research path and is less stable than a normal run.
   — <https://raw.githubusercontent.com/Boogu-Project/Boogu-Image/main/INFERENCE_GUIDE.md>
-- Не включать несколько offload-режимов одновременно; сначала добиться стабильного запуска без cache-ускорения, а torch.compile отключить при чёрных кадрах.
+- Do not enable several offload modes at the same time; first achieve a stable run without cache acceleration, and disable torch.compile if you get black frames.
   — <https://raw.githubusercontent.com/Boogu-Project/Boogu-Image/main/INFERENCE_GUIDE.md>
-- Не использовать без собственных moderation, validation и compliance-проверок в production: проект прямо ограничивает релиз исследовательским назначением.
+- Do not use it in production without your own moderation, validation and compliance checks: the project explicitly limits the release to research use.
   — <https://raw.githubusercontent.com/Boogu-Project/Boogu-Image/main/README.md>
 
 ## Superseded by this
 
-- 2026-06-18: трактовка этой даты как даты запуска устарела — официальный журнал датирует Base, Edit и Turbo 2026-06-16.
-- 2026-06-25: исходный Turbo следует заменить на revision hotfix-20260625 при проблемах с артефактами соотношений сторон и фона.
-- 2026-07-08: исходный Edit-Turbo следует заменить на hotfix-1k-20260708; 1.5K hotfix существует, но 1K рекомендован как более стабильный.
-- 2026-06-17: установка legacy custom node ComfyUI-Boogu больше не является рекомендуемым путём; актуален native ComfyUI workflow.
+- 2026-06-18: treating this date as the launch date is outdated — the official log dates Base, Edit and Turbo to 2026-06-16.
+- 2026-06-25: the original Turbo should be replaced with revision hotfix-20260625 when there are problems with aspect-ratio and background artifacts.
+- 2026-07-08: the original Edit-Turbo should be replaced with hotfix-1k-20260708; a 1.5K hotfix exists, but 1K is recommended as more stable.
+- 2026-06-17: installing the legacy custom node ComfyUI-Boogu is no longer the recommended path; the native ComfyUI workflow is current.
 
 ## Still unknown
 
-- Официальный README одновременно публикует код и веса Apache-2.0 и называет Boogu-Image-0.1 research project rather than an official model release; практический смысл формулировки для коммерческого использования не разъяснён.
-- Официальная посадочная страница описывает Boogu-Image-0.1-Pro как пятый вариант, но в проверенном списке моделей Hugging Face не найден отдельный checkpoint или датированное объявление Pro.
-- Документация расходится по числу reference images: ранняя release note и vLLM recipe фиксируют один, тогда как общий inference guide описывает несколько путей; до отдельного воспроизводимого теста один референс — безопасный переносимый лимит.
-- Проверены первичные документы, но независимая репликация заявленных arena и benchmark-результатов не проводилась.
-- Данные не указывают на два разных проекта под именем Boogu-Image: ссылки и текущие официальные поверхности ведут к одному семейству 0.1.
+- The official README simultaneously publishes code and weights under Apache-2.0 and calls Boogu-Image-0.1 a research project rather than an official model release; the practical meaning of this wording for commercial use is not explained.
+- The official landing page describes Boogu-Image-0.1-Pro as a fifth variant, but no separate checkpoint or dated Pro announcement was found in the verified Hugging Face model list.
+- The documentation is inconsistent on the number of reference images: the early release note and the vLLM recipe fix one, while the general inference guide describes several paths; until a separate reproducible test, one reference is the safe portable limit.
+- The primary documents were checked, but independent replication of the claimed arena and benchmark results was not performed.
+- The data do not indicate two different projects under the name Boogu-Image: the links and current official surfaces lead to the same 0.1 family.
 
 ## Sources
 

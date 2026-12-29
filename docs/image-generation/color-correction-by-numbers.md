@@ -1,5 +1,5 @@
 ---
-title: Color Correction: Measurement-Bound Calibration Contract
+title: "Color Correction: Measurement-Bound Calibration Contract"
 description: "Color correction is valid only against a declared measurement target, illuminant, camera or profile, working space, and viewing transform; neutral samples and chart patches are evidence when their provenance is known, while scene averages and skin-color ratios are not universal ground truth."
 category: techniques
 tags: [color-correction, white-balance, color-checker, calibration, profiles, evaluation]

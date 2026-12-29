@@ -13,45 +13,45 @@ aliases: ["Hailuo Light Studio"]
 
 ## What it is
 
-Hailuo Light Studio — веб-инструмент Hailuo для авторов изображений, портретов и товарных кадров. Возможности: 20 пресетов; до трёх источников; настройка положения, типа, силы и цвета света; чёрная, белая или исходная студийная среда. На запуске он работал только с изображениями, а не с видео. Мера: десять бесплатных попыток в день до 26 марта 2026 года были промо-акцией, не текущим тарифом. Вердикт: подходит для подбора готового светового решения и ручной доводки, но первоначальные лимиты сейчас не подтверждены.
+Hailuo Light Studio is Hailuo's web tool for image, portrait and product-shot authors. Capabilities: 20 presets; up to three light sources; setting of light position, type, strength and colour; black, white or original studio background. At launch it worked only with images, not video. Caveat: ten free attempts per day until 26 March 2026 was a promotion, not a current plan. Verdict: suitable for choosing a ready-made lighting solution and manual fine-tuning, but the original limits are not confirmed now.
 
 ## Development line
 
-- **2026-03-20 — Hailuo Light Studio referenced its Relight tool.** Пресеты, многосветовой ручной режим и выбор студийной среды; мобильный клиент на момент анонса был запланирован позднее.
+- **2026-03-20 — Hailuo Light Studio referenced its Relight tool.** Presets, a multi-light manual mode and a choice of studio background; the mobile client was planned for later at the time of the announcement.
 
 ## What changed
 
-2026-03-20 — Hailuo Light Studio стал доступен как веб-инструмент повторного освещения изображений: пресеты, многосветовой ручной режим и выбор студийной среды; мобильный клиент на момент анонса был запланирован позднее.
+2026-03-20 — Hailuo Light Studio became available as a web tool for relighting images: presets, a multi-light manual mode and a choice of studio background; the mobile client was planned for later at the time of the announcement.
 
 ## How to use this
 
 From 2026-03-20, practitioners should track Hailuo Light Studio's Relight tool as a relevant option, while verifying its current access and functionality before relying on it.
 
-1. Откройте инструмент и загрузите исходное изображение; сервис рассчитан на картинки, включая фото, иллюстрации и AI-изображения.
+1. Open the tool and upload a source image; the service is designed for pictures, including photos, illustrations and AI images.
   — <https://hailuoai.video/tool/relight>
-2. Сначала примените один из 20 пресетов, чтобы быстро выбрать направление света.
+2. First apply one of the 20 presets to quickly choose the light direction.
   — <https://note.com/doerstokyo_kb/n/n178d6a37d2e9?hl=en>
-3. Если пресета недостаточно, разместите источники света в 3D-интерфейсе и настройте положение, интенсивность, цветовую температуру и цвет; при запуске было доступно до трёх источников.
+3. If a preset is not enough, place the light sources in the 3D interface and set position, intensity, colour temperature and colour; up to three sources were available at launch.
   — <https://jingxuan.douyin.com/m/video/7618945988606102790>
-4. Запустите генерацию и сравните результат с исходником; в независимом тесте выдача занимала 10–30 секунд, поэтому закладывайте итерации.
+4. Run the generation and compare the result with the source; in an independent test the output took 10–30 seconds, so plan for iterations.
   — <https://note.com/doerstokyo_kb/n/n178d6a37d2e9?hl=en>
 
 ## Best practices
 
-- Начинайте с пресета и вручную правьте свет только после выбора общего направления — это уменьшает число генераций.
+- Start from a preset and adjust the light manually only after choosing the general direction — this reduces the number of generations.
   — <https://note.com/doerstokyo_kb/n/n178d6a37d2e9?hl=en>
-- Проверяйте резкость и детали на выходе: один практический отчёт отметил размывание и ожидание около минуты, поэтому результат нельзя принимать без визуального сравнения с исходником.
+- Check sharpness and detail in the output: one practical report noted blurring and a wait of about a minute, so the result should not be accepted without visual comparison with the source.
 
 ## Superseded by this
 
-- 2026-03-19 — запусковые условия «10 бесплатных попыток в день до 26 марта» и год бесплатного доступа для годовых Standard-планов и выше были ограниченной промо-акцией; не используйте их как описание текущих тарифов.
-- 2026-03-19 — утверждение, что Light Studio ещё не доступен в приложении, было планом запуска; текущий статус приложения этой подборкой не подтверждён.
+- 2026-03-19 — the launch conditions “10 free attempts per day until 26 March” and a year of free access for annual Standard plans and above were a limited promotion; do not use them as a description of current plans.
+- 2026-03-19 — the claim that Light Studio was not yet available in the app was a launch plan; the current app status is not confirmed by this compilation.
 
 ## Still unknown
 
-- Текущая страница relight доступна, но её текстовая версия не раскрывает модель, цены, лимит источников, список пресетов или статус мобильной версии.
-- Публичные материалы не называют базовую модель relight; связывать Light Studio с Hailuo 2.3 было бы неподтверждённым выводом.
-- Время генерации противоречиво: независимый тест указывает 10–30 секунд, другой практический отчёт — почти минуту; это зависит от периода, очереди или входных данных.
+- The current relight page is available, but its text version does not disclose the model, prices, source limit, preset list or mobile status.
+- Public materials do not name the base model for relight; linking Light Studio to Hailuo 2.3 would be an unconfirmed conclusion.
+- Generation time is contradictory: an independent test indicates 10–30 seconds, another practical report — almost a minute; this depends on the period, queue or input data.
 
 ## Sources
 

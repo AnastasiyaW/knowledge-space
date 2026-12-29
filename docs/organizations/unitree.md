@@ -82,3 +82,32 @@ As of 2026-04-12, make no practice change from this line until the linked video 
 - **Subject:** `organization:unitree`, thread `unitree-development`, 0 dated events - → -.
 - **Practical note:** As of 2026-04-12, make no practice change from this line until the linked video is researched and its event facts are verified.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:19e66eb0a028d9a0e36f005fba3d0d5b03338b62690ecad262bda48d61c3646d -->
+## 2026-12-12 — Unitree publishes RobotSkills open-source library
+
+Unitree published RobotSkills, an Apache-2.0 repository of robot skills and tools that agents can read. It covers the supported R1-D, R1-7a, and G1-D robots. The repository lists 18 skills across 15 task types. Six R1-D household skills still await end-to-end hardware validation.
+
+### Usage and practices
+
+- Clone the repository, or use sparse checkout, to get the skill you need for your robot. [Source](https://github.com/unitreerobotics/unitree_robotskills)
+- Pick a skill that fits the robot you have. Then have the agent read that skill's directory, starting with SKILL.md. [Source](https://github.com/unitreerobotics/unitree_robotskills)
+- Follow the skill README to install, calibrate, and set up the robot-specific environment before you run it. [Source](https://github.com/unitreerobotics/unitree_robotskills)
+- Run the robot one step at a time through the skill. Keep the workspace clear and a hardware emergency stop or power cutoff within reach. [Source](https://github.com/unitreerobotics/unitree_robotskills)
+- Start from a documented skill that matches the exact robot and model. Do not assume compatibility carries over between demonstrations. [Source](https://github.com/unitreerobotics/unitree_robotskills)
+- Treat each skill as an interface to bounded physical capabilities. Verify the task conditions against the skill's documented limits before you extend it. [Source](https://www.naoji.net.cn/a/njw-4b3398)
+- Do not use sped-up demo footage as a timing benchmark. Measure model and network delay in your own deployment. [Source](https://github.com/unitreerobotics/unitree_robotskills)
+- Keep an operator, a cleared workspace, and an accessible hardware emergency stop present during real-robot operation. [Source](https://github.com/unitreerobotics/unitree_robotskills)
+
+### Additional evidence
+
+- 2026-12-12: A Chinese analysis from the same period explains that RobotSkills sits above the robot controller. An agent selects named skills, such as grasping, placement, drawing, or a game move. The skill library and the underlying platform run the physical primitives. The analysis also says public materials did not disclose task success rates or generalization outside demonstrated environments. So the no-training claim is not a guarantee for every new task. [Source](https://www.naoji.net.cn/a/njw-4b3398)
+- 2026-12-12: The official repository describes 18 skills across 15 task types for R1-D, R1-7a, and G1-D robots. It has integrations for multiple model families and agent harnesses. It marks end-to-end hardware validation of six R1-D household skills as pending. It also warns that the video demos are accelerated, with some model and network waiting time removed. [Source](https://github.com/unitreerobotics/unitree_robotskills)
+
+### Limits and open questions
+
+- The public repository gives no comparable task-success rates, latency measurements, or generalization results for the released skills.
+- The six R1-D household skills marked pending end-to-end validation are not field-validated. Do not treat them as validated.
+- I found no dated practitioner discussion specific to RobotSkills in the sources I checked.
+
+<!-- Retained base: de5e2da38f5fde214da72e307f225c0c01e99ba6; article blob: c96574ae9a9289713c2d25ac10f7eb0245956db4 -->

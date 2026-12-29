@@ -1,5 +1,5 @@
 ---
-title: Tiled Inference: Model-Bound High-Resolution Contract
+title: "Tiled Inference: Model-Bound High-Resolution Contract"
 description: "Tiled inference is a model-bound high-resolution strategy; partitioning, overlap, blending, global context, coordinate mapping, and output review must be evaluated together on the pinned pipeline, while detection tiles and generative or retouch tiles remain separate contracts."
 category: techniques
 tags: [tiled-inference, high-resolution, seam-review, object-detection, image-editing, evaluation]

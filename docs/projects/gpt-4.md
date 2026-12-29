@@ -93,3 +93,48 @@ Treat reports from 2023-03-09 as preliminary until primary documentation confirm
 - **Subject:** `project:gpt-4`, thread `gpt-4-development`, 1 dated events 2023-03-09 → 2023-03-09.
 - **Practical note:** As of 2023-03-09, treat third-party reports of GPT-4 multimodal release as preliminary until primary documentation confirms availability.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:3496a9b93b7e768afbe49b37b00f707766c3edb37e38f0ef260d66f3a53dc607 -->
+## 2023-03-14 — GPT-4 launches with limited ChatGPT and API access
+
+GPT-4 is a multimodal model. It takes image and text inputs and returns text. ChatGPT access began with Plus subscribers, under a demand-adjusted usage cap. Initial API access opened through a waitlist for text input. Image input stayed in limited alpha.
+
+### Usage and practices
+
+- Inventory every deployed GPT-4 model ID. Check each one's `shutdown_date` in the Models API or on the deprecations page. GPT-4 is shut down and cannot be selected for a new API deployment. [Source](https://developers.openai.com/api/docs/deprecations)
+- Migrate the integration to the replacement named in the GPT-4 deprecation entry. Then run checks specific to your application before you remove the old path. [Source](https://developers.openai.com/api/docs/deprecations)
+- For any migrated workflow that affects high-stakes decisions, add grounding and human review that fits the use case. GPT-family output can be factually wrong or make reasoning errors. [Source](https://openai.com/index/gpt-4-research/)
+- In CI, retrieve each exact model ID, or list models. Check `shutdown_date` for both the current model and its proposed replacement. [Source](https://developers.openai.com/api/docs/deprecations)
+- Treat migration as a behavior change. Evaluate outputs on representative application tasks. Do not assume a replacement keeps GPT-4 behavior. [Source](https://openai.com/index/gpt-4-research/)
+- Use human review or grounded context. Or avoid the use case when an inaccurate response could cause high-stakes harm. [Source](https://openai.com/index/gpt-4-research/)
+
+### What practitioners say
+
+- One early practitioner reported that GPT-4 wrote a poem successfully but fabricated bibliographic details for a book. That reinforces the need to verify factual answers. (2023-03-15) [Source](https://www.reddit.com/r/ArtificialInteligence/comments/11rgeh6/gpt4_released_today_heres_what_was_in_the_demo/)
+
+### Additional evidence
+
+- 2023-03-14: The initial API offered the `gpt-4` model with an 8,192-token context window. Image input was still limited alpha. A limited `gpt-4-32k` variant was also offered. The post listed $0.03 per 1K prompt tokens and $0.06 per 1K completion tokens for `gpt-4`. [Source](https://openai.com/index/gpt-4-research/)
+- 2023-03-14: The ChatGPT rollout was for Plus subscribers, with a demand-adjusted usage cap. Free accounts received no GPT-4 update in that release. [Source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+- 2023-03-14: OpenAI's GPT-4 announcement says GPT-4 accepts image and text inputs and emits text. It says text input launched via ChatGPT Plus and an API waitlist. Image inputs stayed a non-public research preview with a single partner, rather than purely text-only API requests. [Source](https://openai.com/research/gpt-4)
+- 2023-03-14: OpenAI's GPT-4 announcement says text input launched through an API waitlist. Image inputs remained a non-public research preview with a single initial partner, rather than "text-only requests". [Source](https://openai.com/research/gpt-4)
+
+### Subsequent developments
+
+- 2023-07-06: GPT-4 API access became generally available to paying API customers. It began with 8K context for eligible existing developers. [Source](https://openai.com/index/gpt-4-api-general-availability/)
+- 2023-11-06: OpenAI released the GPT-4 Turbo preview (`gpt-4-1106-preview`). It had a 128K context window, lower prices, JSON mode, and enhanced function calling. [Source](https://openai.com/index/new-models-and-developer-products-announced-at-devday/)
+- 2025-04-30: GPT-4 was retired from ChatGPT and replaced by GPT-4o. It was still available through the API at that time. [Source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+- 2026-10-23: The listed GPT-4 API aliases and `gpt-4-0613` reached shutdown. The deprecation table names `gpt-5.6-sol` as the replacement. [Source](https://developers.openai.com/api/docs/deprecations)
+
+### Superseded guidance (retained for history)
+
+- 2025-04-30: Guidance to choose GPT-4 in ChatGPT is obsolete. GPT-4 was retired from ChatGPT and replaced there by GPT-4o. [Source](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+- 2026-10-23: Guidance to call `gpt-4`, `gpt-4-0613`, or their listed GPT-4 completion aliases in the API is obsolete. Their listed shutdown date has passed. [Source](https://developers.openai.com/api/docs/deprecations)
+
+### Limits and open questions
+
+- The precise migration work for a specific application cannot be inferred without its deployed model IDs, prompts, tools, and evaluation set.
+- The current API documentation shows the shutdown state and replacement for the listed GPT-4 aliases. It does not establish behavioral equivalence between GPT-4 and its replacement.
+
+
+<!-- Retained base: 61d51531c08699957ab81c1fe17c9503b2814c80; article blob: 48dbcba3ed8e9bfc304fd2938421808b6cd92ba7 -->

@@ -57,7 +57,6 @@ Check the linked Hugging Face resources and public demo before evaluation as of 
 
 ## Still unknown
 
-- The event_findings and new_events fields are absent from the response schema, so the dated additions stay in what_changed.
 - A first-party article dated 2026-03-16 corroborates the 2026-03-17 event.
 - The 2026-08-11 rename and 2026-08-29 arXiv v3 belong to later updates, not the 2026-03-17 event.
 - The public demo was sleeping when checked, so an interactive run is unverified.

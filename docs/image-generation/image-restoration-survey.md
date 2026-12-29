@@ -1,5 +1,5 @@
 ---
-title: Image Restoration: Task and Fidelity Guide
+title: "Image Restoration: Task and Fidelity Guide"
 description: Image restoration must declare the degradation and fidelity target; choose a task-compatible deterministic or diffusion method, then validate measured recovery separately from plausible but invented detail.
 category: techniques
 tags: [image-restoration, denoising, deblurring, super-resolution, jpeg-artifacts, diffusion, fidelity, evaluation]

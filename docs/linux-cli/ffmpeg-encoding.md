@@ -1,19 +1,20 @@
 ---
-title: FFmpeg Video and Audio Encoding
+title: "FFmpeg Encoding: x264, x265, AV1 and NVENC Options"
+description: "Which FFmpeg encoder to choose, with ready commands for libx264, libx265, SVT-AV1 and NVENC, and the hevc_nvenc options with their defaults: preset, tune, rc, cq, AQ, lookahead."
 category: reference
 tags: [linux-cli, ffmpeg, encoding, video, audio, nvenc, av1, h264, hevc]
 ---
 
 # FFmpeg Video and Audio Encoding
 
-CLI media encoder. Covers codec selection, NVENC hardware acceleration, audio encoding, tempo change with formant preservation, and concat fast paths. FFmpeg 7.x, NVENC Turing+.
+Use `libx264` or `libx265` when quality per bit matters and time does not, `h264_nvenc` or `hevc_nvenc` for bulk work on an NVIDIA GPU, and AV1 when the players are new enough. For `hevc_nvenc`, start from `-preset p6 -tune hq -rc vbr -cq 26 -b:v 0 -spatial-aq 1 -temporal-aq 1` and add `-tag:v hvc1` for Apple players. The page also covers audio, tempo change and concat. FFmpeg 7.x, NVENC Turing+.
 
 ## Key Facts
 
 - `-vsync` deprecated in FFmpeg 6+; use `-fps_mode cfr` or `-fps_mode vfr` instead
 - `libfaac` removed; use native `aac` or [[package-management]]-installed `libfdk_aac`
 - `-rc constqp -qp X` still works but `-rc vbr -cq X -b:v 0` is the recommended NVENC pattern
-- `-preset slow` for NVENC is gone; use numeric `-preset p5/p6/p7` (p7 = slowest/best)
+- `-preset slow`, `medium` and `fast` for NVENC are deprecated aliases; use `-preset p1` (fastest) to `p7` (slowest, best), default `p4`
 - `-tag:v hvc1` required for HEVC in MP4 when targeting Apple QuickTime/Safari; default `hev1` fails
 - NVENC Turing+ (RTX 2000+) required for `spatial-aq`/`temporal-aq`; Ada (RTX 4000+) for `av1_nvenc`
 - Rubber Band R3 engine requires standalone CLI from breakfastquay.com; ffmpeg's built-in `af_rubberband` uses the older R2 engine
@@ -106,11 +107,28 @@ ffmpeg -i input.mp4 \
   -c:v hevc_nvenc -preset p6 -tune hq \
   -rc vbr -cq 26 -b:v 0 \
   -spatial-aq 1 -temporal-aq 1 -rc-lookahead 32 \
-  -pix_fmt yuv420p \
+  -pix_fmt yuv420p -tag:v hvc1 \
   -c:a aac -b:a 128k -ac 1 -ar 48000 \
   -movflags +faststart \
   output.mp4
 ```
+
+### hevc_nvenc options and defaults
+
+From the FFmpeg codecs documentation, read on 2026-12-22. `ffmpeg -h encoder=hevc_nvenc` prints what your own build accepts.
+
+| Option | Values | Default |
+|---|---|---|
+| `-preset` | `p1` fastest … `p7` slowest, best quality | `p4` |
+| `-tune` | `hq`, `ll`, `ull`, `lossless`, `uhq` (HEVC: Video Codec SDK 12.2 or newer) | `hq` |
+| `-rc` | `constqp`, `vbr`, `cbr` | not set, the preset decides |
+| `-cq` | 0-51, target quality in VBR | 0 (automatic) |
+| `-qp` | 0-51, for `constqp` | not set |
+| `-multipass` | `disabled`, `qres` (first pass at quarter resolution), `fullres` | `disabled` |
+| `-rc-lookahead` | number of frames | 0 |
+| `-spatial-aq`, `-temporal-aq` | 0 or 1 | 0 |
+| `-aq-strength` | 1 (low) to 15 (aggressive), with spatial AQ | 8 |
+| `-b_ref_mode` | `disabled`, `each`, `middle` | not set |
 
 ### SVT-AV1 CPU (recommended over libaom-av1)
 
@@ -229,7 +247,7 @@ Use when clips differ in any parameter; slower but handles any input combination
 | Flag | Values | Effect |
 |---|---|---|
 | `-preset` | `p4` (skip), `p5` bulk, `p6` quality, `p7` archival | Speed/quality tradeoff; p7 still faster than libx264 medium |
-| `-tune` | `hq` (use always for quality), `ll`/`ull` (latency only) | `hq` mandatory — default gives noticeably lower quality |
+| `-tune` | `hq` (quality), `ll`/`ull` (latency only), `uhq` (HEVC, AV1) | `hq` is the default in current FFmpeg; writing it out keeps scripts explicit |
 | `-spatial-aq 1` | 0/1 | More bits on complex spatial regions, fewer on flat — critical for slides |
 | `-temporal-aq 1` | 0/1 | More bits on static frames (face), fewer on motion — critical for talking head |
 | `-rc-lookahead` | 32 (recommended), 64 (diminishing) | Frame buffer for rate control decisions |
@@ -242,7 +260,7 @@ Use when clips differ in any parameter; slower but handles any input combination
 
 - **Issue:** `-movflags +faststart` omitted — video buffers entire file before play begins; seeking fails on HTTP streams. **Fix:** Always append `-movflags +faststart` for any distribution MP4. No downside for local files.
 
-- **Issue:** NVENC quality disappoints without `-tune hq`; default tune is equivalent to unoptimized mode. **Fix:** Always specify `-tune hq` for quality target; omitting it leaves significant quality headroom unused with no speed benefit.
+- **Issue:** NVENC quality disappoints with default settings. **Fix:** the tune is already `hq`; what is off by default is adaptive quantization, lookahead and multipass. Turn on `-spatial-aq 1 -temporal-aq 1 -rc-lookahead 32` and raise the preset from `p4` to `p6`.
 
 - **Issue:** `hevc_nvenc` output refuses to play in QuickTime/Safari (`hev1` tag not recognized). **Fix:** Add `-tag:v hvc1` to force correct tag; applies to any HEVC in MP4 targeting Apple.
 

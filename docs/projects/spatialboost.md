@@ -13,7 +13,7 @@ aliases: ["SpatialBoost"]
 
 ## What it is
 
-SpatialBoost — метод для исследователей, которые хотят повысить пространственное понимание готового vision encoder без обязательного перехода на 3D-датасет. Возможности: извлечение геометрических сигналов из 2D-изображений, многошаговые рассуждения от пикселя к сцене, дообучение через LLM и dual-channel attention; в статье проверен, в частности, на DINOv3. Ограничение: официальный репозиторий пока не выпустил inference, training или evaluation code. Вердикт: это воспроизводимая по статье исследовательская методика, но не готовый инструмент для практического запуска.
+SpatialBoost is a method for researchers who want to improve the spatial understanding of an existing vision encoder without a mandatory move to a 3D dataset. Capabilities: extraction of geometric signals from 2D images, multi-step reasoning from pixel to scene, fine-tuning through an LLM and dual-channel attention; the paper tests it in particular on DINOv3. Limit: the official repository has not yet released inference, training or evaluation code. Verdict: this is a research method reproducible from the paper, but not a ready tool for practical use.
 
 ## Development line
 
@@ -21,24 +21,24 @@ SpatialBoost — метод для исследователей, которые 
 
 ## What changed
 
-2026-03-30 — опубликованы страница проекта и официальный репозиторий SpatialBoost для работы о language-guided усилении пространственных представлений vision encoder. 2026-06 — автор проекта сообщил о принятии работы на ECCV 2026; публичного релиза кода при этом не появилось.
+2026-03-30 — the project page and the official SpatialBoost repository for language-guided strengthening of vision encoder spatial representations were published. 2026-06 — the project author reported the acceptance of the work at ECCV 2026; no public code release has appeared.
 
 ## How to use this
 
 As of 2026-03-30, practitioners should use the linked project page and GitHub repository as the starting points for evaluating or reproducing SpatialBoost; its setup, capabilities, and results remain unverified from this evidence.
 
-1. Прочитать статью и определить, применим ли метод к вашему базовому encoder и задачам пространственного восприятия; опубликованный экспериментальный пример — DINOv3.
+1. Read the paper and determine whether the method applies to your base encoder and spatial-perception tasks; the published experimental example is DINOv3.
   — <https://arxiv.org/abs/2603.22057>
-2. Не планировать production-интеграцию до выпуска официальных inference, training и evaluation scripts: репозиторий пока перечисляет их как TODO.
+2. Do not plan production integration until the official inference, training and evaluation scripts are released: the repository still lists them as TODO.
   — <https://github.com/rootyJeon/SpatialBoost>
 
 ## Best practices
 
-- Сохранять иерархию рассуждений pixel-to-object-to-scene: в абляции авторы сравнивают этот порядок с перемешанным и обратным.
+- Keep the pixel-to-object-to-scene reasoning hierarchy: in the ablation the authors compare this order with a shuffled and a reversed one.
   — <https://arxiv.org/abs/2603.22057>
-- Для задач, требующих пространственного знания, сочетать single-view и multi-view reasoning data: статья сообщает, что их комбинация дала наилучший результат при фиксированном числе образцов.
+- For tasks requiring spatial knowledge, combine single-view and multi-view reasoning data: the paper reports that their combination gave the best result at a fixed number of samples.
   — <https://arxiv.org/abs/2603.22057>
-- Не заменять сохранение исходных визуальных признаков простым полным fine-tuning: авторы используют dual-channel attention, а в их анализе pixel-level supervision вызывает catastrophic forgetting.
+- Do not replace preservation of the original visual features with simple full fine-tuning: the authors use dual-channel attention, and in their analysis pixel-level supervision causes catastrophic forgetting.
   — <https://arxiv.org/abs/2603.22057>
 
 ## Superseded by this
@@ -47,8 +47,8 @@ As of 2026-03-30, practitioners should use the linked project page and GitHub re
 
 ## Still unknown
 
-- Официальные inference, training и evaluation code отсутствуют в публичном репозитории на момент проверки; поэтому команды, веса, лицензия моделей и практические системные требования не подтверждены.
-- Точная дата принятия на ECCV 2026 не опубликована в проверенном первичном источнике: указан только месяц, июнь 2026.
+- The official inference, training and evaluation code is absent from the public repository at the time of checking; therefore the commands, weights, model licence and practical system requirements are not confirmed.
+- The exact date of acceptance at ECCV 2026 is not published in the checked primary source: only the month, June 2026, is given.
 
 ## Sources
 

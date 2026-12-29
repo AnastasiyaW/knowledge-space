@@ -62,7 +62,6 @@ We can evaluate MuScriptor through its public code, model, demo and installation
 ## Still unknown
 
 - The 2026-07-22 event does not identify which linked surface changed that day. GitHub dates v0.2.2 to 2026-07-21, so that update is reported as the nearest first-party addition rather than a 2026-07-22 release.
-- The schema supplies no separate fields for `event_findings` or `new_events`, so dated findings remain under `what_changed`.
 - The hosted demo was reachable, but its rendered page text showed no operational documentation.
 
 ## Sources

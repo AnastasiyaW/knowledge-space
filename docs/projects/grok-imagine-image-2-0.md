@@ -13,52 +13,52 @@ aliases: ["Grok Imagine Image 2.0"]
 
 ## What it is
 
-Grok Imagine Image 2.0 — модель xAI для генерации и редактирования изображений в Grok и API. Возможности: текст-в-изображение, редактирование по инструкции, до пяти референсов, 1K/2K и пакетная обработка. Цена API — от $0.04 за изображение; для повторяемого результата закрепляйте quality явно. Вердикт: подходит для итеративных макетов и композитинга, но дефолт качества теперь меняет стоимость и результат.
+Grok Imagine Image 2.0 is an xAI model for generating and editing images in Grok and the API. Features: text-to-image, editing by instruction, up to five references, 1K/2K and batch processing. API price: from $0.04 per image; for a repeatable result, pin the quality explicitly. Verdict: suitable for iterative mockups and compositing, but the default quality now changes both cost and result.
 
 ## Development line
 
-- **2026-08-10 — Grok Imagine Image 2.0 was introduced through an xAI product-news entry.** Модель стала доступна как Quality Mode в Grok и как `grok-imagine-image-2.0` в API.
+- **2026-08-10 — Grok Imagine Image 2.0 was introduced through an xAI product-news entry.** The model became available as Quality Mode in Grok and as `grok-imagine-image-2.0` in the API.
 
 ## What changed
 
-2026-08-10 — событие соответствует общему релизу, но официальный анонс датирован 2026-08-07: модель стала доступна как Quality Mode в Grok и как `grok-imagine-image-2.0` в API. 2026-08-28 — `quality=auto` стал допустимым, а значение по умолчанию сменилось с `medium` на `auto`; сейчас auto выбирает Low для генерации и Medium для редактирования. Также лимит референсов вырос с трёх до пяти, добавлены пропорции 21:9 и 5:2. 2026-09-02 — объявлен retirement `grok-imagine-image-quality` на 2026-11-02: его запросы будут обслуживаться Image 2.0 с `quality=low`; Image 1.0 не затронут.
+2026-08-10 — the event matches the general release, but the official announcement is dated 2026-08-07: the model became available as Quality Mode in Grok and as `grok-imagine-image-2.0` in the API. 2026-08-28 — `quality=auto` became allowed, and the default changed from `medium` to `auto`; now auto selects Low for generation and Medium for editing. The reference limit also grew from three to five, and the 21:9 and 5:2 aspect ratios were added. 2026-09-02 — the retirement of `grok-imagine-image-quality` was announced for 2026-11-02: its requests will be served by Image 2.0 with `quality=low`; Image 1.0 is not affected.
 
-На дату события 2026-08-10 дополнительное официальное уточнение: исходный релиз был 2026-08-07, а не 2026-08-10; область релиза — grok.com/imagine, iOS, Android и API.
+For the 2026-08-10 event date, an additional official clarification: the original release was on 2026-08-07, not 2026-08-10; the release scope is grok.com/imagine, iOS, Android and the API.
 
 ## How to use this
 
 From 2026-08-10, practitioners evaluating Grok Imagine should treat Image 2.0 as a dated product-line milestone and consult the linked xAI and Grok pages; they must separately verify features, access, and availability before depending on it.
 
-1. Откройте Grok Imagine и выберите Quality Mode для интерактивной генерации или редактирования.
+1. Open Grok Imagine and choose Quality Mode for interactive generation or editing.
   — <https://x.ai/news/grok-imagine-image-2>
-2. Для API создайте ключ в xAI Console и вызывайте модель `grok-imagine-image-2.0`.
+2. For the API, create a key in the xAI Console and call the `grok-imagine-image-2.0` model.
   — <https://docs.x.ai/developers/model-capabilities/imagine>
-3. Для новой картинки отправьте prompt в `POST /v1/images/generations`; задайте число результатов, aspect ratio и resolution.
+3. For a new image, send the prompt to `POST /v1/images/generations`; set the number of results, aspect ratio and resolution.
   — <https://docs.x.ai/developers/model-capabilities/imagine>
-4. Для правки отправьте URL либо base64 data URI исходной картинки в `POST /v1/images/edits` и опишите требуемое изменение.
+4. For an edit, send the URL or base64 data URI of the source image to `POST /v1/images/edits` and describe the required change.
   — <https://docs.x.ai/developers/model-capabilities/imagine>
-5. Для композитинга передайте до пяти исходных изображений в один edit-запрос.
+5. For compositing, pass up to five source images in one edit request.
   — <https://docs.x.ai/developers/model-capabilities/imagine>
 
 ## Best practices
 
-- Явно передавайте `quality=low` или `quality=medium`: `auto` стал дефолтом 2026-08-28 и выбирает разное качество для generation и editing.
+- Always pass `quality=low` or `quality=medium` explicitly: `auto` became the default on 2026-08-28 and selects different quality for generation and editing.
   — <https://docs.x.ai/developers/release-notes>
-- Закрепите slug `grok-imagine-image-2.0` в новых интеграциях; не планируйте новую работу на `grok-imagine-image-quality`, который будет снят 2026-11-02.
+- Pin the slug `grok-imagine-image-2.0` in new integrations; do not plan new work on `grok-imagine-image-quality`, which will be retired on 2026-11-02.
   — <https://docs.x.ai/developers/release-notes>
-- Считайте входные изображения отдельно: edit оплачивает и image input, и сгенерированный output.
+- Count input images separately: an edit charges for both the image input and the generated output.
   — <https://docs.x.ai/developers/model-capabilities/imagine>
-- Для больших независимых наборов используйте Batch API, поддерживаемый моделью, а не превышайте лимит шесть запросов в секунду в real-time API.
+- For large independent sets, use the Batch API supported by the model, rather than exceeding the limit of six requests per second in the real-time API.
   — <https://docs.x.ai/developers/models/grok-imagine-image-2.0>
 
 ## Superseded by this
 
-- 2026-08-28: прежнее допущение, что пропущенный `quality` означает `medium`, устарело; теперь это `auto`.
-- 2026-09-02: для новых интеграций устаревает guidance использовать `grok-imagine-image-quality`; его retirement назначен на 2026-11-02.
+- 2026-08-28: the earlier assumption that an omitted `quality` means `medium` is obsolete; it is now `auto`.
+- 2026-09-02: for new integrations, the guidance to use `grok-imagine-image-quality` is obsolete; its retirement is set for 2026-11-02.
 
 ## Still unknown
 
-- Официальная страница grok.com/imagine не отдала доступный текст в проверке, поэтому конкретные тарифы и географическая доступность потребительского интерфейса не подтверждены.
+- The official page grok.com/imagine did not return readable text during the check, so the specific prices and geographic availability of the consumer interface are not confirmed.
 
 ## Sources
 

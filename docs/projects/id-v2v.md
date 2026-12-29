@@ -61,7 +61,6 @@ As of 2026-07-30, practitioners should begin ID-V2V evaluation or reproduction f
 
 ## Still unknown
 
-- The provided schema omits `event_findings` and `new_events`; their verifiable details sit in `what_changed`.
 - Official materials describe reproducible inference, but lack confirmed production support, a public hosted API, or minimum GPU requirements.
 
 ## Sources

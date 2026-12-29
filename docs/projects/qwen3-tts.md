@@ -66,7 +66,6 @@ From 2025-09-23, practitioners evaluating Qwen3-TTS should begin with the linked
 
 ## Still unknown
 
-- Response structure lacks dedicated `event_findings` and `new_events` fields; we folded their facts into the dated `what_changed` line.
 - The exact creation date of the GGUF repository was not visible on the model page; 2026-08-06 remains the recorded date of the linked event, with package details verified against the card.
 - We have not verified DashScope API pricing, regional availability, or current rate limits; these can drift independently of the open-weight release.
 

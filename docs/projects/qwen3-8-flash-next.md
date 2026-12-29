@@ -13,34 +13,34 @@ aliases: ["Qwen3.8-Flash-Next"]
 
 ## What it is
 
-Qwen3.8-Flash-Next: открытая мультимодальная MoE-модель для разработчиков, которым нужны vision+text, кодинг и агентные сценарии. — запускается через Transformers, vLLM, SGLang, TokenSpeed и llama.cpp; — использует Gated DeltaNet, Qwen Sparse Attention, Gated Residual и n-gram embeddings. 125B параметров основной модели, 51B параметров таблиц n-gram embeddings и 6B активных параметров на токен; официальный пример сервинга задаёт контекст 262 144 токена. Практический выбор для экспериментов с открытыми весами; для managed production API официальный Qwen3.8-Flash позиционируется отдельно.
+Qwen3.8-Flash-Next: an open multimodal MoE model for developers who need vision+text, coding and agentic scenarios. - runs through Transformers, vLLM, SGLang, TokenSpeed and llama.cpp; - uses Gated DeltaNet, Qwen Sparse Attention, Gated Residual and n-gram embeddings. 125B parameters in the main model, 51B parameters of n-gram embedding tables and 6B active parameters per token; the official serving example sets a context of 262,144 tokens. A practical choice for experiments with open weights; for a managed production API, the official Qwen3.8-Flash is positioned separately.
 
 ## Development line
 
-- **2026-08-26 — Qwen3.8-Flash-Next project resources were documented.** Мультимодальной MoE-модели и раннего preview архитектуры Qwen4.
+- **2026-08-26 — Qwen3.8-Flash-Next project resources were documented.** The multimodal MoE model and an early preview of the Qwen4 architecture.
 
 ## What changed
 
-2026-08-26 — опубликованы открытые веса Qwen3.8-Flash-Next: мультимодальной MoE-модели и раннего preview архитектуры Qwen4. 2026-08-31 — вышел технический отчёт с абляциями архитектуры, оценкой эффективности и стабильности обучения.
+2026-08-26 — open weights of Qwen3.8-Flash-Next were published: a multimodal MoE model and an early preview of the Qwen4 architecture. 2026-08-31 — a technical report was released with architecture ablations, an efficiency assessment and training stability results.
 
 ## How to use this
 
 As of 2026-08-26, practitioners should verify Qwen3.8-Flash-Next through its linked source repository, model-hosting resources, and demo before selecting a checkpoint or deployment route.
 
-1. Для прототипа с изображением и текстом загрузите `Qwen/Qwen3.8-Flash-Next` через Transformers pipeline `image-text-to-text` или через `AutoProcessor` и `AutoModelForMultimodalLM`.
+1. For a prototype with image and text, load `Qwen/Qwen3.8-Flash-Next` through the Transformers `image-text-to-text` pipeline or through `AutoProcessor` and `AutoModelForMultimodalLM`.
   — <https://huggingface.co/Qwen/Qwen3.8-Flash-Next>
-2. Для self-hosted OpenAI-compatible API запустите vLLM; официальный пример использует tensor parallelism 4, `--max-model-len 262144`, reasoning parser `qwen3` и tool-call parser `qwen3_coder`.
+2. For a self-hosted OpenAI-compatible API, run vLLM; the official example uses tensor parallelism 4, `--max-model-len 262144`, the `qwen3` reasoning parser and the `qwen3_coder` tool-call parser.
   — <https://github.com/QwenLM/Qwen3.8-Flash-Next>
-3. Если инфраструктуру для open weights поддерживать не нужно, используйте Qwen Cloud: текущий managed Qwen3.8-Flash совместим с API OpenAI и Anthropic.
+3. If you do not need to maintain infrastructure for open weights, use Qwen Cloud: the current managed Qwen3.8-Flash is compatible with the OpenAI and Anthropic APIs.
   — <https://www.qwencloud.com/>
 
 ## Best practices
 
-- Для запуска с tool calls включайте одновременно reasoning parser `qwen3` и tool-call parser `qwen3_coder`; без них официальный serving-рецепт для этого режима не приведён.
+- To run with tool calls, enable the `qwen3` reasoning parser and the `qwen3_coder` tool-call parser together; without them, the official serving recipe for this mode is not given.
   — <https://github.com/QwenLM/Qwen3.8-Flash-Next>
-- На Apple Silicon используйте mlx-vlm либо готовую MLX-квантизацию; для llama.cpp выбирайте совместимые GGUF-веса, а не исходный checkpoint.
+- On Apple Silicon, use mlx-vlm or a ready-made MLX quantization; for llama.cpp, choose compatible GGUF weights, not the original checkpoint.
   — <https://github.com/QwenLM/Qwen3.8-Flash-Next>
-- Не переносите лимит 262K из self-hosted примера на managed модель: Qwen Cloud отдельно заявляет для Qwen3.8-Flash контекст 1M.
+- Do not carry the 262K limit from the self-hosted example over to the managed model: Qwen Cloud separately states a 1M context for Qwen3.8-Flash.
   — <https://www.qwencloud.com/>
 
 ## Superseded by this
@@ -49,9 +49,7 @@ As of 2026-08-26, practitioners should verify Qwen3.8-Flash-Next through its lin
 
 ## Still unknown
 
-- Для события 2026-08-26: официальный репозиторий датирует выпуск 2026-08-26 и уточняет, что открыты веса Qwen3.8-Flash-Next — 125B-параметровой мультимодальной MoE-модели с 6B активных параметров на токен; source_date=2026-08-26; source_url=https://github.com/QwenLM/Qwen3.8-Flash-Next.
-- Новое событие: 2026-08-31 — технический отчёт описал 14 pre-training бенчмарков: модель опережает 397B-A17B predecessor на восьми и отстаёт на остальных не более чем на 2,6 пункта, при примерно трети активных параметров, трети токенов обучения и около одной девятой FLOPs; source_date=2026-08-31; source_url=https://arxiv.org/abs/2608.30320.
-- Текущая модельная карточка называет Qwen3.8-Flash production-версией на базе Flash-Next с 1M context и встроенными tools, но не указывает дату этого перехода; его нельзя привязать к событию 2026-08-26 или оформить как датированное supersedes.
+- The current model card calls Qwen3.8-Flash the production version based on Flash-Next, with 1M context and built-in tools, but does not give the date of this transition; it cannot be tied to the 2026-08-26 event or recorded as a dated supersedes.
 
 ## Sources
 

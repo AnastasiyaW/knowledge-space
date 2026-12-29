@@ -13,13 +13,13 @@ aliases: ["Google Earth"]
 
 ## What it is
 
-Google Earth — инструмент Google для просмотра спутниковых снимков, 3D-местности и геоданных.
+Google Earth is Google's tool for viewing satellite imagery, 3D terrain and geodata.
 
-Возможности: поиск мест, слои и проекты, веб-Flight Simulator.
+Capabilities: place search, layers and projects, a web Flight Simulator.
 
-Ограничение: Flight Simulator доступен только в веб-версии, использует упрощённую физику и помечен Experimental.
+Limitation: the Flight Simulator is available only in the web version, uses simplified physics and is marked Experimental.
 
-Вердикт: подходит для визуального изучения местности, не для лётной подготовки.
+Verdict: suitable for visual exploration of terrain, not for flight training.
 
 ## Development line
 
@@ -27,39 +27,39 @@ Google Earth — инструмент Google для просмотра спут�
 
 ## What changed
 
-2026-06-28 — Flight Simulator был доступен глобально в Google Earth for web; исходная ссылка указывает на этот уже анонсированный веб-запуск, а не на отдельный релиз 28 июня.
+2026-06-28 — the Flight Simulator was available globally in Google Earth for web; the source link points to this already-announced web launch, not to a separate release on 28 June.
 
-Новый шаг: 2026-06-11 — Google внесла Flight Simulator (Experimental) в официальные release notes как функцию веб-версии.
+New step: 2026-06-11 — Google added the Flight Simulator (Experimental) to the official release notes as a web version feature.
 
 ## How to use this
 
 As of 2026-06-28, no practitioner workflow change is proposed: research the linked item before adding Google Earth flight-simulator guidance.
 
-1. Откройте Google Earth на компьютере.
+1. Open Google Earth on a computer.
   — <https://earth.google.com/web/>
-2. Нажмите Explore Earth, откройте Tools и выберите Flight simulator.
+2. Click Explore Earth, open Tools and choose Flight simulator.
   — <https://developers.google.com/maps/documentation/earth/flight-simulator>
-3. Для фотограмметрии переключите базовую карту с Map на Satellite; управляйте тягой Page Up/Page Down, тангажем стрелками вверх/вниз и креном стрелками влево/вправо.
+3. For photogrammetry, switch the base map from Map to Satellite; control thrust with Page Up/Page Down, pitch with the up/down arrows, and roll with the left/right arrows.
   — <https://developers.google.com/maps/documentation/earth/flight-simulator>
 
 ## Best practices
 
-- Используйте режим для просмотра местности, а не для моделирования аэродинамики или обучения пилотированию.
+- Use the mode for viewing terrain, not for modeling aerodynamics or pilot training.
   — <https://developers.google.com/maps/documentation/earth/flight-simulator>
-- Не летайте на предельной скорости при слабом соединении: 3D-здания и детальные снимки подгружаются в движении.
+- Do not fly at maximum speed on a weak connection: 3D buildings and detailed imagery load while moving.
   — <https://developers.google.com/maps/documentation/earth/flight-simulator>
-- Учитывайте артефакты рельефа у поверхности в районах ниже уровня моря; при столкновении используйте You crashed! Restart.
+- Account for terrain artifacts at ground level in areas below sea level; after a collision, use "You crashed! Restart."
   — <https://developers.google.com/maps/documentation/earth/flight-simulator>
 
 ## Superseded by this
 
-- 2026-06-11 — прежнее представление о Flight Simulator как о функции только настольного Google Earth устарело: режим добавлен в Google Earth for web.
-- 2026-06-28 — запуск не следует датировать этим днём: официальные release notes датируют функцию 2026-06-11.
+- 2026-06-11 — the earlier view of the Flight Simulator as a feature of desktop Google Earth only is obsolete: the mode was added to Google Earth for web.
+- 2026-06-28 — the launch should not be dated to this day: the official release notes date the feature 2026-06-11.
 
 ## Still unknown
 
-- Короткая ссылка goo.gle не раскрылась при проверке, поэтому её конечный адрес не подтверждён напрямую.
-- Публичная документация, проверенная 2026-09-05, не называет модели самолётов для веб-версии; не следует переносить названия самолётов из старого desktop Flight Simulator без отдельного подтверждения.
+- The goo.gle short link did not resolve during checking, so its final address is not directly confirmed.
+- The public documentation checked on 2026-09-05 does not name the aircraft models for the web version; aircraft names from the old desktop Flight Simulator should not be carried over without separate confirmation.
 
 ## Sources
 

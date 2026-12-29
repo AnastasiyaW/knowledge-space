@@ -12,7 +12,7 @@ aliases: ["Alibaba"]
 
 ## What it is
 
-Alibaba — не единый AI-инструмент, а набор исследовательских результатов для R&D-команд: — MoFusion — diffusion-модель для text-to-motion, motion completion и смешивания управляющих сигналов. — HumanOmniV2 — open-weight модель для рассуждений по изображениям, видео и аудио с учётом полного контекста. — Latent-to-pixel — рецепт обучения text-to-image модели: сначала latent space, затем pixel space. Лимит: из этих трёх работ только HumanOmniV2 имеет опубликованные код, веса и evaluation workflow; карточка указывает 9B BF16 и отсутствие hosted inference provider. Вердикт: HumanOmniV2 можно брать для локального исследовательского запуска, две остальные работы — как исследовательские основы, не как готовую замену production-инструменту.
+Alibaba is not a single AI tool but a set of research results for R&D teams: — MoFusion — a diffusion model for text-to-motion, motion completion and blending of control signals. — HumanOmniV2 — an open-weight model for reasoning over images, video and audio with full context taken into account. — Latent-to-pixel — a training recipe for a text-to-image model: first latent space, then pixel space. Limit: of these three works, only HumanOmniV2 has published code, weights and an evaluation workflow; the card lists 9B BF16 and no hosted inference provider. Verdict: HumanOmniV2 can be taken for a local research run; the other two works serve as research foundations, not as a ready replacement for a production tool.
 
 ## Development line
 
@@ -22,46 +22,46 @@ Alibaba — не единый AI-инструмент, а набор иссле�
 
 ## What changed
 
-Alibaba — линии развиваются параллельно, а не как последовательные версии одного продукта. — 2022-12-11: MoFusion предложил единый pretrained diffusion Transformer для задач синтеза движения, с cross-attention для разных контролей и адаптером скелета. — 2025-07-09: HumanOmniV2 добавил context-first omni-modal reasoning: контекстные и логические rewards, IntentBench и открытый исследовательский стек для video/audio/image задач. — 2026-08-23: работа по pixel-space diffusion показала, что прямой large-scale pre-training в пикселях сходится медленнее; предложен переход latent-to-pixel во время post-training с заявленным ускорением end-to-end inference в 3.18–4.75 раза. — Найдено сегодня, 2026-09-03: MoFusion-репозиторий архивирован и read-only; HumanOmniV2 публикует веса, код и данные; для статьи 2608.16887 на момент проверки не привязаны модель, датасет или Space.
+Alibaba — the lines develop in parallel, not as sequential versions of one product. — 2022-12-11: MoFusion proposed a single pretrained diffusion Transformer for motion synthesis tasks, with cross-attention for different controls and a skeleton adapter. — 2025-07-09: HumanOmniV2 added context-first omni-modal reasoning: contextual and logical rewards, IntentBench, and an open research stack for video/audio/image tasks. — 2026-08-23: work on pixel-space diffusion showed that direct large-scale pre-training in pixels converges more slowly; a latent-to-pixel transition during post-training was proposed, with a claimed end-to-end inference speed-up of 3.18–4.75 times. — Found today, 2026-09-03: the MoFusion repository is archived and read-only; HumanOmniV2 publishes weights, code and data; for paper 2608.16887, no model, dataset or Space was linked at the time of checking.
 
 ## How to use this
 
 As of 2026-08-23, practitioners tracking Alibaba should treat the dated MoFusion, HumanOmniV2, and Latent-to-Pixel artifacts as a research lineage and verify each paper or repository directly before using it as implementation or deployment guidance.
 
-1. Если нужен работающий артефакт из этой линии, начните с HumanOmniV2: клонируйте авторский репозиторий и получите веса по его ссылкам на Hugging Face или ModelScope.
+1. If you need a working artifact from this line, start with HumanOmniV2: clone the author's repository and get the weights via its links to Hugging Face or ModelScope.
   — <https://github.com/HumanMLLM/HumanOmniV2>
-2. Для воспроизводимой оценки скачайте IntentBench, Daily-Omni и WorldSense, укажите пути к видео и запустите предоставленный distributed evaluation; пример использует 8 процессов.
+2. For reproducible evaluation, download IntentBench, Daily-Omni and WorldSense, specify the video paths and run the supplied distributed evaluation; the example uses 8 processes.
   — <https://github.com/HumanMLLM/HumanOmniV2>
-3. Для обучения скачайте long-CoT данные и указанные наборы, задайте JSON- и video-path в YAML-конфигах, затем выполняйте SFT, Stage 1 RL и Stage 2 RL в документированном порядке.
+3. For training, download the long-CoT data and the named sets, set the JSON and video paths in the YAML configs, then run SFT, Stage 1 RL and Stage 2 RL in the documented order.
   — <https://github.com/HumanMLLM/HumanOmniV2>
-4. Для нового text-to-image R&D используйте latent-space pre-training, затем отдельно адаптируйте модель к pixel space; это рецепт обучения, а не опубликованный готовый inference endpoint.
+4. For new text-to-image R&D, use latent-space pre-training, then adapt the model to pixel space separately; this is a training recipe, not a published ready inference endpoint.
   — <https://arxiv.org/pdf/2608.16887>
 
 ## Best practices
 
-- Для video/audio reasoning сначала формируйте полный мультимодальный контекст, затем отвечайте: работа специально нацелена на пропущенные визуальные и аудиальные сигналы.
+- For video/audio reasoning, first form the full multimodal context, then answer: the work specifically targets missed visual and audio signals.
   — <https://arxiv.org/pdf/2506.21277>
-- Не оценивайте HumanOmniV2 на одном удобном примере: используйте IntentBench вместе с Daily-Omni и WorldSense, предварительно проверив пути к видео.
+- Do not evaluate HumanOmniV2 on one convenient example: use IntentBench together with Daily-Omni and WorldSense, after checking the video paths in advance.
   — <https://github.com/HumanMLLM/HumanOmniV2>
-- Разделяйте права на код, веса и видео: код и модель заявлены под Apache-2.0, а самособранные видео имеют CC BY-NC-SA 4.0.
+- Separate the rights to code, weights and video: code and model are declared under Apache-2.0, while self-assembled videos carry CC BY-NC-SA 4.0.
   — <https://huggingface.co/PhilipC/HumanOmniV2>
-- Считайте IntentBench отдельным non-commercial/no-derivatives набором и проверяйте допустимость использования до обучения или коммерческого применения.
+- Treat IntentBench as a separate non-commercial/no-derivatives set and check the permissibility of use before training or commercial application.
   — <https://huggingface.co/datasets/PhilipC/IntentBench>
-- Для latent-to-pixel не переносите noise scale как теоретическую константу: авторы получили лучший результат при gamma=2 в своей установке и прямо требуют эмпирической калибровки.
+- For latent-to-pixel, do not carry the noise scale over as a theoretical constant: the authors got the best result at gamma=2 in their setup and explicitly require empirical calibration.
   — <https://arxiv.org/pdf/2608.16887>
 
 ## Superseded by this
 
-- 2023-02-28 — предположение, что MoFusion является активно поддерживаемым официальным implementation path, устарело: репозиторий архивирован и read-only.
-- 2025-07-01 — состояние HumanOmniV2 «только статья и часть кода» заменено опубликованными training/evaluation code, weights, IntentBench и training data.
-- Не установлено, что MoFusion, HumanOmniV2 и latent-to-pixel работа заменяют друг друга: это разные задачи и модальности, поэтому миграция между ними не является upgrade path.
+- 2023-02-28 — the assumption that MoFusion is an actively supported official implementation path is obsolete: the repository is archived and read-only.
+- 2025-07-01 — the state of HumanOmniV2 as "only the paper and part of the code" was replaced by published training and evaluation code, weights, IntentBench and training data.
+- It is not established that MoFusion, HumanOmniV2 and the latent-to-pixel work replace each other: these are different tasks and modalities, so migration between them is not an upgrade path.
 
 ## Still unknown
 
-- MoFusion, HumanOmniV2 и pixel-space работа связаны общей affiliation Alibaba, но первичные источники не показывают между ними единой модели, API или product roadmap.
-- Для статьи 2608.16887 не найден официальный код, веса, датасет или serving endpoint; практическая воспроизводимость требует самостоятельной реализации.
-- У HumanOmniV2 опубликованы training и evaluation workflow, но нет авторского end-user inference quickstart; generic Transformers snippet на Hugging Face не был независимо запущен.
-- Текущая совместимость архивного MoFusion с современными зависимостями и его пригодность для production не подтверждены.
+- MoFusion, HumanOmniV2 and the pixel-space work are linked by a common Alibaba affiliation, but the primary sources show no single model, API or product roadmap connecting them.
+- For paper 2608.16887, no official code, weights, dataset or serving endpoint was found; practical reproducibility requires independent implementation.
+- HumanOmniV2 has a published training and evaluation workflow, but no author end-user inference quickstart; the generic Transformers snippet on Hugging Face was not independently run.
+- The current compatibility of the archived MoFusion with modern dependencies and its suitability for production are not confirmed.
 
 ## Sources
 

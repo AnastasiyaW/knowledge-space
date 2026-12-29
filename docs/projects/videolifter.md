@@ -13,37 +13,37 @@ aliases: ["VideoLifter"]
 
 ## What it is
 
-VideoLifter — SfM-free фреймворк для исследователей 3D-реконструкции: принимает некалиброванные изображения из видео, использует DUSt3R и MASt3R для начальной геометрии, затем оптимизирует 3D Gaussian representation и выравнивает фрагменты в общую сцену. Возможности: оценка поз и структуры, реконструкция длинных видео по локальным окнам, novel-view synthesis. Мера: авторы заявляют сокращение времени обучения более чем на 82%. Вердикт: применять стоит на CUDA-окружении и подготовленных Tanks and Temples либо CO3D, ожидая исследовательский pipeline с обучением и оценкой.
+VideoLifter is an SfM-free framework for 3D reconstruction researchers: it takes uncalibrated images from a video, uses DUSt3R and MASt3R for the initial geometry, then optimizes a 3D Gaussian representation and aligns fragments into a common scene. Capabilities: pose and structure estimation, reconstruction of long videos through local windows, novel-view synthesis. Measure: the authors claim a reduction in training time of more than 82%. Verdict: worth applying in a CUDA environment with prepared Tanks and Temples or CO3D data, expecting a research pipeline with training and evaluation.
 
 ## Development line
 
-- **2025-01-09 — VideoLifter project website referenced.** Иерархическое stereo-выравнивание заменяет предварительно рассчитанные камеры и традиционный SfM при переходе от видео к 3D.
+- **2025-01-09 — VideoLifter project website referenced.** Hierarchical stereo alignment replaces precomputed cameras and traditional SfM in the move from video to 3D.
 - **2025-01-22 — VideoLifter GitHub repository referenced.** On 2025-01-22, a dated record linked the VITA-Group/VideoLifter GitHub repository and an earlier related The recorded link. This establishes a public source-repository reference in the project history, but does not establish repository version, release, commit, or feature status on that date.
 
 ## What changed
 
-2025-01-09 — опубликовано описание метода: иерархическое stereo-выравнивание заменяет предварительно рассчитанные камеры и традиционный SfM при переходе от видео к 3D. 2025-01-22 — появился официальный репозиторий воспроизведения с зависимостями, предобученным MASt3R checkpoint и отдельными скриптами для Tanks and Temples и CO3D.
+2025-01-09 — the method description was published: hierarchical stereo alignment replaces precomputed cameras and traditional SfM in the move from video to 3D. 2025-01-22 — an official reproduction repository appeared, with dependencies, a pretrained MASt3R checkpoint and separate scripts for Tanks and Temples and CO3D.
 
 ## How to use this
 
 From 2025-01-22, practitioners locating VideoLifter implementation material should begin with the linked VITA-Group/VideoLifter repository, using the 2025-01-09 website as the public project entry point and separately verifying version, license, and usage details.
 
-1. Клонируйте репозиторий с submodules и скачайте checkpoint MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric.pth в submodules/mast3r/checkpoints.
+1. Clone the repository with submodules and download the checkpoint MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric.pth into submodules/mast3r/checkpoints.
   — <https://github.com/VITA-Group/VideoLifter>
-2. Создайте conda-окружение с Python 3.10, PyTorch 2.1.0 и CUDA 11.8; затем установите requirements и два локальных CUDA-пакета.
+2. Create a conda environment with Python 3.10, PyTorch 2.1.0 and CUDA 11.8; then install the requirements and the two local CUDA packages.
   — <https://github.com/VITA-Group/VideoLifter>
-3. Подготовьте данные: Tanks and Temples в data/Tanks либо авторский CO3D preprocessing в data/co3d.
+3. Prepare the data: Tanks and Temples in data/Tanks, or the authors' CO3D preprocessing in data/co3d.
   — <https://github.com/VITA-Group/VideoLifter>
-4. Запустите scripts/train_tt.sh для Tanks and Temples или scripts/train_co3d.sh для CO3D; результаты предназначены для обучения и оценки 3D-реконструкции.
+4. Run scripts/train_tt.sh for Tanks and Temples or scripts/train_co3d.sh for CO3D; the results are intended for training and evaluating 3D reconstruction.
   — <https://github.com/VITA-Group/VideoLifter>
 
 ## Best practices
 
-- Клонируйте с --recursive: DUSt3R и MASt3R подключены как submodules, без них pipeline не воспроизводится.
+- Clone with --recursive: DUSt3R and MASt3R are attached as submodules, and without them the pipeline is not reproducible.
   — <https://github.com/VITA-Group/VideoLifter>
-- Используйте зафиксированные авторами версии Python, PyTorch и CUDA, а не произвольное современное окружение.
+- Use the Python, PyTorch and CUDA versions fixed by the authors, not an arbitrary modern environment.
   — <https://github.com/VITA-Group/VideoLifter>
-- Скомпилируйте CUDA kernels для RoPE из CroCo: авторы помечают это как необязательное, но настоятельно рекомендуемое ускорение.
+- Compile the CUDA kernels for RoPE from CroCo: the authors mark this as optional but strongly recommended acceleration.
   — <https://github.com/VITA-Group/VideoLifter>
 
 ## Superseded by this
@@ -52,8 +52,8 @@ From 2025-01-22, practitioners locating VideoLifter implementation material shou
 
 ## Still unknown
 
-- Не найдено датированного release-тега, пакета или модели VideoLifter после исходного репозитория; текущая документация описывает исследовательское воспроизведение, но не подтверждает поддержку произвольных пользовательских видео как готового продукта.
-- Для события 2025-01-22 GitHub README доступен, но его страница не указывает собственную дату конкретного изменения; поэтому детали окружения следует читать как текущее состояние официального репозитория, а не как доказательство того, что каждая из них была добавлена именно 22 января.
+- No dated release tag, package or model of VideoLifter after the original repository was found; the current documentation describes research reproduction and does not confirm support for arbitrary user videos as a finished product.
+- For the 2025-01-22 event, the GitHub README is available, but its page does not state the date of the specific change; so the environment details should be read as the current state of the official repository, not as proof that each of them was added specifically on 22 January.
 
 ## Sources
 

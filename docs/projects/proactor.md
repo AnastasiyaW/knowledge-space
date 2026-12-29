@@ -85,3 +85,35 @@ From 2025-07-09, test Proactor through its website, waitlist, and onboarding rou
 - **Subject:** `project:proactor`, thread `public-launch-and-access`, 2 dated events 2025-06-18 → 2025-07-09.
 - **Practical note:** From 2025-07-09, validate Proactor through its website, waitlist, and onboarding routes rather than treating it as an announced project.
 - **Confidence:** medium. The dated supersedes section marks what is obsolete.
+
+<!-- live-update:a013c6768bbdc1017eb2b44b72b9448d3f3a18bf9231d14a53ae25c140e8b6cb -->
+## 2025-06-18 — Proactor presents a real-time conversation assistant
+
+Proactor is an assistant for live transcription, summaries, task extraction and help during a conversation. The June materials gave mixed signals on access. The reviewed pages pointed to a waitlist, while the launch material invited users to try it.
+
+### Usage and practices
+
+- Open the homepage, select Get Started, and continue to the web-app login route. [Source](https://proactor.ai/)
+- Install the iPhone or iPad app from the App Store to use the mobile note-taking product. [Source](https://apps.apple.com/us/app/proactor-note-taking/id6747657380)
+- For product integration, select the API layers you need and submit the API-access application. [Source](https://proactor.ai/apiPage/)
+
+### What practitioners say
+
+- One Android user reported that a paid account did not work for them and that a refund was hard to get. Check a subscription purchase right away on the device you plan to use. (2026-10-21) [Source](https://play.google.com/store/apps/details?hl=en-US&id=ai.proactor.android)
+
+### Additional evidence
+
+- 2025-06-18: The official launch video showed use in meetings, classes and other conversations. It covered live transcription, summaries and task execution, and it invited viewers to try the product. This adds launch-day detail on capabilities beyond the waitlist description. [Source](https://www.youtube.com/watch?v=4XpaxsvIqHc)
+- 2025-06-18: A same-day Chinese report said the product had formally launched. It listed real-time transcription, summaries, task generation and information retrieval. It did not explain how access works, so it does not show general availability over the waitlist. [Source](https://news.aibase.com/zh/news/19045)
+
+### Superseded guidance (retained for history)
+
+- 2026-12-17 (observed): The 2025 waitlist URL is no longer a standalone waitlist endpoint. It redirects to the web-app login route. [Source](https://proactor.ai/waitlist/)
+
+### Limits and open questions
+
+- No public first-party changelog shows when the waitlist became general web or mobile access.
+- The reviewed public pages do not name the underlying AI model. They also give no verified current price schedule for the consumer product.
+- The evidence does not show whether all features are available in every country, on every platform, or in every subscription tier.
+
+<!-- Retained base: 9017ade0da5a0349f994216c1fda41c783d4695b; article blob: 09a80b13cdbba327531ac4e394c29216a0d566cb -->

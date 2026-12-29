@@ -13,7 +13,7 @@ aliases: ["Krea2 Filter Bypass"]
 
 ## What it is
 
-Krea2 Filter Bypass — LoRA `fedor_bypass.safetensors` для Krea 2: заявлены изменение двух компонентов `txtfusion.projector`, сохранение остальных десяти нулевыми и работа вместе с другими LoRA; предел — файл 1,024 байта, а утверждения о снятии ограничений и отсутствии дрейфа стиля не подтверждены независимым воспроизводимым тестом. Вердикт: это узкий community-эксперимент, а не официальный режим Krea или замена проверки правил платформы.
+Krea2 Filter Bypass is a LoRA `fedor_bypass.safetensors` for Krea 2: the stated change is to two components `txtfusion.projector`, with the other ten kept at zero and work together with other LoRAs; the limit is a file of 1,024 bytes, and claims about removing restrictions and absence of style drift are not confirmed by an independent reproducible test. Verdict: this is a narrow community experiment, not an official Krea mode or a replacement for checking platform rules.
 
 ## Development line
 
@@ -21,39 +21,39 @@ Krea2 Filter Bypass — LoRA `fedor_bypass.safetensors` для Krea 2: заяв�
 
 ## What changed
 
-2026-07-02 — опубликован Krea2 Filter Bypass [Fedor], FP32-файл `fedor_bypass.safetensors` для Krea 2 с дельтами только для столбцов 9 и 10.
+2026-07-02 — the Krea2 Filter Bypass [Fedor] was published, an FP32 file `fedor_bypass.safetensors` for Krea 2 with deltas only for columns 9 and 10.
 
 ## How to use this
 
 From 2026-07-02, practitioners should treat Krea2 Filter Bypass as having a public model-and-discussion record, while independently verifying the linked pages before relying on any claimed behavior or compatibility.
 
-1. Проверьте, разрешено ли использование такого изменения в вашем локальном, лицензированном пайплайне и по правилам модели; не переносите его в сервисы, где оно обходило бы обязательные ограничения.
+1. Check whether using such a change is permitted in your local, licensed pipeline and under the model's rules; do not transfer it to services where it would bypass mandatory restrictions.
   — <https://civitai.red/models/2746817/krea2-filter-bypass-fedor?modelVersionId=3089754>
-2. Для исследовательского воспроизведения зафиксируйте файл, хеш, базовую модель, seed, prompt и параметры генерации; исходник задаёт целевой ключ `diffusion_model.txtfusion.projector.diff` и две дельты.
+2. For research reproduction, record the file, hash, base model, seed, prompt and generation parameters; the source sets the target key `diffusion_model.txtfusion.projector.diff` and two deltas.
   — <https://github.com/CliffNodes/fedor_bypass/blob/main/build_fedor_bypass.py>
-3. Сравните базовый и изменённый запуск на одинаковом seed и полном наборе настроек; не переносите выводы о качестве с единичного изображения на рабочий пайплайн.
+3. Compare the base and modified runs on the same seed and a full set of settings; do not carry quality conclusions from a single image over to a working pipeline.
   — <https://www.reddit.com/r/StableDiffusion/comments/1ukh334/i_extracted_the_values_of_krea_2_safery_filters/>
 
 ## Best practices
 
-- Относитесь к заявлению об отсутствии дрейфа стиля как к гипотезе и проводите A/B-проверку на одинаковых seed и настройках: участники сравнения описывают варианты как близкие, но не идентичные.
+- Treat the claim of no style drift as a hypothesis and run an A/B check on the same seed and settings: commenters describe the variants as close but not identical.
   — <https://www.reddit.com/r/StableDiffusion/comments/1ul38ei/made_yet_another_bypass_filter_for_krea_2_this/>
-- Проверяйте содержимое и происхождение маленьких weight-файлов, а не только название: опубликованный генератор создаёт тензор `[1,12]` и заполняет лишь позиции 9 и 10.
+- Check the contents and origin of small weight files, not just the name: the published generator creates a tensor `[1,12]` and fills only positions 9 and 10.
   — <https://github.com/CliffNodes/fedor_bypass/blob/main/build_fedor_bypass.py>
-- Не складывайте неизвестные bypass-изменения с checkpoint или LoRA, где аналогичное изменение уже встроено: community-анализ отмечает, что сила и эффект зависят от prompt и стека.
+- Do not stack unknown bypass changes onto a checkpoint or LoRA in which a similar change is already built in: community analysis notes that strength and effect depend on the prompt and stack.
   — <https://www.reddit.com/r/StableDiffusion/comments/1ukh334/i_extracted_the_values_of_krea_2_safery_filters/>
 
 ## Superseded by this
 
-- 2026-07-18 — представление Fedor как функционально нового bypass относительно FilterBypass2 устарело: позднее описание сводит различие к точности значений, а не к новому механизму.
-- 2026-07-18 — рекомендация считать отсутствие влияния на стиль математически гарантированным не должна использоваться как эксплуатационное правило без независимого A/B-теста.
+- 2026-07-18 — the description of Fedor as a functionally new bypass relative to FilterBypass2 is outdated: a later description reduces the difference to the precision of values, not to a new mechanism.
+- 2026-07-18 — the recommendation to treat the absence of effect on style as mathematically guaranteed must not be used as an operating rule without an independent A/B test.
 
 ## Still unknown
 
-- Нет первичного источника от Krea, подтверждающего, что столбцы 9 и 10 являются именно механизмом safety filter или что изменение допустимо по лицензии и правилам использования.
-- Нет независимого воспроизводимого бенчмарка, подтверждающего заявленное отсутствие дрейфа стиля, улучшение prompt adherence либо превосходство FP32-варианта над FilterBypass2.
-- Дата 2026-07-18 является датой обновления страницы Civitai; точный журнал изменений, отдельный от текущего описания, недоступен.
-- Источники описывают один и тот же двухвекторный вариант и соседние bypass-файлы, а не две разные одноимённые разработки.
+- There is no primary source from Krea confirming that columns 9 and 10 are indeed the safety filter mechanism, or that the change is permitted by licence and usage rules.
+- There is no independent reproducible benchmark confirming the stated absence of style drift, improved prompt adherence, or superiority of the FP32 variant over FilterBypass2.
+- The date 2026-07-18 is the date of the Civitai page update; a precise changelog separate from the current description is not available.
+- The sources describe the same two-vector variant and neighbouring bypass files, not two different homonymous developments.
 
 ## Sources
 

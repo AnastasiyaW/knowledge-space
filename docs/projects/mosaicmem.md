@@ -13,7 +13,7 @@ aliases: ["MosaicMem"]
 
 ## What it is
 
-MosaicMem: исследовательская архитектура для video world models, которая хранит видеопатчи в 3D и возвращает их в нужной точке обзора; заявлены навигация, редактирование памяти, динамические события и авторегрессионный rollout. Показанная длина навигации — до двух минут; к 5 сентября 2026 года код на странице проекта всё ещё помечен «Coming», поэтому это не готовый инструмент для внедрения.
+MosaicMem is a research architecture for video world models that stores video patches in 3D and returns them at the required viewpoint; navigation, memory editing, dynamic events and autoregressive rollout are claimed. The navigation length shown is up to two minutes; as of 5 September 2026 the code on the project page is still marked "Coming", so this is not a ready tool for adoption.
 
 ## Development line
 
@@ -21,24 +21,24 @@ MosaicMem: исследовательская архитектура для vide
 
 ## What changed
 
-2026-03-19 — опубликована страница MosaicMem и представлен препринт arXiv:2603.17117 от 17 марта 2026 года: метод объединяет 3D-патчи с latent-conditioning, PRoPE и выравниванием памяти; авторы сравнивают его с GEN3C и Context-as-Memory.
+2026-03-19 — the MosaicMem page was published and the preprint arXiv:2603.17117 of 17 March 2026 was presented: the method combines 3D patches with latent conditioning, PRoPE and memory alignment; the authors compare it with GEN3C and Context-as-Memory.
 
-Дополнение к событию 2026-03-19: препринт был размещён на arXiv 17 марта 2026 года, а авторская запись на Hugging Face Papers датирована 19 марта 2026 года. Практический лимит, заявленный на странице проекта, — исследовательская навигация до двух минут, а не выпуск SDK или весов.
+Addition to the 2026-03-19 event: the preprint was posted on arXiv on 17 March 2026, and the authors' record on Hugging Face Papers is dated 19 March 2026. The practical limit stated on the project page is research navigation of up to two minutes, not a release of an SDK or weights.
 
 ## How to use this
 
 As of 2026-03-19, no supported workflow change follows from this record alone; practitioners should treat the linked MosaicMem webpage as a lead for future research, not as evidence of a capability, release, or adoption recommendation.
 
-1. Используйте страницу проекта и препринт как спецификацию метода: подготовьте видеогенератор с доступом к camera pose, представлению патчей и conditioning; готового официального кода, весов или API страница не предоставляет.
+1. Use the project page and the preprint as a specification of the method: prepare a video generator with access to camera pose, a patch representation and conditioning; the page provides no ready official code, weights or API.
   — <https://mosaicmem.github.io/mosaicmem/>
-2. Реализуйте или оцените схему как исследовательский pipeline: lift патчей в 3D, retrieval для целевого вида, patch-and-compose, затем генерация с PRoPE и alignment.
+2. Implement or evaluate the scheme as a research pipeline: lift patches into 3D, retrieve for the target view, patch-and-compose, then generate with PRoPE and alignment.
   — <https://arxiv.org/abs/2603.17117>
 
 ## Best practices
 
-- Не объявляйте MosaicMem готовой production-библиотекой: официальный проект указывает, что код появится позже; воспроизводимость требует собственной реализации либо будущего официального релиза.
+- Do not declare MosaicMem a ready production library: the official project states that the code will appear later; reproducibility requires your own implementation or a future official release.
   — <https://mosaicmem.github.io/mosaicmem/>
-- Оценивайте отдельно сохранение геометрии при возврате камеры и способность генерировать динамику: именно этот компромисс метод пытается улучшить относительно explicit- и implicit-memory baselines.
+- Evaluate separately the preservation of geometry when the camera returns and the ability to generate dynamics: this is the trade-off the method tries to improve over explicit- and implicit-memory baselines.
   — <https://arxiv.org/abs/2603.17117>
 
 ## Superseded by this
@@ -47,8 +47,8 @@ As of 2026-03-19, no supported workflow change follows from this record alone; p
 
 ## Still unknown
 
-- Официальные код, веса, лицензия, требования к вычислениям и воспроизводимый практический workflow не опубликованы на использованной странице проекта.
-- Не найдено последующего датированного официального события, которое меняло бы статус метода после 19 марта 2026 года.
+- Official code, weights, licence, compute requirements and a reproducible practical workflow are not published on the project page used.
+- No later dated official event was found that would change the method's status after 19 March 2026.
 
 ## Sources
 

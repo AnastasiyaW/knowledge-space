@@ -61,7 +61,6 @@ As of 2025-08-05, practitioners could locate OmniAvatar through its public repos
 
 ## Still unknown
 
-- The response schema does not contain event_findings and new_events fields; their confirmed facts sit in what_changed rather than separate structured objects.
 - Space SLA and stable interactive uptime remain unconfirmed: the page shows Running on Zero, and later user messages report a blank screen.
 - The official repository sets no production API, commercial support, or complete set of verified GPU configurations.
 

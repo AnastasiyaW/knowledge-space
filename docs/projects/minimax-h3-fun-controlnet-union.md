@@ -59,7 +59,6 @@ Evaluate the VideoX-Fun MiniMax H3 Fun example alongside MiniMax-H3-Fun-Controln
 
 ## Still unknown
 
-- `event_findings` and `new_events` were added as object extensions because the task requires them while the system JSON schema omits them.
 - Public release of the Hugging Face repository before 2026-08-24 remains unconfirmed; the commit page shows relative time instead of an ISO timestamp.
 - PR #15860 in ComfyUI remains open; confirming release support requires an upstream merge or release receipt.
 

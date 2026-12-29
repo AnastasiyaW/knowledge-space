@@ -84,3 +84,33 @@ From 2022-07-12, treat JWST first-image releases as the historical boundary betw
 - **Subject:** `project:james-webb-space-telescope`, thread `first-images-release`, 1 dated events 2022-07-12 → 2022-07-12.
 - **Practical note:** From 2022-07-12, treat JWST first-image releases as the historical boundary between commissioning and public scientific-observation delivery when describing the project’s operational maturity.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:56cd83000714663134a6041449c41164fd7996983fd2fa72e308fb9faf88c62c -->
+## 2022-07-12 — NASA releases Webb's first full-color science package
+
+NASA released five full-color Webb images and spectroscopic data. They include the SMACS 0723 deep field and observations of an exoplanet, nebulae and galaxies.
+
+### Usage and practices
+
+- Open the official First Images gallery, pick an image, and go to its detail page for downloads and metadata. [Source](https://science.nasa.gov/mission/webb/webbs-first-images/)
+- For analysis, pull the Webb observation from MAST, through its web or programmatic interface. [Source](https://jwst-docs.stsci.edu/accessing-jwst-data)
+- Start with calibrated MAST products. Reprocess uncalibrated data only when the science needs updated calibration or custom processing. [Source](https://jwst-docs.stsci.edu/getting-started-with-jwst-data)
+- Public color images are documented visual products. Read the image detail page before comparing instrument, filter or processing choices. [Source](https://science.nasa.gov/mission/webb/multimedia/images/)
+
+### Additional evidence
+
+- 2022-07-12: NASA described the release as five full-color images plus spectroscopic data. The SMACS 0723 deep field used 12.5 hours of observations. The other targets were WASP-96 b, the Southern Ring Nebula, Stephan's Quintet and the Carina Nebula. [Source](https://science.nasa.gov/missions/webb/nasa-reveals-webb-telescopes-first-images-of-unseen-universe/)
+
+### Subsequent developments
+
+- 2022-07-11: The SMACS 0723 deep-field image was unveiled before the wider first-images package. NASA identifies it as the deepest and sharpest infrared image of the distant universe available at that time. [Source](https://science.nasa.gov/mission/webb/webb-mission-timeline/)
+
+### Superseded guidance (retained for history)
+
+- 2022-07-12: The earlier state, in which Webb had not yet begun public science operations, is obsolete. [Source](https://science.nasa.gov/mission/webb/webb-mission-timeline/)
+
+### Limits and open questions
+
+- This is a historical release, not a continuing standalone tool, model or company product.
+
+<!-- Retained base: c5dc32ef4bc3e9400cac75745c7118c5a0230f5e; article blob: ad83c0ee1053dbf0299bda9e0b4cc673ffa8c909 -->

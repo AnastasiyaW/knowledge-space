@@ -13,15 +13,15 @@ aliases: ["Marionette"]
 
 ## What it is
 
-Marionette: пайплайн Alaya Lab для исследователей world models: ActionGPT и PoseGPT предсказывают 276-мерное артикулированное состояние, детерминированный bridge рендерит геометрию, а дообученный Wan2.2-Fun-5B-Control создаёт RGB-видео.
+Marionette is Alaya Lab's pipeline for world-model researchers: ActionGPT and PoseGPT predict a 276-dimensional articulated state, a deterministic bridge renders the geometry, and a fine-tuned Wan2.2-Fun-5B-Control produces the RGB video.
 
-- управление: подмена action token или trajectory root на уровне состояния;
-- запуск: два Python-окружения для stage 1 и stage 2;
-- границы: один вид монстра, сканы конкретных локаций и non-commercial research license.
+- control: substitution of an action token or trajectory root at the state level;
+- launch: two Python environments, one for stage 1 and one for stage 2;
+- limits: one monster appearance, scans of specific locations, and a non-commercial research license.
 
-Мера: опубликованный checkpoint observation весит 10.0 GB, а необходимая сторонняя базовая модель — около 23 GB.
+Measure: the published observation checkpoint weighs 10.0 GB, and the required third-party base model is about 23 GB.
 
-Вердикт: это воспроизводимый исследовательский pipeline, а не универсальный игровой движок или готовый сервис генерации видео.
+Verdict: this is a reproducible research pipeline, not a universal game engine or a ready-made video generation service.
 
 ## Development line
 
@@ -29,38 +29,37 @@ Marionette: пайплайн Alaya Lab для исследователей world
 
 ## What changed
 
-2026-08-13 — опубликованы project page, inference code, runtime assets и controllability demos; полный трёхступенчатый pipeline стал доступен для локального запуска. 2026-08-14 — на arXiv опубликована работа «Marionette: Predicting World States, Rendering Geometry, Painting Appearance»; она зафиксировала архитектуру и заявленные результаты контроля состояния. 2026-08-18 — материалы проекта, репозиторий, веса Hugging Face и демонстрация были собраны в одном выпуске; карточка весов уточняет точное имя базовой модели, размеры checkpoints, настройки inference и ограничения.
+2026-08-13 — the project page, inference code, runtime assets and controllability demos were published; the full three-stage pipeline became available for local launch. 2026-08-14 — the paper "Marionette: Predicting World States, Rendering Geometry, Painting Appearance" was published on arXiv; it recorded the architecture and the claimed state-control results. 2026-08-18 — the project materials, repository, Hugging Face weights and demo were assembled into one release; the weights card specifies the exact name of the base model, checkpoint sizes, inference settings and limitations.
 
 ## How to use this
 
 From 2026-08-18, practitioners should use the linked project page, repository, Hugging Face model page, and hosted space as the starting set for evaluating Marionette; capabilities, licensing, and reproduction steps still require source research before adoption.
 
-1. Клонировать репозиторий, загрузить веса Marionette и стороннюю базовую модель, затем запустить `bash run_demo.sh`.
+1. Clone the repository, download the Marionette weights and the third-party base model, then run `bash run_demo.sh`.
   — <https://huggingface.co/AlayaLab/Marionette>
-2. Для раздельного запуска создать render-окружение для stage 1 и Wan-окружение для stage 2; запустить `run_stage1_render.sh`, затем `run_stage2_wan.sh`.
+2. For a separate launch, create a render environment for stage 1 and a Wan environment for stage 2; run `run_stage1_render.sh`, then `run_stage2_wan.sh`.
   — <https://github.com/AlayaLab/Marionette>
-3. Держать checkpoint observation и его prompt одной парой; опубликованные настройки — 704×1280, 40 steps, guidance 6.0, 81-frame chunks, 30 fps.
+3. Keep the observation checkpoint and its prompt as one pair; the published settings are 704×1280, 40 steps, guidance 6.0, 81-frame chunks, 30 fps.
   — <https://huggingface.co/AlayaLab/Marionette>
 
 ## Best practices
 
-- Не объединять stage 1 и stage 2 в одно окружение: рендеру нужен Python 3.12 и EGL, а diffusion stage требует torch, diffusers и decord.
+- Do not merge stage 1 and stage 2 into one environment: rendering needs Python 3.12 and EGL, while the diffusion stage requires torch, diffusers and decord.
   — <https://github.com/AlayaLab/Marionette>
-- Фиксировать `TORCH_SEED` для воспроизводимости dynamics stage; сравнивать результаты на одной машине по равенству воспроизводимых артефактов, а не с переносимым хешем видео.
+- Fix `TORCH_SEED` for reproducibility of the dynamics stage; compare results on one machine by equality of reproducible artifacts, not by a portable video hash.
   — <https://github.com/AlayaLab/Marionette>
-- Не переносить action IDs между checkpoints: их смысл определяется словарём конкретной обучающей выборки.
+- Do not transfer action IDs between checkpoints: their meaning is defined by the vocabulary of the specific training set.
   — <https://huggingface.co/AlayaLab/Marionette>
-- Не применять модель к новой геометрии без нового terrain scan и не интерпретировать её как general character-motion model.
+- Do not apply the model to new geometry without a new terrain scan, and do not interpret it as a general character-motion model.
   — <https://huggingface.co/AlayaLab/Marionette>
 
 ## Superseded by this
 
-- 2026-08-13 — статус roadmap «pretrained weights uploading» устарел: модельная карточка AlayaLab/Marionette теперь перечисляет опубликованные checkpoints и инструкции загрузки.
+- 2026-08-13 — the roadmap status "pretrained weights uploading" is outdated: the AlayaLab/Marionette model card now lists the published checkpoints and upload instructions.
 
 ## Still unknown
 
 - Hugging Face Space `hugging-apps/marionette-world-model` returned an internal error during verification, so its live behaviour and maintenance status are unverified.
-- The supplied response schema has no `event_findings` or `new_events` fields. The event-specific addition for 2026-08-18 is therefore recorded in `what_changed`; separately dated 2026-08-13 and 2026-08-14 developments are also recorded there.
 
 ## Sources
 

@@ -56,7 +56,6 @@ As of 2026-06-03, start from the SANA Streaming project page to check official m
 ## Still unknown
 
 - The dated June event names no release commit and no day-specific announcement. We cannot independently pin the exact 2026-06-03 release scope beyond the June release notice and the 2026-05-28 paper date.
-- The supplied response schema lacks `event_findings` and `new_events` fields. We represent their verified content in `what_changed` and `supersedes`.
 
 ## Sources
 

@@ -83,10 +83,10 @@ jobs:
               echo "::warning file=$file::File name '$basename' should be kebab-case"
             fi
 
-            # Check for forbidden content - course/instructor references
+            # Check for forbidden content - course references ("instructor" is allowed: it is an ordinary word in education sources)
             forbidden_patterns=(
               "Udemy" "Coursera" "Stepik" "OTUS" "Karpov" "Geekbrains"
-              "Skillbox" "Нетология" "Яндекс Практикум" "instructor"
+              "Skillbox" "Нетология" "Яндекс Практикум"
               "this course" "in the course" "the lecturer"
             )
             for pattern in "${forbidden_patterns[@]}"; do

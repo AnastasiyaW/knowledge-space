@@ -13,49 +13,49 @@ aliases: ["Calibri"]
 
 ## What it is
 
-Calibri: open-source метод калибровки Diffusion Transformer для разработчиков text-to-image пайплайнов. — добавляет коэффициенты на выходах блоков DiT; — подбирает их CMA-ES по reward-модели; — поддерживает FLUX.1-dev, Stable Diffusion 3.5 и Qwen-Image. Лимит: готовые веса опубликованы только для FLUX.1-dev и Qwen-Image; официального hosted inference нет. Вывод: это инструмент для ускорения и настройки существующей DiT-модели, не новая базовая модель.
+Calibri: an open-source Diffusion Transformer calibration method for developers of text-to-image pipelines. — adds coefficients on the outputs of DiT blocks; — fits them with CMA-ES against a reward model; — supports FLUX.1-dev, Stable Diffusion 3.5 and Qwen-Image. Limit: ready weights are published only for FLUX.1-dev and Qwen-Image; there is no official hosted inference. Conclusion: this is a tool for accelerating and tuning an existing DiT model, not a new base model.
 
 ## Development line
 
-- **2026-03-29 — Calibri project resources became publicly discoverable.** 12B `v-gen-ai/flux-calibri-gates` и 20B `v-gen-ai/qwen-calibri`; статья была впервые отправлена в arXiv 2026-03-25.
+- **2026-03-29 — Calibri project resources became publicly discoverable.** 12B `v-gen-ai/flux-calibri-gates` and 20B `v-gen-ai/qwen-calibri`; the paper was first submitted to arXiv on 2026-03-25.
 
 ## What changed
 
-2026-03-29 — появились две готовые BF16-модели Calibri: 12B `v-gen-ai/flux-calibri-gates` и 20B `v-gen-ai/qwen-calibri`; статья была впервые отправлена в arXiv 2026-03-25. 2026-04-13 — опубликованы открытые calibration weights для FLUX.1-dev и Qwen-Image. 2026-07-29 — статья обновлена до arXiv v2; репозиторий не описывает отдельный новый runtime-релиз для этой редакции.
+2026-03-29 — two ready BF16 Calibri models appeared: 12B `v-gen-ai/flux-calibri-gates` and 20B `v-gen-ai/qwen-calibri`; the paper was first submitted to arXiv on 2026-03-25. 2026-04-13 — open calibration weights for FLUX.1-dev and Qwen-Image were published. 2026-07-29 — the paper was updated to arXiv v2; the repository does not describe a separate new runtime release for this revision.
 
 ## How to use this
 
 From 2026-03-29, practitioners should use the linked project page, repository, and Hugging Face collection as the starting points for evaluating Calibri; exact version and usage guidance remain unverified.
 
-1. Для готовой генерации с FLUX загрузите `v-gen-ai/flux-calibri-gates` через Diffusers в BF16 на CUDA и используйте 15 шагов, guidance scale 3.5 и базовое разрешение 512×512.
+1. For ready-made generation with FLUX, load `v-gen-ai/flux-calibri-gates` via Diffusers in BF16 on CUDA and use 15 steps, guidance scale 3.5 and a base resolution of 512×512.
   — <https://huggingface.co/v-gen-ai/flux-calibri-gates>
-2. Для готовой генерации с Qwen используйте `v-gen-ai/qwen-calibri` с указанным в model card custom pipeline; стартовые параметры — 15 шагов, `true_cfg_scale=4.0`, 512×512.
+2. For ready-made generation with Qwen, use `v-gen-ai/qwen-calibri` with the custom pipeline specified in the model card; the starting parameters are 15 steps, `true_cfg_scale=4.0`, 512×512.
   — <https://huggingface.co/v-gen-ai/qwen-calibri>
-3. Для собственной калибровки клонируйте репозиторий, создайте окружение через `uv sync`, запустите нужный reward server и стартуйте CMA-ES через Accelerate с конфигурацией из `configs/calibri.py`.
+3. For your own calibration, clone the repository, create the environment via `uv sync`, start the required reward server and launch CMA-ES via Accelerate with the configuration from `configs/calibri.py`.
   — <https://github.com/v-gen-ai/Calibri>
 
 ## Best practices
 
-- Начинайте с опубликованных весов и их штатных параметров, а не с обучения: для FLUX карточка задаёт 15 шагов, guidance scale 3.5 и 512×512.
+- Start from the published weights and their standard parameters, not from training: for FLUX the card sets 15 steps, guidance scale 3.5 and 512×512.
   — <https://huggingface.co/v-gen-ai/flux-calibri-gates>
-- При обучении сначала поднимите HPSv3 или Q-Align reward server; основной training script без выбранной reward-службы не является воспроизводимым запуском.
+- When training, first start the HPSv3 or Q-Align reward server; the main training script without the chosen reward service is not a reproducible run.
   — <https://github.com/v-gen-ai/Calibri>
-- Выбирайте гранулярность поиска по задаче: block scaling около 57 параметров, layer scaling около 76, gate scaling около 114.
+- Choose the search granularity by task: block scaling about 57 parameters, layer scaling about 76, gate scaling about 114.
   — <https://github.com/v-gen-ai/Calibri>
-- Проверяйте калибровку на своём validation dataset: запуск inference без `--prompt` генерирует валидационные изображения и считает reward-метрики.
+- Check the calibration on your own validation dataset: running inference without `--prompt` generates validation images and computes reward metrics.
   — <https://github.com/v-gen-ai/Calibri>
 
 ## Superseded by this
 
-- 2026-04-13 — для FLUX.1-dev и Qwen-Image устарело предположение, что Calibri можно получить только через самостоятельную CMA-ES-калибровку: опубликованы готовые calibration weights.
-- 2026-07-29 — arXiv v1 от 2026-03-25 заменён редакцией v2; содержание изменений между версиями в просмотренных источниках не раскрыто.
+- 2026-04-13 — for FLUX.1-dev and Qwen-Image, the assumption that Calibri can only be obtained through your own CMA-ES calibration is outdated: ready calibration weights have been published.
+- 2026-07-29 — arXiv v1 of 2026-03-25 was replaced by revision v2; the content of changes between versions is not disclosed in the sources reviewed.
 
 ## Still unknown
 
-- `event_findings`: 2026-03-29 — Hugging Face collection, updated 2026-03-27, уточняет, что релиз состоял из `v-gen-ai/flux-calibri-gates` (12B) и `v-gen-ai/qwen-calibri` (20B); arXiv v1 датирован 2026-03-25. Источники: https://huggingface.co/collections/v-gen-ai/calibri-models; https://arxiv.org/abs/2603.24800.
-- `new_events`: 2026-04-13 — открыты calibration weights для FLUX.1-dev и Qwen-Image. Источник: https://github.com/v-gen-ai/Calibri.
-- `new_events`: 2026-07-29 — arXiv v2 обновил статью; просмотренная запись не даёт списка содержательных различий с v1. Источник: https://arxiv.org/abs/2603.24800.
-- Автогенерируемый фрагмент Diffusers в карточке Qwen отличается от отдельного раздела Guide to run: второй указывает `makriot/qwen-calibri`, `custom_pipeline` и `trust_remote_code=True`. Нельзя подтвердить по просмотренным источникам, какой из двух путей сейчас является каноническим.
+- 2026-03-29 — the Hugging Face collection, updated 2026-03-27, clarifies that the release consisted of `v-gen-ai/flux-calibri-gates` (12B) and `v-gen-ai/qwen-calibri` (20B); arXiv v1 is dated 2026-03-25. Sources: https://huggingface.co/collections/v-gen-ai/calibri-models; https://arxiv.org/abs/2603.24800.
+- 2026-04-13 — open calibration weights for FLUX.1-dev and Qwen-Image. Source: https://github.com/v-gen-ai/Calibri.
+- 2026-07-29 — arXiv v2 updated the paper; the reviewed record gives no list of substantive differences from v1. Source: https://arxiv.org/abs/2603.24800.
+- The auto-generated Diffusers snippet in the Qwen card differs from the separate Guide to run section: the second specifies `makriot/qwen-calibri`, `custom_pipeline` and `trust_remote_code=True`. It cannot be confirmed from the reviewed sources which of the two paths is currently canonical.
 
 ## Sources
 

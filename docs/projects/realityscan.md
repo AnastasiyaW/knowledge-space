@@ -13,54 +13,53 @@ aliases: ["RealityScan"]
 
 ## What it is
 
-RealityScan — инструмент для создателей 3D-ассетов: мобильное приложение снимает объект серией фото и обрабатывает модель в облаке, настольная версия работает с фото и лазерными сканами. Мобильная версия требует iOS 16+ либо Android 7+ с ARCore; настольная бесплатна до $1 млн годовой выручки. Вердикт: для быстрого захвата объектов подходит мобильная версия, для точной съёмки и больших наборов данных нужен RealityScan Desktop.
+RealityScan is a tool for 3D asset creators: the mobile app captures an object as a series of photos and processes the model in the cloud; the desktop version works with photos and laser scans. The mobile version requires iOS 16+ or Android 7+ with ARCore; the desktop version is free up to $1 million in annual revenue. Verdict: the mobile version suits quick object capture; for precise capture and large datasets, RealityScan Desktop is needed.
 
 ## Development line
 
-- **2022-04-04 — RealityScan Beta Was Introduced.** Началась ограниченная бета мобильного RealityScan — 10 000 мест TestFlight, обработка фотографий в 3D-модель и экспорт через Sketchfab.
-- **2022-12-05 — RealityScan Reached Public Availability.** Приложение вышло из беты как бесплатная iOS/iPadOS-версия; на момент релиза Android ещё не поддерживался.
+- **2022-04-04 — RealityScan Beta Was Introduced.** A limited beta of the mobile RealityScan began — 10,000 TestFlight places, processing of photos into a 3D model and export via Sketchfab.
+- **2022-12-05 — RealityScan Reached Public Availability.** The app left beta as a free iOS/iPadOS version; at release Android was not yet supported.
 
 ## What changed
 
-2022-04-04: началась ограниченная бета мобильного RealityScan — 10 000 мест TestFlight, обработка фотографий в 3D-модель и экспорт через Sketchfab. 2022-12-05: приложение вышло из беты как бесплатная iOS/iPadOS-версия; на момент релиза Android ещё не поддерживался. 2023-06-20: мобильная версия стала доступна на Android и получила пошаговый workflow; Epic сообщила о более чем 200 000 загрузок iOS-версии. 2024-06-24: RealityScan Mobile 1.5 добавил локальную загрузку моделей, необязательную публикацию в Sketchfab и экспорт OBJ на iOS либо GLB на Android. 2025-06-17: профессиональный RealityCapture был переименован в RealityScan; RealityScan 2.0 стал настольным продуктом, а телефонное приложение — RealityScan Mobile. 2026-06-24: RealityScan 2.2 добавил аппаратно ускоренную реконструкцию на поддерживаемых AMD Radeon и Ryzen AI Max в Windows.
+2022-04-04: a limited beta of the mobile RealityScan began — 10,000 TestFlight places, processing of photos into a 3D model and export via Sketchfab. 2022-12-05: the app left beta as a free iOS/iPadOS version; at release Android was not yet supported. 2023-06-20: the mobile version became available on Android and gained a step-by-step workflow; Epic reported more than 200,000 downloads of the iOS version. 2024-06-24: RealityScan Mobile 1.5 added local model download, optional publishing to Sketchfab, and OBJ export on iOS or GLB on Android. 2025-06-17: the professional RealityCapture was renamed RealityScan; RealityScan 2.0 became the desktop product, and the phone app became RealityScan Mobile. 2026-06-24: RealityScan 2.2 added hardware-accelerated reconstruction on supported AMD Radeon and Ryzen AI Max on Windows.
 
 ## How to use this
 
 From 2022-12-05, practitioners could treat RealityScan as a publicly available mobile photogrammetry option rather than only a newly announced beta.
 
-1. Проверьте совместимость устройства: iOS 16+ либо Android 7+ с ARCore, затем установите приложение и войдите в Epic Games account.
+1. Check device compatibility: iOS 16+ or Android 7+ with ARCore, then install the app and sign in to an Epic Games account.
   — <https://dev.epicgames.com/documentation/realityscan-mobile/RealityScan-System-Requirements-and-Installation?lang=en-US>
-2. Создайте проект в Augmented Reality Mode и обойдите объект несколькими дугами на разной высоте; лимит съёмки — 300 кадров.
+2. Create a project in Augmented Reality Mode and go around the object in several arcs at different heights; the capture limit is 300 frames.
   — <https://dev.epicgames.com/documentation/realityscan-mobile/realityscan-step-by-step-guide>
-3. Просмотрите облако точек, ограничьте reconstruction region, запустите обработку и дождитесь статуса Processed.
+3. Review the point cloud, limit the reconstruction region, start processing and wait for the Processed status.
   — <https://dev.epicgames.com/documentation/realityscan-mobile/realityscan-step-by-step-guide>
-4. Откройте View/Edit Scan, кадрируйте результат и экспортируйте модель на устройство или отправьте её в Sketchfab.
+4. Open View/Edit Scan, crop the result and export the model to the device or send it to Sketchfab.
   — <https://dev.epicgames.com/documentation/realityscan-mobile/realityscan-step-by-step-guide>
-5. Для настольной обработки установите нужную версию через вкладку RealityScan в Epic Games Launcher.
+5. For desktop processing, install the required version via the RealityScan tab in the Epic Games Launcher.
   — <https://dev.epicgames.com/documentation/en-us/realityscan/getting-realityscan>
 
 ## Best practices
 
-- Держите объект в кадре минимум наполовину и обеспечьте высокий перекрывающийся охват со всех доступных сторон: невидимые в нескольких кадрах области не попадут в модель.
+- Keep the object in frame for at least half the frame and ensure high overlapping coverage from all available sides: areas that are invisible in several frames will not make it into the model.
   — <https://dev.epicgames.com/documentation/realityscan-mobile/realityscan-step-by-step-guide>
-- Не переключайтесь в другое приложение во время загрузки и первичного анализа, чтобы не прервать съёмочный workflow.
+- Do not switch to another app during upload and initial analysis, so as not to interrupt the capture workflow.
   — <https://dev.epicgames.com/documentation/realityscan-mobile/realityscan-step-by-step-guide>
-- Перед обработкой исключите фон и лишние точки reconstruction region: всё за границами области не реконструируется.
+- Before processing, exclude the background and extra points from the reconstruction region: everything outside the region is not reconstructed.
   — <https://dev.epicgames.com/documentation/realityscan-mobile/realityscan-step-by-step-guide>
-- Для контролируемой съёмки используйте Camera Control Mode и сохраняйте постоянные настройки света и вспышки в пределах одной сессии.
+- For controlled capture, use Camera Control Mode and keep constant lighting and flash settings within one session.
   — <https://dev.epicgames.com/documentation/realityscan-mobile/realityscan-mobile-1-6-release-notes?lang=en-US>
 
 ## Superseded by this
 
-- 2022-04-04: ограниченная TestFlight-бета и обещание будущего iOS Early Access заменены публичным мобильным приложением.
-- 2022-12-05: iOS-only статус устарел после Android-релиза 2023-06-20.
-- 2022-12-05: обязательный экспорт через Sketchfab устарел после RealityScan Mobile 1.5 от 2024-06-24, который добавил локальную загрузку моделей.
-- 2025-06-17: RealityCapture как актуальное имя настольного продукта заменён на RealityScan; старое имя осталось только для legacy-версий и лицензий.
+- 2022-04-04: the limited TestFlight beta and the promise of a future iOS Early Access were replaced by the public mobile app.
+- 2022-12-05: the iOS-only status is outdated after the Android release on 2023-06-20.
+- 2022-12-05: mandatory export via Sketchfab is outdated after RealityScan Mobile 1.5 of 2024-06-24, which added local model download.
+- 2025-06-17: RealityCapture as the current name of the desktop product was replaced by RealityScan; the old name remains only for legacy versions and licences.
 
 ## Still unknown
 
-- В заданной схеме ответа отсутствуют поля event_findings и new_events, поэтому дополнительные данные по событиям включены в what_changed и supersedes.
-- События 2022-04-04 и 2022-12-05 относятся к одной мобильной линии RealityScan; настольный RealityScan появился под этим именем только после переименования RealityCapture в 2025 году.
+- The events of 2022-04-04 and 2022-12-05 belong to one mobile line of RealityScan; the desktop RealityScan appeared under this name only after RealityCapture was renamed in 2025.
 
 ## Sources
 

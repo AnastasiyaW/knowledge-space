@@ -13,49 +13,49 @@ aliases: ["Seamless-Equirectangular LTX-2.3 LoRA"]
 
 ## What it is
 
-Seamless-Equirectangular LTX-2.3 LoRA — rank-128 адаптер для создания 360° equirectangular видео в LTX-2.3 через ComfyUI.
+Seamless-Equirectangular LTX-2.3 LoRA is a rank-128 adapter for creating 360° equirectangular video in LTX-2.3 through ComfyUI.
 
-Возможности:
+Capabilities:
 
-- text-to-video с триггером `Equirectangular`;
-- устранение шва через circular VAE и per-step latent roll;
-- обработка полюсов через EquiRoPE и геометрический CFG;
-- outpaint обычного видео до 360° через отдельный VR-Outpaint workflow.
+- text-to-video with the trigger `Equirectangular`;
+- seam removal through circular VAE and per-step latent roll;
+- pole handling through EquiRoPE and geometric CFG;
+- outpainting of an ordinary video to 360° through a separate VR-Outpaint workflow.
 
-Ограничение: LoRA обучали 15 000 шагов; базовая LTX-2.3 без неё, по заявлению автора, не формирует equirectangular-вывод, а hosted inference provider отсутствует.
+Limitation: the LoRA was trained for 15,000 steps; according to the author, the base LTX-2.3 without it does not produce equirectangular output, and no hosted inference provider exists.
 
-Вердикт: это практический локальный ComfyUI-пайплайн, а не самостоятельная облачная модель.
+Verdict: this is a practical local ComfyUI pipeline, not a standalone cloud model.
 
 ## Development line
 
-- **2026-07-07 — Public resources linked for Seamless-Equirectangular LTX-2.3 LoRA.** Seamless-Equirectangular LTX-2.3 LoRA и ComfyUI node pack. Карточка модели уточняет параметры адаптера: rank 128, 15 000 шагов, триггер `Equirectangular`; репозиторий уточняет, что LoRA отвечает за equirectangular-представление, а circular VAE и per-step roll закрывают шов. Последующие текущие README-материалы добавляют поддержку Krea2 и MiniMax H3, но первичные страницы не дают надёжной даты этих расширений, поэтому они не отнесены к отдельному датированному событию.
+- **2026-07-07 — Public resources linked for Seamless-Equirectangular LTX-2.3 LoRA.** Seamless-Equirectangular LTX-2.3 LoRA and a ComfyUI node pack. The model card specifies the adapter parameters: rank 128, 15,000 steps, trigger `Equirectangular`; the repository specifies that the LoRA handles the equirectangular representation, while circular VAE and per-step roll close the seam. Later current README materials add support for Krea2 and MiniMax H3, but the primary pages give no reliable date for these extensions, so they are not assigned to a separate dated event.
 
 ## What changed
 
-2026-07-07 — опубликован связанный комплект: Seamless-Equirectangular LTX-2.3 LoRA и ComfyUI node pack. Карточка модели уточняет параметры адаптера: rank 128, 15 000 шагов, триггер `Equirectangular`; репозиторий уточняет, что LoRA отвечает за equirectangular-представление, а circular VAE и per-step roll закрывают шов. Последующие текущие README-материалы добавляют поддержку Krea2 и MiniMax H3, но первичные страницы не дают надёжной даты этих расширений, поэтому они не отнесены к отдельному датированному событию.
+2026-07-07 — the linked set was published: Seamless-Equirectangular LTX-2.3 LoRA and a ComfyUI node pack. The model card specifies the adapter parameters: rank 128, 15,000 steps, trigger `Equirectangular`; the repository specifies that the LoRA handles the equirectangular representation, while circular VAE and per-step roll close the seam. Later current README materials add support for Krea2 and MiniMax H3, but the primary pages give no reliable date for these extensions, so they are not assigned to a separate dated event.
 
 ## How to use this
 
 From 2026-07-07, practitioners should treat the linked Hugging Face LoRA and ComfyUI extension as a paired starting point when evaluating seamless equirectangular LTX-2.3 workflows.
 
-1. Установите ComfyUI-Seamless-Equirectangular в каталог custom nodes ComfyUI и перезапустите ComfyUI.
+1. Install ComfyUI-Seamless-Equirectangular into the ComfyUI custom nodes directory and restart ComfyUI.
   — <https://github.com/Burgstall-labs/ComfyUI-Seamless-Equirectangular>
-2. Загрузите адаптер как обычный LTX-2.3 LoRA и добавьте в prompt слово `Equirectangular`.
+2. Load the adapter as a regular LTX-2.3 LoRA and add the word `Equirectangular` to the prompt.
   — <https://huggingface.co/TheBurgstall/Seamless-Equirectangular-LTX2.3-LoRA>
-3. Откройте приложенный T2V workflow и используйте node pack: он добавляет EquiRoPE, geometric CFG, per-step roll, circular VAE и wrapped noise.
+3. Open the attached T2V workflow and use the node pack: it adds EquiRoPE, geometric CFG, per-step roll, circular VAE and wrapped noise.
   — <https://huggingface.co/TheBurgstall/Seamless-Equirectangular-LTX2.3-LoRA>
-4. Для превращения перспективного ролика в 360° используйте отдельный VR-Outpaint workflow и ComfyUI-VR-Outpaint-Tools; этот LoRA применяется совместно с VR-Outpaint IC-LoRA.
+4. To turn a perspective clip into 360°, use the separate VR-Outpaint workflow and ComfyUI-VR-Outpaint-Tools; this LoRA is applied together with the VR-Outpaint IC-LoRA.
   — <https://huggingface.co/TheBurgstall/Seamless-Equirectangular-LTX2.3-LoRA>
 
 ## Best practices
 
-- Для LTX начните с LoRA + per-step roll + circular VAE: позиционные патчи являются улучшением геометрии, но не заменяют LoRA.
+- For LTX, start with the LoRA + per-step roll + circular VAE: positional patches improve geometry but do not replace the LoRA.
   — <https://github.com/Burgstall-labs/ComfyUI-Seamless-Equirectangular/blob/main/README.md>
-- При повторяющихся или зеркальных объектах не используйте `dual_average`; переключитесь на `random_per_step` либо отключите roll.
+- For repeating or mirrored objects, do not use `dual_average`; switch to `random_per_step` or disable the roll.
   — <https://github.com/Burgstall-labs/ComfyUI-Seamless-Equirectangular/blob/main/README.md>
-- Для быстрого панорамирования задайте `start_percent` 0.2–0.3, чтобы сначала зафиксировать структуру сцены, а затем лечить шов.
+- For fast panning, set `start_percent` to 0.2–0.3, so the scene structure is fixed first and the seam is treated afterwards.
   — <https://github.com/Burgstall-labs/ComfyUI-Seamless-Equirectangular/blob/main/README.md>
-- Не считайте latent или image seam blend исправлением несовпадающих объектов: это только узкий косметический fallback для остаточного цветового шва.
+- Do not treat a latent or image seam blend as a fix for mismatched objects: it is only a narrow cosmetic fallback for a residual color seam.
   — <https://github.com/Burgstall-labs/ComfyUI-Seamless-Equirectangular/blob/main/README.md>
 
 ## Superseded by this
@@ -64,9 +64,9 @@ From 2026-07-07, practitioners should treat the linked Hugging Face LoRA and Com
 
 ## Still unknown
 
-- Первичные страницы не дают надёжных дат для последующих Krea2 и MiniMax H3 расширений, поэтому они не оформлены как новые датированные события.
-- Заявления о качестве, production-использовании и сравнении компонентов исходят от автора проекта; независимой воспроизводимой оценки в использованных источниках нет.
-- The recorded link не был использован: страница не открылась через доступный веб-доступ.
+- The primary pages give no reliable dates for the later Krea2 and MiniMax H3 extensions, so they are not recorded as new dated events.
+- Claims about quality, production use and component comparison come from the project author; no independent reproducible evaluation exists in the sources used.
+- The recorded link was not used: the page did not open through the available web access.
 
 ## Sources
 

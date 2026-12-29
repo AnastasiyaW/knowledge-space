@@ -94,3 +94,33 @@ From 2023-03-01, practitioners could use the CutLER repository, MaskCut space, a
 - **Subject:** `project:cutler`, thread `cutler-development`, 2 dated events 2023-03-01 → 2024-03-11.
 - **Practical note:** From 2023-03-01, practitioners could use the CutLER repository, MaskCut space, and Colab resources to evaluate the project; from 2024-03-11, they should also consult the VideoCutLER documentation when their use case involves video.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:cafbf6f731bf36c5828cf4abf8a5f1d75759cee368c0277b7750c1ffb11c737f -->
+## 2023-03-01 — CutLER code and MaskCut workflow released
+
+CutLER released an unsupervised workflow. It makes MaskCut pseudo masks from unlabeled images. It then trains object detection and instance segmentation models on them.
+
+### Usage and practices
+
+- Follow the repository's installation instructions for its Python and Detectron2 environment. [Source](https://github.com/facebookresearch/CutLER)
+- Prepare unlabeled images. Then either use the provided pseudo-mask annotations or run the MaskCut preparation workflow. [Source](https://github.com/facebookresearch/CutLER)
+- Train, evaluate, or run inference with the matching configuration and checkpoint instructions. [Source](https://github.com/facebookresearch/CutLER)
+- For a faithful reproduction, keep the paper's MaskCut inputs and defaults. These are DINO ViT-B/8 features, 480-by-480 images, three MaskCut stages, and CRF post-processing. [Source](https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_Cut_and_Learn_for_Unsupervised_Object_Detection_and_Instance_Segmentation_CVPR_2023_paper.pdf#page=4)
+- Treat the pseudo masks as incomplete labels. The method's DropLoss is built so that detections of objects MaskCut missed are not penalized. [Source](https://openaccess.thecvf.com/content/CVPR2023/papers/Wang_Cut_and_Learn_for_Unsupervised_Object_Detection_and_Instance_Segmentation_CVPR_2023_paper.pdf#page=3)
+
+### Additional evidence
+
+- 2023-03-01: The associated preprint says CutLER stands for Cut-and-LEaRn. It names three components: MaskCut pseudo masks, DropLoss for missed objects, and iterative self-training. It reports more than 2.7 times the AP50 of prior work across 11 benchmarks. [Source](https://arxiv.org/abs/2301.11320)
+
+### Subsequent developments
+
+- 2023-08-28: VideoCutLER extended the line to unsupervised multi-instance video segmentation. It uses pseudo masks and synthesized videos. It works without optical flow or natural-video training data. [Source](https://arxiv.org/abs/2308.14710)
+
+### Limits and open questions
+
+- No qualified public practitioner discussion was kept.
+- The public sources reviewed do not establish a current commitment to maintain or support the repository.
+
+
+
+<!-- Retained base: 1523c64d8c629a1fd1e5e1c4f0362cc2e7bc0a70; article blob: 870a9af1519250e064224e4d00a170594ad490a9 -->

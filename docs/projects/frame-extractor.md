@@ -13,7 +13,7 @@ aliases: ["Frame Extractor"]
 
 ## What it is
 
-Frame Extractor — локальный GUI и CLI для превращения видео в последовательность кадров для SfM и Gaussian Splatting. — адаптирует плотность кадров к движению камеры; — поддерживает фиксированный интервал, выбранные участки таймлайна и ручной экспорт; — сохраняет JPEG/PNG, CSV-манифест, настройки и summary рядом с кадрами. Текущий тестовый релиз — v0.2.0-rc.2; macOS Apple Silicon остаётся основной вручную протестированной платформой. Вердикт: для подготовки видеосъёмки к 3D-реконструкции используйте новый C++ GUI-проект, а не исходный Python CLI.
+Frame Extractor is a local GUI and CLI for turning video into a sequence of frames for SfM and Gaussian Splatting. - adapts frame density to camera motion; - supports a fixed interval, selected regions of the timeline and manual export; - saves JPEG/PNG, a CSV manifest, settings and a summary next to the frames. The current test release is v0.2.0-rc.2; macOS Apple Silicon remains the main manually tested platform. Verdict: for preparing video footage for 3D reconstruction, use the new C++ GUI project, not the original Python CLI.
 
 ## Development line
 
@@ -21,40 +21,38 @@ Frame Extractor — локальный GUI и CLI для превращения 
 
 ## What changed
 
-2026-08-15 — исходный Python Frame Extractor получил переработку конвейера таймингов, более строгие тесты, timestamped-манифесты кадров и обязательное извлечение последнего успешно обработанного кадра. 2026-08-21 — Frame Extractor был доступен как Python-инструмент, который отслеживает регулярную сетку точек через dense OpenCV DIS optical flow и выбирает keyframes по накопленному смещению и потере точек. 2026-09-05 — исходный репозиторий помечен как проект, дальнейшая разработка которого перенесена в Adaptive Frame Extractor: кроссплатформенное приложение на C++20 с GUI, CLI, регионами таймлайна и готовыми пакетами.
+2026-08-15 — the original Python Frame Extractor got a reworked timing pipeline, stricter tests, timestamped frame manifests and mandatory extraction of the last successfully processed frame. 2026-08-21 — Frame Extractor was available as a Python tool that tracks a regular grid of points via dense OpenCV DIS optical flow and selects keyframes by accumulated displacement and point loss. 2026-09-05 — the original repository is marked as a project whose further development has moved to Adaptive Frame Extractor: a cross-platform C++20 application with a GUI, CLI, timeline regions and ready-made packages.
 
 ## How to use this
 
 As of 2026-08-21, practitioners should treat the linked Frame Extractor repository as the dated project reference to inspect before relying on its workflow; its capabilities and release status remain unverified.
 
-1. Откройте Adaptive Frame Extractor, перетащите видео и выберите каталог результата.
+1. Open Adaptive Frame Extractor, drag in the video and choose the output directory.
   — <https://github.com/morishuz/adaptive-frame-extractor>
-2. Выберите Low, Medium или High для адаптивного отбора либо fixed interval, при необходимости отметьте нужные регионы на таймлайне.
+2. Choose Low, Medium or High for adaptive selection, or a fixed interval; if needed, mark the required regions on the timeline.
   — <https://github.com/morishuz/adaptive-frame-extractor>
-3. Выберите JPEG либо PNG и запустите extraction; используйте keyframes.csv и summary.txt как манифест входа в COLMAP или Gaussian Splatting.
+3. Choose JPEG or PNG and run the extraction; use keyframes.csv and summary.txt as the input manifest for COLMAP or Gaussian Splatting.
   — <https://github.com/morishuz/adaptive-frame-extractor>
-4. Для автоматизации запустите CLI: ./build/release/frame-extractor input.mp4 --output-dir output.
+4. For automation, run the CLI: ./build/release/frame-extractor input.mp4 --output-dir output.
   — <https://github.com/morishuz/adaptive-frame-extractor>
 
 ## Best practices
 
-- Для неравномерного движения камеры начинайте с adaptive preset: фиксированный интервал создаёт дубли на остановках и может оставить недостаточное перекрытие при быстром движении.
+- For uneven camera motion, start with the adaptive preset: a fixed interval creates duplicates at stops and may leave insufficient overlap during fast motion.
   — <https://github.com/morishuz/adaptive-frame-extractor>
-- Ограничивайте извлечение полезными регионами таймлайна и сохраняйте CSV-манифест вместе с изображениями, чтобы реконструкцию можно было воспроизвести.
+- Limit extraction to useful timeline regions and keep the CSV manifest together with the images, so that the reconstruction can be reproduced.
   — <https://github.com/morishuz/adaptive-frame-extractor>
-- В legacy CLI явно передавайте configs/default.yaml для воспроизводимого запуска; параметры DIS, сетки, оценки движения и порогов собраны в одном YAML.
+- In the legacy CLI, always pass configs/default.yaml explicitly for a reproducible run; the DIS, grid, motion estimation and threshold parameters are collected in one YAML file.
   — <https://github.com/morishuz/frame-extractor>
 
 ## Superseded by this
 
-- 2026-09-05 — рекомендация устанавливать и развивать Python-проект через uv устарела для новых пользователей: сам репозиторий направляет дальнейшую разработку в Adaptive Frame Extractor.
-- 2026-09-05 — Python-only запуск с настройкой окружения заменён готовым кроссплатформенным GUI-приложением; legacy CLI остаётся применимым для существующих скриптов.
+- 2026-09-05 — the recommendation to install and develop the Python project via uv is obsolete for new users: the repository itself directs further development to Adaptive Frame Extractor.
+- 2026-09-05 — the Python-only run with environment setup has been replaced by a ready-made cross-platform GUI application; the legacy CLI remains usable for existing scripts.
 
 ## Still unknown
 
-- Для даты 2026-08-21 нет отдельного датированного первоисточника помимо ссылки на исходный репозиторий; поэтому event_findings намеренно пуст. Даты запуска Adaptive Frame Extractor и v0.2.0-rc.2 не удалось подтвердить через доступную страницу GitHub Releases.
-- event_findings=[]
-- new_events=[{"date":"2026-08-15","source_date":"2026-08-15","summary":"Исходный Python-проект получил refactor timing pipeline, расширенное покрытие тестами, timestamped keyframe manifests и final-frame extraction.","source_url":"https://github.com/morishuz/frame-extractor/commits/main/"},{"date":"2026-09-05","source_date":"2026-09-05","summary":"Текущая документация исходного проекта направляет новых пользователей в Adaptive Frame Extractor, кроссплатформенный C++20 GUI и CLI с локальной обработкой.","source_url":"https://github.com/morishuz/frame-extractor"}]} еицassistant to=developer? no. We gave invalid JSON! I inadvertently fields `
+- For the date 2026-08-21 there is no separate dated primary source besides the link to the original repository; no dated finding is recorded for it. The launch dates of Adaptive Frame Extractor and v0.2.0-rc.2 could not be confirmed via the available GitHub Releases page.
 
 ## Sources
 

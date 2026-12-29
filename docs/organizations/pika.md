@@ -1,12 +1,12 @@
 ---
-title: Pika
+title: "Pika (company)"
 category: projects
 date: 2025-02-07
 tags: [pika, pika-product-development, pika_camera_control, pikadditions, project]
-aliases: ["Pika", "Pika AI Selves"]
+aliases: ["Pika (company)", "Pika AI Selves"]
 ---
 
-# Pika
+# Pika (company)
 
 **Development line:** `project:pika` · thread `pika-product-development`  
 **Last event:** 2025-02-07 · 2 dated since 2023-09-12 · **Researched:** not yet · confidence: unresearched

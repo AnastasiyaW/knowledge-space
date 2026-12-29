@@ -13,7 +13,7 @@ aliases: ["Awesome Harness Engineering"]
 
 ## What it is
 
-Awesome Harness Engineering — curated GitHub-список для инженеров агентных систем, а не runtime или модель. Возможности: навигация по loop, планированию, контексту, инструментам, MCP, правам, памяти, оркестрации, проверке, наблюдаемости и sandboxing; готовые AGENTS.md, PLAN.md, IMPLEMENT.md и checklist-шаблоны. Ограничение: репозиторий не выпускает версий и не заменяет проверку первичных источников. Вердикт: использовать как карту решений и стартовых артефактов, затем валидировать выбранный подход в собственном runtime.
+Awesome Harness Engineering is a curated GitHub list for engineers of agent systems, not a runtime or a model. Capabilities: navigation by loop, planning, context, tools, MCP, permissions, memory, orchestration, verification, observability and sandboxing; ready-made AGENTS.md, PLAN.md, IMPLEMENT.md and checklist templates. Limit: the repository does not publish versions and does not replace checking primary sources. Verdict: use it as a map of solutions and starter artifacts, then validate the chosen approach in your own runtime.
 
 ## Development line
 
@@ -21,43 +21,47 @@ Awesome Harness Engineering — curated GitHub-список для инжене�
 
 ## What changed
 
-2026-07-06 — список был зафиксирован как отдельный каталог ресурсов по harness engineering; он уже агрегировал материалы о контексте, инструментах, планировании, правах, памяти, верификации и sandboxing.
+2026-07-06 — the list was recorded as a separate catalogue of resources on harness engineering; it already aggregated materials on context, tools, planning, permissions, memory, verification and sandboxing.
 
 ## How to use this
 
 As of 2026-07-06, practitioners should use the linked GitHub repository as the discoverable entry point for Awesome Harness Engineering, while verifying its contents before relying on any specific capability or revision.
 
-1. Откройте README и выберите раздел по наблюдаемой проблеме: loop, context, tools, permissions, memory, orchestration, verification или observability.
+1. Open the README and pick a section for the problem you observe: loop, context, tools, permissions, memory, orchestration, verification or observability.
   — <https://github.com/ai-boost/awesome-harness-engineering>
-2. Для нового или длинного агентного задания возьмите подходящий шаблон: AGENTS.md для правил среды, PLAN.md для milestones и проверок, IMPLEMENT.md для решений и отклонений.
+2. For a new or long agent task, take a suitable template: AGENTS.md for environment rules, PLAN.md for milestones and checks, IMPLEMENT.md for decisions and deviations.
   — <https://github.com/ai-boost/awesome-harness-engineering>
-3. Перед добавлением ресурса или принятием рекомендации проверьте, что она решает конкретную проблему harness, а не является общим материалом о модели.
+3. Before adding a resource or accepting a recommendation, check that it solves a specific harness problem and is not general material about a model.
   — <https://github.com/ai-boost/awesome-harness-engineering/blob/main/CONTRIBUTING.md>
 
 ## Best practices
 
-- Строить список компонентов вокруг конкретного ограничения агента и убирать scaffolding, когда его предпосылка перестаёт быть верной.
+- Build the list of components around a specific agent constraint, and remove scaffolding when its premise stops being true.
   — <https://github.com/ai-boost/awesome-harness-engineering>
-- Принимать только технически содержательные, переносимые по принципу ресурсы; не включать общие ML-работы, нерелевантные model benchmarks и маркетинговые анонсы.
+- Accept only technically substantive resources that transfer across cases; do not include general ML papers, irrelevant model benchmarks and marketing announcements.
   — <https://github.com/ai-boost/awesome-harness-engineering/blob/main/CONTRIBUTING.md>
-- Проверять ссылки регулярно: репозиторий содержит скрипт с ограничением одновременных запросов, таймаутом и повторными попытками.
+- Check links regularly: the repository contains a script with a limit on concurrent requests, a timeout and retries.
   — <https://github.com/ai-boost/awesome-harness-engineering/blob/main/verify_urls.py>
 
 ## Superseded by this
 
-- 2026-08-12 и ранее — статичная трактовка каталога как неизменного списка устарела: история коммитов показывает регулярные точечные добавления ресурсов в Skills & MCP, Evals & Verification, Context и другие разделы.
-- 2026-09-01 — представление каталога как только набора ссылок неполно: в нём поддерживаются также шаблоны рабочих артефактов и критерии их внесения.
+- 2026-08-12 and earlier — the static reading of the catalogue as an unchanging list is outdated: commit history shows regular point additions of resources in Skills & MCP, Evals & Verification, Context and other sections.
+- 2026-09-01 — presenting the catalogue as just a set of links is incomplete: it also supports templates for working artifacts and criteria for their inclusion.
 
 ## Still unknown
 
-- Точная причина появления ссылки 2026-07-06 не подтверждена автором репозитория: первичный GitHub-интерфейс в доступной выдаче не показал commit, связанный именно с этим днём.
-- Сторонние снимки расходятся по дате создания: один указывает 2026-07-05/06 как раннее появление в каталоге, другой называет создание 2026-03-29. Поэтому создание репозитория не приписано событию 2026-07-06.
-- Числа stars, forks и commits быстро меняются и не являются стабильной характеристикой для выбора инструмента.
-- Репозиторий не публикует GitHub Releases; изменения следует отслеживать по истории коммитов, а не по версиям.
-- Тема едина: все найденные материалы описывают один curated list, а не отдельный агентный runtime.
-- Нельзя утверждать, что каждая внешняя ссылка в каталоге остаётся доступной: наличие verify_urls.py показывает механизм проверки, но не предоставляет свежий полный результат.
-- event_findings: [{"event_date":"2026-07-06","finding":"Сторонний каталог зафиксировал первое появление проекта 2026-07-06 08:01:15 и последний commit 2026-07-05 13:48:11; это уточняет, что событие относится к раннему распространению уже существующего списка, а не к подтверждённому релизу.","source_date":"2026-07-06","source_url":"https://devlive.org/project/ai-boost/awesome-harness-engineering"},{"event_date":"2026-07-06","finding":"Снимок аудита, созданный 2026-07-07, записал 2,861 stars, 294 forks и 88 открытых pull requests; это исторический snapshot, а не текущие показатели.","source_date":"2026-07-07","source_url":"https://huggingface.co/datasets/cy0307/awesome-loop-engineering/blob/refs%2Fpr%2F3/data/resource_source_audit.csv"}]
-- new_events: [{"date":"2026-08-07","summary":"Добавлены ruvnet/metaharness в Generators & Meta-Harnesses и addyosmani/agent-skills в Skills & MCP; каталог расширился в направлении оптимизации harness и переносимых skills.","source_url":"https://github.com/ai-boost/awesome-harness-engineering/commits/main"},{"date":"2026-08-16","summary":"В раздел Evals & Verification добавлен Accio-org/RealReplicaBench; проверка агентного поведения стала отдельным поддерживаемым направлением обновления списка.","source_url":"https://github.com/ai-boost/awesome-harness-engineering/commits/main"},{"date":"2026-08-22","summary":"Добавлен zero-trust guide Google для ADK в раздел безопасности и прав; безопасность обновляется вместе с ресурсами по runtime и orchestration.","source_url":"https://github.com/ai-boost/awesome-harness-engineering/commits/main"},{"date":"2026-09-01","summary":"Добавлен HarnessRouter в Task Runners & Orchestration; каталог продолжал получать новые практические runtime-ресурсы после исходного события.","source_url":"https://github.com/ai-boost/awesome-harness-engineering/commits/main"}]
+- The exact reason for the link appearing on 2026-07-06 is not confirmed by the repository author: the primary GitHub interface in the available results did not show a commit tied to that specific day.
+- Third-party snapshots disagree on the creation date: one gives 2026-07-05/06 as the early appearance in the catalogue, another gives creation as 2026-03-29. Therefore repository creation is not attributed to the 2026-07-06 event.
+- Star, fork and commit counts change quickly and are not a stable characteristic for choosing a tool.
+- The repository does not publish GitHub Releases; track changes through commit history, not versions.
+- The topic is single: all materials found describe one curated list, not a separate agent runtime.
+- It cannot be claimed that every external link in the catalogue remains available: the presence of verify_urls.py shows the checking mechanism, but does not provide a fresh full result.
+- 2026-07-06 — A third-party catalogue recorded the project's first appearance on 2026-07-06 08:01:15 and the last commit on 2026-07-05 13:48:11; this clarifies that the event concerns the early spread of an already existing list, not a confirmed release ([source](https://devlive.org/project/ai-boost/awesome-harness-engineering)).
+- 2026-07-06 — An audit snapshot created on 2026-07-07 recorded 2,861 stars, 294 forks and 88 open pull requests; this is a historical snapshot, not current figures ([source](https://huggingface.co/datasets/cy0307/awesome-loop-engineering/blob/refs%2Fpr%2F3/data/resource_source_audit.csv)).
+- 2026-08-07 — Added ruvnet/metaharness to Generators & Meta-Harnesses and addyosmani/agent-skills to Skills & MCP; the catalogue expanded toward harness optimization and portable skills ([source](https://github.com/ai-boost/awesome-harness-engineering/commits/main)).
+- 2026-08-16 — Added Accio-org/RealReplicaBench to Evals & Verification; checking agent behaviour became a separately maintained direction of the list update ([source](https://github.com/ai-boost/awesome-harness-engineering/commits/main)).
+- 2026-08-22 — Added Google's zero-trust guide for ADK to the security and permissions section; security is updated together with runtime and orchestration resources ([source](https://github.com/ai-boost/awesome-harness-engineering/commits/main)).
+- 2026-09-01 — Added HarnessRouter to Task Runners & Orchestration; the catalogue kept receiving new practical runtime resources after the original event ([source](https://github.com/ai-boost/awesome-harness-engineering/commits/main)).
 
 ## Sources
 

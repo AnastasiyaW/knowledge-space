@@ -100,3 +100,34 @@ From 2026-03-27, practitioners may use CapCut’s AI Creator Home as a discovery
 - **Subject:** `project:capcut`, thread `ai-creator-home`, 1 dated events 2026-03-27 → 2026-03-27.
 - **Practical note:** From 2026-03-27, practitioners may use CapCut’s AI Creator Home as a discovery point for its AI-creator offering, but should verify any capability or workflow directly because this line contains no researched product details.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:61fd378780e98b10e1eae98dddfb685e0b0bbbd4764eb5de871de4ec9da25139 -->
+# CapCut’s ChatGPT plugin launches for U.S. users
+
+CapCut’s ChatGPT plugin helps U.S. users create and edit video drafts from prompts or uploaded footage.
+
+CapCut can generate or organize video material, build an editable draft, suggest templates and open the project in CapCut for timeline editing.
+
+### Usage and practices
+
+- On desktop, open ChatGPT, switch to Codex mode, paste CapCut’s setup prompt and authorize your CapCut account. [Source](https://www.capcut.com/resource/how-to-use-capcut-in-chatgpt)
+- In the U.S. Plugins panel, find and install CapCut, authorize the account, then attach footage or describe the video. [Source](https://www.capcut.com/resource/how-to-use-capcut-in-chatgpt)
+- Give the topic, length, style and format, or provide clips. Review the first draft, request changes, then open the project in CapCut to edit the timeline or export it. [Source](https://www.capcut.com/tools/capcut-x-codex)
+- When relevant, specify the subject, style, pacing, structure, aspect ratio and target platform. Review the editable draft instead of treating the first result as final. [Source](https://www.capcut.com/tools/capcut-x-codex)
+- Authorize the account before requesting timeline work. One practitioner also recommends starting a fresh task if setup stalls. [Source](https://www.reddit.com/r/ContentCreators/comments/1xgp3sy/how_to_get_the_capcut_plugin_working_on_codex_fix/)
+
+### What practitioners say
+
+- Users report authorization and setup stalls. One practitioner recommends completing authorization first and trying a fresh task. Commenters say popup or tracking blockers can interrupt the redirect. (2026-10-27) [Source](https://www.reddit.com/r/ContentCreators/comments/1xgp3sy/how_to_get_the_capcut_plugin_working_on_codex_fix/)
+
+### Additional evidence
+
+- 2026-12-01: The official product page says the plugin accepts a text prompt or uploaded footage, creates an editable CapCut timeline and supports conversational changes. These include reordering clips, replacing media, adjusting timing, captions, effects and music. The plugin-store route is U.S.-only. [Source](https://www.capcut.com/tools/capcut-x-codex)
+
+### Limits and open questions
+
+- Public CapCut material calls the experience “CapCut in ChatGPT” or “CapCut × Codex”. It does not establish “AI Creator Home” as a formal product name.
+- No public first-party source reviewed states the underlying image or video model names, a fixed price, fixed credit cost or a universal usage limit.
+- The U.S.-only statement applies to the plugin-store route. Availability and feature scope can vary by app surface, account and region.
+
+<!-- Retained base: 335f4674ca4089c2c956d338df171f093d8192bb; article blob: f7e8a8d177e6277a703d6a5048d168d88d3b83e8 -->

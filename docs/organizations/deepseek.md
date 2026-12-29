@@ -87,3 +87,77 @@ From 2025-09-03, practitioners distributing DeepSeek-generated material should v
 - **Subject:** `organization:deepseek`, thread `deepseek-product-and-governance`, 1 dated events 2025-09-03 → 2025-09-03.
 - **Practical note:** From 2025-09-03, practitioners distributing DeepSeek-generated material should verify whether visible AI-origin labeling applies before publication, using current primary documentation to confirm the policy's scope and implementation.
 - **Confidence:** medium. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:d5f6e25dcc2866d67cbad5fc751aee84878deea99040c3620314db827151c4fc -->
+## 2026-10-22 — DeepSeek secures $15 billion round at $100 billion valuation
+
+DeepSeek reportedly closed a $15 billion financing round at an estimated $100 billion valuation. The money goes to compute expansion and next-generation model training, to rival US frontier labs.
+
+## 2026-10-22 — DeepSeek raises $15 billion following US federal deployment restrictions
+
+DeepSeek raised $15 billion shortly after US federal civilian agencies were ordered to stop using its models. The order cited national security.
+
+### Usage and practices
+
+- Regulatory check: review regional rules and federal compliance directives before putting the DeepSeek API or model weights into institutional workflows. [Source](https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/)
+- Independent infrastructure: run commercial API access or private compute clusters on independent infrastructure, so operations continue. [Source](https://www.bloomberg.com/news/articles/2026-10-22/deepseek-raises-15-billion-in-challenge-to-leading-us-labs)
+- Isolated pipelines: keep deployment pipelines of Chinese-headquartered model providers apart from federal and regulated Western data environments, to comply with public procurement restrictions. [Source](https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/)
+
+### Additional evidence
+
+- 2026-10-22: TechCrunch reports that the $15 billion arrived right after US federal directives ordered civilian agencies to remove DeepSeek models from government networks over national security concerns. The report sets capital consolidation at home against growing compliance barriers abroad. [Source](https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/)
+- 2026-10-22: Bloomberg reports that the round values DeepSeek at about $100 billion. Founder Liang Wenfeng says the money goes to training frontier models and expanding compute, to compete directly with leading US AI labs. [Source](https://www.bloomberg.com/news/articles/2026-10-22/deepseek-raises-15-billion-in-challenge-to-leading-us-labs)
+
+### Superseded guidance (retained for history)
+
+- 2026-10-22: DeepSeek models and services could be deployed in US public sector environments without federal civilian agency restriction. [Source](https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/)
+
+### Limits and open questions
+
+- The page title, 'DeepSeek product and AI-content governance', covers two different areas. One is product and content moderation governance. The other is corporate equity financing and international regulatory sanctions. The events here are a funding round ($15B) and a federal procurement ban, not product-level content governance releases or moderation tool updates.
+- We could not verify canonical Chinese press URLs for domestic reports on Liang Wenfeng's limited partnership voting structure and the 100-billion-yuan funding details. Search engine redirects hid the direct article paths. These claims have no qualified first-party Chinese link.
+- Official terms of service and first-party moderation documentation were not among the reviewed events. The research did not return stable paths for them either.
+
+
+<!-- Retained base: dfb3de9ab54eb4b0ebd0dce739bcda6b6bd59c78; article blob: 6e499cb91695b68997ab4c13f56183e07ab1c604 -->
+
+<!-- live-update:ae74954790863cbee331442decb9b36bb414ae5035d00931677b2b7fbcde7ab2 -->
+## 2026-12-04 — DeepSeek separates hosted access from open-weight release
+
+DeepSeek's systemic-risk policy assesses the hosted web/API service and the downloadable model weights separately. Approval of a hosted service does not approve a weight release.
+
+## 2026-12-04 — DeepSeek sets safety conditions for frontier open-weight releases
+
+DeepSeek says it assesses open-weight candidates without service safeguards. A frontier-tier release also needs a documented safety margin.
+
+### Usage and practices
+
+- Public-facing API app: enable DeepSeek safety checks before users reach the service. [Source](https://api-docs.deepseek.com/guides/safety/)
+- Handle safety refusals in the client. Remove answer text already displayed, where applicable, and show a refusal message. [Source](https://api-docs.deepseek.com/guides/safety/)
+- Do your own content moderation, applicable registration work and AI-generated-content labelling. DeepSeek's API safety check does not move those duties to DeepSeek. [Source](https://api-docs.deepseek.com/news/news261113/)
+- Before choosing local weights or hosted access, read the model's release material. The web/API decision and the open-weight decision are separate. [Source](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+- A hosted web/API launch is not evidence that the weights are approved for release. Evaluate the two delivery paths independently. [Source](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+- Keep a client-side refusal path in a public API product, because the provider cannot withdraw streamed text once it has been sent. [Source](https://api-docs.deepseek.com/guides/safety/)
+- When assessing an open-weight deployment, assess the model without hosted-service guardrails, because those controls do not come with downloaded weights. [Source](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+
+### What practitioners say
+
+- One LocalLLaMA discussion cautions that the policy is not a blanket ban on open weights. Commenters separate the frontier-tier safety-margin rule from the lower tier, where release can still go ahead with mitigations and approval. (2026-12-03) [Source](https://www.reddit.com/r/LocalLLaMA/comments/1ybrgp1/deepseek_releases_ai_systemic_risk_management/)
+
+### Additional evidence
+
+- 2026-12-04: The policy defines two channels, assessed separately: downloadable open weights under an open license, currently MIT, and the DeepSeek-hosted web/API service. The Channel B service decision comes first. It is not approval for Channel A weight release. [Source](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+- 2026-12-04: For every open-weight candidate, DeepSeek says it repeats capability and propensity evaluations with service-layer content-safety detection and filtering disabled. The areas are cyber-offense, chemical and biological risk, harmful manipulation, and loss of control. A frontier-tier model also needs an internally documented safety margin before open-weight release. [Source](https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf)
+
+### Subsequent developments
+
+- 2026-11-13: DeepSeek made app capabilities available through its API and said public-facing applications must enable safety checks. Developers remain responsible for content moderation, applicable model registration and AI-generated-content labelling. [Source](https://api-docs.deepseek.com/news/news261113/)
+
+### Limits and open questions
+
+- The policy PDF is dated December 2026, not a specific publication day.
+- The public material reviewed does not name a DeepSeek model whose weights were withheld under this policy.
+- The two 2026-12-04 entries describe the same policy publication and may be duplicates rather than separate developments.
+
+
+<!-- Retained base: 1d1ea3f37ceb7dc4b9f396f299685fafa438e866; article blob: 24d56eabb428d89ab40ed6408eb63d80c2442656 -->

@@ -1,14 +1,15 @@
 ---
-title: In-Context Segmentation: Reference-Bound Candidate Masks
-description: "In-context segmentation transfers a supplied reference mask through a named vision model; its output is a candidate mask, not ground truth, and requires reference provenance, target review, uncertainty handling, and source-disjoint validation."
+title: "In-Context Segmentation: How It Works, INSID3 and DINOv3"
+description: "In-context segmentation marks an object in a new image from one example image with its mask, without training. How INSID3 does it on a frozen DINOv3, how to run it, and how to check the masks."
 category: reference
 tags: [segmentation, dinov3, few-shot, in-context, candidate-masks, review]
 ---
 
-# In-Context Segmentation: Reference-Bound Candidate Masks
+# In-Context Segmentation: How It Works, INSID3 and DINOv3
 
-In-context segmentation uses one or more reference image/mask pairs to propose
-a mask on a target image. The result transfers the visual meaning of the
+In-context segmentation finds an object in a new image from an example: you give
+one or more reference images with their masks, and the model proposes the mask
+on the target image without being trained on that class. The result transfers the visual meaning of the
 reference through a specific vision model; it is a **candidate mask**, not
 ground truth, consent evidence, identity evidence, or automatic training
 label.
@@ -21,6 +22,24 @@ in-context segmentation method using a frozen DINOv3 backbone. The
 publishes the backbone and evaluation material. Their papers and code justify
 testing the named method; they do not make every reference/target pair
 equivalent or establish a general-purpose annotation service.
+
+What INSID3 does, from its repository (read on 2026-12-22):
+
+- **Input:** a reference image, its mask and a target image.
+- **Model:** one frozen DINOv3 (Large by default); no fine-tuning, no segmentation
+  decoder, no auxiliary models.
+- **Regions:** dense DINOv3 features are clustered into object and part regions.
+- **Positional debiasing:** DINOv3 features react to the absolute position in the
+  image. INSID3 removes that component, so matching follows meaning.
+- **License of the code:** Apache-2.0. DINOv3 weights are downloaded separately.
+
+```bash
+# DINOv3 weights go into pretrain/
+python inference_segmentation.py --dataset coco --exp-name insid3-coco
+```
+
+Release pinning and review records for this method are in
+[[in-context-segmentation-with-insid3-and-dinov3]].
 
 Use the upstream release's documented preprocessing, weights, and inference
 entry points. Do not recreate internal feature manipulation or replace model

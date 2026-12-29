@@ -1,12 +1,21 @@
 ---
-title: Kafka Streams State Stores
+title: "Kafka Streams State Stores: RocksDB, Changelog, Recovery"
+description: "How Kafka Streams keeps state: persistent RocksDB and in-memory stores, the compacted changelog topic that restores them, and what you lose when logging is disabled."
 category: concepts
 tags: [kafka, streams, state-store, rocksdb, changelog, repartition, fault-tolerance]
 ---
 
 # Kafka Streams State Stores
 
-State stores provide local key-value storage per Kafka Streams task, backed by RocksDB on disk and changelog topics in Kafka, enabling fault-tolerant stateful processing with automatic recovery.
+Kafka Streams keeps its state in **state stores**: local storage inside each stream task that lets a processor remember earlier records for aggregations and joins. The default choice is a persistent store on RocksDB. Every store is also backed up to a compacted changelog topic in Kafka, and after a failure or a move to another instance the state is restored from that topic.
+
+| Store | Where the data lives | Choose it when |
+|---|---|---|
+| Persistent key-value (RocksDB) | local disk, can be larger than the heap | most cases: the store type the documentation recommends |
+| In-memory key-value | the instance's heap | there is no local disk, or it is wiped between restarts |
+| Windowed | RocksDB on disk, or an in-memory variant | aggregating by time: its changelog uses compaction and deletion, so expired windows go away |
+
+Checked against the Kafka 4.4 documentation on 2026-12-22.
 
 ## Key Facts
 
@@ -72,7 +81,7 @@ stream.process(() -> new Processor<String, Purchase, String, Reward>() {
 ### Changelog Configuration
 
 ```java
-// Disable changelog (state lost on restart)
+// Disable changelog: the store is no longer fault tolerant and cannot have standby replicas
 storeBuilder.withLoggingDisabled();
 
 // Configure changelog topic params
@@ -110,4 +119,4 @@ Repartitioning creates an **intermediate internal topic** and splits topology in
 - [[kafka-streams]] - core KStream/KTable operations, topology basics
 - [[kafka-streams-windowing]] - windowed state stores for time-based aggregations
 - [[topics-and-partitions]] - how partition assignment affects state store locality
-- [Kafka Streams State Store Documentation](https://kafka.apache.org/documentation/streams/developer-guide/processor-api.html#state-stores)
+- [Kafka Streams State Store Documentation](https://kafka.apache.org/44/streams/developer-guide/processor-api/#state-stores)

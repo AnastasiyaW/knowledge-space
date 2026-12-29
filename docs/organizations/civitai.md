@@ -12,7 +12,7 @@ aliases: ["Civitai"]
 
 ## What it is
 
-Civitai — платформа Civit AI, Inc. для авторов и пользователей image-AI, где ищут, публикуют и генерируют с пользовательскими моделями и медиа; по роли это каталог моделей рядом с Hugging Face, но с лентой, генератором и Creator Studio. - Каталог: модели, изображения, видео и 3D-ресурсы. - Работа: загрузка и поиск моделей, публикация медиа, генерация на площадке. - Монетизация: Buzz, paid/early access, licensing fees и Creator Program. Ограничение: доступ 18+; Великобритания заблокирована, а SFW и полный каталог разделены между .com и .red. Вердикт: годится как витрина и рабочая площадка для image-AI, если заранее выбрать домен, проверить политику и не строить автоматизацию на скрейпинге.
+Civitai is the platform of Civit AI, Inc. for authors and users of image AI, where people search, publish and generate with user models and media. In role it is a model catalog alongside Hugging Face, but with a feed, a generator and Creator Studio. - Catalog: models, images, video and 3D assets. - Work: uploading and searching models, publishing media, on-site generation. - Monetization: Buzz, paid/early access, licensing fees and Creator Program. Limitation: 18+ access; the UK is blocked, and SFW and the full catalog are split between .com and .red. Verdict: suitable as a showcase and working platform for image AI, if you choose the domain in advance, check the policy, and do not build automation on scraping.
 
 ## Development line
 
@@ -24,52 +24,52 @@ Civitai — платформа Civit AI, Inc. для авторов и поль�
 
 ## What changed
 
-2023-10-17 — Buzz и Bounties ввели внутреннюю экономику: Buzz можно было получать или покупать и тратить на tips, Bounties и обучение LoRA. 2024-01-06 — Clubs предложили как creator memberships; 2024-01-10 их отключили, пообещав переработку в пользовательские разделы и возврат потраченного Buzz. 2025-04-25 — вслед за обновлением policy 2025-04-23 запретили новые категории контента; X/XXX-uploads обязали снабжать generation metadata, а real-person content ограничили в лентах и монетизации. 2025-07-21 — предупреждение стало фактической региональной блокировкой: с 2025-07-24 Civitai недоступен в Англии, Шотландии, Уэльсе и Северной Ирландии из-за Online Safety Act. 2026-04-13 — источник от 2026-04-09, обновлённый 2026-04-16, разделил входы: .com — SFW, карты, memberships и Creator Program; .red — полный каталог, NSFW и crypto. Аккаунт, загрузки и follows общие. Найдено сегодня, 2026-09-03: текущий Creator Program работает через Creator Studio; cash-out требует Creator Score выше 10k и Civitai Green membership.
+2023-10-17 — Buzz and Bounties introduced an internal economy: Buzz could be earned or bought and spent on tips, Bounties and LoRA training. 2024-01-06 — Clubs were offered as creator memberships; on 2024-01-10 they were disabled, with a promise to rework them into user sections and refund the spent Buzz. 2025-04-25 — following the policy update of 2025-04-23, new content categories were banned; X/XXX uploads were required to carry generation metadata, and real-person content was restricted in feeds and monetization. 2025-07-21 — the warning became an actual regional block: from 2025-07-24 Civitai is unavailable in England, Scotland, Wales and Northern Ireland because of the Online Safety Act. 2026-04-13 — a source from 2026-04-09, updated 2026-04-16, split the entry points: .com is SFW and carries cards, memberships and the Creator Program; .red has the full catalog, NSFW and crypto. Account, uploads and follows are shared. Found today, 2026-09-03: the current Creator Program runs through Creator Studio; cash-out requires a Creator Score above 10k and Civitai Green membership.
 
 ## How to use this
 
 From 2026-04-13, practitioners should verify which Civitai entry point and applicable platform rules govern their region and workflow before relying on hosted models, Clubs, or account access; the earlier 2024-01-06 and 2025 reports indicate that community and enforcement conditions may change.
 
-1. Проверьте доступ: сервис только для 18+, а для большинства функций нужен зарегистрированный аккаунт.
+1. Check access: the service is for 18+ only, and most features require a registered account.
   — <https://civitai.red/content/tos>
-2. Выберите домен до поиска: .com для SFW и card/membership-функций, .red для полного каталога и mature content; одного аккаунта достаточно для обоих доменов.
+2. Choose the domain before searching: .com for SFW and card/membership features, .red for the full catalog and mature content; one account is enough for both domains.
   — <https://civitai.red/articles/28369/two-front-doors-civitaicom-civitaired-and-whats-next>
-3. В каталоге моделей отфильтруйте ресурс по типу и базовому семейству, затем сверьте его с вашим workflow до скачивания или запуска генерации.
+3. In the model catalog, filter the resource by type and base family, then check it against your workflow before downloading or running generation.
   — <https://civitai.red/models>
-4. Для загрузки моделей и коммерческих настроек используйте Creator Studio: там задаются paid access, early access и licensing fees; в Creator Program вступайте только после проверки eligibility.
+4. To upload models and set commercial terms, use Creator Studio: it is where paid access, early access and licensing fees are set. Join the Creator Program only after checking eligibility.
   — <https://civitai.red/creator-program>
-5. Перед публикацией или on-site generation проверьте safety rules; для sexualized X/XXX-контента добавьте generation metadata, минимум prompt.
+5. Before publishing or on-site generation, check the safety rules; for sexualized X/XXX content, add generation metadata, at minimum the prompt.
   — <https://civitai.red/articles/13632/policy-and-content-adjustments>
-6. Для программного доступа используйте только официальный API или MCP со своими валидными credentials и в рамках rate limits.
+6. For programmatic access, use only the official API or MCP with your own valid credentials and within rate limits.
   — <https://civitai.red/content/tos>
 
 ## Best practices
 
-- Разделяйте ссылки по назначению: mature/NSFW-ресурсы сохраняйте на .red; .com теперь SFW-представление и такие объекты там не покажет.
+- Separate links by purpose: keep mature/NSFW resources on .red; .com is now the SFW view and will not show such objects.
   — <https://civitai.red/articles/28369/two-front-doors-civitaicom-civitaired-and-whats-next>
-- Храните локальную копию своих важных загрузок до policy-review: нарушающие новые правила объекты сначала скрываются, затем могут быть удалены после grace period.
+- Keep a local copy of your important uploads until policy review: objects that break the new rules are hidden first and may then be deleted after a grace period.
   — <https://civitai.red/articles/13632/policy-and-content-adjustments>
-- При публикации точно маркируйте контент, не используйте likeness реальных людей или запрещённые категории и сообщайте о нарушениях через штатный report flow.
+- When publishing, label content accurately, do not use the likeness of real people or prohibited categories, and report violations through the standard report flow.
   — <https://civitai.red/safety>
-- Не заменяйте официальный API/MCP скрейпером: условия разрешают автоматизированный доступ только через предоставленные интерфейсы, с credentials и rate limits.
+- Do not replace the official API/MCP with a scraper: the terms allow automated access only through the provided interfaces, with credentials and rate limits.
   — <https://civitai.red/content/tos>
-- Не считайте получение Buzz гарантией cash-out: заранее проверьте лимит своего membership tier и порог Creator Score/Green membership для программы выплат.
+- Do not treat receiving Buzz as a guarantee of cash-out: check in advance your membership tier limit and the Creator Score / Green membership threshold for the payout program.
   — <https://civitai.red/creator-program>
 
 ## Superseded by this
 
-- 2024-01-06: Clubs как действующий способ закрытых creator memberships — obsolete; функция была отключена 2024-01-10.
-- До 2025-04-23: совет публиковать X/XXX без generation metadata — obsolete; такой контент теперь скрывается до добавления минимум prompt.
-- До 2025-07-24: совет использовать Civitai из Великобритании без проверки доступности — obsolete; страна заблокирована из-за Online Safety Act.
-- До 2026-04-16: совет вести полный каталог и NSFW-ссылки на civitai.com — obsolete; .com стал SFW-входом, полный каталог находится на .red.
-- До 2026-04-16: совет считать все типы Buzz взаимозаменяемыми между доменами — obsolete; Green и Yellow Buzz разделены, тогда как Blue имеет отдельные условия использования.
+- 2024-01-06: Clubs as a working method for closed creator memberships — obsolete; the feature was disabled on 2024-01-10.
+- Before 2025-04-23: advice to publish X/XXX without generation metadata — obsolete; such content is now hidden until at least the prompt is added.
+- Before 2025-07-24: advice to use Civitai from the UK without checking availability — obsolete; the country is blocked because of the Online Safety Act.
+- Before 2026-04-16: advice to keep the full catalog and NSFW links on civitai.com — obsolete; .com became the SFW entry, and the full catalog is on .red.
+- Before 2026-04-16: advice to treat all Buzz types as interchangeable between domains — obsolete; Green and Yellow Buzz are separated, while Blue has separate terms of use.
 
 ## Still unknown
 
-- Детали 2024 Clubs подтверждены доступной community-транскрипцией сообщения Civitai: исходные Civitai-страницы из события не открылись, поэтому этот отрезок не имеет доступного первичного текста в данной проверке.
-- У найденных текущих материалов Civitai нет первичного китайскоязычного аналога; китайские зеркала и агрегаторы исключены, поэтому zh-CN coverage остаётся пробелом.
-- Clubs и нынешний Creator Program относятся к монетизации, но найденные материалы не доказывают прямую продуктовую преемственность между ними.
-- Совместимость конкретной модели с ComfyUI, A1111 или другим локальным workflow проверяется на странице её версии; универсального практического рецепта установки Civitai не публикует в использованных источниках.
+- Details of the 2024 Clubs are confirmed only by an available community transcript of the Civitai message: the original Civitai pages from the event did not open, so this segment has no accessible primary text in this review.
+- The current Civitai materials found have no primary Chinese-language counterpart; Chinese mirrors and aggregators were excluded, so zh-CN coverage remains a gap.
+- Clubs and the current Creator Program relate to monetization, but the materials found do not prove direct product continuity between them.
+- Compatibility of a specific model with ComfyUI, A1111 or another local workflow is checked on that model version's page; Civitai does not publish a universal practical installation recipe in the sources used.
 
 ## Sources
 

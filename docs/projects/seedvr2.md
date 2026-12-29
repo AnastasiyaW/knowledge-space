@@ -13,7 +13,7 @@ aliases: ["SeedVR2"]
 
 ## What it is
 
-SeedVR2 — наследник SeedVR для prompt-free восстановления видео и изображений: одноступенчатый апскейл, адаптивное оконное внимание, модели 3B и 7B, а также сторонняя 1.44B-дистилляция для менее ёмкого оборудования. Ограничение: официальный запуск ориентирован на многопроцессорную GPU-инференс-схему; 1.4B-вариант поддерживает только изображения и требует отдельной поддержки загрузчика ComfyUI. Вердикт: для максимальной точности берите официальные 3B/7B, а 1.4B — осознанный компромисс скорости и детализации.
+SeedVR2 is the successor to SeedVR for prompt-free restoration of video and images: one-step upscaling, adaptive window attention, 3B and 7B models, and a third-party 1.44B distillation for less capable hardware. Limitation: the official launch targets a multi-process GPU inference scheme; the 1.4B variant supports only images and requires separate ComfyUI loader support. Verdict: for maximum accuracy, take the official 3B/7B; the 1.4B is a deliberate trade-off between speed and detail.
 
 ## Development line
 
@@ -23,44 +23,44 @@ SeedVR2 — наследник SeedVR для prompt-free восстановле�
 
 ## What changed
 
-2025-06-09 — SeedVR2 представлен как одноступенчатое adversarial diffusion-восстановление видео; входные размеры должны быть кратны 32. 2025-06-11 — создан официальный репозиторий с кодом запуска и checkpoint-моделями SeedVR2-3B/7B. 2026-07-30 — опубликована сторонняя 1.44B шестислойная дистилляция SeedVR2-7B с готовой интеграцией в ComfyUI для апскейла статичных изображений.
+2025-06-09 — SeedVR2 was presented as one-step adversarial diffusion video restoration; input sizes must be multiples of 32. 2025-06-11 — the official repository with launch code and the SeedVR2-3B/7B checkpoint models was created. 2026-07-30 — a third-party 1.44B six-layer distillation of SeedVR2-7B with ready ComfyUI integration for upscaling still images was published.
 
 ## How to use this
 
 As of 2026-07-30, practitioners should treat SeedVR2 as a versioned deployment path: consult the official project and repository references first, then independently assess the linked 1.4B ComfyUI package before using it in a workflow.
 
-1. Для официального запуска клонируйте репозиторий, создайте окружение Python 3.10, установите requirements, FlashAttention и совместимый Apex.
+1. For an official launch, clone the repository, create a Python 3.10 environment, and install the requirements, FlashAttention and a compatible Apex.
   — <https://github.com/ByteDance-Seed/SeedVR>
-2. Скачайте официальный checkpoint, например ByteDance-Seed/SeedVR2-3B, в локальную папку ckpts/ через snapshot_download.
+2. Download the official checkpoint, for example ByteDance-Seed/SeedVR2-3B, into the local ckpts/ folder via snapshot_download.
   — <https://github.com/ByteDance-Seed/SeedVR>
-3. Запустите projects/inference_seedvr2_3b.py через torchrun, указав входную папку, выходное разрешение, seed и sequence-parallel degree; размеры входа должны быть кратны 32.
+3. Run projects/inference_seedvr2_3b.py via torchrun, specifying the input folder, output resolution, seed and sequence-parallel degree; input sizes must be multiples of 32.
   — <https://github.com/ByteDance-Seed/SeedVR>
-4. Для 1.4B-варианта в ComfyUI положите ComfyUI checkpoint в models/diffusion_models, VAE в models/vae, скопируйте support folder в custom_nodes и перезапустите ComfyUI.
+4. For the 1.4B variant in ComfyUI, put the ComfyUI checkpoint in models/diffusion_models, the VAE in models/vae, copy the support folder into custom_nodes, and restart ComfyUI.
   — <https://huggingface.co/lvladikov/SeedVR2-1.4B>
-5. Загрузите готовый workflow, начните с 4×; используйте один шаг, CFG 1, Euler/simple и denoise 1.
+5. Load the ready-made workflow and start with 4×; use one step, CFG 1, Euler/simple and denoise 1.
   — <https://huggingface.co/lvladikov/SeedVR2-1.4B/blob/main/comfyui/seedvr2_1.4b_upscale_image.json>
 
 ## Best practices
 
-- Не используйте 1.4B checkpoint в стандартном SeedVR2 loader: шесть блоков требуют добавленной ветки определения архитектуры.
+- Do not use the 1.4B checkpoint in the standard SeedVR2 loader: its six blocks require an added architecture-detection branch.
   — <https://huggingface.co/lvladikov/SeedVR2-1.4B>
-- Для ComfyUI берите checkpoint из подкаталога comfyui/, а не корневой: у него есть conditioning tensors, которые требует загрузчик.
+- For ComfyUI, take the checkpoint from the comfyui/ subfolder, not the root: it has the conditioning tensors the loader requires.
   — <https://huggingface.co/lvladikov/SeedVR2-1.4B>
-- Начинайте с 4×; 8× снижает качество. Не увеличивайте VAE tile_size выше 512; при нехватке памяти уменьшите его до 256.
+- Start with 4×; 8× lowers quality. Do not raise VAE tile_size above 512; if memory runs short, reduce it to 256.
   — <https://huggingface.co/lvladikov/SeedVR2-1.4B/blob/main/comfyui/seedvr2_1.4b_upscale_image.json>
-- Проверяйте результат на лёгких деградациях и малых разрешениях: официальный проект предупреждает о переусилении деталей, а также о слабой устойчивости к тяжёлым деградациям и большим движениям.
+- Check results on light degradations and small resolutions: the official project warns about over-sharpened details and weak robustness to heavy degradations and large motion.
   — <https://github.com/ByteDance-Seed/SeedVR>
 
 ## Superseded by this
 
-- Не подтверждено: SeedVR (CVPR 2025) не объявлен устаревшим; официальный репозиторий продолжает хранить SeedVR и SeedVR2 как отдельные модели.
-- 2026-07-30: 1.4B-дистилляция не заменяет официальные 3B/7B по fidelity; она предназначена для ограничений памяти и задержки.
+- Not confirmed: SeedVR (CVPR 2025) has not been declared outdated; the official repository keeps SeedVR and SeedVR2 as separate models.
+- 2026-07-30: the 1.4B distillation does not replace the official 3B/7B in fidelity; it is intended for memory and latency constraints.
 
 ## Still unknown
 
-- SeedVR2-1.4B — сторонняя дистилляция lvladikov, а не официальный checkpoint ByteDance Seed; её численные замеры и сравнения не являются независимой валидацией.
-- В исторической ссылке на ByteDance-Seed/SeedVR-Models текущий URL перенаправляется на SeedVR2-3B, поэтому точное состояние исходного model-tree на 2025-06-11 не восстановлено из этой страницы.
-- Официальная документация описывает multi-GPU запуск; практическая поддержка single-GPU, offload и ComfyUI развивается в отдельных community implementations и не подтверждена этой официальной инструкцией.
+- SeedVR2-1.4B is a third-party distillation by lvladikov, not an official ByteDance Seed checkpoint; its numerical measurements and comparisons are not an independent validation.
+- In the historical link to ByteDance-Seed/SeedVR-Models, the current URL redirects to SeedVR2-3B, so the exact state of the original model tree on 2025-06-11 was not recovered from this page.
+- The official documentation describes multi-GPU launch; practical support for single-GPU, offload and ComfyUI is developed in separate community implementations and is not confirmed by this official instruction.
 
 ## Sources
 

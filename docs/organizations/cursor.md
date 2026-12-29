@@ -12,7 +12,7 @@ aliases: ["Cursor"]
 
 ## What it is
 
-Cursor — среда разработки с агентом для разработчиков, которым нужен помощник внутри репозитория, а не отдельный чат. — Agent ищет по коду и вебу, читает и правит файлы, запускает команды и может управлять браузером. — Инструкции задаются через Project Rules, User Rules, Team Rules или AGENTS.md; модель можно переключить в текущем чате. Лимит: у Agent нет лимита числа tool calls в задаче, а правило рекомендуется держать до 500 строк. Вердикт: подходит для управляемых задач в коде, но diff и проектные проверки остаются финальным gate.
+Cursor is an agent-based development environment for developers who need an assistant inside the repository, not a separate chat. - Agent searches code and the web, reads and edits files, runs commands, and can control a browser. - Instructions are set through Project Rules, User Rules, Team Rules or AGENTS.md; the model can be switched in the current chat. Limit: Agent has no limit on the number of tool calls per task, and the rule recommendation is to keep a rule under 500 lines. Verdict: suitable for managed tasks in code, but the diff and project checks remain the final gate.
 
 ## Development line
 
@@ -21,49 +21,49 @@ Cursor — среда разработки с агентом для разраб
 
 ## What changed
 
-Cursor — в этой линии видны отдельные треки доступа и agent runtime. 2025-05-07 — ссылка вела на студенческую страницу. Исторические условия по ней не восстановить; найденная сегодня версия обещает всем бесплатный старт, а расширение доступа — через акции на campus- и онлайн-событиях. 2025-12-06 — набор ссылок включал заметку от 2025-12-04 о доработке Agent для GPT-5.1-Codex-Max: названия инструментов приблизили к shell-эквивалентам, добавили прямую инструкцию читать lint после существенных правок, сохранили reasoning traces и убрали конфликтующие с запросом пользователя системные указания. Найдено сегодня, 2026-09-04 — текущая документация описывает более широкую платформу: Agent, Rules, Skills, MCP, CLI, интеграции, review и cloud agents. Вердикт: студенческий доступ и интеграция Codex — разные ветки развития, их нельзя трактовать как один релиз.
+Cursor: this line shows separate tracks of access and agent runtime. 2025-05-07 — the link led to a student page. The historical terms of that page cannot be recovered; the version found today promises a free start for everyone and points to promotions at campus and online events for wider access. 2025-12-06 — the set of links included a note from 2025-12-04 on refining Agent for GPT-5.1-Codex-Max: tool names were brought closer to shell equivalents, a direct instruction to read lint after substantial edits was added, reasoning traces were kept, and system instructions that conflicted with the user's request were removed. Found today, 2026-09-04 — the current documentation describes a broader platform: Agent, Rules, Skills, MCP, CLI, integrations, review and cloud agents. Verdict: student access and Codex integration are different development branches and must not be treated as one release.
 
 ## How to use this
 
 As of 2025-12-06, practitioners should consult Cursor’s current download and model-harness documentation before adopting a Codex-related workflow; the dated links do not establish feature availability or configuration.
 
-1. Скачайте Cursor, войдите в аккаунт и откройте рабочую папку; для первого запуска выберите небольшую задачу.
+1. Download Cursor, sign in to your account and open the working folder; for the first run, pick a small task.
   — <https://cursor.com/docs/get-started/quickstart>
-2. Откройте Agent через Ctrl+I или Cmd+I и сначала попросите показать entry points, ключевые модули и порядок чтения репозитория.
+2. Open Agent with Ctrl+I or Cmd+I and first ask it to show the entry points, key modules and the reading order of the repository.
   — <https://cursor.com/docs/get-started/quickstart>
-3. Если известны нужные файлы, приложите их через @; если не уверены, не добавляйте случайный контекст — Agent сам выполнит поиск.
+3. If you know which files you need, attach them with @; if you are not sure, do not add random context — Agent will search by itself.
   — <https://cursor.com/docs/agent/prompting>
-4. Для изменения в нескольких файлах, исследования или задачи с согласованием переключитесь в Plan Mode через Shift+Tab и утвердите план до правок.
+4. For a change across several files, for research, or for a task that needs agreement, switch to Plan Mode with Shift+Tab and approve the plan before any edits.
   — <https://cursor.com/docs/get-started/quickstart>
-5. После работы проверьте diff и попросите запустить существующие проверки проекта: тесты, typecheck, lint или локальную сборку.
+5. After the work, review the diff and ask it to run the project's existing checks: tests, typecheck, lint or a local build.
   — <https://cursor.com/docs/get-started/quickstart>
-6. Повторяемые правила репозитория оформите как version-controlled Project Rules в .cursor/rules или как AGENTS.md.
+6. Write repeatable repository rules as version-controlled Project Rules in .cursor/rules or as AGENTS.md.
   — <https://cursor.com/docs/rules>
 
 ## Best practices
 
-- Давайте Agent только релевантный контекст: конкретные файлы, терминальный вывод, diff или браузер; лишний контекст размывает задачу.
+- Give Agent only relevant context: specific files, terminal output, a diff or the browser; extra context blurs the task.
   — <https://cursor.com/docs/agent/prompting>
-- Начинайте с малорискового изменения, а для многомодульной или требующей согласования работы используйте Plan Mode.
+- Start with a low-risk change, and for multi-module or agreement-dependent work use Plan Mode.
   — <https://cursor.com/docs/get-started/quickstart>
-- Не принимайте правки без проверки: просматривайте diff и запускайте реальные проектные checks.
+- Do not accept edits unchecked: review the diff and run the real project checks.
   — <https://cursor.com/docs/get-started/quickstart>
-- Держите Rules сфокусированными, применимыми и scoped: до 500 строк, с примерами или ссылками на канонические файлы; добавляйте их после повторяющейся ошибки и коммитьте в Git.
+- Keep Rules focused, applicable and scoped: up to 500 lines, with examples or links to canonical files; add them after a repeated mistake and commit them to Git.
   — <https://cursor.com/docs/rules>
-- Выбирайте Quick review для малого diff, а Deep review — для сложной логики, безопасности и крупных рефакторингов.
+- Choose Quick review for a small diff, and Deep review for complex logic, security and large refactorings.
   — <https://cursor.com/docs/agent/agent-review>
 
 ## Superseded by this
 
-- 2025-05-07: любые фиксированные условия или скидка для студентов, выведенные из тогдашней ссылки на /students, устарели для решения сегодня; текущая страница гарантирует только бесплатный старт и указывает на акции для расширенного доступа.
-- 2025-12-04, процитировано событием 2025-12-06: предположение, что единый нейтральный набор prompt/tool подходит всем моделям, заменено model-specific настройкой Agent для Codex. Это не доказывает, что GPT-5.1-Codex-Max доступен сегодня.
+- 2025-05-07: any fixed terms or student discount inferred from the then-current /students link are obsolete for today's decision; the current page guarantees only a free start and points to promotions for expanded access.
+- 2025-12-04, quoted by the 2025-12-06 event: the assumption that one neutral prompt/tool set suits all models was replaced by a model-specific Agent setup for Codex. This does not prove that GPT-5.1-Codex-Max is available today.
 
 ## Still unknown
 
-- Точные цена, eligibility и срок студенческого предложения на 2025-05-07 не подтверждаются текущей страницей: это не архив.
-- Ссылка на X из события 2025-12-06 не отдала читаемый текст, поэтому она не использована как доказательство и могла содержать дополнительный контекст.
-- Два события относятся к одной компании Cursor, но не образуют прямую продуктовую цепочку: одно о доступе для студентов, другое о внутренней интеграции Codex.
-- Текущую доступность GPT-5.1-Codex-Max и план, на котором она доступна, нужно проверять перед использованием или покупкой.
+- The exact price, eligibility and term of the student offer as of 2025-05-07 are not confirmed by the current page: it is not an archive.
+- The X link from the 2025-12-06 event returned no readable text, so it is not used as evidence and may have contained additional context.
+- The two events concern the same company, Cursor, but do not form a direct product chain: one is about access for students, the other about an internal Codex integration.
+- Check the current availability of GPT-5.1-Codex-Max, and the plan it is available on, before using it or buying.
 
 ## Sources
 

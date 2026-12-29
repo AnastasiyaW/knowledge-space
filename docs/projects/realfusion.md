@@ -84,3 +84,40 @@ From 2023-03-03, practitioners could use the dated RealFusion project page and r
 - **Subject:** `project:realfusion`, thread `realfusion-development`, 1 dated events 2023-03-03 → 2023-03-03.
 - **Practical note:** From 2023-03-03, practitioners could use the dated RealFusion project page and repository links as the starting point for locating its publicly referenced code-release resources.
 - **Confidence:** high. Dated supersedes above are the authority for what is obsolete.
+
+<!-- live-update:71db703a7c5c4f9194148e8a334f551b65d82f614c75710e07b342afc2d73318 -->
+## 2023-03-03 — RealFusion releases a public single-image 360-degree reconstruction implementation
+
+RealFusion released code for its diffusion-guided NeRF workflow. The release covers input preparation for an image and its mask, single-image textual inversion, reconstruction commands, examples and optional mesh export.
+
+### Usage and practices
+
+- Install the listed Python dependencies and CUDA extensions. Install PyTorch separately, so pip does not overwrite your environment. [Source](https://github.com/lukemelas/realfusion)
+- Prepare a square RGBA input with the object and its mask. Use the supplied mask-extraction helper when you need one. [Source](https://github.com/lukemelas/realfusion)
+- Run the textual-inversion script to learn an object embedding. Then run the reconstruction command with the image, the learned embedding, a text prompt and the Stable Diffusion model path. [Source](https://github.com/lukemelas/realfusion)
+- Tune the input-camera pose, the losses and the CUDA acceleration settings for each image. Optionally, enable textured-mesh export after you install its optional renderer. [Source](https://github.com/lukemelas/realfusion)
+- Use a clean masked object image and start from the supplied examples. The input mask is a required part of the documented data format. [Source](https://github.com/lukemelas/realfusion)
+- Treat camera angle as the main per-image control. Tune it when the original view is not close to the documented default. [Source](https://github.com/lukemelas/realfusion)
+- Expect some scenes to fail. Tune hyperparameters instead of assuming one default will work. The maintainers name two problems in particular: implausible geometry, and the Janus problem for faces. [Source](https://github.com/lukemelas/realfusion)
+
+### What practitioners say
+
+- One practitioner reported that the documented textual-inversion step failed in a Google Colab Python 3.10 environment. This suggests the older dependency stack may need compatibility work. (2023-07-24) [Source](https://github.com/lukemelas/realfusion/issues/16)
+- One practitioner reported an import failure in the diffusers, accelerate and PyTorch dependency chain. It happened while running the documented reconstruction command on PyTorch 1.12.1 and CUDA 11.3. (2024-01-14) [Source](https://github.com/lukemelas/realfusion/issues/20)
+- One practitioner asked whether the code could run on a CPU-only server. The question shows that GPU access is still a practical limit for deployment. (2024-04-23) [Source](https://github.com/lukemelas/realfusion/issues/21)
+
+### Additional evidence
+
+- 2023-03-03: The released repository was refactored for public use, so it may differ from the paper implementation. It includes the reconstruction pipeline, the textual-inversion workflow, examples, optional textured-mesh export and pretrained checkpoints. The documented textual-inversion command uses a Stable Diffusion v1.5 model name. [Source](https://github.com/lukemelas/realfusion)
+- 2023-03-03: The release needs a square RGBA image with the object and its mask. The workflow first learns an object token through single-image textual inversion. Then it optimizes a NeRF with reconstruction and score-distillation objectives. [Source](https://github.com/lukemelas/realfusion)
+
+### Subsequent developments
+
+- 2023-02-21: The authors published the RealFusion preprint on arXiv. It introduced image-specific textual inversion and diffusion-guided radiance-field optimization. The goal was to reconstruct an object's unobserved views from one image. [Source](https://arxiv.org/abs/2302.10663)
+
+### Limits and open questions
+
+- The repository documents planned robustness improvements. The first-party materials inspected do not establish a later maintained release or a supported modern dependency matrix.
+- The project page and repository have no dated changelog that identifies later changes beyond the original public release.
+
+<!-- Retained base: 61d51531c08699957ab81c1fe17c9503b2814c80; article blob: d4e97745c98ee5b9cdb1bda1a99b130f91b1048d -->

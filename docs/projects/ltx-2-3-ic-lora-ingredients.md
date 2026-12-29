@@ -13,7 +13,7 @@ aliases: ["LTX-2.3 IC-LoRA Ingredients"]
 
 ## What it is
 
-LTX-2.3 IC-LoRA Ingredients — IC-LoRA для практиков LTX-2.3-22B: он получает композитный reference sheet как статическое видео и генерирует новый клип по текстовому действию. Возможности: согласованность персонажей, костюмов, реквизита и локации; разделение описания листа и действия; работа через специализированный IC-LoRA workflow. Рабочий обучающий бакет: 768×448, 121 кадр, 24 fps. Вердикт: это не общий T2V-модуль и не средство редактирования готового видео, а узкий способ сделать повторяющиеся элементы сцены согласованными.
+LTX-2.3 IC-LoRA Ingredients is an IC-LoRA for practitioners of LTX-2.3-22B: it takes a composite reference sheet as a static video and generates a new clip from a text action. Capabilities: consistency of characters, costumes, props and location; separation of the sheet description from the action; work through a specialized IC-LoRA workflow. Working training bucket: 768×448, 121 frames, 24 fps. Verdict: this is not a general T2V module and not a tool for editing a finished video, but a narrow way to keep repeating scene elements consistent.
 
 ## Development line
 
@@ -21,46 +21,46 @@ LTX-2.3 IC-LoRA Ingredients — IC-LoRA для практиков LTX-2.3-22B: �
 
 ## What changed
 
-2026-06-19 — модель появилась в ветке как LTX-2.3-22b-IC-LoRA-Ingredients; карточка уточняет, что это reference-sheet control для dev-версии LTX-2.3-22B, с файлом `ltx-2.3-22b-ic-lora-ingredients-0.9.safetensors`, rank 128 и рекомендованным чекпойнтом на шаге 12 000.
+2026-06-19 — the model appeared in the line as LTX-2.3-22b-IC-LoRA-Ingredients; the card clarifies that it is a reference-sheet control for the dev version of LTX-2.3-22B, with file `ltx-2.3-22b-ic-lora-ingredients-0.9.safetensors`, rank 128 and a recommended checkpoint at step 12,000.
 
-2026-06-17 — сторонний индекс датирует официальный выпуск 17 июня, а не 19 июня; 19 июня остаётся датой зафиксированного события, а не подтверждённой датой релиза.
+2026-06-17 — a third-party index dates the official release to 17 June, not 19 June; 19 June remains the date of the recorded event, not a confirmed release date.
 
 ## How to use this
 
 As of 2026-06-19, practitioners should treat LTX-2.3-22B IC-LoRA Ingredients as a separately tracked LTX-2.3 model artifact and consult its Hugging Face page before selecting it for an ingredients-related workflow.
 
-1. Получите доступ к gated-репозиторию, скачайте Ingredients LoRA и совместимую LTX-2.3-22B базу.
+1. Get access to the gated repository, download the Ingredients LoRA and a compatible LTX-2.3-22B base.
   — <https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Ingredients>
-2. Соберите один reference sheet на чёрном фоне: отдельные чистые панели для персонажей, реквизита и локации; превратите лист в статическое видео, совпадающее с выходом по разрешению и fps и длиной не менее 121 кадра.
+2. Build one reference sheet on a black background: separate clean panels for characters, props and location; turn the sheet into a static video that matches the output resolution and fps, with a length of at least 121 frames.
   — <https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Ingredients>
-3. В ComfyUI загрузите базовую LTX-2.3-22B модель и Ingredients LoRA через IC-LoRA/reference workflow, затем подайте static-video лист в control/reference-вход.
+3. In ComfyUI, load the base LTX-2.3-22B model and the Ingredients LoRA through the IC-LoRA/reference workflow, then feed the static-video sheet into the control/reference input.
   — <https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Ingredients>
-4. Пишите промпт в двух секциях: `Reference sheet:` для содержимого панелей и `Generated video:` для действия или кадра.
+4. Write the prompt in two sections: `Reference sheet:` for the content of the panels and `Generated video:` for the action or frame.
   — <https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Ingredients>
-5. Для воспроизводимого старта используйте официальный ComfyUI workflow, в котором зафиксированы `ltx-2.3-22b-dev.safetensors` и Ingredients LoRA.
+5. For a reproducible start, use the official ComfyUI workflow, which fixes `ltx-2.3-22b-dev.safetensors` and the Ingredients LoRA.
   — <https://github.com/Lightricks/ComfyUI-LTXVideo/blob/master/example_workflows/2.3/LTX-2.3_ICLoRA_Ingredients_Single_Stage_Distilled.json>
 
 ## Best practices
 
-- Начинайте с LoRA strength 1.0 для проверки пайплайна; карточка рекомендует 1.4 как рабочее значение.
+- Start with LoRA strength 1.0 to test the pipeline; the card recommends 1.4 as a working value.
   — <https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Ingredients>
-- Оставайтесь в обучающем бакете 768×448, 121 кадр, 24 fps; другие разрешения, значительно более длинные клипы и запуск без reference sheet находятся вне распределения обучения.
+- Stay in the training bucket 768×448, 121 frames, 24 fps; other resolutions, much longer clips, and runs without a reference sheet are outside the training distribution.
   — <https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Ingredients>
-- Давайте критичным персонажам и предметам крупные, чистые панели; для лица добавляйте фронтальный крупный план и полный разворот, не помещая текст на панели.
+- Give critical characters and objects large, clean panels; for a face, add a frontal close-up and a full turnaround, without placing text on the panel.
   — <https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Ingredients>
-- Не используйте обычный LoRA loader, если он не передаёт путь reference video: он загрузит веса, но не применит reference conditioning.
+- Do not use a regular LoRA loader unless it passes the reference video path: it will load the weights but will not apply reference conditioning.
   — <https://huggingface.co/Lightricks/LTX-2.3-22b-IC-LoRA-Ingredients>
 
 ## Superseded by this
 
-- 2026-06-17 — предположение, что Ingredients является универсальным text-to-video или редактором существующего ролика, неверно: он требует reference-sheet conditioning и генерирует новый клип.
-- 2026-06-17 — рекомендация подавать короткий reference-клип устарела: reference static video должен иметь не менее 121 кадра.
+- 2026-06-17 — the assumption that Ingredients is a universal text-to-video tool or an editor of an existing clip is wrong: it requires reference-sheet conditioning and generates a new clip.
+- 2026-06-17 — the recommendation to feed a short reference clip is obsolete: the reference static video must have at least 121 frames.
 
 ## Still unknown
 
-- Официальная карточка, прочитанная 2026-09-05, не показывает собственную дату публикации; дата 2026-06-17 для релиза подтверждена только вторичным индексом.
-- Не найден датированный первичный источник, который объясняет разницу между датой события 2026-06-19 и датой 2026-06-17 в индексе.
-- Текущая совместимость с LTX-2.5 не подтверждена: официальная документация LTX предупреждает, что LoRA работает только с моделью, на которой она обучалась.
+- The official card read on 2026-09-05 does not show its own publication date; the 2026-06-17 release date is confirmed only by a secondary index.
+- No dated primary source was found explaining the difference between the event date 2026-06-19 and the 2026-06-17 date in the index.
+- Current compatibility with LTX-2.5 is not confirmed: official LTX documentation warns that a LoRA works only with the model it was trained on.
 
 ## Sources
 

@@ -1,12 +1,12 @@
 ---
-title: "Krea"
+title: "Krea Agents"
 category: "projects"
 date: 2026-09-11
 tags: ["krea", "krea-2-release", "krea-agents", "krea-product-development", "krea_realtime_video", "project"]
-aliases: ["Krea", "Krea 2", "Krea Video Restyle"]
+aliases: ["Krea 2", "Krea Agents", "Krea Video Restyle"]
 ---
 
-# Krea
+# Krea Agents
 
 **Development line:** project:krea-agents · thread krea-product-development  
 **Last event:** 2026-09-11 · 8 dated since 2025-01-24 · **Researched:** 2026-09-12 · confidence: medium

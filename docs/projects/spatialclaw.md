@@ -13,38 +13,38 @@ aliases: ["SpatialClaw"]
 
 ## What it is
 
-SpatialClaw — training-free фреймворк NVIDIA и KAIST для команд, проверяющих VLM на 3D, multi-view, video и 4D пространственных задачах; агент пишет ячейки Python в persistent Jupyter kernel, вызывает SAM3, Depth Anything 3, геометрию и NumPy/SciPy, изучает промежуточные результаты и затем возвращает ответ. Измерение: 59,9% средней точности на 20 бенчмарках, на 11,2 п.п. выше SpaceTools-Toolshed при сравнении на Gemma 4-31B. Вердикт: это воспроизводимый исследовательский runtime, а не лёгкая библиотека для обычного vision-приложения.
+SpatialClaw is a training-free framework from NVIDIA and KAIST for teams that test VLMs on 3D, multi-view, video and 4D spatial tasks. The agent writes Python cells in a persistent Jupyter kernel, calls SAM3, Depth Anything 3, geometry and NumPy/SciPy, examines intermediate results, and then returns an answer. Measure: 59.9% average accuracy across 20 benchmarks, 11.2 pp above SpaceTools-Toolshed when compared on Gemma 4-31B. Verdict: this is a reproducible research runtime, not a lightweight library for an ordinary vision application.
 
 ## Development line
 
-- **2026-07-01 — SpatialClaw project references shared.** Training-free агент с code-as-action интерфейсом, persistent Python/Jupyter kernel, GPU-сервером восприятия и запусками как на одной GPU-машине, так и через SLURM.
+- **2026-07-01 — SpatialClaw project references shared.** A training-free agent with a code-as-action interface, a persistent Python/Jupyter kernel, a GPU perception server, and runs both on a single GPU machine and through SLURM.
 
 ## What changed
 
-2026-07-01 — опубликованы официальный код и сайт SpatialClaw: training-free агент с code-as-action интерфейсом, persistent Python/Jupyter kernel, GPU-сервером восприятия и запусками как на одной GPU-машине, так и через SLURM.
+2026-07-01 — the official code and site of SpatialClaw were published: a training-free agent with a code-as-action interface, a persistent Python/Jupyter kernel, a GPU perception server, and runs both on a single GPU machine and through SLURM.
 
-Дополнение к событию 2026-07-01: репозиторий уточняет состав поставки — LangGraph runtime, AST-проверка ячеек, planning/reflection loops, 20 загрузчиков бенчмарков, FastAPI GPU tool server, vLLM discovery/load balancing и SLURM launch managers. Официальная статья от 2026-06-11 сообщает исходный результат: 59,9% на 20 бенчмарках и +11,2 п.п. относительно недавнего spatial agent.
+Addition to the 2026-07-01 event: the repository specifies the delivered components — a LangGraph runtime, AST checks of cells, planning/reflection loops, 20 benchmark loaders, a FastAPI GPU tool server, vLLM discovery/load balancing and SLURM launch managers. The official article dated 2026-06-11 reports the original result: 59.9% on 20 benchmarks and +11.2 pp relative to a recent spatial agent.
 
 ## How to use this
 
 From 2026-07-01, practitioners can use the project website and NVlabs repository as the dated primary starting points for evaluating SpatialClaw; this evidence alone supports no specific workflow change.
 
-1. Клонировать репозиторий рекурсивно и запустить официальный setup-скрипт; он создаёт окружения агента, CUDA и vLLM.
+1. Clone the repository recursively and run the official setup script; it creates the agent environments, CUDA and vLLM.
   — <https://github.com/NVlabs/SpatialClaw/blob/main/docs/installation.md>
-2. Подготовить Linux с NVIDIA GPU, CUDA 12.x, Conda и доступом к gated весам SAM3.1; для FP8-вариантов из статьи требуется Hopper/H100 или новее, а для A100/L40S документация указывает AWQ/GPTQ-варианты.
+2. Prepare Linux with an NVIDIA GPU, CUDA 12.x, Conda and access to the gated SAM3.1 weights; the FP8 variants from the article require Hopper/H100 or newer, and for A100/L40S the documentation points to the AWQ/GPTQ variants.
   — <https://github.com/NVlabs/SpatialClaw/blob/main/docs/installation.md>
-3. Скопировать .env и выбрать backend: self-hosted vLLM либо OpenAI-compatible endpoint; задать model/dataset JSON и запустить spatial_agent.entrypoints.run.
+3. Copy .env and choose a backend: self-hosted vLLM or an OpenAI-compatible endpoint; set the model/dataset JSON and run spatial_agent.entrypoints.run.
   — <https://github.com/NVlabs/SpatialClaw>
-4. Для SLURM сначала привести account, partition и memory limits в launch-конфигах к своему кластеру, затем заранее скачать VLM и perception weights на login node.
+4. For SLURM, first set the account, partition and memory limits in the launch configs to match your cluster, then download the VLM and perception weights in advance on the login node.
   — <https://github.com/NVlabs/SpatialClaw/blob/main/docs/running.md>
 
 ## Best practices
 
-- Всегда клонировать с --recursive либо отдельно инициализировать submodules: SAM3, Pi3, Depth-Anything-3 и map-anything закреплены конкретными ревизиями.
+- Always clone with --recursive or initialize the submodules separately: SAM3, Pi3, Depth-Anything-3 and map-anything are pinned to specific revisions.
   — <https://github.com/NVlabs/SpatialClaw/blob/main/docs/installation.md>
-- Перед SLURM-запуском скачать все веса заранее: compute jobs работают с HF_HUB_OFFLINE=1, и отсутствующий локальный артефакт завершит задачу ошибкой LocalEntryNotFoundError.
+- Before a SLURM run, download all weights in advance: compute jobs run with HF_HUB_OFFLINE=1, and a missing local artifact fails the job with LocalEntryNotFoundError.
   — <https://github.com/NVlabs/SpatialClaw/blob/main/docs/running.md>
-- Не использовать HF-модельный путь как llm_model при llm_base_url=vllm: указать served_name из models.json; для внешнего OpenAI-compatible endpoint использовать его ожидаемый идентификатор модели.
+- Do not use the HF model path as llm_model when llm_base_url=vllm: specify served_name from models.json; for an external OpenAI-compatible endpoint, use the model identifier it expects.
   — <https://github.com/NVlabs/SpatialClaw/blob/main/docs/configuration.md>
 
 ## Superseded by this
@@ -53,8 +53,8 @@ From 2026-07-01, practitioners can use the project website and NVlabs repository
 
 ## Still unknown
 
-- Документация не указывает отдельный versioned release или tag, привязанный именно к 2026-07-01; дата относится к доступности проекта и кода в указанном событии, а не к подтверждённому GitHub Release.
-- Лицензия репозитория — NVIDIA Source Code License-NC; пригодность для коммерческого использования нужно отдельно сверить с её полным текстом.
+- The documentation does not specify a separate versioned release or tag tied to 2026-07-01; the date refers to the availability of the project and code at the stated event, not to a confirmed GitHub Release.
+- The repository license is NVIDIA Source Code License-NC; suitability for commercial use must be checked separately against its full text.
 
 ## Sources
 

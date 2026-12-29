@@ -64,9 +64,9 @@ As of 2026-07-26, practitioners should consult the Nanbeige4.2-3B Hugging Face m
 
 ## Superseded by this
 
-- {"claim":"Датировать исходную публикацию Nanbeige4.2-3B 2026-07-26.","obsolete_since":"2026-09-06 (историческая проверка)","source_url":"https://huggingface.co/Nanbeige/Nanbeige4.2-3B/commits/main"}
-- {"claim":"У stock llama.cpp нет поддержки Nanbeige4.2-3B.","obsolete_since":"2026-09-04","source_url":"https://github.com/ggml-org/llama.cpp/releases"}
-- {"claim":"Локальный PDF в Hub README является канонической ссылкой на технический отчёт.","obsolete_since":"2026-07-28","source_url":"https://huggingface.co/Nanbeige/Nanbeige4.2-3B/commit/f56ec5a9650268aa098496734743c25ea778bd2d"}
+- Date the original publication of Nanbeige4.2-3B as 2026-07-26. Obsolete since 2026-09-06 (historical check) ([source](https://huggingface.co/Nanbeige/Nanbeige4.2-3B/commits/main)).
+- Stock llama.cpp has no support for Nanbeige4.2-3B. Obsolete since 2026-09-04 ([source](https://github.com/ggml-org/llama.cpp/releases)).
+- The local PDF linked from the Hub README is the canonical reference for the technical report. Obsolete since 2026-07-28 ([source](https://huggingface.co/Nanbeige/Nanbeige4.2-3B/commit/f56ec5a9650268aa098496734743c25ea778bd2d)).
 
 ## Still unknown
 

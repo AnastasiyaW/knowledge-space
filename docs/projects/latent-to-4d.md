@@ -46,7 +46,6 @@ From 2026-08-13, treat Beyond Pixels as a Latent-to-4D project reference with bo
 ## Still unknown
 
 - No released inference code, training code, pretrained weights, package instructions, license, hardware requirements, or reproducible runtime measurements were available on the official repository when read.
-- The dated addition for 2026-08-13 is retained in what_changed; the separately dated arXiv submission was 2026-08-11.
 
 ## Sources
 
