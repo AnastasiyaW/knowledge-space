@@ -30,7 +30,8 @@ Record before an inference or editing run:
 The official project lists FLUX.2 [klein] 9B under a non-commercial license.
 That does not authorize a product workflow by itself: verify the current terms
 for the selected weights and separately verify any hosted-service or
-third-party component terms.
+third-party component terms. The licenses of other open image models are compared
+in [this table with links to the license files](https://diffusion.love/guides/open-image-model-licenses).
 
 ## Text-to-image and editing are separate tests
 

@@ -80,3 +80,4 @@ than an untestable hardware promise.
 - [[tiled-inference]]
 - [[diffusion-inference-acceleration]]
 - [[upscaler-evaluation]]
+- [Open video models on a 24 GB card: what their authors state](https://diffusion.love/guides/video-models-24gb-vram)
