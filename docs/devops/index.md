@@ -89,3 +89,4 @@ Comprehensive reference covering Docker, Kubernetes, CI/CD, Terraform, cloud pla
 - [[runpod-serverless-silent-worker-crashes-on-task-pickup]] - Workers in a serverless environment may spawn as "Ready," pick up a task, and then die silently
 - [[runpod-serverless-stuck-queue-idle-workers]] - Symptom: health endpoint shows idle > 0 or ready > 0, queue depth is positive, inProgress = 0, and
 - [[tunnel-architecture]] - Exposing VM-hosted or NAT-ed services to the public internet without opening inbound firewall ports
+- [[worker-comfyui-model-not-found]] - Why worker-comfyui on RunPod Serverless does not see a model on a network volume

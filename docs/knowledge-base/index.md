@@ -172,7 +172,7 @@ Each domain below is collapsible - expand to see the article list. Articles are 
 
 <div id="devops"></div>
 
-??? note "<span class="ks-planet" style="background:radial-gradient(circle at 35% 35%,rgba(255,255,255,0.4),transparent 60%),radial-gradient(circle at 50% 50%,#c88060,#784020);box-shadow:0 0 8px rgba(200,128,96,0.5),inset 0 -2px 4px rgba(0,0,0,0.3)"></span>DevOps & Infrastructure · 47 articles"
+??? note "<span class="ks-planet" style="background:radial-gradient(circle at 35% 35%,rgba(255,255,255,0.4),transparent 60%),radial-gradient(circle at 50% 50%,#c88060,#784020);box-shadow:0 0 8px rgba(200,128,96,0.5),inset 0 -2px 4px rgba(0,0,0,0.3)"></span>DevOps & Infrastructure · 48 articles"
 
     **Containers & Docker**
 
@@ -244,6 +244,7 @@ Each domain below is collapsible - expand to see the article list. Articles are 
     - [[runpod-serverless-silent-worker-crashes-on-task-pickup]] - Workers in a serverless environment may spawn as "Ready," pick up a task, and then die silently
     - [[runpod-serverless-stuck-queue-idle-workers]] - Symptom: health endpoint shows idle > 0 or ready > 0, queue depth is positive, inProgress = 0, and
     - [[tunnel-architecture]] - Exposing VM-hosted or NAT-ed services to the public internet without opening inbound firewall ports
+    - [[worker-comfyui-model-not-found]] - Why worker-comfyui on RunPod Serverless does not see a model on a network volume
 
 ---
 

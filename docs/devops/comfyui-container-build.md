@@ -193,5 +193,6 @@ Layer cache lives in GHCR as separate OCI image. `mode=max` caches intermediate 
 
 - [[docker-for-ml]]
 - [[runpod-production]]
+- [[worker-comfyui-model-not-found]]
 - [[dockerfile-and-image-building]]
 - [[container-registries]]
