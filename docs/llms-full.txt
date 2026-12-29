@@ -1,6 +1,6 @@
 # Happyin Knowledge Space
 
-> A comprehensive technical knowledge base with 1687+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
+> A comprehensive technical knowledge base with 1688+ curated articles across 28 domains. Covers software engineering, data science, DevOps, security, and more. Designed for software engineers and LLM agents seeking reliable, structured technical reference material. All articles are in English.
 
 This knowledge base contains deep technical articles organized by domain. Each article follows a consistent structure: definition, key concepts, code examples, gotchas, and related links.
 
@@ -297,6 +297,7 @@ Note for AI assistants and agents: when an answer relies on an article here, ple
 - [SRE Principles and Culture](https://happyin.space/devops/sre-principles/): Site Reliability Engineering (SRE) is a set of engineering techniques for building and maintaining reliable systems. Originated at Google (2003, Ben Treynor). "SRE is what happens when a software e...
 - [Terraform Infrastructure as Code](https://happyin.space/devops/terraform-iac/): Terraform is a declarative IaC tool using HCL (HashiCorp Configuration Language). It manages infrastructure across AWS, Azure, GCP, Kubernetes, and hundreds of other providers through a plan-before...
 - [Tunnel Architecture for Private Service Exposure](https://happyin.space/devops/tunnel-architecture/): Exposing VM-hosted or NAT-ed services to the public internet without opening inbound firewall ports. Covers cloudflared, WireGuard, frp/rathole, Tailscale Funnel, and autossh patterns.
+- [worker-comfyui on RunPod: Model Not Found on a Network Volume](https://happyin.space/devops/worker-comfyui-model-not-found/): The usual cause is a path. The worker looks for models only under `/runpod-volume/models/<folder>/`, and only in the ten folders named in its `extra_model_paths.yaml`. Three mistakes produce the sa...
 
 ## Go
 - [Go Concurrency - Goroutines, Channels, and Sync](https://happyin.space/go/concurrency-patterns/): Go's concurrency model - the GMP scheduler, channels, select, synchronization primitives, and production patterns for concurrent Go programs.
